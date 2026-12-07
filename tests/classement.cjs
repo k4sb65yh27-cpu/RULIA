@@ -13,7 +13,7 @@ const NA = 'Alice' + n, NB = 'Bruno' + n;
   const dev = async (email, xp) => {
     const ctx = await b.newContext({ viewport: { width: 375, height: 812 }, colorScheme: theme, deviceScaleFactor: 1, serviceWorkers: 'block' });
     const day = new Date().toISOString().slice(0, 10);
-    const root = { state: { updatedAt: 1, xp, streak: { count: 1, lastDay: day }, daily: { day, xp: 0, goal: 20 }, steps: {}, srs: {}, free: false, settings: { sound: false, haptics: false, cadre: 1, outil: 'Claude', profil: 'juriste' }, defis: {} }, notes: {}, answers: {}, plan: null, journal: null, tutor: null };
+    const root = { state: { updatedAt: 1, xp, streak: { count: 1, lastDay: day }, daily: { day, xp: 0, goal: 20 }, steps: {}, srs: {}, free: false, settings: { sound: false, haptics: false, echelle: true, cadre: 2, outil: 'Claude', profil: 'juriste' }, defis: {} }, notes: {}, answers: {}, plan: null, journal: null, tutor: null };
     await ctx.addInitScript(([k, v]) => { if (!localStorage.getItem('seeded')) { localStorage.setItem(k, v); localStorage.setItem('seeded', '1'); } }, [KEY, JSON.stringify(root)]);
     const p = await ctx.newPage();
     p.on('pageerror', e => res.errs.push(String(e)));

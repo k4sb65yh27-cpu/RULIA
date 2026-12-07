@@ -1,4 +1,4 @@
-# Parcours IA : installation sur le serveur d'une structure
+# RULIA : installation sur le serveur d'une structure
 
 Version 3, 27/11/2026. Nouveautés par rapport à la version 2 : affichage adapté aux écrans d'ordinateur (navigation latérale à partir de 1024 px de large, colonne de progression à partir de 1280 px) et fichier `LICENCES-TIERS.txt`. Aucun changement côté serveur : même script PHP, même base, même `config.php`.
 
@@ -6,7 +6,7 @@ Version 2 : classement facultatif (désactivé par défaut), deux tables de plus
 
 ## Ce que c'est
 
-Le Parcours IA est une application web de formation à l'usage des assistants d'IA (Claude, ChatGPT, Copilot, Le Chat). Elle se compose de fichiers statiques (HTML, JavaScript, CSS, images) et d'un script PHP de synchronisation.
+RULIA est une application web de formation à l'usage des assistants d'IA (Claude, ChatGPT, Copilot, Le Chat). Elle se compose de fichiers statiques (HTML, JavaScript, CSS, images) et d'un script PHP de synchronisation.
 
 - Sur PC, elle s'ouvre dans le navigateur. Edge et Chrome proposent aussi « Installer l'application ».
 - Sur téléphone, on l'ajoute à l'écran d'accueil : Safari, Partager, puis « Sur l'écran d'accueil » sur iPhone ; Chrome, puis « Installer » sur Android.

@@ -28,8 +28,12 @@ export type StepState = {
   notions: boolean
 }
 export type Srs = { box: number; due: string; seen: number; ok: number; ko: number }
-/** cadre : 1 navigateur, 2 connecteurs et applications, 3 API, code et agents. profil : métier choisi à l'ouverture (vide tant qu'il n'est pas choisi). */
-export type Settings = { sound: boolean; haptics: boolean; cadre: number; outil: string; profil: string }
+/**
+ * cadre : cran du cadre professionnel, 0 aucun outil, 1 Converser, 2 Joindre, 3 Intégrer, 4 Connecter, 5 Déléguer.
+ * echelle : cran confirmé sur l'échelle en six crans (faux pour une progression de l'ancienne échelle 1 à 3, reprise puis à confirmer).
+ * profil : métier choisi à l'ouverture (vide tant qu'il n'est pas choisi).
+ */
+export type Settings = { sound: boolean; haptics: boolean; cadre: number; echelle: boolean; outil: string; profil: string }
 export type State = {
   updatedAt: number
   xp: number
@@ -68,7 +72,7 @@ function blankState(): State {
     steps: {},
     srs: {},
     free: false,
-    settings: { sound: true, haptics: true, cadre: 1, outil: "", profil: "" },
+    settings: { sound: true, haptics: true, cadre: 1, echelle: false, outil: "", profil: "" },
     defis: {},
   }
 }
@@ -111,12 +115,21 @@ export function normState(o: unknown): State {
     b.settings = {
       sound: o.settings.sound !== false,
       haptics: o.settings.haptics !== false,
-      cadre: [1, 2, 3].includes(+o.settings.cadre) ? +o.settings.cadre : 1,
+      cadre: cranLu(o.settings),
+      echelle: o.settings.echelle === true,
       outil: o.settings.outil === "Le Chat" ? "Vibe (Mistral)" : typeof o.settings.outil === "string" ? o.settings.outil.slice(0, 40) : "",
       profil: PROFIL_IDS.includes(o.settings.profil) ? o.settings.profil : "",
     }
   if (isObj(o.defis)) for (const k of Object.keys(o.defis)) b.defis[k] = String(o.defis[k])
   return b
+}
+
+/** Ancienne échelle (1 navigateur, 2 connecteurs et applications, 3 API, code et agents) reportée sur les six crans. */
+const ANCIEN_CADRE: Record<number, number> = { 1: 2, 2: 4, 3: 5 }
+function cranLu(o: Record<string, any>) {
+  const c = +o.cadre
+  if (o.echelle === true) return Number.isInteger(c) && c >= 0 && c <= 5 ? c : 1
+  return ANCIEN_CADRE[c] ?? 1
 }
 
 /* ---------- Magasin ---------- */
@@ -222,8 +235,8 @@ export function unlocked(s: Step) {
 export function currentStep() {
   return MAIN.find((s) => unlocked(s) && !validated(s)) || null
 }
-/** Au-delà de la pratique autorisée au poste, selon le cadre réglé dans le profil. */
-export const beyondCadre = (s: { cadre?: number }) => (s.cadre || 1) > S().settings.cadre
+/** Au-delà du cadre professionnel réglé dans le profil. */
+export const beyondCadre = (s: { cadre?: number }) => (s.cadre ?? 1) > S().settings.cadre
 
 /* ---------- Compétences ---------- */
 /**
@@ -245,7 +258,8 @@ export function compLevel(id: string) {
 /* ---------- Défis ---------- */
 /** Défi du jour : rotation quotidienne parmi les défis du cadre réglé, en commençant par ceux non faits. */
 export function defiDuJour() {
-  const pool = DEFIS.filter((d) => d.cadre <= S().settings.cadre)
+  const dans = DEFIS.filter((d) => d.cadre <= S().settings.cadre)
+  const pool = dans.length ? dans : DEFIS
   const todo = pool.filter((d) => !S().defis[d.id])
   const list = todo.length ? todo : pool
   const n = Math.floor(new Date(today()).getTime() / 864e5)
@@ -373,6 +387,12 @@ export function setGoal(g: number) {
 }
 export function setSetting<K extends keyof Settings>(k: K, v: Settings[K]) {
   S().settings[k] = v
+  commit()
+}
+/** Règle le cran du cadre professionnel et le marque comme confirmé sur l'échelle en six crans. */
+export function setCran(c: number) {
+  S().settings.cadre = Math.min(5, Math.max(0, Math.round(c)))
+  S().settings.echelle = true
   commit()
 }
 /** Change le profil métier : les étapes Métier et les exemples suivent ; les acquis restent enregistrés. */

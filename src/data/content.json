@@ -658,7 +658,7 @@
     },
     {
      "type": "tf",
-     "q": "Une fonction proposée dans la fenêtre du navigateur reste forcément dans le cadre navigateur.",
+     "q": "Une fonction proposée dans la fenêtre du navigateur reste forcément au cran Converser.",
      "a": false,
      "e": "Le cadre se juge à ce que fait la fonction : lire un compte ou agir seule en sort."
     },
@@ -1312,7 +1312,7 @@
     "produire",
     "formuler"
    ],
-   "cadre": 1,
+   "cadre": 2,
    "obj": [
     "Joindre un document et cadrer ce qu'on en attend",
     "Extraire, résumer, comparer",
@@ -2255,7 +2255,7 @@
    "comp": [
     "organiser"
    ],
-   "cadre": 1,
+   "cadre": 2,
    "obj": [
     "Connaître les grandes familles de fonctions",
     "Utiliser instructions personnalisées et espaces de projet",
@@ -2469,7 +2469,10 @@
     }
    ],
    "bloc": "Socle : autonomie",
-   "voie": "socle"
+   "voie": "socle",
+   "nc": {
+    "Les fonctions qui agissent seules": 5
+   }
   },
   {
    "id": "so10",
@@ -2999,7 +3002,10 @@
     }
    ],
    "bloc": "Socle : autonomie",
-   "voie": "socle"
+   "voie": "socle",
+   "nc": {
+    "Projets et documents de référence": 2
+   }
   },
   {
    "id": "so13",
@@ -3405,7 +3411,7 @@
     "produire",
     "verifier"
    ],
-   "cadre": 1,
+   "cadre": 2,
    "obj": [
     "Faire repérer les clauses d'un contrat public ou fictif",
     "Comparer deux versions",
@@ -3933,7 +3939,7 @@
     "organiser",
     "automatiser"
    ],
-   "cadre": 1,
+   "cadre": 2,
    "obj": [
     "Configurer un projet ou un assistant personnalisé pour une tâche récurrente",
     "Mesurer le temps gagné et la qualité",
@@ -4293,7 +4299,7 @@
     "produire",
     "verifier"
    ],
-   "cadre": 1,
+   "cadre": 2,
    "obj": [
     "Faire structurer une proposition à partir d'un business plan fictif",
     "Faire vérifier la cohérence des chiffres entre les deux documents",
@@ -4825,7 +4831,7 @@
     "organiser",
     "automatiser"
    ],
-   "cadre": 1,
+   "cadre": 2,
    "obj": [
     "Configurer un projet pour une tâche récurrente du métier",
     "Mesurer le temps gagné et la qualité",
@@ -5007,7 +5013,7 @@
     "produire",
     "formuler"
    ],
-   "cadre": 1,
+   "cadre": 2,
    "obj": [
     "Faire résumer un document publié pour un lecteur précis",
     "Faire reformuler un passage technique sans en changer le sens",
@@ -5185,7 +5191,7 @@
     "produire",
     "verifier"
    ],
-   "cadre": 1,
+   "cadre": 2,
    "obj": [
     "Faire extraire des informations d'un document publié dans un tableau",
     "Faire comparer deux documents publiés",
@@ -5713,7 +5719,7 @@
     "organiser",
     "automatiser"
    ],
-   "cadre": 1,
+   "cadre": 2,
    "obj": [
     "Configurer un projet pour une tâche récurrente du métier",
     "Mesurer le temps gagné et la qualité",
@@ -6073,7 +6079,7 @@
     "produire",
     "verifier"
    ],
-   "cadre": 1,
+   "cadre": 2,
    "obj": [
     "Faire écrire et expliquer une formule de tableur",
     "Faire analyser un tableau fictif",
@@ -6250,7 +6256,7 @@
     "verifier",
     "dialoguer"
    ],
-   "cadre": 1,
+   "cadre": 2,
    "obj": [
     "Faire structurer une procédure à partir de notes",
     "Faire comparer deux versions d'un document",
@@ -6605,7 +6611,7 @@
     "organiser",
     "automatiser"
    ],
-   "cadre": 1,
+   "cadre": 2,
    "obj": [
     "Configurer un projet pour une tâche récurrente du métier",
     "Mesurer le temps gagné et la qualité",
@@ -7016,7 +7022,7 @@
    "notions": [
     [
      "Compte personnel",
-     "Les étapes en cadre API se font avec un compte personnel (console du fournisseur, notebook Colab, GitHub), jamais avec un compte ou des données de l'entreprise."
+     "Les étapes au cran Déléguer se font avec un compte personnel (console du fournisseur, notebook Colab, GitHub), jamais avec un compte ou des données de l'entreprise."
     ],
     [
      "Le minimum de Python",
@@ -7216,7 +7222,7 @@
      "e": "Chaque appel facture ses tokens d'entrée et de sortie ; seule la mise en cache réduit le coût des parties répétées."
     }
    ],
-   "cadre": 3,
+   "cadre": 5,
    "comp": [
     "automatiser"
    ],
@@ -7433,7 +7439,7 @@
      "e": "Un découpage par unité de sens respecte la structure du document."
     }
    ],
-   "cadre": 3,
+   "cadre": 5,
    "comp": [
     "automatiser",
     "verifier"
@@ -7668,7 +7674,7 @@
      "e": "Un envoi externe est irréversible : il demande un contrôle humain."
     }
    ],
-   "cadre": 2,
+   "cadre": 5,
    "comp": [
     "automatiser"
    ],
@@ -7965,6 +7971,9 @@
       "e": "L'extraction est une tâche simple en volume dont l'erreur se repère facilement."
      }
     }
+   },
+   "nc": {
+    "Sous-agent": 5
    }
   },
   {
@@ -8141,7 +8150,7 @@
     }
    ],
    "bloc": "Expert : agents",
-   "cadre": 3,
+   "cadre": 5,
    "comp": [
     "automatiser"
    ],
@@ -8332,7 +8341,7 @@
      "e": "Le multi-agents se justifie par l'indépendance ou la spécialisation des sous-tâches."
     }
    ],
-   "cadre": 3,
+   "cadre": 5,
    "comp": [
     "automatiser"
    ],
@@ -8552,7 +8561,7 @@
      "e": "Le prompt n'altère pas les paramètres du modèle ; le fine-tuning, si."
     }
    ],
-   "cadre": 3,
+   "cadre": 5,
    "comp": [
     "comprendre"
    ],
@@ -8738,7 +8747,7 @@
      "e": "La trame reste générique, sans aucune donnée de dossier."
     }
    ],
-   "cadre": 3,
+   "cadre": 5,
    "comp": [
     "automatiser",
     "produire"
@@ -8976,7 +8985,7 @@
      "e": "Les données de dossiers restent dans l'espace validé par la structure ; les exercices se font sur un dossier fictif ou public."
     }
    ],
-   "cadre": 1,
+   "cadre": 2,
    "comp": [
     "produire"
    ],
@@ -9282,8 +9291,8 @@
   {
    "t": "Connecteur",
    "th": "Fonctions de l'assistant",
-   "d": "Lien entre l'assistant et un autre service (messagerie, fichiers, agenda). Il relève du cadre 2 et consomme beaucoup de tokens.",
-   "ex": "Un connecteur de messagerie qui lirait vos courriels : hors pratique autorisée au poste.",
+   "d": "Lien entre l'assistant et un autre service (messagerie, fichiers, agenda). Il relève du cran Connecter et consomme beaucoup de tokens.",
+   "ex": "Un connecteur de messagerie qui lirait vos courriels : hors cadre professionnel tant que votre structure n'ouvre pas le cran Connecter.",
    "step": "so12"
   },
   {
@@ -9359,8 +9368,8 @@
   {
    "t": "Cadre autorisé",
    "th": "Vérifier et protéger",
-   "d": "Pratique permise au poste par l'entreprise : 1 navigateur, 2 connecteurs et applications, 3 API, code et agents. Le profil fixe ce cadre ; au-delà, la mention « Projet perso » s'affiche.",
-   "ex": "Une structure qui n'autorise que l'assistant dans le navigateur est en cadre 1.",
+   "d": "Niveau d'usage de l'IA que votre structure autorise, sur une échelle de 0 (aucun outil) à 5 (Déléguer) : Converser, Joindre, Intégrer, Connecter, Déléguer. Il se règle à la première ouverture et dans le profil ; au-delà, la mention « Hors cadre professionnel » s'affiche.",
+   "ex": "Une structure qui autorise l'assistant en conversation, fichiers joints compris, mais aucun connecteur, est au cran 2.",
    "step": "so2"
   },
   {
@@ -9401,7 +9410,7 @@
   {
    "t": "API",
    "th": "Expert",
-   "d": "Interface qui permet à un programme d'appeler un modèle sans passer par la fenêtre de conversation. Elle relève du cadre 3.",
+   "d": "Interface qui permet à un programme d'appeler un modèle sans passer par la fenêtre de conversation. Elle relève du cran Déléguer.",
    "ex": "Un script personnel qui envoie vingt textes fictifs à résumer.",
    "step": "s7"
   },
@@ -9457,14 +9466,14 @@
   {
    "t": "MCP",
    "th": "Expert",
-   "d": "Protocole ouvert qui connecte des outils et des données aux applications d'IA. Il relève du cadre 3.",
+   "d": "Protocole ouvert qui connecte des outils et des données aux applications d'IA. Il relève du cran Déléguer.",
    "ex": "Un serveur MCP personnel qui expose une liste de lectures fictive.",
    "step": "s8"
   },
   {
    "t": "Agent de code",
    "th": "Expert",
-   "d": "Agent qui lit, écrit et exécute du code sur un ordinateur. Il relève du cadre 3 et ne s'utilise pas au poste aujourd'hui.",
+   "d": "Agent qui lit, écrit et exécute du code sur un ordinateur. Il relève du cran Déléguer.",
    "ex": "Un essai sur ordinateur personnel, dans un dossier dédié, avec des fichiers fictifs.",
    "step": "xc"
   },
@@ -9513,7 +9522,7 @@
   {
    "t": "Agent intégré",
    "th": "Fonctions de l'assistant",
-   "d": "Fonction d'un assistant courant qui agit à votre place : elle navigue, lit des services connectés ou poursuit une tâche seule. Elle ne porte pas toujours le nom d'agent et relève du cadre 3.",
+   "d": "Fonction d'un assistant courant qui agit à votre place : elle navigue, lit des services connectés ou poursuit une tâche seule. Elle ne porte pas toujours le nom d'agent et relève du cran Déléguer.",
    "ex": "Les dots de ChatGPT, qui suivent des tâches planifiées en arrière-plan.",
    "step": "so9"
   },
@@ -9599,25 +9608,60 @@
   {
    "id": "expert",
    "nom": "Expert",
-   "desc": "Évaluation, API, agents, MCP, agents de code. Une partie dépasse la pratique autorisée au poste.",
+   "desc": "Évaluation, API, agents, MCP, agents de code. Une partie dépasse souvent le cadre professionnel.",
    "open": "S'ouvre après l'étape S6."
   }
  ],
  "CADRES": {
+  "0": {
+   "nom": "Aucun outil",
+   "desc": "Votre structure n'a validé aucun assistant d'IA pour le travail.",
+   "ex": [
+    "Tout le parcours se pratique en dehors du travail"
+   ]
+  },
   "1": {
-   "nom": "Navigateur",
-   "desc": "Assistant utilisé dans le navigateur avec un compte professionnel, en conversation : il répond à vos demandes, sans extension, connecteur, outil de code ni fonction qui agit seule."
+   "nom": "Converser",
+   "desc": "Un assistant validé, en conversation : texte saisi ou collé.",
+   "ex": [
+    "Rédiger, reformuler, résumer un texte collé",
+    "Recherche web sur une question"
+   ]
   },
   "2": {
-   "nom": "Connecteurs et applications",
-   "desc": "Applications de bureau, extensions dans les logiciels, connecteurs vers la messagerie ou les fichiers."
+   "nom": "Joindre",
+   "desc": "Fichiers joints, projets, mémoire et documents produits dans la conversation.",
+   "ex": [
+    "Analyser un PDF joint",
+    "Projet avec instructions et documents de référence"
+   ]
   },
   "3": {
-   "nom": "API, code et agents",
-   "desc": "Clés d'API, notebooks, agents de code (Claude Code, Codex et équivalents), serveurs MCP, et fonctions qui agissent seules : tâches planifiées, agents qui naviguent ou travaillent en arrière-plan."
+   "nom": "Intégrer",
+   "desc": "L'assistant dans les logiciels de bureau, en application ou en extension.",
+   "ex": [
+    "Assistant dans le traitement de texte ou le tableur",
+    "Application de bureau, extension du navigateur"
+   ]
+  },
+  "4": {
+   "nom": "Connecter",
+   "desc": "L'assistant lit des comptes et des services : messagerie, agenda, stockage.",
+   "ex": [
+    "Connecteur de messagerie ou de stockage",
+    "Recherche dans les fichiers de l'équipe"
+   ]
+  },
+  "5": {
+   "nom": "Déléguer",
+   "desc": "Des fonctions qui agissent ou continuent sans vous, l'API et le code.",
+   "ex": [
+    "Agent qui navigue, tâche planifiée, agent toujours actif",
+    "Agent de code, clé d'API, serveur MCP"
+   ]
   }
  },
- "CADRE_NOTE": "Au-delà de la pratique autorisée au poste : à explorer en dehors du travail, sur votre matériel et votre compte personnels, avec des données fictives ou publiques.",
+ "CADRE_NOTE": "Votre structure n'ouvre pas ce niveau. À explorer en dehors du travail, avec un compte personnel et des données fictives ou publiques.",
  "DEFIS": [
   {
    "id": "d01",
@@ -9862,7 +9906,7 @@
   {
    "id": "d20",
    "comp": "automatiser",
-   "cadre": 2,
+   "cadre": 4,
    "titre": "Connecteur",
    "consigne": "Sur un compte personnel, activez un connecteur (agenda ou stockage personnel) et demandez une synthèse de la semaine.",
    "critere": "Vous savez quelles données l'assistant a lues et comment retirer l'accès."
@@ -9870,7 +9914,7 @@
   {
    "id": "d21",
    "comp": "automatiser",
-   "cadre": 3,
+   "cadre": 5,
    "titre": "Premier appel d'API",
    "consigne": "Sur un compte personnel, créez une clé d'API et faites un premier appel depuis un notebook avec une consigne de classification de courriels fictifs.",
    "critere": "L'appel répond ; la clé n'apparaît dans aucun fichier partagé.",
@@ -9883,7 +9927,7 @@
   {
    "id": "d22",
    "comp": "automatiser",
-   "cadre": 3,
+   "cadre": 5,
    "titre": "Agent de code en bac à sable",
    "consigne": "Sur un ordinateur personnel, donnez à un agent de code un dossier de trois textes publics et demandez un tableau de synthèse.",
    "critere": "Vous avez noté chaque permission demandée par l'agent."
@@ -9891,7 +9935,7 @@
   {
    "id": "d23",
    "comp": "automatiser",
-   "cadre": 3,
+   "cadre": 5,
    "titre": "Serveur MCP",
    "consigne": "Sur un compte personnel, branchez un serveur MCP de lecture (par exemple un dossier de fichiers fictifs) à un assistant de bureau.",
    "critere": "Vous savez expliquer ce que l'assistant peut lire et ce qu'il ne peut pas faire."
@@ -10161,7 +10205,7 @@
     },
     {
      "titre": "Les assistants s'installent dans la bureautique",
-     "texte": "Plusieurs éditeurs annoncent des assistants intégrés au traitement de texte, au tableur ou aux réunions, souvent réservés aux offres entreprise et en version bêta. Pour un salarié, la question n'est pas seulement « est-ce utile ? » mais « est-ce autorisé chez nous ? » : ces intégrations relèvent du cadre 2 de l'application.",
+     "texte": "Plusieurs éditeurs annoncent des assistants intégrés au traitement de texte, au tableur ou aux réunions, souvent réservés aux offres entreprise et en version bêta. Pour un salarié, la question n'est pas seulement « est-ce utile ? » mais « est-ce autorisé chez nous ? » : ces intégrations relèvent du cran Intégrer de l'application.",
      "u": "https://www.implicator.ai/llm-meter-week-of-nov-12-2026/",
      "statut": "source secondaire, non vérifiée"
     },
@@ -10268,36 +10312,50 @@
   ],
   "cols": [
    {
-    "cadre": 1,
     "nom": "Répond",
     "desc": "Tout se passe dans la conversation.",
     "ex": [
      "Rédiger, résumer ou comparer un texte collé",
      "Recherche web sur une question",
      "Document ou tableau créé dans la conversation"
+    ],
+    "crans": [
+     1,
+     2
     ]
    },
    {
-    "cadre": 2,
     "nom": "Lit",
     "desc": "L'assistant accède à un compte, un fichier ou un logiciel.",
     "ex": [
      "Connecter la messagerie, l'agenda ou un stockage",
      "Extension ou application de bureau",
      "Assistant dans le traitement de texte ou le tableur"
+    ],
+    "crans": [
+     3,
+     4
     ]
    },
    {
-    "cadre": 3,
     "nom": "Agit",
     "desc": "L'assistant agit ou continue sans vous.",
     "ex": [
      "Agent qui navigue, remplit ou achète à votre place",
      "Tâche planifiée, agent toujours actif (dots de ChatGPT)",
      "Agent de code, clé d'API"
+    ],
+    "crans": [
+     5
     ]
    }
   ],
-  "pied": "Dans le doute, abstenez-vous et demandez : votre responsable pour le contenu, le DPO pour les données personnelles, le RSI pour l'outil. S'abstenir n'est jamais une faute."
+  "pied": "Dans le doute, abstenez-vous et demandez : votre responsable pour le contenu, le DPO pour les données personnelles, le RSI pour l'outil. S'abstenir n'est jamais une faute.",
+  "regles": [
+   "Seuls les outils de la liste de votre structure servent au travail.",
+   "Un compte professionnel, jamais un compte personnel pour du travail.",
+   "Les données admises dépendent de leur sensibilité : la plus sensible décide ; dans le doute, on s'abstient.",
+   "Une personne relit et assume tout ce qui sort de l'outil."
+  ]
  }
 }

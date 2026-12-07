@@ -1,5 +1,5 @@
 <?php
-// Réglages de la synchronisation du Parcours IA. Seul fichier à adapter.
+// Réglages de la synchronisation de RULIA. Seul fichier à adapter.
 return [
     // Dossier des données (base SQLite). De préférence HORS de la racine web.
     'data_dir' => __DIR__ . '/data',

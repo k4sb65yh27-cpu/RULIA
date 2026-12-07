@@ -5,7 +5,7 @@ import { toast } from "sonner"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { Textarea } from "@/components/ui/textarea"
 import { SRC, type Step } from "@/lib/content"
-import { XP, exDone, markNotions, peek, setNote, toggleEx, useStore, validated } from "@/lib/store"
+import { XP, beyondCadre, exDone, markNotions, peek, setNote, toggleEx, useStore, validated } from "@/lib/store"
 import { sfx } from "@/lib/sound"
 import { copyText, tutorPrompt } from "@/lib/tutor"
 import { CadreNote } from "@/components/CadreNote"
@@ -76,7 +76,7 @@ export function StepGuide({ step, tab = "objectifs", onBack }: { step: Step; tab
         </TabsList>
 
         <TabsContent value="objectifs" className="mt-5">
-          {step.cadre > 1 && (
+          {beyondCadre(step) && (
             <div className="mb-4">
               <CadreNote cadre={step.cadre} />
             </div>
@@ -93,7 +93,14 @@ export function StepGuide({ step, tab = "objectifs", onBack }: { step: Step; tab
           <dl className="grid gap-4">
             {step.notions.map(([t, d]) => (
               <div key={t} className="rounded-2xl border-2 border-line p-4">
-                <dt className="mb-1 font-black">{t}</dt>
+                <dt className="mb-1 font-black">
+                  {t}
+                  {!!step.nc?.[t] && beyondCadre({ cadre: step.nc[t] }) && (
+                    <span className="ml-2 align-middle">
+                      <CadreNote cadre={step.nc[t]} compact />
+                    </span>
+                  )}
+                </dt>
                 <dd className="font-semibold text-foreground/85">
                   <Rich text={d} />
                 </dd>
@@ -260,6 +267,11 @@ export function NotionsReader({ step, onClose }: { step: Step; onClose: () => vo
             className="mt-3 rounded-3xl border-2 border-b-[5px] border-line p-5"
           >
             <h2 className="text-2xl font-black">{t}</h2>
+            {!!step.nc?.[t] && beyondCadre({ cadre: step.nc[t] }) && (
+              <div className="mt-2">
+                <CadreNote cadre={step.nc[t]} />
+              </div>
+            )}
             <div className="mt-3 text-[1.05rem] font-semibold">
               <Rich text={d} />
             </div>

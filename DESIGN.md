@@ -1,4 +1,4 @@
-# DESIGN.md : référence fixe du Parcours IA (PWA)
+# DESIGN.md : référence fixe de RULIA (PWA)
 
 Version 1, 25/11/2026. Ce fichier sert de référence à laquelle toutes les pages doivent se conformer. Il sera complété, une fois la maquette choisie, par la section « Système retenu » (jetons définitifs).
 

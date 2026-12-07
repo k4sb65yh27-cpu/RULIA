@@ -15,7 +15,10 @@ export type Step = {
   titre: string
   bloc: string
   voie: "socle" | "metier" | "expert" | "bonus"
+  /** Cran du cadre professionnel (1 Converser à 5 Déléguer). */
   cadre: number
+  /** Notions dont le cran dépasse celui de l'étape, par titre. */
+  nc?: Record<string, number>
   comp: string[]
   duree: string
   obj: string[]
@@ -39,7 +42,7 @@ const data = raw as unknown as {
   COMPS: Comp[]
   LEVELS: string[]
   VOIES: { id: string; nom: string; desc: string; open: string }[]
-  CADRES: Record<string, { nom: string; desc: string }>
+  CADRES: Record<string, { nom: string; desc: string; ex: string[] }>
   CADRE_NOTE: string
   DEFIS: Defi[]
   NEWS: News[]
@@ -51,7 +54,7 @@ export type Comp = { id: string; nom: string; desc: string }
 export type Defi = { id: string; comp: string; cadre: number; titre: string; consigne: string; critere: string; pv?: Record<string, Partial<Defi>> }
 export type News = { week: string; date: string; titre: string; items: { titre: string; texte: string; u: string; statut: string }[]; drills: Drill[] }
 
-export type Repere = { titre: string; intro: string; questions: string[]; avant_titre: string; avant: string[]; cols: { cadre: number; nom: string; desc: string; ex: string[] }[]; pied: string }
+export type Repere = { titre: string; intro: string; questions: string[]; avant_titre: string; avant: string[]; cols: { crans: number[]; nom: string; desc: string; ex: string[] }[]; pied: string; regles: string[] }
 export const REPERE = data.REPERE
 export const SRC = data.SRC
 export const PROFILS = data.PROFILS

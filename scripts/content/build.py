@@ -5,6 +5,7 @@ from socle_plus import SOCLE_PLUS
 from glossaire import GLOSS, THEMES
 import revisions
 import reperes
+import cadre as echelle
 from metier import METIER
 from metier_profils import METIER_PROFILS
 from profils import PROFILS, OV, DEFI_OV
@@ -105,6 +106,9 @@ revisions.apply(steps, DEFIS, NEWS, SRC, PIDS)
 # Repérer les fonctions qui agissent (07/12/2026) : S2, S9, S13, cadres, glossaire, défi d37, fiche du profil.
 reperes.apply(steps, DEFIS, GLOSS, SRC, CADRES)
 CADRE_NOTE = reperes.CADRE_NOTE
+# Échelle du cadre professionnel en six crans (07/12/2026), en dernier.
+echelle.apply(steps, DEFIS, GLOSS, NEWS, CADRES, reperes.REPERE, VOIES)
+CADRE_NOTE = echelle.CADRE_NOTE
 assert {x['step'] for x in GLOSS if x['step']} <= {s['id'] for s in steps}
 used = {k for s in steps for k, _ in s['res']}
 missing = used - SRC.keys()

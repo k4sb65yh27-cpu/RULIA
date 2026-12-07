@@ -21,7 +21,7 @@ const AJOUTS = ['so11', 'so12', 'so13'];
 const nonFaites = AJOUTS.slice(AJOUTS.indexOf(cible));
 for (const s of content.STEPS.filter(s => s.voie === 'socle' && !nonFaites.includes(s.id)))
   steps[s.id] = { ex: Object.fromEntries(s.ex.map((_, i) => [i, true])), best: 100, passed: true, date: day, lessons: 2, xpEx: {}, perfect: false, val: true, notions: true };
-const root = { state: { updatedAt: 1, xp: 2400, streak: { count: 1, lastDay: day }, daily: { day, xp: 0, goal: 20 }, steps, srs: {}, free: false, settings: { sound: false, haptics: false, cadre: 1, outil: 'Claude', profil }, defis: {} }, notes: {}, answers: {}, plan: null, journal: null, tutor: null };
+const root = { state: { updatedAt: 1, xp: 2400, streak: { count: 1, lastDay: day }, daily: { day, xp: 0, goal: 20 }, steps, srs: {}, free: false, settings: { sound: false, haptics: false, echelle: true, cadre: 2, outil: 'Claude', profil }, defis: {} }, notes: {}, answers: {}, plan: null, journal: null, tutor: null };
 const res = { profil, theme, errs: [] };
 const check = (name, ok) => { res[name] = ok; if (!ok) res.errs.push('échec : ' + name); };
 (async () => {

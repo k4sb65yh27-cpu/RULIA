@@ -5,7 +5,7 @@ import { BookOpen, Check, ClipboardCheck, Lock, Star, Trophy } from "lucide-reac
 import { Drawer, DrawerContent, DrawerDescription, DrawerHeader, DrawerTitle } from "@/components/ui/drawer"
 import { BYID, PROFIL, UNITS, VOIES, profilOf, type Step, type Unit } from "@/lib/content"
 import { CadreNote } from "@/components/CadreNote"
-import { NAME_NODE, NODE_KINDS, XP, currentNode, nodeDone, peek, unlocked, useStore, validated, voieOpen, type NodeKind } from "@/lib/store"
+import { NAME_NODE, NODE_KINDS, XP, beyondCadre, currentNode, nodeDone, peek, unlocked, useStore, validated, voieOpen, type NodeKind } from "@/lib/store"
 import { sfx } from "@/lib/sound"
 
 const ICON: Record<NodeKind, typeof Star> = { notions: BookOpen, lecon: Star, ex: ClipboardCheck, exam: Trophy }
@@ -48,7 +48,7 @@ export function PathView({ onGo }: { onGo: Go }) {
                       Étape {s.cote}
                       {s.id === "bonus" ? " · facultative" : ""}
                     </span>
-                    {s.cadre > 1 && <span className="mt-0.5 block"><CadreNote cadre={s.cadre} compact /></span>}
+                    {beyondCadre(s) && <span className="mt-0.5 block"><CadreNote cadre={s.cadre} compact /></span>}
                     <span className={`block font-extrabold ${open_ ? "" : "text-muted-foreground"}`}>{s.titre}</span>
                   </span>
                   <span className="h-0.5 flex-1 bg-line" />
@@ -228,7 +228,7 @@ function NodeSheet({ step, kind, onGo }: { step: Step; kind: NodeKind; onGo: Go 
           {open ? desc[kind] : locked(step)}
         </DrawerDescription>
       </DrawerHeader>
-      {step.cadre > 1 && kind !== "notions" && (
+      {beyondCadre(step) && kind !== "notions" && (
         <div className="mb-4">
           <CadreNote cadre={step.cadre} />
         </div>

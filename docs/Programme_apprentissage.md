@@ -1,4 +1,4 @@
-# Parcours IA : programme d'apprentissage
+# RULIA : programme d'apprentissage
 
 27 novembre 2026
 

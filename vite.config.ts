@@ -14,8 +14,8 @@ export default defineConfig({
       includeAssets: ["favicon.svg", "apple-touch-icon.png", "LICENCES-TIERS.txt", "confidentialite.html"],
       manifest: {
         id: "./",
-        name: "Parcours IA",
-        short_name: "Parcours IA",
+        name: "RULIA",
+        short_name: "RULIA",
         description: "Auto-formation à l'usage des assistants d'IA : leçons courtes, révision espacée, défis du jour.",
         lang: "fr",
         start_url: "./",
