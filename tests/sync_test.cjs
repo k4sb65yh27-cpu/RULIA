@@ -15,6 +15,8 @@ const url = process.argv[2], out = process.argv[3];
       await p.getByRole('button', { name: 'Continuer', exact: true }).click();
       await p.waitForTimeout(400);
       await p.getByRole('radio', { name: 'Claude', exact: true }).click();
+      await p.getByRole('button', { name: 'Continuer', exact: true }).click();
+      await p.waitForTimeout(400);
       await p.getByRole('button', { name: /^(Commencer|Reprendre le parcours)$/ }).click();
       await p.waitForTimeout(500);
     }

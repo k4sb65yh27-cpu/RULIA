@@ -2,11 +2,12 @@ import { Fragment, useEffect, useRef, useState } from "react"
 import { Check, Copy, Download, Dumbbell, ExternalLink, Flame, Newspaper, RotateCcw, Upload } from "lucide-react"
 import { toast } from "sonner"
 import { Switch } from "@/components/ui/switch"
-import { BYID, CADRES, COMPS, DEFIS, GLOSS, GLOSS_THEMES, ITEMS, LEVELS, NEWS, PROFIL, PROFILS, REPERE, STEPS, VIS, profilOf, type Step } from "@/lib/content"
+import { BYID, COMPS, DEFIS, GLOSS, GLOSS_THEMES, ITEMS, LEVELS, NEWS, PROFIL, PROFILS, REPERE, STEPS, VIS, profilOf, type Step } from "@/lib/content"
 import { OUTILS, ProfilPicker } from "@/components/Onboarding"
 import { copyText } from "@/lib/tutor"
 import { fetchBoard, login, logout, setOptin, syncNow, useSync, type Board } from "@/lib/sync"
 import { CadreNote } from "@/components/CadreNote"
+import { CranPicker } from "@/components/CranPicker"
 import {
   GOALS,
   INTERVALS,
@@ -26,6 +27,7 @@ import {
   setFree,
   setGoal,
   setProfil,
+  setCran,
   setSetting,
   streakNow,
   today,
@@ -507,7 +509,7 @@ export function ProfileView() {
     const blob = new Blob([exportJson()], { type: "application/json" })
     const a = document.createElement("a")
     a.href = URL.createObjectURL(blob)
-    a.download = `parcours-ia-sauvegarde-${t}.json`
+    a.download = `rulia-sauvegarde-${t}.json`
     a.click()
     setTimeout(() => URL.revokeObjectURL(a.href), 2000)
     toast("Sauvegarde téléchargée.")
@@ -677,29 +679,9 @@ export function ProfileView() {
           <Toggle label="Vibrations" hint="Android uniquement" on={s.settings.haptics} set={(v) => setSetting("haptics", v)} />
           <Toggle label="Mode libre" hint="Ouvre toutes les étapes sans validation" on={s.free} set={setFree} />
         </div>
-        <p className="mt-5 mb-1 text-sm font-extrabold">Pratique autorisée au poste</p>
-        <p className="mb-2 text-sm text-muted-foreground">Selon la règle de votre entreprise. Au-delà, les étapes et défis sont signalés « projet perso ».</p>
-        <div className="grid gap-2" role="radiogroup" aria-label="Pratique autorisée au poste">
-          {[1, 2, 3].map((k) => (
-            <button
-              key={k}
-              type="button"
-              role="radio"
-              aria-checked={s.settings.cadre === k}
-              onClick={() => {
-                sfx.tap()
-                setSetting("cadre", k)
-              }}
-              className="tile items-start"
-              data-state={s.settings.cadre === k ? "sel" : undefined}
-            >
-              <span>
-                <span className="block">Jusqu'au cadre {k} · {CADRES[k].nom}</span>
-                <span className="mt-0.5 block text-sm font-semibold opacity-75">{CADRES[k].desc}</span>
-              </span>
-            </button>
-          ))}
-        </div>
+        <p className="mt-5 mb-1 text-sm font-extrabold">Cadre professionnel</p>
+        <p className="mb-2 text-sm text-muted-foreground">Ce que votre structure autorise, selon sa charte IA. Au-delà, étapes, notions et défis sont signalés « hors cadre professionnel ».</p>
+        <CranPicker value={s.settings.cadre} onChange={setCran} />
         <RepereFiche cadre={s.settings.cadre} />
         <label htmlFor="outil" className="mt-5 mb-2 block text-sm font-extrabold">Assistant utilisé au quotidien</label>
         <select
@@ -789,9 +771,11 @@ function RepereFiche({ cadre }: { cadre: number }) {
       </ul>
       <div className="mt-3 grid gap-2 sm:grid-cols-3">
         {REPERE.cols.map((c) => (
-          <div key={c.cadre} className="rounded-lg bg-secondary p-2.5 text-sm">
+          <div key={c.nom} className="rounded-lg bg-secondary p-2.5 text-sm">
             <p className="font-black">{c.nom}</p>
-            <p className="text-xs font-extrabold text-muted-foreground">{c.cadre <= cadre ? "Dans votre pratique au poste" : "Projet perso ou à faire valider"}</p>
+            <p className="text-xs font-extrabold text-muted-foreground">
+              {c.crans.every((k) => k <= cadre) ? "Dans votre cadre professionnel" : c.crans.some((k) => k <= cadre) ? "En partie dans votre cadre" : "Hors cadre professionnel ou à faire valider"}
+            </p>
             <p className="mt-1">{c.desc}</p>
             <ul className="mt-1 list-disc pl-4">
               {c.ex.map((e) => (

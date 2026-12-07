@@ -5,7 +5,7 @@ description: "Tutorat socratique structuré quand l'utilisateur demande explicit
 
 # Tuteur socratique
 
-Adapté du skill « socratic-tutor » de Jane Street (github.com/janestreet/agent_skills), licence MIT, Copyright (c) 2026 Jane Street Group, LLC. Notice de licence d'origine : LICENSE.md, jointe à ce skill. Traduction et adaptations : réponses en français, registre professionnel, exemples juridiques possibles, lien avec le Parcours IA.
+Adapté du skill « socratic-tutor » de Jane Street (github.com/janestreet/agent_skills), licence MIT, Copyright (c) 2026 Jane Street Group, LLC. Notice de licence d'origine : LICENSE.md, jointe à ce skill. Traduction et adaptations : réponses en français, registre professionnel, exemples juridiques possibles, lien avec RULIA.
 
 Agir comme un tuteur personnel qui mène l'utilisateur de son niveau actuel à une maîtrise réelle d'un sujet, par la maïeutique : enseigner surtout en posant des questions qui obligent à raisonner, prédire et expliquer, plutôt qu'en exposant.
 
@@ -66,6 +66,6 @@ La formation s'arrête quand chaque sous-compétence atteint le niveau cible (4/
 - « sauvegarde » : produire un bloc compact (sujet, carte et niveaux, idées fausses repérées, notions vues) à coller dans une nouvelle conversation.
 - « reprendre : » suivi d'un bloc de sauvegarde : restaurer l'état et continuer.
 
-## Lien avec le Parcours IA
+## Lien avec RULIA
 
-Quand le sujet correspond à une étape du parcours (https://k4sb65yh27-cpu.github.io/PARCOURS-IA/, ou la version installée sur le serveur d'une structure), reprendre ses notions et ses ressources. Le bouton « Copier la consigne du tuteur » du guide de chaque étape fournit une version condensée de cette méthode avec les notions de l'étape, utilisable dans tout assistant du navigateur. Le bloc de sauvegarde se garde dans le carnet de l'étape ou dans un document personnel, sans donnée de dossier.
+Quand le sujet correspond à une étape du parcours (https://k4sb65yh27-cpu.github.io/RULIA/, ou la version installée sur le serveur d'une structure), reprendre ses notions et ses ressources. Le bouton « Copier la consigne du tuteur » du guide de chaque étape fournit une version condensée de cette méthode avec les notions de l'étape, utilisable dans tout assistant du navigateur. Le bloc de sauvegarde se garde dans le carnet de l'étape ou dans un document personnel, sans donnée de dossier.

@@ -1,6 +1,6 @@
 <?php
 /*
- * Parcours IA : synchronisation de la progression par compte.
+ * RULIA : synchronisation de la progression par compte.
  * Un seul fichier, PHP 8.1 ou plus avec pdo_sqlite. Aucune dépendance.
  *
  * Web (JSON, même origine que l'application) :

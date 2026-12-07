@@ -1,5 +1,13 @@
 # Journal des mises à jour du contenu
 
+## 7 décembre 2026 : nom RULIA et échelle du cadre professionnel
+
+- Nom affiché : RULIA (titre, manifeste, écran d'accueil, navigation, mentions, guide serveur). Clés de stockage inchangées : la progression est conservée.
+- Échelle du cadre professionnel en six crans, réglée à la première ouverture (curseur) et modifiable dans le profil : 0 Aucun outil, 1 Converser, 2 Joindre, 3 Intégrer, 4 Connecter, 5 Déléguer. Chaque cran inclut les précédents. Quatre règles communes rappelées sous le curseur (outils de la liste, compte professionnel, sensibilité des données, relecture humaine). Bouton « Je ne sais pas » : cran 1.
+- Étiquette « Hors cadre professionnel » (remplace « Projet perso ») sur les étapes, notions et défis au-delà du cran choisi ; rien n'est bloqué.
+- Reprise des progressions : ancien cadre 1 vers cran 2, 2 vers 4, 3 vers 5, puis confirmation unique du curseur.
+- Contenu : crans des étapes, notions et défis dans scripts/content/cadre.py, appliqué en dernier par build.py ; glossaire « Cadre autorisé », « Connecteur », « API », « MCP », « Agent de code », « Agent intégré » mis à jour ; fiche « Répond, lit, agit » lue par crans. extra.py non modifié (textes corrigés après coup).
+
 ## 7 décembre 2026 : application indépendante, nouvelle mascotte
 
 Formation grand public pour l'écosystème de la valorisation de la recherche. Les voies et profils métier sont conservés.

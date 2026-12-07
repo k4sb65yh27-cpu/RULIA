@@ -1,4 +1,4 @@
-Parcours IA : notices de licence des éléments tiers
+RULIA : notices de licence des éléments tiers
 
 La consigne du tuteur socratique (bouton « Copier la consigne du tuteur » du guide de chaque étape) est une adaptation condensée et traduite du skill « socratic-tutor » publié par Jane Street dans le dépôt github.com/janestreet/agent_skills, sous la licence reproduite ci-dessous.
 

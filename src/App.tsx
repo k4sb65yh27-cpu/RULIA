@@ -142,7 +142,7 @@ export default function App() {
       {ov?.t === "guide" && <StepGuide key={ov.step.id} step={ov.step} tab={ov.tab} onBack={close} />}
       {ov?.t === "notions" && <NotionsReader step={ov.step} onClose={close} />}
       {ov?.t === "session" && <Session key={ov.key} mode={ov.mode} stepId={ov.stepId} ids={ov.ids} label={ov.label} onClose={close} />}
-      {!root.state.settings.profil && <Onboarding />}
+      {(!root.state.settings.profil || !root.state.settings.echelle) && <Onboarding />}
       <Toaster position="bottom-center" offset={desk ? 24 : 96} mobileOffset={{ bottom: 96 }} duration={2200} toastOptions={{ className: "!rounded-2xl !border-2 !font-extrabold" }} />
     </div>
   )
@@ -223,7 +223,7 @@ function SideNav({ tab, setTab }: { tab: Tab; setTab: (t: Tab) => void }) {
     <aside className="sticky top-0 hidden h-dvh flex-col border-r-2 border-line px-3 py-6 lg:flex">
       <p className="flex items-center gap-2.5 px-3 pb-6 text-xl font-black">
         <Mascot size={34} still />
-        Parcours IA
+        RULIA
       </p>
       <nav aria-label="Navigation principale">
         <ul className="grid gap-1.5">
