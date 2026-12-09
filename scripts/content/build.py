@@ -6,6 +6,7 @@ from glossaire import GLOSS, THEMES
 import revisions
 import reperes
 import cadre as echelle
+import pack
 from metier import METIER
 from metier_profils import METIER_PROFILS
 from profils import PROFILS, OV, DEFI_OV
@@ -106,6 +107,8 @@ revisions.apply(steps, DEFIS, NEWS, SRC, PIDS)
 # Repérer les fonctions qui agissent (07/12/2026) : S2, S9, S13, cadres, glossaire, défi d37, fiche du profil.
 reperes.apply(steps, DEFIS, GLOSS, SRC, CADRES)
 CADRE_NOTE = reperes.CADRE_NOTE
+# Version grand public (09/12/2026) : sources rééquilibrées, étape PI du pack, familles de profils.
+pack.apply(steps, SRC, PROFILS)
 # Échelle du cadre professionnel en six crans (07/12/2026), en dernier.
 echelle.apply(steps, DEFIS, GLOSS, NEWS, CADRES, reperes.REPERE, VOIES)
 CADRE_NOTE = echelle.CADRE_NOTE
@@ -125,7 +128,7 @@ bias = [(s['id'], q['q'][:50]) for s in steps if NEUF(s) for q in quizzes(s)
 biasx = [(s['id'], q['q'][:50]) for s in steps if not NEUF(s) for q in quizzes(s)
         if all(len(q['o'][q['a']]) > len(o) for j, o in enumerate(q['o']) if j != q['a'])]
 out = {"SRC": SRC, "STEPS": steps, "GLOSS": GLOSS, "GLOSS_THEMES": THEMES, "COMPS": COMPS, "LEVELS": LEVELS, "VOIES": VOIES,
-       "CADRES": CADRES, "CADRE_NOTE": CADRE_NOTE, "DEFIS": DEFIS, "NEWS": NEWS, "PROFILS": PROFILS, "REPERE": reperes.REPERE}
+       "CADRES": CADRES, "CADRE_NOTE": CADRE_NOTE, "DEFIS": DEFIS, "NEWS": NEWS, "PROFILS": PROFILS, "FAMILLES": pack.FAMILLES, "REPERE": reperes.REPERE}
 json.dump(out, open(P, 'w'), ensure_ascii=False, indent=1)
 print(len(steps), 'étapes ; biais longueur (contenu neuf, variantes comprises) :', len(bias), 'sur', sum(1 for s in steps if NEUF(s) for _ in quizzes(s)))
 for b in bias: print(' ', b)

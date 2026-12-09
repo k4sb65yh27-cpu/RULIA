@@ -20,7 +20,7 @@ FAM = [
 seen = {}   # notion -> profil -> [cotes]
 steps = {}
 for s in c['STEPS']:
-  if s['voie'] != 'metier': continue
+  if s['voie'] != 'metier' or 'profil' not in s: continue  # étape commune du pack (profils) : hors schéma
   steps.setdefault(s['profil'], []).append((s['cote'], s['titre']))
   for t, _ in s['notions']:
     k = EQ.get(t, t)
