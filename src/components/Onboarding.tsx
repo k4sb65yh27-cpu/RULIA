@@ -3,7 +3,7 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react"
 import { BriefcaseBusiness, Building2, FileSearch, Handshake, Scale } from "lucide-react"
 import { Mascot } from "@/components/Mascot"
 import { CranPicker } from "@/components/CranPicker"
-import { PROFILS } from "@/lib/content"
+import { FAMILLES, PROFILS } from "@/lib/content"
 import { profilSuggere, setCran, setProfil, setSetting, useStore } from "@/lib/store"
 import { sfx } from "@/lib/sound"
 
@@ -12,34 +12,46 @@ export const OUTILS = ["Claude", "ChatGPT", "Copilot", "Vibe (Mistral)", "Gemini
 /* Une icône par profil, même famille et même trait (lucide). */
 export const PROFIL_ICON: Record<string, typeof Scale> = { juriste: Scale, cdt: Handshake, brevet: FileSearch, support: Building2 }
 
-/** Choix du métier : à l'ouverture et dans le profil. Une tuile par ligne, jamais quatre cartes côte à côte. */
+/** Choix du métier : à l'ouverture et dans le profil, rangé par famille. Une tuile par ligne, jamais quatre cartes côte à côte. */
 export function ProfilPicker({ value, onPick }: { value: string; onPick: (id: string) => void }) {
   return (
-    <div className="grid gap-2.5" role="radiogroup" aria-label="Votre métier">
-      {PROFILS.map((p) => {
-        const Icon = PROFIL_ICON[p.id] || BriefcaseBusiness
-        const on = value === p.id
+    <div className="grid gap-4" role="radiogroup" aria-label="Votre métier">
+      {FAMILLES.map((f) => {
+        const liste = PROFILS.filter((p) => p.famille === f.id)
+        if (!liste.length) return null
         return (
-          <button
-            key={p.id}
-            type="button"
-            role="radio"
-            aria-checked={on}
-            data-state={on ? "sel" : undefined}
-            onClick={() => {
-              sfx.tap()
-              onPick(p.id)
-            }}
-            className="tile items-center py-3"
-          >
-            <span className="grid size-11 shrink-0 place-items-center rounded-xl border-2 border-current/20" aria-hidden="true">
-              <Icon className="size-6" strokeWidth={2.2} />
-            </span>
-            <span>
-              <span className="block text-[1.05rem] font-black">{p.nom}</span>
-              <span className="mt-0.5 block text-sm font-semibold opacity-75">{p.desc}</span>
-            </span>
-          </button>
+          <div key={f.id} className="grid gap-2.5" role="group" aria-labelledby={`famille-${f.id}`}>
+            <p id={`famille-${f.id}`} className="text-sm font-extrabold">
+              {f.nom}
+              <span className="block font-semibold text-muted-foreground">{f.desc}</span>
+            </p>
+            {liste.map((p) => {
+              const Icon = PROFIL_ICON[p.id] || BriefcaseBusiness
+              const on = value === p.id
+              return (
+                <button
+                  key={p.id}
+                  type="button"
+                  role="radio"
+                  aria-checked={on}
+                  data-state={on ? "sel" : undefined}
+                  onClick={() => {
+                    sfx.tap()
+                    onPick(p.id)
+                  }}
+                  className="tile items-center py-3"
+                >
+                  <span className="grid size-11 shrink-0 place-items-center rounded-xl border-2 border-current/20" aria-hidden="true">
+                    <Icon className="size-6" strokeWidth={2.2} />
+                  </span>
+                  <span>
+                    <span className="block text-[1.05rem] font-black">{p.nom}</span>
+                    <span className="mt-0.5 block text-sm font-semibold opacity-75">{p.desc}</span>
+                  </span>
+                </button>
+              )
+            })}
+          </div>
         )
       })}
     </div>
@@ -99,7 +111,7 @@ export function Onboarding() {
               <>
                 <ProfilPicker value={profil} onPick={setP} />
                 <p className="mt-4 text-sm font-semibold text-muted-foreground">
-                  Le socle est commun à tous. Le métier change la voie Métier et les exemples ; il se modifie à tout moment dans le profil.
+                  Le socle est commun à tous. Le métier change la voie Métier et les exemples ; il se modifie à tout moment dans le profil. Votre métier n'est pas listé : choisissez « Fonctions support et direction ».
                 </p>
               </>
             ) : page === 2 ? (
