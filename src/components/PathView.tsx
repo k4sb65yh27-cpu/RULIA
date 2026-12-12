@@ -166,7 +166,7 @@ function PathNode({ u, kind, off, done, locked, current, big, onClick, ref }: No
       )}
       {current && (
         <div className="pointer-events-none absolute -top-1" style={off > 0 ? { right: 110 } : { left: 110 }}>
-          <Mascot size={78} />
+          <Mascot size={78} greet interactive />
         </div>
       )}
       {current && (

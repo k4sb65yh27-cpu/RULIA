@@ -107,5 +107,6 @@ Référence : Duolingo pour la grammaire (chemin de nœuds, boutons en relief, b
 - Relief : bordure inférieure de 4 px (boutons, tuiles) ou 7 px (nœuds), écrasée au toucher. Aucune ombre colorée ni halo.
 - Rayons : 16 px pour boutons et tuiles, cercle pour les nœuds.
 - Mouvement : ressort sans rebond 0,3 s pour les écrans, secousse de 0,32 s sur erreur, confettis et médaille en fin de leçon réussie, tout coupé sous prefers-reduced-motion.
+- Mascotte : apparence fixe ; elle réagit à la navigation sans en rajouter. Salut incliné à l'arrivée (0,8 s, une fois), hochement de 0,3 s à chaque nouvelle question ou nouvel écran, regard et inclinaison vers les propositions dès qu'une réponse est choisie, coup d'œil de côté au repos, clin d'œil au toucher sur le parcours et en fin de séance. Sous prefers-reduced-motion, seul le visage change.
 - Sons : clic, bonne réponse, erreur, série d'affilée, fin de leçon, série journalière, déblocage ; interrupteur dans chaque séance et dans le profil.
 - Chiffres : jamais en cartes alignées ; listes à deux colonnes (libellé, valeur).

@@ -83,7 +83,7 @@ export function Onboarding() {
       <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-6 pb-5">
         <p className="text-center text-sm font-extrabold text-muted-foreground">RULIA{seulCran ? "" : ` · ${page + 1} sur 3`}</p>
         <div className="mt-5 flex items-end gap-3">
-          <Mascot size={76} mood={page > 0 ? "happy" : "idle"} />
+          <Mascot size={76} mood={page > 0 ? "happy" : "idle"} nudge={page} greet />
           <p className="bubble mb-3 flex-1 text-[1.05rem] font-extrabold leading-snug">{bubble}</p>
         </div>
         <AnimatePresence mode="wait" initial={false}>
