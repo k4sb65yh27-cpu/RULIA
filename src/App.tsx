@@ -342,7 +342,7 @@ function BottomNav({ tab, setTab }: { tab: Tab; setTab: (t: Tab) => void }) {
                 >
                   <Icon className="size-5" strokeWidth={on ? 2.6 : 2.2} />
                   {id === "review" && due > 0 && (
-                    <span className="absolute -top-1.5 -right-1.5 grid min-w-5 place-items-center rounded-full bg-ko px-1 text-[0.65rem] font-black text-white" aria-label={`${due} à revoir`}>
+                    <span className="absolute -top-1.5 -right-1.5 grid min-w-5 place-items-center rounded-full bg-ko px-1 text-xs font-black text-white" aria-label={`${due} à revoir`}>
                       {due > 9 ? "9+" : due}
                     </span>
                   )}

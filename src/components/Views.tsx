@@ -1,3 +1,4 @@
+import { hang } from "@/lib/utils"
 import { Fragment, useEffect, useRef, useState } from "react"
 import { Check, Copy, Download, Dumbbell, ExternalLink, Flame, Newspaper, RotateCcw, Upload } from "lucide-react"
 import { toast } from "sonner"
@@ -121,7 +122,7 @@ function DefiCard({ id }: { id: string }) {
         {comp} <CadreNote cadre={df.cadre} compact />
       </p>
       <h3 className="mt-0.5 text-lg font-black">{df.titre}</h3>
-      <p className="mt-2 rounded-xl bg-secondary p-3 font-serif text-[0.95rem] leading-relaxed">{df.consigne}</p>
+      <p className={`mt-2 rounded-xl bg-secondary p-3 font-serif text-[0.95rem] leading-relaxed ${hang(df.consigne) ?? ""}`}>{df.consigne}</p>
       <p className="mt-2 text-sm"><span className="font-extrabold">Réussi si :</span> {df.critere}</p>
       <div className="mt-3 grid grid-cols-2 gap-2">
         <button type="button" className="tile justify-center" onClick={() => { sfx.tap(); copyText(df.consigne, "Consigne copiée : collez-la dans votre assistant.") }}>

@@ -299,3 +299,39 @@
   border-bottom: 2px solid var(--line);
   transform: rotate(45deg);
 }
+
+/*
+ * Couche de finition (passe /polish du 12/12/2026). Ajouts seulement : aucune règle existante réécrite.
+ */
+
+/* Anneau de focus clavier net sur tout élément interactif natif (le réglage de base ne posait qu'une couleur à 50 %). */
+@layer base {
+  :where(button, a[href], summary, select, input[type="range"], [role="button"], [tabindex]:not([tabindex="-1"])):focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+/* Libellés de bouton sur une seule ligne, 320 px compris. */
+.btn3d {
+  white-space: nowrap;
+  min-width: 0;
+}
+@media (max-width: 359px) {
+  .btn3d {
+    padding-inline: 0.9rem;
+    font-size: 0.85rem;
+    letter-spacing: 0.03em;
+  }
+}
+
+/* Guillemet ouvrant suspendu : le texte reste aligné sur sa colonne (Safari : hanging-punctuation ; ailleurs : retrait négatif). */
+.hang {
+  text-indent: -0.5em;
+}
+@supports (hanging-punctuation: first) {
+  .hang {
+    text-indent: 0;
+    hanging-punctuation: first;
+  }
+}
