@@ -57,10 +57,10 @@ export function CranPicker({ value, onChange, regles = true }: { value: number; 
             type="button"
             tabIndex={-1}
             onClick={() => set(k)}
-            className={`min-h-11 rounded-lg px-0.5 text-center text-[0.7rem] leading-tight font-extrabold ${k === value ? "bg-teal-soft text-teal-deep dark:text-teal" : "text-muted-foreground"}`}
+            className={`min-h-11 rounded-lg border-2 px-0.5 text-center text-xs leading-tight font-extrabold ${k === value ? "border-teal bg-teal-soft text-teal-deep dark:text-teal" : "border-transparent text-muted-foreground"}`}
           >
             <span className="block text-sm font-black">{k}</span>
-            {CADRES[String(k)].nom}
+            <span className="hidden sm:block">{CADRES[String(k)].nom}</span>
           </button>
         ))}
       </div>

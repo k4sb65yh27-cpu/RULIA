@@ -124,7 +124,7 @@ function UnitBanner({ u }: { u: Unit }) {
           </p>
           <h2 className="truncate text-lg font-black first-letter:uppercase">{title}</h2>
         </div>
-        <span className="shrink-0 rounded-full bg-black/15 px-2.5 py-1 text-sm font-black tabular-nums" aria-label={`${done} étape${done > 1 ? "s" : ""} validée${done > 1 ? "s" : ""} sur ${total}`}>
+        <span className="shrink-0 rounded-full px-2.5 py-1 text-sm font-black tabular-nums" style={{ background: `color-mix(in srgb, ${u.color.deep} 55%, transparent)` }} aria-label={`${done} étape${done > 1 ? "s" : ""} validée${done > 1 ? "s" : ""} sur ${total}`}>
           {done}/{total}
         </span>
       </div>
@@ -166,7 +166,7 @@ function PathNode({ u, kind, off, done, locked, current, big, onClick, ref }: No
       )}
       {current && (
         <div className="pointer-events-none absolute -top-1" style={off > 0 ? { right: 110 } : { left: 110 }}>
-          <Mascot size={78} />
+          <Mascot size={78} greet interactive />
         </div>
       )}
       {current && (

@@ -1,3 +1,4 @@
+import { hang } from "@/lib/utils"
 import { Mascot, type Mood } from "@/components/Mascot"
 import { Drawer, DrawerContent, DrawerDescription, DrawerTitle } from "@/components/ui/drawer"
 import { useCallback, useEffect, useMemo, useRef, useState } from "react"
@@ -265,7 +266,7 @@ export function Session({
   const sound = root.state.settings.sound
   const canCheck = ready(cur, ui)
   const lastLife = useHearts && hearts === 1 && !checked
-  const mood: Mood = checked ? (ok ? (combo >= 3 ? "cheer" : "happy") : "sad") : lastLife ? "worried" : "idle"
+  const mood: Mood = checked ? (ok ? (combo >= 3 ? "cheer" : "happy") : "sad") : lastLife ? "worried" : canCheck ? "focus" : "idle"
   const say = checked
     ? ok
       ? combo >= 3
@@ -336,7 +337,7 @@ export function Session({
       <main className="flex-1 overflow-y-auto">
         {/* La mascotte reste en place d'une question à l'autre et « dit » la consigne. */}
         <div className="mx-auto flex w-full max-w-2xl items-end gap-3 px-4 pt-3">
-          <Mascot size={60} mood={mood} />
+          <Mascot size={60} mood={mood} nudge={nonce} greet />
           <p className="bubble mb-2 flex-1 text-[0.95rem] font-extrabold leading-snug" aria-live="polite">
             {say}
           </p>
@@ -372,7 +373,7 @@ export function Session({
               aria-live="polite"
             >
               <div className="mx-auto w-full max-w-2xl px-4 pt-4 pb-5">
-                <div className={`flex items-center gap-2.5 text-xl font-black ${ok ? "text-teal-deep dark:text-[#8fe0d2]" : "text-ko-deep dark:text-[#f7b5a6]"}`}>
+                <div className={`flex items-center gap-2.5 text-xl font-black ${ok ? "text-teal-deep dark:text-accent-foreground" : "text-ko-deep dark:text-[#f7b5a6]"}`}>
                   <span className={`grid size-8 place-items-center rounded-full text-white ${ok ? "bg-teal" : "bg-ko"}`}>
                     {ok ? <Check className="size-5" strokeWidth={3.5} /> : <X className="size-5" strokeWidth={3.5} />}
                   </span>
@@ -459,7 +460,7 @@ function Question({ it, ui, checked }: { it: Item; ui: UI; checked: boolean }) {
       </h2>
     )
   }
-  return <h2 className="mt-3 font-serif text-[1.4rem] leading-[1.35] font-semibold text-balance">{it.q}</h2>
+  return <h2 className={`mt-3 font-serif text-[1.4rem] leading-[1.35] font-semibold text-balance ${hang(it.q) ?? ""}`}>{it.q}</h2>
 }
 
 function Answers({ it, ui, setUi, checked }: { it: Item; ui: UI; setUi: (u: UI) => void; checked: boolean }) {
@@ -504,7 +505,7 @@ function Answers({ it, ui, setUi, checked }: { it: Item; ui: UI; setUi: (u: UI) 
             className={it.type === "cloze" ? "tile w-auto" : "tile"}
           >
             {it.type === "mcq" && <span className="kbd">{k + 1}</span>}
-            <span>{it.o[oi]}</span>
+            <span className={hang(it.o[oi])}>{it.o[oi]}</span>
           </button>
         ))}
       </div>
