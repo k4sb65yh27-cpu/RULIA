@@ -72,7 +72,7 @@ export function SessionEnd({ sm, onClose }: { sm: Summary; onClose: () => void }
           animate={{ scale: 1, opacity: 1 }}
           transition={{ type: "spring", bounce: 0.45, duration: 0.6 }}
         >
-          <Mascot size={128} className="mb-4" mood={tone === "ko" ? "sad" : win || sm.validated ? "cheer" : "happy"} />
+          <Mascot size={128} className="mb-4" interactive mood={tone === "ko" ? "sad" : win || sm.validated ? "cheer" : "happy"} />
         </motion.div>
         <motion.h1
           initial={reduce ? false : { opacity: 0, y: 10 }}
