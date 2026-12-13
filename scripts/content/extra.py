@@ -105,6 +105,20 @@ DEFIS = [
 # Actualité : une unité par semaine, ajoutée par la routine hebdomadaire. Les 12 unités les plus récentes sont conservées.
 NEWS = [
  {
+  "week": "2026-S51", "date": "2026-12-13", "titre": "Des agents qui prennent l'initiative, un pays qui décide",
+  "items": [
+   {"titre": "Un dot de ChatGPT reçoit désormais des courriels", "texte": "Depuis le 8 décembre 2026, en aperçu pour les offres Pro et Business, un dot de ChatGPT peut avoir sa propre adresse : on lui transfère un fil ou on le met en copie pour lui confier une tâche. Selon l'aide d'OpenAI, il peut répondre à tous les destinataires, y compris hors de l'organisation, sans toujours vous demander, et retenir des détails sur les personnes du fil selon vos réglages de mémoire. Transférer un courriel transmet aussi les données de ses autres correspondants : la règle de sensibilité s'applique avant l'envoi.", "u": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email", "statut": "source officielle"},
+   {"titre": "Claude Duet sort de l'aperçu, mais pas en Europe", "texte": "Le 10 décembre 2026, Anthropic a ouvert Claude Duet aux offres Pro, Max, Ultra et Team : cet agent consulte la messagerie et l'agenda connectés et prend des tâches sans qu'on les lui confie. Il n'est pas proposé dans l'Espace économique européen, au Royaume-Uni ni en Suisse. Avant de chercher une fonction annoncée, vérifiez le pays et l'offre.", "u": "https://claude.com/changelog/claude-duet-out-of-research-preview", "statut": "source officielle"},
+   {"titre": "Connecteur Microsoft 365 de Claude : l'écriture s'active", "texte": "Depuis le 9 décembre 2026, dans les organisations Team et Enterprise qui ont ajouté ce connecteur avant le 9 novembre, ses outils d'écriture jusque-là désactivés passent progressivement en « Toujours demander », sauf blocage par l'administrateur. Un outil réglé sur « Toujours autoriser » peut ensuite agir sans confirmation, y compris dans certaines tâches planifiées. Gardez « Toujours demander » pour toute action qui écrit, envoie ou supprime.", "u": "https://claude.com/changelog/microsoft-365-write-tools-turning-on", "statut": "source officielle"}
+  ],
+  "drills": [
+   tf("Un dot de ChatGPT doté d'une adresse peut répondre à des destinataires extérieurs à l'organisation.", True, "Aide d'OpenAI : il répond à tous les destinataires du fil."),
+   tf("Claude Duet est proposé en France depuis le 10 décembre 2026.", False, "Il n'est pas proposé dans l'Espace économique européen, au Royaume-Uni ni en Suisse."),
+   cloze("Pour un outil qui écrit ou envoie à votre place, le réglage le plus prudent est « Toujours ___ ».", ["demander", "autoriser", "ignorer"], 0, "Chaque action attend alors votre confirmation."),
+   match("Associez chaque fonction à son cran.", [["Dot qui répond aux courriels", "Déléguer"], ["Connecteur qui lit la messagerie", "Connecter"], ["Résumé d'un texte collé", "Converser"]], "Le cran se juge à ce que la fonction peut voir et faire.")
+  ]
+ },
+ {
   "week": "2026-S50", "date": "2026-12-07", "titre": "Un nom qui change, un modèle qui part, un connecteur qui écrit",
   "items": [
    {"titre": "Le Chat de Mistral s'appelle désormais Vibe", "texte": "Mistral a renommé son assistant Le Chat en Vibe, avec la même adresse, le même compte et les conversations conservées. Dans son mode Travail, les skills prennent la place des anciens agents, à côté des projets et des instructions personnalisées. L'application en tient compte dans ses leçons et dans le choix de l'assistant du profil.", "u": "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe", "statut": "source officielle"},
