@@ -1,5 +1,24 @@
 # Journal des mises à jour du contenu
 
+## 2026-S51 (13 décembre 2026)
+
+### Veille
+
+- ChatGPT : un dot peut recevoir sa propre adresse électronique (aperçu du 8 décembre 2026, offres Pro et Business ; désactivé par défaut en Enterprise). Il peut répondre à tous les destinataires du fil, y compris hors de l'organisation, et retenir des détails sur les personnes citées selon la mémoire (https://openai.com/fr-FR/products/release-notes/ ; https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email).
+- Claude : Claude Duet, agent proactif qui consulte messagerie et agenda connectés, sort de l'aperçu le 10 décembre 2026 (Pro, Max, Ultra, Team ; activation Team le 17 décembre), hors Espace économique européen, Royaume-Uni et Suisse (https://claude.com/changelog/claude-duet-out-of-research-preview).
+- Claude : outils d'écriture du connecteur Microsoft 365 activés progressivement en « Toujours demander » à partir du 9 décembre 2026, organisations Team et Enterprise ayant ajouté le connecteur avant le 9 novembre (https://claude.com/changelog/microsoft-365-write-tools-turning-on).
+- Non retenu pour le contenu : retrait de Dispatch dans Claude Cowork le 11 décembre 2026 (aucune mention dans l'application) ; nouveautés ChatGPT réservées aux États-Unis (Santé, achats d'images, 9 et 10 décembre) ; publications Mistral du 30 novembre au 3 décembre (modèles spécialisés) ; CNIL : bibliothèque PANAME du 8 décembre 2026 et guide HAS-CNIL du 27 novembre (publics techniques ou santé) ; Gemini : aucune note de version après le 19 novembre 2026 ; Microsoft 365 Copilot : aucune note après le 1er décembre 2026.
+
+### Corrections et retraits
+
+- Aucune mention périmée trouvée (modèles cités : Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.2 ; Vibe ; dots). Item S50 « Sonnet 4.6 quitte le sélecteur le 8 décembre » conservé : la date est écrite.
+- Sources : aucune page disparue. Les URL GitHub, Légifrance et Espacenet répondent 403 depuis l'environnement de contrôle ; non retirées. Redirections sans changement de contenu (slugs d'aide Claude et OpenAI, cookbook OpenAI, DeepLearning.AI, cours d'agents Hugging Face).
+- Point non tranché : le texte consolidé de l'article 4 de l'AI Act après le règlement (UE) 2026/1744 n'a pas pu être lu (EUR-Lex tronqué, service desk inaccessible) ; le considérant 8, lu par extrait, parle de mesures pour soutenir la maîtrise de l'IA du personnel. Texte de S2 inchangé.
+
+### Ajouts
+
+- NEWS 2026-S51 : trois items de source officielle (courriels des dots, Claude Duet hors Europe, connecteur Microsoft 365 de Claude en écriture) et quatre exercices.
+
 ## 7 décembre 2026 : nom RULIA et échelle du cadre professionnel
 
 - Nom affiché : RULIA (titre, manifeste, écran d'accueil, navigation, mentions, guide serveur). Clés de stockage inchangées : la progression est conservée.
