@@ -29,9 +29,12 @@ export type Step = {
   drills: Drill[]
   /** Voie Métier : profil auquel l'étape appartient. */
   profil?: string
+  /** Voie Métier : étape commune à plusieurs profils (pack valorisation). */
+  profils?: string[]
   pv?: Variants
 }
-export type Profil = { id: string; nom: string; court: string; desc: string; bloc: string; voie: string }
+export type Profil = { id: string; nom: string; court: string; desc: string; bloc: string; voie: string; famille: string }
+export type Famille = { id: string; nom: string; desc: string }
 export type Item = Drill & { id: string; step: string; kind: "quiz" | "drill" | "coach" | "news" }
 
 const data = raw as unknown as {
@@ -47,6 +50,7 @@ const data = raw as unknown as {
   DEFIS: Defi[]
   NEWS: News[]
   PROFILS: Profil[]
+  FAMILLES: Famille[]
   REPERE: Repere
 }
 export type Gloss = { t: string; th: string; d: string; ex: string; step: string }
@@ -59,6 +63,7 @@ export const REPERE = data.REPERE
 export const SRC = data.SRC
 export const PROFILS = data.PROFILS
 export const PROFIL_IDS = PROFILS.map((p) => p.id)
+export const FAMILLES = data.FAMILLES
 export const STEPS = data.STEPS
 export const GLOSS = data.GLOSS
 export const GLOSS_THEMES = data.GLOSS_THEMES
@@ -110,7 +115,7 @@ export function applyProfil(p: string) {
     for (const [path, v] of Object.entries(b.pv?.[key] || {})) setPath(s, path, v)
   })
   DEFIS.forEach((d, i) => Object.assign(d, clone(BASE_DEFIS[i]), clone(BASE_DEFIS[i].pv?.[key] || {})))
-  const vis = STEPS.filter((s) => s.voie !== "metier" || s.profil === key)
+  const vis = STEPS.filter((s) => s.voie !== "metier" || s.profil === key || !!s.profils?.includes(key))
   VIS.splice(0, VIS.length, ...vis)
   MAIN.splice(0, MAIN.length, ...vis.filter((s) => s.voie !== "bonus"))
   UNITS.length = 0

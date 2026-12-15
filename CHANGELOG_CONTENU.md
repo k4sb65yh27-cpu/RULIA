@@ -1,5 +1,14 @@
 # Journal des mises à jour du contenu
 
+## 9 décembre 2026 : version grand public, phase 1
+
+Périmètre retenu : socle commun, familles de métiers, pack valorisation. Cette phase prépare la structure ; les nouvelles familles (ressources humaines, direction, assistanat) suivront.
+
+- Sources rééquilibrées entre éditeurs : 22 sources ajoutées (OpenAI, Mistral AI, Microsoft, Google, CNIL, ANSSI). Chaque étape du Socle qui renvoie à un éditeur donne l'équivalent chez les autres ; Anthropic représente un tiers des sources citées (23 sur 69).
+- Nouvelle étape M6 « IA et propriété intellectuelle », commune aux profils du pack valorisation (juriste PI, chargé de transfert, ingénieur brevet) : brevetabilité selon les Directives de l'OEB (G-II 3.3.1), inventeur personne physique (J 8/20, DABUS), droit d'auteur sur les productions assistées (Infopaq), fouille de textes et de données (directive 2019/790, CPI L. 122-5-3), AI Act art. 53. Cinq questions, cinq exercices courts, trois exercices pratiques.
+- Écran d'ouverture et choix du métier rangés par famille : « Valorisation de la recherche » puis « Tous métiers ». Le profil juriste devient « Juriste PI et contrats ».
+- Technique : scripts/content/pack.py, appliqué par build.py avant l'échelle du cadre ; champ « profils » pour une étape commune à plusieurs profils ; FAMILLES dans content.json. extra.py non modifié.
+
 ## 7 décembre 2026 : nom RULIA et échelle du cadre professionnel
 
 - Nom affiché : RULIA (titre, manifeste, écran d'accueil, navigation, mentions, guide serveur). Clés de stockage inchangées : la progression est conservée.
