@@ -1,5 +1,27 @@
 # Journal des mises à jour du contenu
 
+## 2026-S52 (20 décembre 2026)
+
+### Veille
+
+- ChatGPT : les onglets Chat et Work sont réunis en une conversation unique (14 décembre 2026, Plus, Pro et Business, Enterprise en bêta). ChatGPT peut passer seul à une réflexion supérieure, désactivable par le réglage « Higher Intelligence » ; ChatGPT et Codex partagent une même limite d'usage (https://openai.com/fr-FR/products/release-notes/ ; https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt).
+- ChatGPT : la messagerie des dots s'étend à l'offre Plus le 15 décembre 2026 (https://openai.com/fr-FR/products/release-notes/).
+- Claude : transfert de fichiers par les connecteurs, disponible le 18 décembre 2026 (Pro, Max, Ultra ; Team et Enterprise sur activation par un propriétaire) ; confirmation avant le premier envoi vers chaque application (https://claude.com/changelog/files-now-work-with-connectors).
+- Gemini : agent proactif du 14 décembre 2026 limité aux États-Unis, au Canada, à l'Australie et à la Corée du Sud ; tâches de Gemini Live et dossiers locaux des applications de bureau hors Espace économique européen (https://gemini.google/release-notes/, entrées des 14 et 15 décembre 2026).
+- Non retenu pour le contenu : skills fournies par les serveurs MCP chez Claude (18 décembre, actives par défaut pour Pro, Max et Ultra, Team et Enterprise le 21 janvier 2027) ; traduction en direct et dictée de Claude (bêta) ; Skydive de ChatGPT pour Mac (hors Espace économique européen) ; retrait de l'ancien modèle de lecture à voix haute de ChatGPT le 5 janvier 2027 ; Microsoft 365 Copilot, notes du 15 décembre (enregistrement de réunions sur mobile, skills personnelles dans SharePoint, connecteurs métier) ; Mistral, AI Act et CNIL : aucune publication officielle relevée sur la semaine.
+
+### Corrections et retraits
+
+- extra.py (NEWS 2026-S51, item des dots) : « Depuis le 8 décembre 2026, en aperçu pour les offres Pro et Business » devient « Depuis le 8 décembre 2026 pour les offres Pro et Business, puis le 15 décembre pour Plus ».
+- Aucune autre mention périmée trouvée (modèles cités : Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.2 ; aucune mention des onglets Chat ou Work de ChatGPT).
+- Sources : aucune page disparue. Les URL GitHub, Légifrance et Espacenet répondent 403 depuis l'environnement de contrôle ; non retirées. Redirections sans changement de contenu, identiques à la semaine précédente.
+- Point toujours ouvert : texte consolidé de l'article 4 de l'AI Act après le règlement (UE) 2026/1744 non lu ; la page de la Commission du 27 juillet 2026 indique seulement que l'exigence de maîtrise de l'IA pour les entreprises « est simplifiée ». S2 inchangée.
+
+### Ajouts
+
+- socle_plus.py (étape sur la consommation, notion « Régler avant d'envoyer ») : une phrase sur le passage automatique à une réflexion plus poussée, à vérifier dans les réglages.
+- NEWS 2026-S52 : trois items de source officielle (Chat et Work réunis dans ChatGPT, fichiers par les connecteurs de Claude, agents Gemini hors Europe) et quatre exercices.
+
 ## 2026-S51 (13 décembre 2026)
 
 ### Veille

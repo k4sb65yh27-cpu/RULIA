@@ -2857,7 +2857,7 @@
     ],
     [
      "Régler avant d'envoyer",
-     "Pour une tâche simple, coupez la réflexion approfondie, baissez l'effort et désactivez la recherche web et les connecteurs dont la conversation n'a pas besoin. Ces outils consomment beaucoup de tokens."
+     "Pour une tâche simple, coupez la réflexion approfondie, baissez l'effort et désactivez la recherche web et les connecteurs dont la conversation n'a pas besoin. Ces outils consomment beaucoup de tokens. Certains assistants passent seuls à une réflexion plus poussée quand ils jugent une demande complexe : vérifiez dans les réglages si ce passage automatique est actif."
     ],
     [
      "Suivre sa consommation",
@@ -10055,13 +10055,82 @@
  ],
  "NEWS": [
   {
+   "week": "2026-S52",
+   "date": "2026-12-20",
+   "titre": "Un seul fil, des fichiers qui sortent, des agents restés outre-Atlantique",
+   "items": [
+    {
+     "titre": "ChatGPT réunit Chat et Work, et monte seul en réflexion",
+     "texte": "Depuis le 14 décembre 2026, les onglets Chat et Work de ChatGPT laissent place à une conversation unique, en cours de déploiement pour Plus, Pro et Business. Pour une demande jugée complexe, ChatGPT peut passer seul à un niveau de réflexion supérieur, qui compte dans une limite d'usage désormais partagée avec Codex ; le réglage « Higher Intelligence » des paramètres coupe ce passage automatique. Consultez votre consommation avant un travail long.",
+     "u": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
+     "statut": "source officielle"
+    },
+    {
+     "titre": "Claude envoie des fichiers dans les applications connectées",
+     "texte": "Depuis le 18 décembre 2026, Claude peut déposer un fichier dans une application connectée, par exemple un stockage en ligne, ou récupérer un fichier qu'elle propose. La fonction est active pour Pro, Max et Ultra, et désactivée pour Team et Enterprise tant qu'un propriétaire ne l'a pas ouverte. Claude ne demande confirmation qu'avant le premier envoi vers chaque application : c'est le moment de vérifier quel espace recevra vos documents.",
+     "u": "https://claude.com/changelog/files-now-work-with-connectors",
+     "statut": "source officielle"
+    },
+    {
+     "titre": "Les nouveaux agents de Gemini ne sont pas ouverts en France",
+     "texte": "Le 14 décembre 2026, Google a présenté un agent Gemini proactif relié à Gmail et à l'agenda, proposé en anglais aux États-Unis, au Canada et en Australie, en français au Canada et en coréen en Corée du Sud. Les tâches confiées à Gemini Live et l'accès aux dossiers locaux des applications de bureau excluent l'Espace économique européen. Une démonstration vue en ligne ne dit rien de ce que votre compte permet en France.",
+     "u": "https://gemini.google/release-notes/",
+     "statut": "source officielle"
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Dans ChatGPT, le passage automatique à un niveau de réflexion supérieur peut être désactivé dans les paramètres.",
+     "a": true,
+     "e": "Réglage « Higher Intelligence » selon l'aide d'OpenAI."
+    },
+    {
+     "type": "cloze",
+     "q": "Avant d'envoyer des fichiers vers une application connectée, Claude demande confirmation ___.",
+     "o": [
+      "au premier envoi vers chaque application",
+      "à chaque fichier envoyé, sans exception",
+      "seulement si le fichier dépasse 10 Mo"
+     ],
+     "a": 0,
+     "e": "Journal des nouveautés de Claude du 18 décembre 2026."
+    },
+    {
+     "type": "tf",
+     "q": "L'agent Gemini présenté le 14 décembre 2026 est proposé en français en France.",
+     "a": false,
+     "e": "Le français n'est proposé qu'au Canada."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque nouveauté au réflexe qui convient.",
+     "pairs": [
+      [
+       "Réflexion qui monte seule",
+       "Surveiller sa consommation"
+      ],
+      [
+       "Premier envoi de fichier vers une application",
+       "Vérifier l'espace de destination"
+      ],
+      [
+       "Agent annoncé hors d'Europe",
+       "Vérifier le pays et l'offre"
+      ]
+     ],
+     "e": "Chaque annonce se lit avec son offre, son pays et ses réglages."
+    }
+   ]
+  },
+  {
    "week": "2026-S51",
    "date": "2026-12-13",
    "titre": "Des agents qui prennent l'initiative, un pays qui décide",
    "items": [
     {
      "titre": "Un dot de ChatGPT reçoit désormais des courriels",
-     "texte": "Depuis le 8 décembre 2026, en aperçu pour les offres Pro et Business, un dot de ChatGPT peut avoir sa propre adresse : on lui transfère un fil ou on le met en copie pour lui confier une tâche. Selon l'aide d'OpenAI, il peut répondre à tous les destinataires, y compris hors de l'organisation, sans toujours vous demander, et retenir des détails sur les personnes du fil selon vos réglages de mémoire. Transférer un courriel transmet aussi les données de ses autres correspondants : la règle de sensibilité s'applique avant l'envoi.",
+     "texte": "Depuis le 8 décembre 2026 pour les offres Pro et Business, puis le 15 décembre pour Plus, un dot de ChatGPT peut avoir sa propre adresse : on lui transfère un fil ou on le met en copie pour lui confier une tâche. Selon l'aide d'OpenAI, il peut répondre à tous les destinataires, y compris hors de l'organisation, sans toujours vous demander, et retenir des détails sur les personnes du fil selon vos réglages de mémoire. Transférer un courriel transmet aussi les données de ses autres correspondants : la règle de sensibilité s'applique avant l'envoi.",
      "u": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
      "statut": "source officielle"
     },
