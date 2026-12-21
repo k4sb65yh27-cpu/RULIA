@@ -13,7 +13,7 @@ for (const s of content.STEPS) {
   }
 }
 
-// Premier lancement : choix du métier puis de l'assistant (profil en dernier argument, « support » par défaut).
+// Premier lancement : choix du métier, de l'assistant puis du cran (profil en dernier argument, « support » par défaut).
 async function onboarding(p, profil) {
   const noms = { juriste: 'Juriste', cdt: 'Chargé de transfert', brevet: 'Ingénieur brevet', support: 'Fonctions support et direction' };
   if (!(await p.getByRole('radiogroup', { name: 'Votre métier' }).count())) return;
@@ -21,6 +21,10 @@ async function onboarding(p, profil) {
   await p.getByRole('button', { name: 'Continuer', exact: true }).click();
   await p.waitForTimeout(400);
   await p.getByRole('radio', { name: 'Claude', exact: true }).click();
+  // Troisième écran : cran du cadre professionnel (« Je ne sais pas » règle le cran 1).
+  await p.getByRole('button', { name: 'Continuer', exact: true }).click();
+  await p.waitForTimeout(400);
+  await p.getByRole('button', { name: 'Je ne sais pas', exact: true }).click();
   await p.getByRole('button', { name: /^(Commencer|Reprendre le parcours)$/ }).click();
   await p.waitForTimeout(500);
 }
