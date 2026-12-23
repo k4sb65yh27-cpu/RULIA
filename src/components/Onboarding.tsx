@@ -122,14 +122,14 @@ export function Onboarding({ onTest }: { onTest: () => void }) {
   const [profil, setP] = useState(() => root.state.settings.profil || profilSuggere())
   const [outil, setOutil] = useState(root.state.settings.outil)
   const [cran, setC] = useState(root.state.settings.cadre)
-  const dejaVenu = Object.keys(root.state.steps).length > 0
 
+  const dejaVenu = Object.keys(root.state.steps).length > 0
   /* Trois réponses en clair ; l'échelle détaillée n'apparaît que si un employeur a fixé des règles. */
-  const [regime, setRegime] = useState<"" | "seul" | "regles" | "nsp">(seulCran ? "regles" : "")
+  const [regime, setRegime] = useState<"" | "seul" | "regles" | "nsp">(seulCran || dejaVenu ? "regles" : "")
   const choisir = (r: "seul" | "regles" | "nsp") => {
     sfx.tap()
     setRegime(r)
-    setC(r === "seul" ? 5 : r === "regles" ? 2 : 1)
+    setC(r === "seul" ? 5 : r === "regles" ? (dejaVenu ? root.state.settings.cadre : 2) : 1)
   }
   const finish = () => {
     sfx.done()

@@ -14,6 +14,7 @@ for (const s of content.STEPS) {
   }
 }
 
+items.unshift(...content.variantes(process.argv[5] || 'support'));
 // Premier lancement : choix du métier, de l'assistant puis du cran (profil en dernier argument, « support » par défaut).
 async function onboarding(p, profil) {
   if (!(await p.getByRole('radiogroup', { name: 'Votre métier' }).count())) return;

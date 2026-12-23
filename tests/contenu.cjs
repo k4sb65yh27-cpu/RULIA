@@ -10,4 +10,6 @@ for (const f of fs.readdirSync(path.join(D, 'metiers'))) {
   const id = f.replace('.json', '');
   for (const [sid, v] of Object.entries(m.socle || {})) { const e = c.STEPS.find((x) => x.id === sid); e.pv = { ...e.pv, [id]: { ...(e.pv || {})[id], ...v } }; }
 }
+/** Variantes d'un métier, à chercher avant les autres : un même énoncé peut porter d'autres réponses selon le métier. */
+c.variantes = (profil) => c.STEPS.flatMap((e) => Object.entries((e.pv || {})[profil] || {}).flatMap(([k, v]) => (/^quiz\.\d+$/.test(k) ? [{ ...v, type: 'mcq', step: e.id }] : /^drills\.\d+$/.test(k) ? [{ ...v, step: e.id }] : [])));
 module.exports = c;

@@ -14,6 +14,7 @@ for (const s of content.STEPS) {
     if (k.startsWith('quiz.')) add(v, 'mcq'); else if (k.startsWith('drills.')) add(v);
   }
 }
+items.unshift(...content.variantes('cdt'));
 const find = (q) => items.find((i) => i.q === q) || items.find((i) => i.type === 'cloze' && q.startsWith(i.q.split(/_{2,}/)[0].trim()));
 const S = 'div.z-40 main';
 const fails = [], errs = [];
@@ -129,7 +130,7 @@ const ok = (c, msg) => { if (!c) fails.push(msg); };
   await p.getByRole('navigation').getByRole('button', { name: 'Profil' }).click(); await p.waitForTimeout(400);
   if (await p.getByRole('button', { name: /Changer/ }).count()) await p.getByRole('button', { name: /Changer/ }).click();
   await choisirMetier(p, 'brevet'); await p.waitForTimeout(400);
-  await p.getByRole('radiogroup', { name: 'Votre métier' }).scrollIntoViewIfNeeded(); await snap('p12_profil_metier');
+  await snap('p12_profil_metier');
   await p.getByRole('navigation').getByRole('button', { name: 'Parcours' }).click(); await p.waitForTimeout(500);
   ok(/Ingénieur brevet/.test(await p.getByRole('heading', { name: /^Voie Métier/ }).innerText()), 'voie Métier non mise à jour');
   await p.getByRole('button', { name: /Étape S1 / }).first().click(); await p.waitForTimeout(400);

@@ -947,8 +947,8 @@
   }
  ],
  "scenario": {
-  "titre": "Une matinée dans un service de soins de suite",
-  "intro": "Vous êtes infirmier ou infirmière référent dans un service de soins de suite. Entre deux tournées, il faut informer les familles d'un changement, préparer la réunion de l'équipe et répondre à une question sur un traitement. Vous disposez d'un assistant grand public, non validé par l'établissement.",
+  "titre": "Une matinée en soins de réadaptation",
+  "intro": "Vous êtes infirmier ou infirmière référent dans un service de soins médicaux et de réadaptation (SMR). Entre deux tournées, il faut informer les familles d'un changement, préparer la réunion de l'équipe et répondre à une question sur un traitement. Vous disposez d'un assistant grand public, non validé par l'établissement.",
   "scenes": [
    {
     "t": "Les horaires de visite changent lundi. La cadre de santé vous demande de préparer un message aux familles avant midi, alors que la tournée n'est pas terminée et que trois proches attendent déjà une réponse à l'accueil.",
