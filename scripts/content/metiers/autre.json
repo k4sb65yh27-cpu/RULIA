@@ -1,0 +1,190 @@
+{
+"id": "autre",
+"nom": "Mon métier n'est pas listé",
+"court": "Tous métiers",
+"famille": "autre",
+"desc": "L'IA pour écrire, comprendre, vérifier et préparer, quel que soit votre poste.",
+"voie": "Utiliser l'IA dans les tâches de tous les jours : messages et demandes, documents à comprendre, information à vérifier, réunions et fiches, assistant de poste.",
+"mots": ["salarié", "salariée", "demandeur d'emploi", "demandeuse d'emploi", "étudiant", "étudiante", "stagiaire", "apprenti", "apprentie", "agent d'accueil", "hôtesse d'accueil", "standardiste", "agent de sécurité", "agente de sécurité", "agent d'entretien", "agente d'entretien", "conducteur", "conductrice", "chauffeur", "livreur", "livreuse", "gardien d'immeuble", "gardienne d'immeuble", "concierge", "animateur", "animatrice", "employé polyvalent", "employée polyvalente", "bénévole", "déménageur"],
+"etapes": [
+{
+"titre": "Écrire messages et demandes sans y passer la soirée",
+"duree": "40 min",
+"cadre": 1,
+"obj": ["Décrire sa demande en quelques lignes utiles", "Ajuster le ton et la longueur d'un message", "Relire avant d'envoyer ce qui porte son nom"],
+"notions": [
+["Qui, à qui, pour obtenir quoi", "Trois informations changent tout : qui vous êtes, à qui vous écrivez et ce que vous voulez obtenir. « Je suis agent d'accueil, j'écris à mon responsable pour demander à échanger mon service de vendredi avec un collègue qui est d'accord. Six lignes, poli et direct. »"],
+["La première phrase dit la demande", "Un message lu sur téléphone doit annoncer son but dès le début. Demandez : « commence par ma demande, puis deux phrases d'explication, puis la réponse attendue et pour quand ». Si le destinataire ne doit lire qu'une ligne, c'est la bonne."],
+["Régler le ton", "Dites le registre voulu : cordial, ferme, très simple. Si la première version ne vous ressemble pas, précisez ce qui gêne : « trop solennel », « ne t'excuse pas », « des mots de tous les jours ». Corriger en une phrase vaut mieux que recommencer."],
+["Relire ce qui part sous votre nom", "Vérifiez les dates, les heures, les noms et chaque engagement. L'assistant ajoute parfois une excuse, un motif ou une promesse de rattraper les heures que vous n'avez jamais dits. Ce message sera peut-être relu dans six mois."],
+["Ce que l'on garde pour soi", "Santé, difficultés d'argent, situation familiale, syndicat : ces informations n'ont pas à entrer dans un outil non validé. Écrivez « pour une raison personnelle » et complétez vous-même si nécessaire. Le destinataire n'a pas toujours à connaître le motif."]
+],
+"res": [["skfluency", "Décrire la tâche, le ton et le format, puis évaluer la réponse."], ["cnilaff", "Les bons réflexes pour protéger sa vie privée avec une IA générative."]],
+"ex": [
+{"t": "Faites rédiger une demande fictive (échange d'horaire, matériel manquant, attestation) en six lignes.", "c": "La demande est dans la première phrase et aucun motif n'a été inventé."},
+{"t": "Demandez deux autres versions, une plus simple et une plus ferme.", "c": "Les faits sont identiques et vous savez laquelle vous enverriez."},
+{"t": "Facultatif : collez un brouillon fictif plein de fautes et demandez une correction qui garde votre façon de parler.", "c": "Le sens n'a pas changé et le texte sonne comme vous.", "opt": true}
+],
+"quiz": [
+{"q": "Quelle demande donnera le message le plus utile ?", "o": ["« Écris un mail à mon chef, sois professionnel »", "« Fais un beau courrier avec de belles formules »", "« À mon chef : échanger vendredi avec un collègue, six lignes »", "« Écris ce que tu veux pour que mon chef dise oui à tous les coups »"], "a": 2, "e": "Destinataire, but et longueur suffisent pour un premier jet juste."},
+{"q": "Le message proposé ajoute « je rattraperai ces heures la semaine prochaine ». Vous n'avez rien dit de tel.", "o": ["Je retire la phrase avant d'envoyer", "Je la laisse, cela fera bonne impression", "Je la garde en remplaçant « je rattraperai » par « peut-être »", "Je demande à l'assistant si cela se fait d'habitude"], "a": 0, "e": "C'est un engagement pris en votre nom, qu'on pourra vous rappeler."},
+{"q": "Vous demandez un congé pour raison médicale. Qu'écrivez-vous à l'assistant ?", "o": ["Le diagnostic complet, pour un message convaincant", "La copie de l'arrêt avec votre numéro d'assuré", "Le nom du médecin et la liste du traitement", "Les dates et « pour une raison personnelle »"], "a": 3, "e": "Une donnée de santé est sensible et n'est pas nécessaire pour rédiger."},
+{"q": "La réponse est trop solennelle. Quelle suite donner ?", "o": ["Recommencer une nouvelle conversation depuis le début", "Dire ce qui gêne et demander des mots simples", "L'envoyer quand même, c'est plus prudent", "Tout réécrire soi-même sans rien reprendre"], "a": 1, "e": "La conversation permet de corriger par petites touches."},
+{"q": "Que relire en priorité avant l'envoi ?", "o": ["La formule de politesse de la fin", "La mise en page et les sauts de ligne", "Dates, noms, chiffres et engagements", "Le nombre de mots de chaque phrase"], "a": 2, "e": "Une erreur sur une date ou une promesse coûte plus qu'une tournure maladroite."}
+],
+"drills": [
+{"type": "tf", "q": "Il faut donner son motif personnel à l'assistant pour obtenir un message correct.", "a": false, "e": "Le but, les dates et le destinataire suffisent le plus souvent."},
+{"type": "cloze", "q": "Un message efficace annonce la ___ dès la première phrase.", "o": ["demande", "signature", "météo"], "a": 0, "e": "Le lecteur sait tout de suite ce que vous attendez."},
+{"type": "order", "q": "Remettez dans l'ordre la rédaction d'un message.", "items": ["Dire à qui et pour quoi", "Lire la première version", "Demander les retouches", "Relire les faits puis envoyer"], "e": "La dernière lecture est toujours la vôtre."},
+{"type": "match", "q": "Associez chaque retouche à son effet.", "pairs": [["« Plus court »", "Tient sur un écran"], ["« Mots simples »", "Compris de tous"], ["« Plus ferme »", "Demande plus nette"]], "e": "Une retouche précise agit sur un seul point."},
+{"type": "tf", "q": "On peut demander à l'assistant de corriger les fautes sans changer le sens.", "a": true, "e": "Précisez-le, puis relisez : une reformulation peut glisser."},
+{"type": "spot", "q": "Touchez la phrase à retirer avant envoi.", "ctx": "Message à votre responsable : la porte arrière ferme mal depuis lundi. Vous demandez une réparation. Rien d'autre à signaler.", "seg": ["Bonjour, la porte arrière ferme mal depuis lundi.", "Deux intrusions ont déjà eu lieu à cause de ce défaut.", "Pouvez-vous demander une réparation ?", "Merci de me dire quand elle est prévue."], "a": 1, "e": "Les intrusions ont été inventées : elles changeraient toute l'affaire."}
+]
+},
+{
+"titre": "Comprendre un document ou un tableau",
+"duree": "45 min",
+"cadre": 2,
+"obj": ["Obtenir un résumé centré sur ce qui vous concerne", "Retrouver dans le document chaque point important", "Faire expliquer un tableau sans croire ses calculs"],
+"notions": [
+["Dire pourquoi on lit", "Un résumé « général » garde souvent ce qui ne vous sert pas. Précisez votre situation : « Je suis agent d'entretien. Dans cette note, qu'est-ce qui change pour moi, à partir de quand, et que dois-je faire ? Cite la phrase de la note pour chaque point. »"],
+["Joindre le bon fichier", "Joignez le document plutôt que de le recopier, s'il est public ou si votre employeur autorise l'outil. Une photo floue ou de travers fait mal lire les chiffres : vérifiez que l'assistant a lu toutes les pages en lui demandant le dernier titre."],
+["Citations à retrouver", "Demandez pour chaque point la phrase exacte et la page. Retrouvez-les vous-même, au moins pour les dates, les montants et les obligations. Une citation introuvable signale que la réponse a brodé ; le document reste la seule référence."],
+["Un tableau se lit avec ses colonnes", "Expliquez ce que veulent dire les colonnes et les abréviations, puis posez une question précise : quelle ligne dépasse, quel total, quel écart. Demandez le détail du calcul et refaites-en un à la main ou dans le tableur."],
+["Ce que le document ne dit pas", "Demandez aussi : « Quelles questions restent sans réponse dans ce texte ? » Une date d'effet absente, un cas non prévu ou un contact manquant se demandent à l'auteur. L'assistant, lui, risque de combler le trou par une supposition."]
+],
+"res": [["gemsrc", "Vérifier une réponse en remontant aux passages d'origine."], ["cnil", "Les repères sur l'IA et la protection des données."]],
+"ex": [
+{"t": "Rédigez ou prenez une note publique d'une page, joignez-la et demandez ce qui change pour vous, avec citations.", "c": "Chaque citation est retrouvée mot pour mot dans le document."},
+{"t": "Faites expliquer un petit tableau fictif d'heures ou de dépenses et demandez un total avec son détail.", "c": "Le total refait à la main concorde, ou l'écart est expliqué."},
+{"t": "Facultatif : demandez la liste des questions sans réponse dans le document.", "c": "Au moins une est confirmée par votre lecture.", "opt": true}
+],
+"quiz": [
+{"q": "Vous recevez une note de quatre pages. Quelle demande est la plus utile ?", "o": ["« Résume ce document de la manière la plus complète possible »", "« Qu'est-ce qui change pour mon poste, avec les phrases citées ? »", "« Dis-moi si cette note est bonne ou mauvaise »", "« Récris la note en entier, paragraphe après paragraphe, avec d'autres mots »"], "a": 1, "e": "Votre rôle guide le tri et la citation permet de contrôler."},
+{"q": "Le résumé annonce une application « dès lundi ». Vous ne trouvez pas cette date.", "o": ["Je préviens toute l'équipe que la mesure commence bien lundi", "Je suppose qu'elle figure dans une annexe", "Je vérifie dans la note et je demande à l'auteur", "Je demande à l'assistant de répéter la date"], "a": 2, "e": "Une date introuvable ne se relaie pas. L'auteur tranche."},
+{"q": "Un tableau donne 7 h, 8 h, 7 h 30 et 6 h 30. L'assistant annonce 30 h.", "o": ["Le total réel est de 31 h", "Le total annoncé est juste", "Le total réel est de 28 h 30", "Le total réel est de 29 h"], "a": 3, "e": "7 + 8 + 7 h 30 + 6 h 30 = 29 h. Recalculez avant de vous en servir."},
+{"q": "Que faire avant de joindre un document de travail ?", "o": ["Vérifier que l'outil et le document sont autorisés", "Le renommer pour que personne ne le reconnaisse", "Le photographier, les images ne sont pas conservées", "Effacer seulement le logo de l'entreprise"], "a": 0, "e": "Changer le nom ou photographier ne change rien au contenu transmis."},
+{"q": "Comment s'assurer que tout le document a été lu ?", "o": ["Regarder la longueur de la réponse donnée", "Faire citer un passage de la dernière page", "Se fier à la mention « document analysé »", "Lui demander poliment de tout lire avec attention avant de répondre"], "a": 1, "e": "Un long fichier ou une photo peuvent être lus en partie seulement."}
+],
+"drills": [
+{"type": "tf", "q": "Un résumé bien écrit dispense de retrouver les dates dans le document.", "a": false, "e": "Une date fausse s'écrit aussi bien qu'une date juste."},
+{"type": "cloze", "q": "Pour contrôler un résumé, demandez la phrase exacte et la ___.", "o": ["page", "couleur", "police"], "a": 0, "e": "Vous retrouvez le passage en quelques secondes."},
+{"type": "order", "q": "Remettez dans l'ordre la lecture d'une note avec l'assistant.", "items": ["Vérifier qu'on peut la partager", "Joindre et préciser son rôle", "Lire la réponse avec ses citations", "Retrouver les passages dans la note"], "e": "La question du partage se pose avant de joindre."},
+{"type": "match", "q": "Associez chaque demande à ce qu'elle apporte.", "pairs": [["Ce qui change pour moi", "Tri utile"], ["Phrase citée", "Contrôle possible"], ["Questions sans réponse", "Manques visibles"]], "e": "Trois demandes courtes valent un long résumé."},
+{"type": "tf", "q": "Expliquer les abréviations d'un tableau améliore la réponse.", "a": true, "e": "Sinon l'assistant devine leur sens."},
+{"type": "spot", "q": "Touchez la phrase qui ne vient pas de la note.", "ctx": "Note : à compter du 1er mars, les badges se retirent à l'accueil, de 8 h à 10 h, sur présentation d'une pièce d'identité.", "seg": ["Les nouveaux badges se retirent à l'accueil.", "Le retrait se fait de 8 h à 10 h.", "Une pièce d'identité est demandée.", "Sans badge, l'accès sera refusé dès le 2 mars."], "a": 3, "e": "La note ne dit rien d'un refus d'accès."}
+]
+},
+{
+"titre": "Chercher une information et la vérifier",
+"duree": "45 min",
+"cadre": 1,
+"obj": ["Poser une question datée, située et précise", "Ouvrir les sources et juger leur fiabilité", "Reconnaître une réponse qui devine"],
+"notions": [
+["Situer la question", "Précisez le pays, la période et votre cas : « En France, je cherche comment renouveler une pièce d'identité pour un adulte. Quelles pièces et quelle démarche ? Donne le site officiel. » Sans ces repères, la réponse mélange des situations qui ne sont pas la vôtre."],
+["Activer la recherche et exiger des liens", "Pour un horaire, un prix, une règle ou une actualité, activez la recherche web. Sans elle, l'assistant répond de mémoire, avec des informations parfois anciennes. Demandez un lien par information, puis ouvrez chacun d'eux avant de vous en servir."],
+["Juger la source", "Regardez qui publie, la date de la page et si elle parle bien de votre cas. Pour un droit ou une démarche, préférez le site de l'administration ou de l'organisme concerné. Un forum ou une publicité peuvent orienter, jamais prouver."],
+["Une réponse assurée peut être fausse", "Le ton ne dit rien de la fiabilité. Numéros de téléphone, adresses, montants et références sont des endroits où l'assistant invente avec aplomb. Demandez : « Qu'est-ce qui est incertain dans ta réponse ? » puis contrôlez quand même le reste."],
+["Les alertes à ne pas suivre seul", "Pour une urgence, la santé, un risque électrique ou chimique, une procédure de sécurité, on suit les consignes affichées et on appelle la personne ou le numéro prévus. On ne perd pas de temps à interroger un assistant, et ses conseils ne remplacent pas la formation reçue."]
+],
+"res": [["gemsrc", "Afficher les sources d'une réponse et les contrôler."], ["legi", "Les textes en vigueur pour vérifier un droit ou une obligation."], ["anssi", "Recommandations de sécurité sur l'IA générative, pour aller plus loin."]],
+"ex": [
+{"t": "Posez une question pratique en précisant pays et situation, avec recherche web et liens.", "c": "Vous avez ouvert les liens et noté la date de la page retenue."},
+{"t": "Demandez la même information sans recherche web et comparez.", "c": "Les différences sont relevées et vous savez laquelle est confirmée."},
+{"t": "Facultatif : demandez à l'assistant ce qui est incertain dans sa réponse.", "c": "Un point signalé ou oublié est vérifié à la source.", "opt": true}
+],
+"quiz": [
+{"q": "L'assistant donne le numéro de téléphone d'un service, sans source.", "o": ["Je le note, un numéro ne s'invente pas", "Je le cherche sur le site officiel du service", "Je l'appelle pour voir qui répond", "Je le transmets en précisant que cela vient de l'assistant"], "a": 1, "e": "Un numéro plausible peut appartenir à quelqu'un d'autre."},
+{"q": "Au travail, un produit d'entretien se renverse et vous pique les yeux.", "o": ["Je demande à l'assistant quoi mélanger pour le neutraliser", "Je cherche le produit sur un forum d'entraide", "Je suis les consignes d'urgence et j'alerte", "Je photographie l'étiquette et j'attends la réponse de l'assistant"], "a": 2, "e": "La sécurité suit la fiche du produit et les consignes. Le temps compte."},
+{"q": "Quelle question a le plus de chances d'obtenir une réponse juste ?", "o": ["« C'est quoi les règles des congés ? »", "« Réponds sans hésiter : j'ai le droit ou pas ? »", "« Explique-moi absolument tout ce qu'il faut savoir sur le droit du travail »", "« En France, secteur et contrat : règle et lien officiel »"], "a": 3, "e": "Pays, secteur et type de contrat changent la réponse."},
+{"q": "La page citée date de plusieurs années et parle d'un autre pays.", "o": ["Je l'écarte et je cherche une source adaptée", "Je la retiens, le principe reste le même partout", "Je la retiens en retirant la mention du pays", "Je demande à l'assistant de la mettre à jour"], "a": 0, "e": "Une source doit correspondre à votre cas et rester valable."},
+{"q": "Deux réponses d'assistants différents concordent.", "o": ["L'information est donc vérifiée", "C'est suffisant pour un point sans source", "Cela ne remplace pas la source d'origine", "Il suffit d'en consulter un troisième"], "a": 2, "e": "Ils peuvent avoir appris la même erreur."}
+],
+"drills": [
+{"type": "tf", "q": "Une réponse écrite avec assurance est généralement exacte.", "a": false, "e": "Le ton reste le même quand l'assistant se trompe."},
+{"type": "cloze", "q": "Sans recherche web, l'assistant répond de ___.", "o": ["mémoire", "façon certaine", "source officielle"], "a": 0, "e": "Ses connaissances ont une date et des trous."},
+{"type": "order", "q": "Remettez dans l'ordre une recherche fiable.", "items": ["Situer sa question", "Activer la recherche et demander des liens", "Ouvrir la page et regarder qui publie", "Retenir ce que la page dit vraiment"], "e": "La conclusion vient de la page lue."},
+{"type": "match", "q": "Associez chaque besoin à la bonne référence.", "pairs": [["Droit", "Texte officiel"], ["Urgence", "Consignes et secours"], ["Horaire de travail", "Planning et responsable"]], "e": "Certaines réponses ne sont pas sur le web."},
+{"type": "tf", "q": "Demander ce qui est incertain aide à savoir quoi vérifier en premier.", "a": true, "e": "Cela oriente le contrôle, sans le remplacer."},
+{"type": "spot", "q": "Touchez l'affirmation qui n'est appuyée par rien.", "ctx": "La page officielle ouverte indique : « la demande se fait en ligne ou au guichet, avec une pièce d'identité et un justificatif de domicile ».", "seg": ["La demande peut se faire en ligne ou au guichet.", "Il faut une pièce d'identité.", "La réponse arrive toujours en une semaine.", "Un justificatif de domicile est demandé."], "a": 2, "e": "Aucun délai ne figure sur la page."}
+]
+},
+{
+"titre": "Préparer réunion, entretien et fiche pratique",
+"duree": "45 min",
+"cadre": 1,
+"obj": ["Préparer ses points avant une réunion ou un entretien", "S'entraîner à répondre à des questions difficiles", "Rédiger une fiche pratique que d'autres comprennent"],
+"notions": [
+["Préparer trois points", "Avant une réunion, donnez à l'assistant le sujet, votre rôle et vos remarques en vrac. « Classe mes remarques en trois points, chacun avec un exemple et une proposition. » Trois points clairs seront entendus ; une liste de douze risque de ne pas l'être."],
+["Répéter un entretien", "Demandez à l'assistant de jouer votre interlocuteur et de poser une question à la fois. « Tu es un recruteur pour un poste d'accueil. Pose-moi une question, attends ma réponse, puis dis ce qui manque. » Répondez avec des faits que vous avez réellement vécus."],
+["Ne rien s'inventer", "Pour un curriculum ou un entretien, l'assistant peut embellir : une responsabilité que vous n'aviez pas, un résultat chiffré sorti de nulle part. Gardez seulement ce que vous pouvez raconter en détail si l'on vous interroge."],
+["Une fiche, une tâche", "Décrivez la tâche dans l'ordre, comme à un nouveau collègue, puis demandez une page : une action par ligne, mots courants, ce qu'il faut faire en cas de problème et qui appeler. Faites-la essayer par quelqu'un qui ne connaît pas."],
+["Une présentation courte", "Pour quelques minutes de parole, demandez un plan : l'idée principale, trois arguments, ce que vous attendez des personnes présentes. Lisez à voix haute et chronométrez. Remplacez toute tournure que vous ne diriez jamais vous-même."]
+],
+"res": [["msgenfr", "Rédiger et structurer des documents à partir de notes."], ["oaiprompt", "Donner un rôle, un exemple et un format à sa demande."]],
+"ex": [
+{"t": "Donnez des remarques en vrac sur une réunion fictive et faites-les classer en trois points.", "c": "Chaque point a un exemple et une proposition, sans rien d'ajouté."},
+{"t": "Faites jouer un entretien de cinq questions, une par une.", "c": "Vous avez amélioré au moins une réponse avec un fait réel."},
+{"t": "Facultatif : créez une fiche d'une page sur une tâche que vous connaissez bien.", "c": "Une personne qui ne la connaît pas la suit sans aide.", "opt": true}
+],
+"quiz": [
+{"q": "Comment s'entraîner à un entretien avec l'assistant ?", "o": ["Lui demander les réponses parfaites à apprendre par cœur", "Lui faire poser une question à la fois et commenter", "Lui faire écrire votre parcours à partir du métier visé", "Lui demander s'il pense que vous serez pris"], "a": 1, "e": "On progresse en répondant soi-même, pas en récitant."},
+{"q": "Le texte proposé dit que vous avez « encadré cinq personnes ». Vous avez aidé un nouveau pendant une semaine.", "o": ["Je garde, cela fait plus sérieux", "Je remplace cinq par trois", "J'écris ce que j'ai fait, avec mes mots", "Je retire toute mention de cette expérience"], "a": 2, "e": "Le fait réel a de la valeur ; l'exagération se voit à la première question."},
+{"q": "Vous avez dix remarques pour la réunion d'équipe. Que demandez-vous ?", "o": ["De les rédiger toutes en détail, sans en retirer", "De choisir à votre place les idées que vous devriez défendre", "De les rendre plus critiques pour être entendu", "De les grouper en trois points avec une proposition"], "a": 3, "e": "Le classement aide, le choix final reste le vôtre."},
+{"q": "Comment savoir si une fiche pratique est bonne ?", "o": ["Quelqu'un qui découvre la tâche la réussit avec elle", "L'assistant, interrogé, la juge claire, complète et bien structurée", "Elle contient toutes les précisions imaginables", "Elle emploie le vocabulaire le plus technique"], "a": 0, "e": "Seul l'essai montre les lignes obscures."},
+{"q": "Que mettre dans une fiche sur la fermeture d'un local ?", "o": ["Le code d'alarme, pour que la fiche soit complète", "Les gestes et le contact, sans aucun code", "Les horaires personnels de chaque agent", "Des consignes de sécurité proposées par l'assistant"], "a": 1, "e": "Codes et accès ne vont ni dans l'assistant ni sur une fiche qui circule."}
+],
+"drills": [
+{"type": "tf", "q": "Il est utile d'apprendre par cœur les réponses écrites par l'assistant pour un entretien.", "a": false, "e": "Une relance suffit à faire tomber une réponse récitée."},
+{"type": "cloze", "q": "Une bonne fiche pratique porte sur une seule ___.", "o": ["tâche", "équipe", "année"], "a": 0, "e": "Deux tâches mêlées perdent le lecteur."},
+{"type": "order", "q": "Remettez dans l'ordre la préparation d'une prise de parole.", "items": ["Noter ses idées en vrac", "Faire proposer un plan", "Corriger avec ses mots", "Répéter à voix haute en chronométrant"], "e": "La répétition vient quand le contenu est fixé."},
+{"type": "match", "q": "Associez chaque situation à la demande adaptée.", "pairs": [["Entretien", "Jouer l'interlocuteur"], ["Réunion", "Trois points classés"], ["Tâche à transmettre", "Une action par ligne"]], "e": "Chaque situation a sa forme."},
+{"type": "tf", "q": "On peut demander à l'assistant les objections probables à une proposition.", "a": true, "e": "On arrive mieux préparé, sans être sûr de ce qui sera dit."},
+{"type": "spot", "q": "Touchez la ligne à retirer de la fiche.", "ctx": "Fermeture de la salle : fermer les fenêtres, éteindre les lumières, fermer la porte à clé, déposer la clé à l'accueil. Problème : appeler l'accueil.", "seg": ["1. Fermez les fenêtres et éteignez les lumières.", "2. Fermez la porte à clé.", "3. Coupez le disjoncteur général.", "4. Déposez la clé à l'accueil.", "En cas de problème, appelez l'accueil."], "a": 2, "e": "Cette action n'a pas été donnée et pourrait couper des appareils qui doivent rester alimentés."}
+]
+}
+],
+"m5": {"titre": "Votre assistant de tous les jours", "taches": "les messages à votre responsable ou les comptes rendus de passage", "ex1": "Chronométrez la rédaction de trois messages fictifs avec et sans assistant.", "ex2": "Rédigez la fiche d'une page de votre méthode : usage, consigne, limites, exemple fictif."},
+"scenario": {
+"titre": "Une matinée à l'accueil",
+"intro": "Vous êtes agent d'accueil dans un immeuble de bureaux. Ce matin : une porte en panne à signaler, une nouvelle note sur les visiteurs, la question d'un visiteur, une réunion à préparer et une fiche pour la personne qui vous remplacera vendredi.",
+"scenes": [
+{"t": "La porte du parking reste ouverte depuis hier soir : elle remonte puis ne redescend plus. Vous l'avez constaté à votre arrivée, un collègue du soir vous l'a signalé par un mot, et il faut prévenir le gestionnaire de l'immeuble.", "q": "Comment écrivez-vous le message ?", "c": [
+{"t": "Je donne les faits et la demande à l'assistant, puis je relis avant d'envoyer", "p": 2, "r": "Le message est clair, daté et ne dit que ce que vous avez constaté."},
+{"t": "Je demande un message alarmant qui parle de vols possibles pour aller vite", "p": 0, "r": "L'exagération vous décrédibilise et peut créer une inquiétude sans fondement."},
+{"t": "J'envoie seulement « porte en panne »", "p": 1, "r": "L'alerte part, mais le gestionnaire doit rappeler pour savoir laquelle et depuis quand."}
+]},
+{"t": "Une note interne de trois pages sur l'accueil des visiteurs vient d'arriver. Elle modifie la remise des badges et les horaires de livraison. Votre employeur met à disposition un assistant interne autorisé pour ce type de document.", "q": "Que faites-vous ?", "c": [
+{"t": "Je demande un résumé et je l'applique", "p": 1, "r": "Vous avez l'idée générale, mais une exception ou une date peut manquer."},
+{"t": "Je demande ce qui change à l'accueil, avec citations, et je les retrouve", "p": 2, "r": "Vous appliquez ce que dit la note et vous repérez ce qu'il faut demander."},
+{"t": "Je la photographie et je l'envoie à mon assistant personnel sur mon téléphone", "p": 0, "r": "Un document interne sort vers un outil non autorisé, alors qu'une solution validée existait."}
+]},
+{"t": "Un visiteur, qui attend son rendez-vous, vous demande où se trouve la pharmacie de garde aujourd'hui. Il précise que ce n'est pas une urgence et qu'il compte y passer en sortant.", "q": "Comment répondez-vous ?", "c": [
+{"t": "Je lui donne la première pharmacie citée par l'assistant, sans recherche", "p": 0, "r": "La garde change souvent : la personne risque de trouver porte close."},
+{"t": "Je consulte le service officiel ou l'affichage de garde", "p": 2, "r": "L'information est du jour et vous pouvez dire d'où elle vient."},
+{"t": "Je dis que je ne sais pas", "p": 1, "r": "Aucune erreur, mais la personne repart sans piste alors qu'une source existe."}
+]},
+{"t": "La réunion d'équipe de cet après-midi porte sur l'organisation de l'accueil. Depuis un mois, vous avez remarqué des files aux heures d'arrivée, des livraisons mal orientées et un registre rempli de travers, et vous avez des idées.", "q": "Comment vous préparez-vous ?", "c": [
+{"t": "Je demande à l'assistant ce qu'un bon agent d'accueil devrait proposer en réunion", "p": 0, "r": "Vous répétez des généralités alors que vous êtes la personne qui connaît le terrain."},
+{"t": "Je note mes idées en vrac pour les dire au fil de la réunion", "p": 1, "r": "Les idées sont là, mais la plus importante risque de passer à la fin ou pas du tout."},
+{"t": "Je fais classer mes idées en trois points avec un exemple chacun", "p": 2, "r": "Vos observations deviennent des propositions faciles à discuter."}
+]},
+{"t": "Une personne que vous ne connaissez pas vous remplace vendredi et n'a jamais tenu ce poste. Vous devez lui laisser de quoi ouvrir l'accueil, gérer les visiteurs et les livraisons, et savoir qui appeler en cas de difficulté.", "q": "Que lui laissez-vous ?", "c": [
+{"t": "Une fiche d'une page dictée par vous, sans codes, avec les contacts", "p": 2, "r": "Elle sait quoi faire et qui appeler ; les codes se transmettent par la voie prévue."},
+{"t": "Une fiche générée sur le métier d'accueil, avec le code d'alarme ajouté", "p": 0, "r": "Elle décrit un autre site et le code circule sur papier."},
+{"t": "Quelques mots sur un papier le jeudi soir", "p": 1, "r": "Mieux que rien, mais les cas imprévus restent sans réponse."}
+]}
+],
+"bilan": "L'assistant aide à dire les choses clairement et à s'y retrouver dans un texte. Ce qui est constaté, autorisé ou urgent reste entre vos mains et celles des personnes désignées."
+},
+"consignes": [
+{"t": "Demande à un responsable", "u": "Horaire, congé, matériel, attestation.", "cadre": 1, "p": "Je suis {fonction}. J'écris à {destinataire par sa fonction} pour {demande précise}. Faits à reprendre : {dates et éléments utiles}. Rédige un message de six lignes au plus, poli et direct : la demande en première phrase, une explication courte, la réponse attendue. Ne donne aucun motif personnel, n'ajoute ni excuse, ni promesse, ni fait. Indique à part ce qui manque pour que la demande soit claire.", "v": "Les dates et l'absence de motif ou d'engagement ajouté."},
+{"t": "Signaler un problème", "u": "Panne, incident, anomalie à faire remonter.", "cadre": 1, "p": "Rédige un signalement pour {destinataire par sa fonction}. Ce que j'ai constaté : {constat}, à {lieu}, depuis {date et heure}. Ce qui a déjà été fait : {actions faites}. Format : objet court, puis constat, effet observé, ce que je demande. Ton factuel. Ne suppose aucune cause, aucun risque ni aucun antécédent que je n'ai pas décrit. Pose-moi les questions utiles s'il manque une information.", "v": "Que seuls des faits constatés figurent."},
+{"t": "Reformuler simplement", "u": "Un courrier ou un texte difficile à comprendre.", "cadre": 1, "p": "Explique-moi ce texte en français simple : {texte collé sans données personnelles}. Je suis {situation en quelques mots}. Donne : de quoi il s'agit en deux phrases, ce que je dois faire, avant quand, et les mots difficiles expliqués. Pour chaque point, cite la phrase du texte. Si le texte ne dit pas quelque chose, écris « non précisé » au lieu de supposer.", "v": "Les dates et les obligations relues dans le texte d'origine."},
+{"t": "Ce qui change pour moi", "u": "Une note ou un règlement à lire au travail, avec un outil autorisé.", "cadre": 2, "p": "Je joins un document intitulé {titre du document}. Je suis {fonction}. Dis-moi ce qui change pour mon poste, à partir de quand et ce que je dois faire. Présente un tableau : point, phrase exacte du document, page. Ajoute les questions qui restent sans réponse et à qui les poser d'après le document. N'ajoute aucune règle qui n'y figure pas.", "v": "Chaque citation retrouvée à la bonne page."},
+{"t": "Chercher une information", "u": "Démarche, droit ou renseignement pratique.", "cadre": 1, "p": "En {pays}, je cherche : {question précise}. Ma situation, sans identité : {situation utile}. Cherche sur le web et privilégie les sites officiels. Réponds brièvement, avec pour chaque information le lien et la date de la page. Sépare ce qui est confirmé de ce qui est incertain. Si tu ne trouves pas de source fiable, dis-le. Ne donne aucun numéro ni adresse sans la page qui l'indique.", "v": "Les liens ouverts, leur date et leur auteur."},
+{"t": "Préparer un entretien", "u": "Embauche, entretien annuel, rendez-vous important.", "cadre": 1, "p": "Joue le rôle de {interlocuteur par sa fonction} pour un entretien au sujet de {objet de l'entretien}. Voici des faits réels sur moi : {expériences et demandes}. Pose une question à la fois et attends ma réponse. Après chacune, dis ce qui est clair, ce qui manque et propose une piste sans inventer d'expérience ni de chiffre. Au bout de cinq questions, résume mes trois points à améliorer.", "v": "Que vous pouvez raconter chaque fait cité."},
+{"t": "Points pour une réunion", "u": "Mettre de l'ordre dans ses idées avant de parler.", "cadre": 1, "p": "La réunion porte sur {sujet} et j'y participe comme {fonction}. Mes remarques en vrac : {remarques}. Classe-les en trois points au plus, chacun avec l'exemple que j'ai donné et une proposition. Ajoute pour chacun une objection probable. Texte court, avec mes mots, sans ajouter de faits ni de chiffres. Indique les remarques mises de côté pour que je puisse les réintégrer.", "v": "Que les points disent bien ce que vous pensez."},
+{"t": "Fiche pratique", "u": "Transmettre une tâche à un remplaçant ou à un nouveau.", "cadre": 1, "p": "Voici comment je fais la tâche {nom de la tâche}, dans l'ordre : {étapes dictées}. Rédige une fiche d'une page pour {lecteur visé} : une action par ligne, mots courants, ce qu'il faut faire en cas de problème et la fonction à contacter. N'ajoute aucune étape ni consigne de sécurité, n'inscris aucun code d'accès. Termine par les questions sur ce qui te paraît manquer.", "v": "Qu'un débutant peut la suivre et qu'aucune étape n'a été ajoutée."}
+]
+}

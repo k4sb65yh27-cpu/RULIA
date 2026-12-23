@@ -1,6 +1,8 @@
 # Schéma des notions par voie Métier : notions communes et propres à chaque métier.
 import json, html
 c = json.load(open(__import__('os').path.join(__import__('os').path.dirname(__file__), '../../src/data/content.json')))
+_d = __import__('os').path.join(__import__('os').path.dirname(__file__), '../../src/data/metiers')
+for _f in sorted(__import__('os').listdir(_d)): c['STEPS'] += json.load(open(__import__('os').path.join(_d, _f)))['steps']
 P = [('juriste', 'Juriste'), ('cdt', 'Chargé de transfert'), ('brevet', 'Ingénieur brevet'), ('support', 'Support et direction')]
 # Équivalences pour la voie juriste, rédigée avant les autres (même savoir-faire, autre titre).
 EQ = {"Le brouillon d'abord": "Le contexte d'abord", "Ce qui manque": "Demander ce qui manque", "Documents d'entraînement": "Données fictives ou publiques",
@@ -20,7 +22,7 @@ FAM = [
 seen = {}   # notion -> profil -> [cotes]
 steps = {}
 for s in c['STEPS']:
-  if s['voie'] != 'metier' or 'profil' not in s: continue  # étape commune du pack (profils) : hors schéma
+  if s['voie'] != 'metier' or s.get('profil') not in dict(P): continue  # étape commune du pack (profils) : hors schéma
   steps.setdefault(s['profil'], []).append((s['cote'], s['titre']))
   for t, _ in s['notions']:
     k = EQ.get(t, t)

@@ -1,0 +1,1127 @@
+{
+ "steps": [
+  {
+   "id": "partenariats1",
+   "cote": "M1",
+   "titre": "Courriels de montage aux partenaires",
+   "duree": "40 min",
+   "comp": [
+    "produire",
+    "formuler"
+   ],
+   "obj": [
+    "Rédiger une invitation à rejoindre un consortium",
+    "Demander des contributions précises avec une échéance",
+    "Ne promettre ni rôle ni budget avant décision"
+   ],
+   "notions": [
+    [
+     "Dire ce que l'on attend",
+     "Un partenaire doit comprendre en quelques lignes le sujet, le rôle envisagé, la charge probable, la date de réponse. Exemple : « Écris une invitation de 150 mots à un laboratoire : thème public de l'appel, compétence recherchée, réponse attendue avant {date}, proposition d'un appel de 30 minutes. N'indique aucun budget. »"
+    ],
+    [
+     "Une demande par message",
+     "Pour collecter les contributions, joignez un modèle et listez pour chacun ce qu'il doit rendre : texte, longueur, langue, date. L'assistant prépare une version par partenaire à partir d'un tableau des rôles. Vérifiez que personne n'a reçu la demande d'un autre."
+    ],
+    [
+     "Rien n'est promis par courriel",
+     "Surveillez « vous serez responsable du lot 2 », « votre budget sera de », « les résultats vous reviendront ». Le rôle, le budget, la propriété des résultats et la publication se négocient puis s'écrivent dans des accords. Écrivez « envisagé » quand ce n'est pas arrêté."
+    ],
+    [
+     "En anglais sans surprise",
+     "Pour un consortium international, faites écrire en anglais simple puis demandez la traduction fidèle en français pour relire. Contrôlez les faux amis et les engagements : « we will » engage davantage que « we could ». Ne laissez pas un terme juridique traduit au hasard."
+    ],
+    [
+     "Ce qui ne part pas dans l'outil",
+     "Une idée de projet non divulguée, une liste de partenaires en discussion, des budgets ou un projet de contrat ne vont pas dans un assistant non validé. Des accords de confidentialité peuvent l'interdire expressément : vérifiez ce que vous avez signé."
+    ]
+   ],
+   "res": [
+    [
+     "msprompt",
+     "Microsoft : formuler une demande complète à Copilot (en anglais)."
+    ],
+    [
+     "cnilpme",
+     "CNIL : utiliser l'IA générative en protégeant les données."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Faites rédiger l'invitation d'un partenaire fictif à rejoindre un projet, en français puis en anglais.",
+     "c": "Aucun budget ni rôle définitif n'apparaît, et les deux versions disent la même chose."
+    },
+    {
+     "t": "À partir d'un tableau fictif de trois partenaires et de leurs contributions, faites produire trois demandes.",
+     "c": "Chaque message contient la bonne contribution, la bonne longueur et la date."
+    },
+    {
+     "t": "Facultatif : faites rédiger une relance polie à un partenaire silencieux.",
+     "c": "La relance tient en 80 mots et propose une solution de repli.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que mettre dans la demande d'un courriel d'invitation ?",
+     "o": [
+      "Le projet complet en pièce jointe et rien d'autre",
+      "Thème, rôle envisagé, charge et date de réponse",
+      "Le budget que vous imaginez pour chaque partenaire",
+      "Les noms de tous les partenaires encore en discussion"
+     ],
+     "a": 1,
+     "e": "Le destinataire peut répondre vite sans recevoir ce qui n'est pas arrêté."
+    },
+    {
+     "q": "Le brouillon dit « les résultats seront la propriété commune ». Rien n'est négocié. Que faire ?",
+     "o": [
+      "Demander à l'assistant quel est le droit applicable",
+      "Garder, c'est l'usage dans les projets",
+      "Remplacer par « vos résultats vous reviendront »",
+      "Retirer, cela se fixe dans les accords"
+     ],
+     "a": 3,
+     "e": "Une phrase de courriel peut être invoquée plus tard."
+    },
+    {
+     "q": "Comment relire un courriel rédigé en anglais ?",
+     "o": [
+      "L'envoyer tel quel, l'anglais de l'assistant est bon",
+      "Compter les mots et vérifier la mise en forme",
+      "Comparer avec une traduction fidèle et les engagements",
+      "Le faire réécrire par l'assistant dans un anglais plus soutenu"
+     ],
+     "a": 2,
+     "e": "La force d'un verbe change la portée de ce que vous écrivez."
+    },
+    {
+     "q": "Trois partenaires doivent chacun rendre un texte différent. Quelle méthode ?",
+     "o": [
+      "Un tableau des rôles puis une version par partenaire",
+      "Laisser l'assistant deviner le rôle de chacun",
+      "Attendre qu'ils proposent leur contribution",
+      "Un seul message à tous avec la liste entière des contributions"
+     ],
+     "a": 0,
+     "e": "Le tableau sert de référence pour contrôler chaque message."
+    },
+    {
+     "q": "Un accord de confidentialité couvre les échanges avec un industriel. Qu'en déduire pour l'assistant ?",
+     "o": [
+      "Il suffit de ne pas citer le nom de l'entreprise",
+      "Tout ce qui est résumé devient libre",
+      "L'accord ne concerne que les courriels envoyés",
+      "Vérifier l'accord avant de rien saisir"
+     ],
+     "a": 3,
+     "e": "Transmettre à un service tiers peut déjà être une divulgation interdite."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Écrire « vous piloterez le lot 2 » avant toute décision du consortium est sans conséquence.",
+     "a": false,
+     "e": "Le partenaire peut s'organiser sur cette base."
+    },
+    {
+     "type": "cloze",
+     "q": "Tant qu'un rôle n'est pas arrêté, écrivez qu'il est ___.",
+     "o": [
+      "envisagé",
+      "attribué",
+      "garanti"
+     ],
+     "a": 0,
+     "e": "Le mot dit l'état réel de la discussion."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la collecte des contributions.",
+     "items": [
+      "Dresser le tableau des rôles",
+      "Rédiger les demandes par partenaire",
+      "Vérifier contribution et date",
+      "Envoyer et noter les retours"
+     ],
+     "e": "Le tableau précède les messages."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque phrase à la correction utile.",
+     "pairs": [
+      [
+       "« Vous aurez 80 000 € »",
+       "Budget à discuter"
+      ],
+      [
+       "« Nous publierons ensemble »",
+       "Règles de publication à convenir"
+      ],
+      [
+       "« Vous dirigez le lot »",
+       "Rôle envisagé"
+      ]
+     ],
+     "e": "Chaque engagement revient à ce qui est réellement décidé."
+    },
+    {
+     "type": "tf",
+     "q": "Faire produire une traduction de contrôle aide à repérer un engagement plus fort que prévu.",
+     "a": true,
+     "e": "On relit mieux dans sa langue."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à corriger avant envoi.",
+     "ctx": "Décidé : inviter un laboratoire à rejoindre le projet pour les essais ; budget non discuté ; réponse souhaitée sous quinze jours.",
+     "seg": [
+      "Nous préparons une proposition de projet collaboratif.",
+      "Votre équipe pourrait prendre en charge les essais.",
+      "Un budget de 120 000 € vous est réservé.",
+      "Pourriez-vous nous répondre sous quinze jours ?"
+     ],
+     "a": 2,
+     "e": "Aucun budget n'a été discuté."
+    }
+   ],
+   "bloc": "Métier : partenariats recherche",
+   "voie": "metier",
+   "profil": "partenariats",
+   "cadre": 1
+  },
+  {
+   "id": "partenariats2",
+   "cote": "M2",
+   "titre": "Lire un appel à projets et en tirer l'utile",
+   "duree": "50 min",
+   "comp": [
+    "produire",
+    "verifier"
+   ],
+   "obj": [
+    "Extraire critères, dates et pièces avec leur passage",
+    "Construire une liste de contrôle d'éligibilité",
+    "Repérer les points flous à poser au financeur"
+   ],
+   "notions": [
+    [
+     "Le bon document",
+     "Prenez le texte officiel de l'appel, dans sa version en vigueur, avec ses annexes et ses foires aux questions. Un résumé diffusé par un tiers peut reprendre l'édition précédente. Notez la version et la date de consultation, puis vérifiez avant le dépôt qu'aucun correctif n'est paru."
+    ],
+    [
+     "Extraire avec citations",
+     "Exemple : « Dans le texte joint, relève critères d'éligibilité, critères d'évaluation, dates, pièces à fournir et règles de financement. Pour chaque ligne : la phrase exacte, la page et la rubrique. » Vous contrôlez ensuite chaque ligne sans relire tout le document."
+    ],
+    [
+     "Éligibilité et évaluation",
+     "Une condition d'éligibilité fait rejeter le dossier si elle manque : nombre de partenaires, type de structure, pays, durée. Un critère d'évaluation fait gagner ou perdre des points. Demandez deux listes distinctes ; les confondre fait travailler sur la forme et oublier un motif de rejet."
+    ],
+    [
+     "Dates et conditions cachées",
+     "Cherchez l'heure limite et son fuseau, les étapes intermédiaires, les signatures à obtenir, les conditions placées en annexe. Faites ensuite une seconde passe : « qu'ai-je oublié ? ». Reportez les dates à la main dans votre agenda, depuis le texte."
+    ],
+    [
+     "Les points flous",
+     "Quand le texte se contredit ou reste vague, demandez à l'assistant de citer les deux passages sans trancher. La réponse vient du financeur, par écrit, ou de votre service spécialisé. Une interprétation plausible de l'assistant ne protège pas d'un rejet."
+    ]
+   ],
+   "res": [
+    [
+     "msgenfr",
+     "Microsoft, cours d'IA générative en français : bases et limites de la synthèse."
+    ],
+    [
+     "gemsrc",
+     "Google : faire vérifier une réponse et ouvrir les sources."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Joignez un appel à projets publié et faites produire le tableau des critères, dates et pièces avec citations.",
+     "c": "Toutes les dates et au moins cinq autres lignes sont retrouvées dans le texte."
+    },
+    {
+     "t": "Transformez ce tableau en liste de contrôle d'éligibilité pour un consortium fictif.",
+     "c": "Chaque condition a une réponse oui, non ou à vérifier."
+    },
+    {
+     "t": "Facultatif : faites relever les ambiguïtés et rédigez la question au financeur.",
+     "c": "La question cite le passage et demande une réponse précise.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Sur quel document faire travailler l'assistant ?",
+     "o": [
+      "Le résumé diffusé par une lettre d'information",
+      "L'appel de l'année précédente, déjà connu de l'équipe",
+      "Le texte officiel en vigueur et ses annexes",
+      "La présentation du webinaire d'information"
+     ],
+     "a": 2,
+     "e": "Les conditions changent d'une édition à l'autre."
+    },
+    {
+     "q": "Quelle demande permet de contrôler l'extraction ?",
+     "o": [
+      "La phrase exacte et la page par ligne",
+      "Un avis sur les chances de succès",
+      "Un résumé de l'appel en dix lignes",
+      "Une réécriture de l'appel en langage simple"
+     ],
+     "a": 0,
+     "e": "Chaque ligne se vérifie en quelques secondes."
+    },
+    {
+     "q": "Quelle différence compte entre éligibilité et évaluation ?",
+     "o": [
+      "Les critères d'évaluation passent toujours avant le reste",
+      "Une condition manquée peut faire rejeter le dossier",
+      "L'éligibilité ne concerne que le budget demandé",
+      "Ce sont deux mots pour la même chose"
+     ],
+     "a": 1,
+     "e": "Un critère d'évaluation module la note ; une condition d'éligibilité ferme la porte."
+    },
+    {
+     "q": "Le texte fixe deux durées maximales différentes. Que faire ?",
+     "o": [
+      "Retenir la première rencontrée, puisqu'elle figure en tête du document",
+      "Retenir la plus longue, plus favorable",
+      "Laisser l'assistant choisir la plus probable",
+      "Citer les deux passages et interroger le financeur"
+     ],
+     "a": 3,
+     "e": "Seul le financeur peut lever la contradiction."
+    },
+    {
+     "q": "Comment reporter la date limite dans votre agenda ?",
+     "o": [
+      "Depuis le texte officiel, heure comprise",
+      "Depuis la réponse de l'assistant, sans relire",
+      "Depuis le courriel d'un partenaire",
+      "En ajoutant une semaine de marge à la date officielle"
+     ],
+     "a": 0,
+     "e": "Une erreur de date ne se rattrape pas ; la marge interne se prend avant, pas après."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un tableau extrait par l'assistant garantit qu'aucune condition n'a été oubliée.",
+     "a": false,
+     "e": "Faites une seconde passe et lisez les annexes."
+    },
+    {
+     "type": "cloze",
+     "q": "Une condition dont l'absence fait rejeter le dossier relève de l'___.",
+     "o": [
+      "éligibilité",
+      "évaluation",
+      "impression"
+     ],
+     "a": 0,
+     "e": "Elle se contrôle avant toute rédaction."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la lecture d'un appel.",
+     "items": [
+      "Récupérer le texte officiel et ses annexes",
+      "Faire extraire avec citations",
+      "Contrôler les passages",
+      "Décider de répondre ou non"
+     ],
+     "e": "La décision suit la vérification."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque élément à sa catégorie.",
+     "pairs": [
+      [
+       "Nombre minimal de partenaires",
+       "Éligibilité"
+      ],
+      [
+       "Qualité de l'impact",
+       "Évaluation"
+      ],
+      [
+       "Lettre d'engagement",
+       "Pièce à fournir"
+      ],
+      [
+       "Heure de clôture",
+       "Calendrier"
+      ]
+     ],
+     "e": "Des catégories nettes font une liste de contrôle utile."
+    },
+    {
+     "type": "tf",
+     "q": "Un correctif publié après la première lecture peut modifier une date ou une règle.",
+     "a": true,
+     "e": "Revérifiez la page de l'appel avant de déposer."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la ligne à vérifier.",
+     "ctx": "Appel fictif joint : au moins trois partenaires de deux pays ; durée maximale 36 mois ; dépôt le 15 mars à 17 h.",
+     "seg": [
+      "Il faut au moins trois partenaires.",
+      "Ils doivent venir de deux pays au moins.",
+      "La durée maximale est de 48 mois.",
+      "Le dépôt se clôt le 15 mars à 17 h."
+     ],
+     "a": 2,
+     "e": "Le texte fixe 36 mois."
+    }
+   ],
+   "bloc": "Métier : partenariats recherche",
+   "voie": "metier",
+   "profil": "partenariats",
+   "cadre": 2
+  },
+  {
+   "id": "partenariats3",
+   "cote": "M3",
+   "titre": "Trouver partenaires et appels, puis vérifier",
+   "duree": "45 min",
+   "comp": [
+    "verifier",
+    "dialoguer"
+   ],
+   "obj": [
+    "Rechercher des appels et des partenaires avec des liens",
+    "Contrôler l'existence, l'activité et la compétence annoncée",
+    "Organiser une veille d'appels réutilisable"
+   ],
+   "notions": [
+    [
+     "Chercher des appels",
+     "Décrivez le thème en termes publics, le type de structure, le territoire et le calendrier visé. Exemple : « Cherche des appels ouverts ou annoncés sur la réutilisation de l'eau, avec lien officiel et date limite ; écris “non trouvé” sinon. » Ouvrez chaque page : un appel peut être clos depuis longtemps."
+    ],
+    [
+     "Des partenaires réels",
+     "L'assistant propose des équipes et des entreprises, parfois mal nommées ou inexistantes. Vérifiez sur le site de la structure, dans ses publications récentes ou ses projets financés. Une compétence affichée il y a des années ne dit pas que l'équipe travaille encore sur le sujet."
+    ],
+    [
+     "Publications et brevets",
+     "Les auteurs de publications récentes et les déposants de brevets signalent des compétences. HAL et Espacenet se prêtent à cette recherche. L'assistant aide à choisir les mots-clés ; vous lisez les notices et vérifiez l'affiliation actuelle avant d'écrire à quelqu'un."
+    ],
+    [
+     "Données sur les personnes",
+     "Un fichier de contacts contient des données personnelles. Ne gardez que les informations professionnelles utiles, ne demandez pas à l'assistant de reconstituer le profil complet d'une personne, et appliquez les règles de votre structure sur la prospection et la conservation."
+    ],
+    [
+     "Une veille régulière",
+     "Enregistrez une consigne : thèmes, financeurs suivis, période, format du tableau, mention « nouveau depuis la dernière fois ». Sans la liste précédente fournie, l'assistant ne sait pas ce qui est nouveau. Collez-la à chaque lancement, puis vérifiez les lignes retenues."
+    ]
+   ],
+   "res": [
+    [
+     "sanr",
+     "Charte de l'ANR pour les déposants et évaluateurs d'appels à projets : responsabilité du contenu, déclaration des usages de l'IA, confidentialité des propositions, évaluation personnelle sans délégation à une IA, droit d'auteur."
+    ],
+    [
+     "hal",
+     "HAL : publications récentes pour repérer des équipes actives."
+    ],
+    [
+     "espacenet",
+     "Espacenet : déposants et inventeurs sur un thème."
+    ],
+    [
+     "cnil",
+     "CNIL : règles sur les données de contact professionnel."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Faites rechercher avec la recherche web trois appels sur un thème de votre choix, avec liens officiels.",
+     "c": "Les trois pages sont ouvertes et les appels clos sont écartés."
+    },
+    {
+     "t": "Faites proposer cinq équipes ou entreprises compétentes et vérifiez chacune.",
+     "c": "Chaque ligne porte la preuve trouvée et sa date, ou est retirée."
+    },
+    {
+     "t": "Facultatif : écrivez et enregistrez une consigne de veille mensuelle.",
+     "c": "Elle précise les thèmes, le format et la liste précédente à fournir.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Un appel proposé par l'assistant a une page sans date récente. Que faire ?",
+     "o": [
+      "Le signaler à l'équipe comme ouvert",
+      "Supposer qu'il revient chaque année à la même date",
+      "Demander à l'assistant la date probable",
+      "Vérifier sa clôture et l'édition en cours"
+     ],
+     "a": 3,
+     "e": "Une page ancienne reste en ligne bien après la clôture."
+    },
+    {
+     "q": "Comment vérifier qu'une équipe est active sur votre thème ?",
+     "o": [
+      "Se fier à la description donnée par l'assistant",
+      "Regarder la taille de son établissement",
+      "Chercher ses publications ou projets récents",
+      "Compter les résultats que renvoie un moteur de recherche à son nom"
+     ],
+     "a": 2,
+     "e": "Des travaux récents et datés valent mieux qu'une réputation."
+    },
+    {
+     "q": "Pour préparer un premier contact, que demander sur la personne visée ?",
+     "o": [
+      "Ses seuls éléments professionnels utiles au projet",
+      "Tout ce que la toile contient à son sujet",
+      "Ses opinions, ses réactions et ses prises de position sur les réseaux sociaux",
+      "Sa situation personnelle et ses loisirs"
+     ],
+     "a": 0,
+     "e": "La collecte se limite à ce que le projet justifie."
+    },
+    {
+     "q": "Pourquoi fournir la liste précédente à la veille mensuelle ?",
+     "o": [
+      "Pour allonger la réponse de l'assistant",
+      "Pour que les nouveautés soient distinguées",
+      "Parce que l'assistant s'en souvient seul",
+      "Pour éviter d'avoir à vérifier les liens proposés"
+     ],
+     "a": 1,
+     "e": "Sans référence, « nouveau » n'a pas de sens."
+    },
+    {
+     "q": "La recherche web est désactivée et l'assistant liste des appels. Quelle valeur ?",
+     "o": [
+      "Fiable pour les grands financeurs",
+      "Exacte si les dates sont précises",
+      "Des pistes de mémoire, à retrouver",
+      "Suffisante pour alerter les laboratoires de l'établissement"
+     ],
+     "a": 2,
+     "e": "La mémoire du modèle s'arrête à une date de coupure et invente parfois."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un partenaire cité par l'assistant avec un nom crédible existe forcément.",
+     "a": false,
+     "e": "Vérifiez sur une source tenue par la structure elle-même."
+    },
+    {
+     "type": "cloze",
+     "q": "Un fichier de contacts professionnels contient des données ___.",
+     "o": [
+      "personnelles",
+      "publiques sans limite",
+      "techniques"
+     ],
+     "a": 0,
+     "e": "Les règles de protection des données s'appliquent aussi aux contacts professionnels."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la recherche d'un partenaire.",
+     "items": [
+      "Définir la compétence manquante",
+      "Chercher avec liens",
+      "Vérifier l'activité récente",
+      "Prendre contact"
+     ],
+     "e": "On écrit après avoir vérifié."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque besoin à une source.",
+     "pairs": [
+      [
+       "Équipe qui publie",
+       "Archive de publications"
+      ],
+      [
+       "Entreprise qui dépose",
+       "Base de brevets"
+      ],
+      [
+       "Conditions d'un appel",
+       "Site du financeur"
+      ]
+     ],
+     "e": "Chaque question a sa source de référence."
+    },
+    {
+     "type": "tf",
+     "q": "Une consigne de veille enregistrée garde la méthode, mais les liens trouvés restent à ouvrir.",
+     "a": true,
+     "e": "La consigne garde la méthode, pas la preuve."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à corriger.",
+     "ctx": "Recherche faite : une équipe fictive a publié sur le traitement de l'eau il y a huit ans ; rien de plus récent trouvé ; aucun contact pris.",
+     "seg": [
+      "L'équipe a publié sur le traitement de l'eau.",
+      "La publication retrouvée date de huit ans.",
+      "Aucun travail plus récent n'a été trouvé.",
+      "Elle a confirmé son intérêt pour le projet."
+     ],
+     "a": 3,
+     "e": "Aucun contact n'a été pris."
+    }
+   ],
+   "bloc": "Métier : partenariats recherche",
+   "voie": "metier",
+   "profil": "partenariats",
+   "cadre": 1
+  },
+  {
+   "id": "partenariats4",
+   "cote": "M4",
+   "titre": "Trames de dossier, planning et rapport",
+   "duree": "45 min",
+   "comp": [
+    "produire",
+    "organiser"
+   ],
+   "obj": [
+    "Construire la trame d'un dossier à partir des critères",
+    "Établir un rétroplanning et contrôler ses dates",
+    "Préparer un rapport au financeur à partir de faits"
+   ],
+   "notions": [
+    [
+     "La trame suit la grille",
+     "Donnez les critères d'évaluation et le plan imposé, avec les limites de pages. Demandez une trame où chaque rubrique indique le critère servi, la longueur, le contributeur par fonction et la pièce attendue. Le modèle officiel du financeur prime sur toute trame proposée."
+    ],
+    [
+     "Rétroplanning",
+     "Partez de la date de dépôt et remontez : signatures, budget validé, textes des partenaires, relecture. Exemple : « Dépôt le {date}, avec {nombre} jours ouvrés pour les signatures : propose les dates des étapes. » Contrôlez ensuite jours fériés et congés dans un calendrier."
+    ],
+    [
+     "Budget",
+     "L'assistant aide à structurer un tableau et à repérer des oublis. Les taux, plafonds et dépenses admises se lisent dans le règlement de l'appel et se valident avec le service financier. Recalculez les sous-totaux par partenaire et le total dans le tableur."
+    ],
+    [
+     "Rapport au financeur",
+     "Comparez le prévu et le réalisé, à partir des livrables et de leurs dates. Demandez de signaler les écarts plutôt que de les lisser, avec la cause et la mesure prise. L'assistant ne transforme pas « en cours » en « terminé » si vous le lui interdisez, et vous le vérifiez."
+    ],
+    [
+     "Une seule version de vérité",
+     "Fixez les noms des lots, des livrables, les dates et les montants dans un tableau de référence et fournissez-le à chaque demande. Avant envoi, faites chercher les différences entre texte, planning et budget, puis corrigez à la source."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Cours AI Fluency : évaluer la production avant de la reprendre."
+    ],
+    [
+     "oaiproj",
+     "OpenAI : projets dans ChatGPT, instructions et fichiers de référence (en anglais)."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "À partir d'un appel publié, faites construire la trame d'un dossier pour un projet fictif.",
+     "c": "Chaque critère d'évaluation est servi par au moins une rubrique."
+    },
+    {
+     "t": "Faites établir un rétroplanning depuis une date de dépôt fictive, puis contrôlez-le dans un calendrier.",
+     "c": "Aucune étape ne tombe un jour non travaillé et les délais de signature tiennent."
+    },
+    {
+     "t": "Facultatif : faites rédiger un rapport intermédiaire fictif avec un tableau prévu et réalisé.",
+     "c": "Chaque écart a une cause et une mesure.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Sur quoi bâtir la trame d'un dossier ?",
+     "o": [
+      "Sur les critères et le plan imposés par l'appel",
+      "Sur un ancien dossier gagné d'un autre programme",
+      "Sur la structure préférée de l'assistant",
+      "Sur les textes que les partenaires enverront d'eux-mêmes"
+     ],
+     "a": 0,
+     "e": "Les évaluateurs notent avec la grille de cet appel."
+    },
+    {
+     "q": "Dépôt un vendredi, dix jours ouvrés nécessaires aux signatures, sans férié. Quand les lancer au plus tard ?",
+     "o": [
+      "Le vendredi précédent",
+      "Le mercredi précédent",
+      "Le vendredi deux semaines avant",
+      "Le lundi de la semaine du dépôt"
+     ],
+     "a": 2,
+     "e": "Dix jours ouvrés font deux semaines pleines avant le jour du dépôt."
+    },
+    {
+     "q": "Un taux de financement apparaît dans la réponse de l'assistant. Que faire ?",
+     "o": [
+      "L'appliquer, il correspond au programme habituel",
+      "Demander à l'assistant de le confirmer",
+      "Le réduire un peu par prudence dans le tableau",
+      "Le lire dans le règlement de l'appel"
+     ],
+     "a": 3,
+     "e": "Les taux varient selon l'appel et le type de partenaire."
+    },
+    {
+     "q": "Un livrable est en cours, pas terminé. Que dit le rapport ?",
+     "o": [
+      "Terminé, puisqu'il le sera bientôt",
+      "En cours, avec la cause et la nouvelle date",
+      "Rien, pour ne pas inquiéter le financeur",
+      "Réalisé à titre provisoire, sans plus de détail"
+     ],
+     "a": 1,
+     "e": "Un écart annoncé avec sa mesure se gère ; un écart masqué se découvre."
+    },
+    {
+     "q": "Comment éviter que texte, planning et budget se contredisent ?",
+     "o": [
+      "Fournir un tableau de référence à chaque demande",
+      "Rédiger chaque partie dans une conversation séparée",
+      "Faire confiance à la mémoire de l'assistant",
+      "Relire seulement le résumé avant le dépôt"
+     ],
+     "a": 0,
+     "e": "Une référence unique limite les écarts, que vous contrôlez ensuite."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Le modèle de dossier fourni par le financeur peut être remplacé par une trame plus claire de l'assistant.",
+     "a": false,
+     "e": "Le modèle imposé se respecte, sous peine de rejet."
+    },
+    {
+     "type": "cloze",
+     "q": "Un rétroplanning se construit en partant de la date de ___.",
+     "o": [
+      "dépôt",
+      "lancement",
+      "facturation"
+     ],
+     "a": 0,
+     "e": "On remonte étape par étape jusqu'à aujourd'hui."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre le montage d'un dossier.",
+     "items": [
+      "Établir la trame selon la grille",
+      "Collecter les contributions",
+      "Contrôler cohérence et budget",
+      "Faire signer et déposer"
+     ],
+     "e": "Les signatures portent sur une version contrôlée."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque contrôle à son support.",
+     "pairs": [
+      [
+       "Taux et plafonds",
+       "Règlement de l'appel"
+      ],
+      [
+       "Totaux",
+       "Tableur"
+      ],
+      [
+       "Jours fériés",
+       "Calendrier"
+      ]
+     ],
+     "e": "Chaque vérification a son outil."
+    },
+    {
+     "type": "tf",
+     "q": "Demander de signaler les écarts entre prévu et réalisé rend le rapport plus fiable.",
+     "a": true,
+     "e": "L'assistant lisse volontiers si on ne le lui interdit pas."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à corriger dans le rapport.",
+     "ctx": "Suivi : livrable 1 remis à la date prévue ; livrable 2 à 60 % d'avancement, attendu avec deux mois de retard ; réunion annuelle tenue.",
+     "seg": [
+      "Le premier livrable a été remis à temps.",
+      "Le deuxième livrable est finalisé.",
+      "La réunion annuelle s'est tenue.",
+      "Le consortium poursuit ses travaux."
+     ],
+     "a": 1,
+     "e": "Le livrable 2 n'est qu'à 60 % et en retard."
+    }
+   ],
+   "bloc": "Métier : partenariats recherche",
+   "voie": "metier",
+   "profil": "partenariats",
+   "cadre": 1
+  },
+  {
+   "id": "partenariats5",
+   "cote": "M5",
+   "titre": "Votre assistant de montage de projets",
+   "duree": "1 h",
+   "comp": [
+    "organiser",
+    "automatiser"
+   ],
+   "cadre": 2,
+   "obj": [
+    "Configurer un projet pour une tâche récurrente du métier",
+    "Mesurer le temps gagné et la qualité",
+    "Partager la méthode avec l'équipe"
+   ],
+   "notions": [
+    [
+     "Projets et assistants personnalisés",
+     "Claude (Projets), ChatGPT (Projets et GPTs), Copilot (agents), Vibe de Mistral, anciennement Le Chat (projets et skills), et Gemini (Gems) enregistrent des instructions permanentes et des documents de référence. Une tâche que vous faites chaque semaine y gagne en régularité."
+    ],
+    [
+     "Instructions permanentes",
+     "Rôle, public visé, format de sortie et règles : ne rien inventer, citer la source de chaque chiffre, signaler l'incertitude, ne rien promettre en votre nom. Testez-les sur trois cas fictifs avant de les adopter."
+    ],
+    [
+     "Documents de référence",
+     "Modèles vierges, charte de rédaction, documents publics : seulement ce qui est validé pour cet usage, jamais un dossier en cours. Les connaissances d'un projet partagé sont visibles de ses membres."
+    ],
+    [
+     "Mesurer",
+     "Notez pour une tâche le temps sans assistant, le temps avec, et les corrections nécessaires. Sans mesure, l'impression de gain trompe dans les deux sens."
+    ],
+    [
+     "Partager",
+     "Une consigne qui marche se partage avec les collègues du même métier : fiche d'une page (usage, consigne, limites, exemple fictif). C'est ainsi qu'une équipe progresse au même rythme."
+    ]
+   ],
+   "res": [
+    [
+     "sk101",
+     "Claude 101 : usages quotidiens, projets et instructions."
+    ],
+    [
+     "oaiacad",
+     "OpenAI Academy : projets et GPTs."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Créez un projet (ou équivalent) pour une tâche récurrente de votre poste, par exemple les demandes de contributions ou les grilles de lecture d'appels : instructions permanentes et un modèle vierge.",
+     "c": "Trois essais sur des cas fictifs donnent un résultat de même qualité."
+    },
+    {
+     "t": "Chronométrez l'extraction des critères d'un appel publié avec et sans assistant.",
+     "c": "Les deux temps et le nombre de corrections sont notés dans le carnet."
+    },
+    {
+     "t": "Rédigez la fiche d'une page qui permet à un collègue de reprendre la méthode.",
+     "c": "Un collègue du même métier peut l'appliquer sans explication orale."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "À quoi servent les instructions permanentes d'un projet ?",
+     "o": [
+      "À stocker durablement les dossiers en cours du service",
+      "À appliquer les mêmes règles à chaque échange",
+      "À agrandir la fenêtre de contexte",
+      "À couper la recherche web"
+     ],
+     "a": 1,
+     "e": "Elles évitent de répéter rôle, format et règles à chaque demande."
+    },
+    {
+     "q": "Quels documents placer dans les connaissances d'un projet ?",
+     "o": [
+      "Les dossiers en cours, pour gagner du temps",
+      "Des modèles publics ou validés pour cet usage",
+      "Les courriels reçus dans la semaine, triés par expéditeur",
+      "Tous les fichiers du service sans tri"
+     ],
+     "a": 1,
+     "e": "Les connaissances sont lues à chaque échange et parfois partagées."
+    },
+    {
+     "q": "Avant d'adopter un assistant personnalisé, il faut :",
+     "o": [
+      "Le partager tout de suite à toute l'équipe",
+      "Le tester sur trois cas fictifs différents",
+      "Lui donner un nom facile à retenir",
+      "Activer toutes les options disponibles"
+     ],
+     "a": 1,
+     "e": "Plusieurs cas révèlent les consignes ambiguës."
+    },
+    {
+     "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
+     "o": [
+      "Pour remplir un tableau de bord",
+      "Parce que l'impression de gain peut tromper",
+      "Parce que l'outil le demande",
+      "Pour choisir l'offre d'abonnement la moins chère du marché"
+     ],
+     "a": 1,
+     "e": "La mesure tranche entre impression et réalité."
+    },
+    {
+     "q": "Quel format pour partager une méthode avec un collègue ?",
+     "o": [
+      "Une capture d'écran de la conversation qui a bien marché",
+      "Une fiche : usage, consigne, limites, exemple",
+      "Un lien vers votre historique personnel",
+      "Une explication orale en réunion"
+     ],
+     "a": 1,
+     "e": "La fiche se réutilise sans son auteur."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Les documents placés dans un projet partagé peuvent être vus par ses membres.",
+     "a": true,
+     "e": "D'où la règle : documents publics ou validés seulement."
+    },
+    {
+     "type": "cloze",
+     "q": "Des consignes qui servent à chaque échange s'appellent des instructions ___.",
+     "o": [
+      "permanentes",
+      "cachées",
+      "système"
+     ],
+     "a": 0,
+     "e": "Le terme varie selon l'outil ; le principe est le même."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque outil à son nom de fonction.",
+     "pairs": [
+      [
+       "Claude",
+       "Projets"
+      ],
+      [
+       "ChatGPT",
+       "GPTs"
+      ],
+      [
+       "Gemini",
+       "Gems"
+      ]
+     ],
+     "e": "Les noms changent, la fonction est voisine."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la mise en place d'un assistant de poste.",
+     "items": [
+      "Choisir une tâche récurrente",
+      "Écrire les instructions",
+      "Tester sur trois cas fictifs",
+      "Mesurer puis partager"
+     ],
+     "e": "Le partage vient après la preuve."
+    },
+    {
+     "type": "tf",
+     "q": "Un gain de temps ressenti suffit pour généraliser une méthode.",
+     "a": false,
+     "e": "Sans mesure, l'impression trompe dans les deux sens."
+    }
+   ],
+   "bloc": "Métier : partenariats recherche",
+   "voie": "metier",
+   "profil": "partenariats"
+  }
+ ],
+ "scenario": {
+  "titre": "Un appel qui ferme dans trois semaines",
+  "intro": "Vous montez un projet collaboratif fictif sur la réutilisation de l'eau. L'appel à projets publié ferme dans trois semaines. Vous avez un laboratoire partant, une entreprise hésitante, aucun budget arrêté et beaucoup à lire. Votre assistant n'est validé que pour des documents publics.",
+  "scenes": [
+   {
+    "t": "Le texte de l'appel fait quarante pages avec les annexes et la foire aux questions. Votre direction veut savoir dès aujourd'hui si le consortium envisagé peut répondre, avant d'y consacrer du temps.",
+    "q": "Comment procédez-vous ?",
+    "c": [
+     {
+      "t": "Vous demandez un résumé et décidez sur cette base",
+      "p": 0,
+      "r": "Le résumé omet une condition d'annexe sur le nombre de partenaires : elle vous aurait coûté le dossier."
+     },
+     {
+      "t": "Vous joignez le texte public et exigez conditions citées avec page",
+      "p": 2,
+      "r": "Vous contrôlez en une demi-heure et découvrez qu'il faut un troisième partenaire."
+     },
+     {
+      "t": "Vous lisez seul les premières pages et commencez à rédiger",
+      "p": 0,
+      "r": "Les conditions d'éligibilité étaient plus loin ; le travail risque d'être perdu."
+     }
+    ]
+   },
+   {
+    "t": "La lecture de l'appel montre qu'il faut un troisième partenaire, établi dans un autre pays. Avec la recherche web activée, l'assistant propose trois structures qui travailleraient sur la réutilisation de l'eau, avec un lien pour chacune.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous vérifiez leur activité récente, puis contactez la plus pertinente",
+      "p": 2,
+      "r": "L'une n'existe plus sous ce nom, une autre a changé de sujet ; la troisième convient."
+     },
+     {
+      "t": "Vous écrivez aux trois avec le même message",
+      "p": 1,
+      "r": "Vous gagnez du temps, mais un message part vers une structure disparue et un autre hors sujet."
+     },
+     {
+      "t": "Vous inscrivez la première dans le dossier en attendant son accord",
+      "p": 0,
+      "r": "Nommer un partenaire sans son accord peut mettre fin à la relation avant qu'elle commence."
+     }
+    ]
+   },
+   {
+    "t": "L'entreprise hésitante écrit qu'elle ne s'engagera pas sans savoir qui sera propriétaire des résultats. Vous demandez un projet de réponse à l'assistant, qui vous rédige trois paragraphes très rassurants sur ce point.",
+    "q": "Que répondez-vous ?",
+    "c": [
+     {
+      "t": "La réponse rassurante, pour ne pas la perdre",
+      "p": 0,
+      "r": "Vous engagez votre structure et ses partenaires sur un point jamais négocié."
+     },
+     {
+      "t": "Que ce point sera fixé dans l'accord de consortium, avec le service compétent",
+      "p": 2,
+      "r": "La réponse est exacte et vous proposez un rendez-vous avec les personnes habilitées."
+     },
+     {
+      "t": "Vous demandez à l'assistant la règle générale et la transmettez",
+      "p": 0,
+      "r": "Une règle récitée ne tient compte ni de l'appel, ni des contrats, ni des apports de chacun."
+     }
+    ]
+   },
+   {
+    "t": "Le laboratoire vous envoie une description détaillée et inédite de sa méthode, à intégrer dans la partie scientifique du dossier. La clôture approche et le texte doit être harmonisé avec le reste.",
+    "q": "Comment l'intégrez-vous ?",
+    "c": [
+     {
+      "t": "Vous la rédigez vous-même dans vos outils internes",
+      "p": 2,
+      "r": "Le contenu inédit reste protégé ; l'assistant sert seulement à la trame et aux parties publiques."
+     },
+     {
+      "t": "Vous la faites reformuler par l'assistant, qui n'en gardera rien",
+      "p": 0,
+      "r": "Vous ne le savez pas, et l'outil n'est validé que pour du public."
+     },
+     {
+      "t": "Vous la retirez du dossier par précaution",
+      "p": 1,
+      "r": "Rien ne fuit, mais les évaluateurs ne peuvent plus juger la méthode. Elle doit figurer, rédigée hors de l'outil."
+     }
+    ]
+   },
+   {
+    "t": "Deux jours avant la clôture, vous comparez les documents. Le budget annoncé dans le texte du dossier affiche 600 000 €, alors que la somme du tableau détaillé des partenaires atteint 640 000 €.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous alignez le texte sur 600 000 €, montant déjà annoncé aux partenaires",
+      "p": 0,
+      "r": "Le tableau reste à 640 000 € ; l'écart sautera aux yeux, ou un partenaire perdra une dépense."
+     },
+     {
+      "t": "Vous demandez à l'assistant quel montant est le bon",
+      "p": 0,
+      "r": "Il ne peut pas le savoir : l'origine de l'écart est dans les chiffres des partenaires."
+     },
+     {
+      "t": "Vous retrouvez la ligne en cause avec le partenaire et corrigez partout",
+      "p": 2,
+      "r": "La ligne oubliée dans le texte est identifiée, validée, puis reportée à l'identique."
+     }
+    ]
+   }
+  ],
+  "bilan": "Lire l'appel avec des citations, vérifier les partenaires, garder l'inédit hors de l'outil et ne rien promettre : l'assistant accélère le montage quand chaque ligne engageante reste contrôlée par vous."
+ },
+ "consignes": [
+  {
+   "t": "Inviter un partenaire",
+   "u": "Au début du montage d'un consortium.",
+   "cadre": 1,
+   "p": "Rédige un courriel d'invitation à rejoindre un projet collaboratif. Appel visé, informations publiques : {thème de l'appel}. Compétence recherchée : {compétence}. Rôle envisagé : {rôle}. Réponse souhaitée avant le {date de réponse}. 150 mots au plus, proposition d'un échange de 30 minutes. Ne mentionne ni budget, ni propriété des résultats, ni engagement ferme. Fournis ensuite la version anglaise, au même niveau d'engagement.",
+   "v": "Comparez les deux versions et cherchez tout engagement."
+  },
+  {
+   "t": "Demander les contributions",
+   "u": "Pour collecter les textes des partenaires.",
+   "cadre": 1,
+   "p": "Voici un tableau autorisé des partenaires par code, de leurs contributions et des longueurs attendues : {tableau des contributions}. Date de remise : {date de remise}. Langue : {langue}. Rédige un message par partenaire : ce qu'il doit rendre, la longueur, le modèle joint, la date, la personne à contacter désignée par {fonction du contact}. N'ajoute aucune contribution absente du tableau et n'attribue rien d'un partenaire à un autre.",
+   "v": "Comparez chaque message à la ligne du tableau."
+  },
+  {
+   "t": "Lire un appel à projets",
+   "u": "Sur le texte officiel joint, avant de décider de répondre.",
+   "cadre": 2,
+   "p": "Voici l'appel à projets publié joint, pour le programme {nom du programme}, édition {édition}. Relève dans des tableaux distincts : conditions d'éligibilité, critères d'évaluation, calendrier avec heures, pièces à fournir, règles de financement. Pour chaque ligne, donne la phrase exacte, la page et la rubrique. Écris « non précisé » si le texte ne dit rien. Signale les contradictions sans les trancher.",
+   "v": "Contrôlez chaque date et les annexes dans le texte."
+  },
+  {
+   "t": "Liste de contrôle d'éligibilité",
+   "u": "Pour vérifier qu'un consortium peut déposer.",
+   "cadre": 1,
+   "p": "Voici les conditions d'éligibilité citées d'un appel : {conditions citées}. Voici le consortium envisagé, sans noms : {profil des partenaires}, pour une durée de {durée du projet}. Fais un tableau : condition, situation du consortium, oui, non ou à vérifier, pièce qui le prouve. Ne déclare rien conforme sans information. Termine par les questions à poser au financeur. Présente la réponse de façon courte et facile à contrôler.",
+   "v": "Relisez chaque « oui » avec la pièce correspondante."
+  },
+  {
+   "t": "Chercher des appels",
+   "u": "Pour une veille sur un thème, recherche web activée.",
+   "cadre": 1,
+   "p": "Avec la recherche web, cherche les appels à projets ouverts ou annoncés sur {thème}, accessibles à {type de structure} en {territoire}, à déposer après le {date de départ}. Tableau : financeur, intitulé, lien officiel, date limite, partenaires exigés, date de la page. Écris « non trouvé » si besoin. Liste à part les appels clos ou incertains, sans les compter comme ouverts.",
+   "v": "Ouvrez chaque lien et vérifiez que l'appel est encore ouvert."
+  },
+  {
+   "t": "Trame de dossier",
+   "u": "Quand la décision de répondre est prise.",
+   "cadre": 1,
+   "p": "Construis la trame d'un dossier de réponse. Critères d'évaluation : {critères}. Plan et limites de pages imposés : {plan imposé}. Thème du projet en termes publics : {thème}. Pour chaque rubrique : critère servi, message à démontrer, longueur, contributeur par fonction, pièce attendue. Respecte le plan imposé. Ne rédige pas le contenu scientifique et signale tout critère non couvert. Présente la réponse de façon courte et facile à contrôler.",
+   "v": "Vérifiez que chaque critère trouve sa place et que les pages tiennent."
+  },
+  {
+   "t": "Rétroplanning de dépôt",
+   "u": "Pour répartir les étapes avant la clôture.",
+   "cadre": 1,
+   "p": "La date et l'heure limites de dépôt sont : {date et heure limites}. Étapes à prévoir : {étapes}. Délai de signature : {nombre de jours ouvrés} jours ouvrés. Nous sommes le {date du jour}. Propose un rétroplanning avec une marge avant la clôture, sous forme de tableau : étape, responsable par fonction, date au plus tard. Signale les étapes impossibles à tenir et les jours non travaillés à vérifier.",
+   "v": "Contrôlez les jours, fériés compris, dans un calendrier."
+  },
+  {
+   "t": "Rapport au financeur",
+   "u": "Pour un rapport intermédiaire à partir du suivi autorisé.",
+   "cadre": 1,
+   "p": "Voici le prévu et le réalisé d'un projet : {suivi autorisé}. Période couverte : {période}. Modèle imposé : {rubriques du modèle}. Rédige le rapport en suivant ces rubriques, avec un tableau prévu et réalisé. Pour chaque écart : cause, effet, mesure prise ; écris « à préciser » si je ne l'ai pas donnée. Ne transforme pas « en cours » en « terminé » et n'ajoute aucun résultat.",
+   "v": "Comparez chaque statut et chaque date avec votre suivi."
+  }
+ ]
+}

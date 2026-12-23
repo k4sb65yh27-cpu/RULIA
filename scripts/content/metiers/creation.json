@@ -1,0 +1,948 @@
+{
+ "id": "creation",
+ "nom": "Création et médias",
+ "court": "Création et médias",
+ "famille": "creation",
+ "desc": "L'IA pour chercher des idées, relire, vérifier les droits et présenter votre travail.",
+ "voie": "Utiliser l'IA dans la création et les médias : brief et idées, relecture et traduction, faits et droits, présentation et devis, assistant de poste.",
+ "mots": [
+  "graphiste",
+  "designer",
+  "designeuse",
+  "illustrateur",
+  "illustratrice",
+  "photographe",
+  "rédacteur",
+  "rédactrice",
+  "concepteur-rédacteur",
+  "conceptrice-rédactrice",
+  "traducteur",
+  "traductrice",
+  "journaliste",
+  "vidéaste",
+  "monteur vidéo",
+  "monteuse vidéo",
+  "architecte d'intérieur",
+  "directeur artistique",
+  "directrice artistique",
+  "correcteur",
+  "correctrice",
+  "auteur",
+  "autrice",
+  "webdesigner"
+ ],
+ "etapes": [
+  {
+   "titre": "Partir d'un brief et chercher des idées",
+   "duree": "40 min",
+   "cadre": 1,
+   "obj": [
+    "Faire ressortir les manques d'un brief avant de créer",
+    "Obtenir des pistes réellement différentes",
+    "Écarter les formules passe-partout"
+   ],
+   "notions": [
+    [
+     "Le brief avant les idées",
+     "Collez le brief, anonymisé, et demandez d'abord ce qui manque : public, usage, format, contraintes, ce que le client a déjà refusé. « Avant toute idée, liste les questions à poser au client et les hypothèses que tu ferais à défaut. » Une question posée le premier jour évite une version entière à refaire."
+    ],
+    [
+     "Des pistes qui divergent",
+     "Demandez cinq pistes qui partent d'angles distincts : un usage, une matière, un moment de la journée, un contre-pied, un détail du métier du client. Exigez pour chacune l'idée en une phrase et ce qu'elle abandonne. Sans cette règle, les pistes se ressemblent et ne changent que de mots."
+    ],
+    [
+     "Chasser le passe-partout",
+     "Donnez la liste de ce que vous refusez : « savoir-faire », « sur mesure », « au cœur de », la poignée de main, l'ampoule pour l'idée. Ajoutez une référence que vous aimez et dites pourquoi. L'assistant tend vers la réponse la plus fréquente ; c'est à vous de l'en écarter."
+    ],
+    [
+     "Le terrain nourrit l'idée",
+     "Une idée juste vient souvent d'un fait précis : la façon dont un artisan range ses outils, la question que tous les visiteurs posent, la lumière d'un lieu à seize heures. Donnez à l'assistant vos notes de visite ou d'entretien. Il les organise, mais il n'a rien vu à votre place."
+    ],
+    [
+     "Garder la signature",
+     "Utilisez l'assistant pour élargir, classer et mettre à l'épreuve, puis choisissez vous-même. Demandez les objections du client et du public à votre piste préférée. Vérifiez qu'une idée ou un slogan proposé n'existe pas déjà : ce qu'un modèle propose peut reprendre, sans le dire, une formule connue."
+    ]
+   ],
+   "res": [
+    [
+     "gemprompt",
+     "Des repères pour préciser rôle, contexte, tâche et format d'une demande créative."
+    ],
+    [
+     "skfluency",
+     "Un cours sur la façon de décrire ce que l'on attend et de juger ce que l'on reçoit."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Pour la fiche d'un client fictif (une fromagerie de village), collez un brief de cinq lignes et demandez les questions manquantes.",
+     "c": "Au moins trois questions changeraient réellement votre proposition."
+    },
+    {
+     "t": "Demandez cinq pistes sur des angles imposés, avec une liste de mots et d'images refusés.",
+     "c": "Les cinq pistes restent distinctes quand on les résume chacune en une phrase."
+    },
+    {
+     "t": "Facultatif : faites jouer à l'assistant le client qui hésite devant votre piste préférée.",
+     "c": "Vous avez préparé une réponse à deux objections.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Un client vous envoie un brief de trois lignes. Que demander d'abord à l'assistant ?",
+     "o": [
+      "Dix idées de visuels à présenter au plus vite au client",
+      "Les informations manquantes et les hypothèses à défaut",
+      "Un logo définitif à partir de ces trois lignes",
+      "Une moyenne des tendances graphiques du secteur"
+     ],
+     "a": 1,
+     "e": "Ce qui manque au brief manquera aux idées."
+    },
+    {
+     "q": "Les cinq pistes obtenues se ressemblent. Que changer dans la demande ?",
+     "o": [
+      "Demander vingt pistes d'un coup au lieu de cinq, puis les trier à la main",
+      "Demander des idées « plus originales »",
+      "Relancer la même phrase plusieurs fois",
+      "Imposer à chaque piste un angle de départ différent"
+     ],
+     "a": 3,
+     "e": "Des angles imposés forcent la divergence, un adjectif non."
+    },
+    {
+     "q": "Comment éviter un texte d'accroche interchangeable ?",
+     "o": [
+      "Donner des faits précis et les formules refusées",
+      "Demander un ton chaleureux, haut de gamme et résolument différent",
+      "Ajouter des adjectifs valorisants après coup",
+      "Faire traduire l'accroche puis la retraduire"
+     ],
+     "a": 0,
+     "e": "Le précis et les interdits écartent le passe-partout."
+    },
+    {
+     "q": "L'assistant propose un slogan qui vous plaît beaucoup. Que faites-vous avant de le présenter ?",
+     "o": [
+      "Vous le présentez, il vient d'être créé pour vous",
+      "Vous demandez à l'assistant de certifier qu'il est inédit",
+      "Vous cherchez s'il est déjà utilisé ou déposé",
+      "Vous changez un mot pour le rendre unique"
+     ],
+     "a": 2,
+     "e": "Un modèle peut redonner une formule existante, et un changement d'un mot ne suffit pas."
+    },
+    {
+     "q": "Qu'apportent vos notes de visite chez le client ?",
+     "o": [
+      "Elles rallongent la demande sans effet réel",
+      "Elles donnent un matériau que l'assistant ne peut pas deviner",
+      "Elles permettent de se passer de la validation du client sur la piste",
+      "Elles garantissent que l'idée est protégeable"
+     ],
+     "a": 1,
+     "e": "L'observation est votre apport ; l'assistant ne l'a pas."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Demander à l'assistant ce qu'une piste abandonne aide à la comparer aux autres.",
+     "a": true,
+     "e": "Chaque choix créatif renonce à quelque chose ; le dire éclaire l'arbitrage."
+    },
+    {
+     "type": "cloze",
+     "q": "Pour écarter les clichés, donnez à l'assistant la liste de ce que vous ___.",
+     "o": [
+      "refusez",
+      "admirez",
+      "vendez"
+     ],
+     "a": 0,
+     "e": "Les interdits déplacent la réponse hors des formules fréquentes."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la recherche d'idées.",
+     "items": [
+      "Éclaircir le brief",
+      "Demander des pistes variées",
+      "Choisir une piste",
+      "La mettre à l'épreuve des objections"
+     ],
+     "e": "On ne teste que la piste retenue."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque demande à son intérêt.",
+     "pairs": [
+      [
+       "Questions au client",
+       "Brief complété"
+      ],
+      [
+       "Angles imposés",
+       "Pistes distinctes"
+      ],
+      [
+       "Formules interdites",
+       "Texte moins banal"
+      ],
+      [
+       "Objections du public",
+       "Faiblesses repérées"
+      ]
+     ],
+     "e": "Chaque demande corrige une faiblesse différente."
+    },
+    {
+     "type": "tf",
+     "q": "Une idée proposée par un assistant est forcément nouvelle.",
+     "a": false,
+     "e": "Il peut reproduire une formule ou une composition très répandue."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la piste qui sort du brief.",
+     "ctx": "Brief : identité pour une bibliothèque de quartier, public familial, budget d'impression limité à deux couleurs.",
+     "seg": [
+      "Piste 1 : des silhouettes de livres qui deviennent les toits du quartier.",
+      "Piste 2 : un marque-page géant décliné sur les affiches.",
+      "Piste 3 : un dégradé arc-en-ciel en quadrichromie sur tous les supports.",
+      "Piste 4 : une lettre qui accueille les enfants comme une porte."
+     ],
+     "a": 2,
+     "e": "Le budget limite à deux couleurs : la quadrichromie n'est pas réalisable."
+    }
+   ]
+  },
+  {
+   "titre": "Relire, corriger, traduire et adapter",
+   "duree": "45 min",
+   "cadre": 1,
+   "obj": [
+    "Corriger sans perdre la voix de l'auteur",
+    "Traduire avec un glossaire et un public précisé",
+    "Comparer la version finale à l'original"
+   ],
+   "notions": [
+    [
+     "Dire quel travail faire",
+     "Corriger, réécrire et raccourcir sont trois demandes différentes. Écrivez par exemple : « Corrige seulement l'orthographe, la grammaire et la ponctuation. Ne change ni le style ni le sens, et liste chaque modification. » Sans cette limite, l'assistant lisse les phrases et efface ce qui faisait la voix de l'auteur."
+    ],
+    [
+     "Demander le relevé des changements",
+     "Faites présenter les modifications dans un tableau : passage d'origine, proposition, raison. Vous acceptez ou refusez ligne par ligne. C'est aussi la preuve que rien n'a bougé ailleurs. Sur un long texte, contrôlez quelques paragraphes non signalés en les comparant mot à mot."
+    ],
+    [
+     "Traduire pour quelqu'un",
+     "Précisez le public, le pays, le support et le registre, puis fournissez un glossaire des termes à respecter et les noms à ne pas traduire. Demandez que les expressions sans équivalent, les jeux de mots et les ambiguïtés soient signalés plutôt que résolus au hasard."
+    ],
+    [
+     "Contre-relecture",
+     "Une traduction fluide peut omettre une phrase, inverser une négation ou changer une unité. Comparez paragraphe par paragraphe avec l'original et vérifiez chiffres, noms propres et négations. Pour un texte publié ou engageant, la relecture par une personne qui maîtrise la langue d'arrivée reste nécessaire."
+    ],
+    [
+     "Confidentialité du manuscrit",
+     "Un manuscrit inédit, un entretien non publié ou un texte sous embargo appartient souvent à quelqu'un d'autre. Avant de le coller, lisez votre contrat et les conditions de l'outil, et demandez l'accord si nécessaire. Sinon, travaillez sur un extrait anonymisé ou avec un outil validé."
+    ]
+   ],
+   "res": [
+    [
+     "msgenfr",
+     "Un cours en français sur la rédaction, la reformulation et le résumé."
+    ],
+    [
+     "misprompt",
+     "Comment formuler une consigne précise et donner des exemples."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Collez un texte fictif de dix lignes contenant cinq fautes et demandez une correction avec tableau des changements.",
+     "c": "Seules les fautes sont corrigées et chaque modification figure dans le tableau."
+    },
+    {
+     "t": "Faites traduire un court texte de présentation vers une langue que vous lisez, avec un glossaire de cinq termes.",
+     "c": "Les cinq termes sont respectés et vous avez contrôlé chiffres et négations."
+    },
+    {
+     "t": "Facultatif : demandez une adaptation du même texte pour un public d'enfants.",
+     "c": "Les faits sont inchangés et le vocabulaire est adapté.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Vous voulez corriger une nouvelle sans en changer le style. Quelle consigne ?",
+     "o": [
+      "« Améliore ce texte pour qu'il soit plus agréable à lire, sans le trahir »",
+      "« Réécris-le comme le ferait un grand auteur »",
+      "« Corrige la langue seule et liste chaque modification »",
+      "« Rends ce texte plus clair et plus dynamique »"
+     ],
+     "a": 2,
+     "e": "« Améliorer » autorise tout ; une consigne bornée protège la voix."
+    },
+    {
+     "q": "Que fournir pour une traduction cohérente d'une brochure technique ?",
+     "o": [
+      "Un glossaire, le public visé et le pays",
+      "Le nombre de pages et la date de rendu",
+      "La traduction d'un concurrent comme modèle",
+      "Une consigne demandant un style littéraire"
+     ],
+     "a": 0,
+     "e": "Le glossaire fixe les termes, le public fixe le registre."
+    },
+    {
+     "q": "La traduction est très fluide. Que vérifiez-vous en priorité ?",
+     "o": [
+      "Que les phrases sont plus courtes que l'original",
+      "Les omissions, négations, chiffres et noms",
+      "Que l'assistant se déclare satisfait du résultat",
+      "Que la mise en page a la même allure"
+     ],
+     "a": 1,
+     "e": "La fluidité masque précisément les erreurs de sens."
+    },
+    {
+     "q": "Une éditrice vous confie un roman inédit à relire. Que faites-vous ?",
+     "o": [
+      "Vous le collez chapitre par chapitre dans un outil grand public",
+      "Vous changez les prénoms puis vous collez tout le roman",
+      "Vous ne collez que les chapitres que vous jugez faibles",
+      "Vous vérifiez le contrat et demandez l'accord avant tout usage"
+     ],
+     "a": 3,
+     "e": "Changer des prénoms ne rend pas un manuscrit anonyme ni libre."
+    },
+    {
+     "q": "Un jeu de mots ne passe pas dans la langue d'arrivée. Que demander ?",
+     "o": [
+      "De le traduire mot à mot sans commentaire",
+      "De le supprimer sans le dire",
+      "De signaler le problème et proposer deux solutions",
+      "De le remplacer par la blague de son choix, sans avoir à le mentionner"
+     ],
+     "a": 2,
+     "e": "Le choix vous revient ; il doit rester visible."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "« Corrige » sans autre précision peut conduire l'assistant à réécrire des phrases entières.",
+     "a": true,
+     "e": "Il faut borner le travail et demander le relevé des changements."
+    },
+    {
+     "type": "cloze",
+     "q": "Pour des termes constants d'un document à l'autre, fournissez un ___.",
+     "o": [
+      "glossaire",
+      "sommaire",
+      "titre"
+     ],
+     "a": 0,
+     "e": "Le glossaire impose le terme retenu."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la traduction d'une plaquette.",
+     "items": [
+      "Préciser public et glossaire",
+      "Faire traduire",
+      "Comparer à l'original",
+      "Faire relire par un locuteur compétent"
+     ],
+     "e": "La relecture finale porte sur une version déjà contrôlée."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque demande au travail attendu.",
+     "pairs": [
+      [
+       "Corriger",
+       "Fautes seulement"
+      ],
+      [
+       "Raccourcir",
+       "Moins de mots, mêmes faits"
+      ],
+      [
+       "Adapter",
+       "Autre public, même fond"
+      ]
+     ],
+     "e": "Nommer l'opération évite les surprises."
+    },
+    {
+     "type": "tf",
+     "q": "Une traduction qui se lit bien est nécessairement fidèle.",
+     "a": false,
+     "e": "Une phrase omise ou une négation inversée se lisent très bien."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la phrase traduite qui trahit l'original.",
+     "ctx": "Original : « Ne pas laver en machine. Séchage à plat. Le bois est issu de forêts locales. »",
+     "seg": [
+      "Laver en machine à basse température.",
+      "Faire sécher à plat.",
+      "Le bois provient de forêts locales.",
+      "Traduction terminée, à relire avant impression."
+     ],
+     "a": 0,
+     "e": "La négation a disparu : la consigne d'entretien est devenue l'inverse."
+    }
+   ]
+  },
+  {
+   "titre": "Vérifier les faits, les droits et la transparence",
+   "duree": "45 min",
+   "cadre": 1,
+   "obj": [
+    "Distinguer un fait vérifié d'une affirmation plausible",
+    "Contrôler l'origine et la licence de chaque élément",
+    "Informer le client de l'usage de l'IA selon le contrat"
+   ],
+   "notions": [
+    [
+     "Les faits se sourcent",
+     "Pour un article, une légende ou un cartel, demandez : « Relève chaque affirmation vérifiable de ce texte et classe-la : date, nom, chiffre, citation, fait. Indique ce qu'il faudrait consulter pour la confirmer. » L'assistant dresse la liste. La vérification se fait auprès de la source, pas auprès de lui."
+    ],
+    [
+     "Citations et références inventées",
+     "Un assistant peut attribuer à une personne une phrase jamais dite, ou citer un livre, une étude ou une exposition qui n'existe pas. Ne reprenez aucune citation sans l'avoir lue dans la publication d'origine ou entendue dans votre enregistrement. Avec la recherche web, ouvrez chaque lien."
+    ],
+    [
+     "Droit d'auteur et licences",
+     "En droit français, une œuvre originale est protégée sans dépôt, alors qu'une idée seule ne l'est pas. Une image trouvée en ligne, une police ou un morceau ont chacun leurs conditions d'usage. Vérifiez la licence. La protection d'un contenu produit avec l'IA reste discutée : consultez le texte officiel ou un juriste."
+    ],
+    [
+     "Ressembler sans copier",
+     "Demander une œuvre « dans le style de » un artiste vivant ou coller le travail d'un confrère pour l'imiter expose à un reproche de copie et abîme votre réputation. Partez de vos propres références, mélangées et transformées, puis faites une recherche d'images ou de phrases proches avant livraison."
+    ],
+    [
+     "Dire ce qui a été fait",
+     "Le contrat, la charte d'un média ou les règles d'un concours peuvent limiter ou interdire l'usage de l'IA. Lisez-les avant de commencer. Notez ce que l'assistant a fait (idées, correction, traduction, visuel) pour répondre clairement au client. Des règles de transparence existent aussi ; vérifiez lesquelles vous concernent."
+    ]
+   ],
+   "res": [
+    [
+     "legi",
+     "Le texte en vigueur du Code de la propriété intellectuelle."
+    ],
+    [
+     "inpi",
+     "Des repères sur les marques, les dessins et modèles et leur dépôt."
+    ],
+    [
+     "aiact",
+     "Le texte officiel à consulter pour la transparence des contenus générés."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Faites relever les affirmations vérifiables d'un article fictif d'un paragraphe, puis indiquez la source que vous consulteriez pour chacune.",
+     "c": "Chaque date, chiffre et citation a une source nommée ou est retiré."
+    },
+    {
+     "t": "Dressez avec l'assistant la liste des éléments d'un projet fictif (photos, polices, musique) et notez pour chacun l'origine et la licence.",
+     "c": "Aucun élément ne reste sans origine connue."
+    },
+    {
+     "t": "Facultatif : rédigez la mention d'une page expliquant à un client votre usage de l'IA.",
+     "c": "La mention dit ce que l'assistant a fait et ce que vous avez fait.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "L'assistant cite une phrase d'un architecte célèbre pour votre dossier. Que faites-vous ?",
+     "o": [
+      "Vous la cherchez dans une publication d'origine",
+      "Vous la gardez, elle correspond bien à sa manière",
+      "Vous demandez à l'assistant s'il l'a bien citée",
+      "Vous retirez les guillemets et gardez la phrase"
+     ],
+     "a": 0,
+     "e": "Une citation plausible peut être entièrement fabriquée."
+    },
+    {
+     "q": "Vous trouvez une photo sans mention d'auteur sur un site. Peut-on l'utiliser ?",
+     "o": [
+      "Oui, car une image publiée sans nom d'auteur est libre",
+      "Oui si vous la recadrez assez fortement",
+      "Non tant que l'auteur et la licence sont inconnus",
+      "Oui pour un client sans but commercial"
+     ],
+     "a": 2,
+     "e": "L'absence de crédit ne donne aucun droit."
+    },
+    {
+     "q": "Avant d'utiliser l'IA sur une commande, que consultez-vous ?",
+     "o": [
+      "Les avis que d'autres créatifs ont publiés sur les réseaux",
+      "La fiche commerciale de l'outil uniquement",
+      "Rien, si le résultat est retravaillé à la main",
+      "Le contrat, la charte ou le règlement applicable"
+     ],
+     "a": 3,
+     "e": "Le cadre de la commande peut restreindre ou interdire cet usage."
+    },
+    {
+     "q": "Un client demande un visuel « exactement comme » celui d'un illustrateur connu. Que faire ?",
+     "o": [
+      "Décrire précisément l'œuvre à l'assistant et livrer ce qu'il produit",
+      "Proposer une direction propre et expliquer le risque",
+      "Signer d'un autre nom pour éviter les remarques",
+      "Changer les couleurs de l'œuvre d'origine"
+     ],
+     "a": 1,
+     "e": "Une imitation proche peut être contestée et dessert votre signature."
+    },
+    {
+     "q": "Quel usage de l'assistant aide le plus un journaliste à vérifier un papier ?",
+     "o": [
+      "Lui faire lister les affirmations à vérifier",
+      "Lui faire confirmer les faits de mémoire",
+      "Lui faire compléter les citations manquantes",
+      "Lui faire juger la fiabilité des témoins"
+     ],
+     "a": 0,
+     "e": "Il dresse la liste de contrôle ; la preuve vient des sources."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "En droit français, une idée seule n'est pas protégée par le droit d'auteur.",
+     "a": true,
+     "e": "La protection vise la forme originale qui l'exprime."
+    },
+    {
+     "type": "cloze",
+     "q": "Avant de publier une citation, lisez-la dans sa source ___.",
+     "o": [
+      "d'origine",
+      "la plus récente",
+      "la mieux classée"
+     ],
+     "a": 0,
+     "e": "Seule l'origine prouve les mots et leur auteur."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre le contrôle d'un article avant remise.",
+     "items": [
+      "Lister les affirmations",
+      "Consulter les sources",
+      "Corriger ou retirer",
+      "Signaler à la rédaction l'usage de l'IA si prévu"
+     ],
+     "e": "La déclaration clôt le travail sur un texte vérifié."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque élément à ce qu'il faut contrôler.",
+     "pairs": [
+      [
+       "Police de caractères",
+       "Conditions de la licence"
+      ],
+      [
+       "Portrait d'une personne",
+       "Accord de la personne"
+      ],
+      [
+       "Citation",
+       "Publication d'origine"
+      ]
+     ],
+     "e": "Chaque élément a ses propres conditions."
+    },
+    {
+     "type": "tf",
+     "q": "Retoucher légèrement une image trouvée en ligne en fait votre création.",
+     "a": false,
+     "e": "Une modification légère ne donne aucun droit sur l'image d'origine."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à corriger avant livraison.",
+     "ctx": "Dossier : la photo de couverture vient d'une banque d'images, licence limitée à la brochure papier. La police est fournie avec une licence pour un seul poste, et vous êtes l'unique personne à utiliser ce poste.",
+     "seg": [
+      "La photo de couverture figure dans la brochure imprimée.",
+      "Elle sera aussi publiée sur la boutique en ligne du client.",
+      "La police est utilisée sur votre poste de travail.",
+      "La licence de chaque élément est notée dans le dossier."
+     ],
+     "a": 1,
+     "e": "La licence limite la photo à la brochure papier : la mise en ligne dépasse ce droit."
+    }
+   ]
+  },
+  {
+   "titre": "Présenter son travail, deviser et monter un dossier",
+   "duree": "50 min",
+   "cadre": 1,
+   "obj": [
+    "Expliquer ses choix créatifs à un client",
+    "Rédiger un devis détaillé et compréhensible",
+    "Construire un dossier de projet ou de candidature"
+   ],
+   "notions": [
+    [
+     "Partir de vos intentions",
+     "Donnez la demande du client, vos choix et les raisons en notes brutes, puis demandez une présentation en trois temps : le besoin compris, la proposition, les raisons. « N'ajoute aucune justification que je n'ai pas écrite. » Une intention inventée se voit dès la première question du client."
+    ],
+    [
+     "Un devis qui se lit",
+     "Fournissez vos prestations, vos quantités et vos prix. L'assistant les présente avec un libellé clair, le nombre d'allers-retours, les livrables, les droits cédés et ce qui n'est pas inclus. Il ne fixe pas vos tarifs. Recalculez chaque total dans un tableur et vérifiez les mentions obligatoires."
+    ],
+    [
+     "Les droits en clair",
+     "Précisez quels usages le client achète : supports, durée, territoire, modification possible. En droit français, une cession de droits se prévoit par écrit et les usages cédés doivent être désignés. Faites expliquer la clause en mots simples, puis faites-la valider : l'assistant ne remplace pas un juriste."
+    ],
+    [
+     "Dossier et portfolio",
+     "Demandez une structure par projet : contexte, contrainte, ce que vous avez fait, résultat observé. Indiquez votre part exacte dans un travail d'équipe. Ne laissez pas l'assistant ajouter un résultat chiffré ou un prix. Vérifiez que le client autorise la présentation de la réalisation."
+    ],
+    [
+     "Répondre aux retours",
+     "Collez les remarques, anonymisées, et demandez à les trier : corrections, demandes nouvelles hors devis, avis contradictoires. Puis faites rédiger une réponse courtoise qui reprend le périmètre convenu. Vous décidez de ce qui est offert et de ce qui fait l'objet d'un devis complémentaire."
+    ]
+   ],
+   "res": [
+    [
+     "oaiproj",
+     "Comment réunir modèles, consignes et documents d'un projet client."
+    ],
+    [
+     "legi",
+     "Le texte en vigueur sur la cession des droits d'auteur."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Rédigez des notes d'intention pour un projet fictif et faites produire une présentation d'une page.",
+     "c": "Chaque justification du texte se retrouve dans vos notes."
+    },
+    {
+     "t": "Faites mettre en forme un devis fictif de cinq lignes, avec livrables, allers-retours, droits et exclusions.",
+     "c": "Les totaux sont recalculés et la liste des exclusions est présente."
+    },
+    {
+     "t": "Facultatif : faites trier dix retours fictifs d'un client et rédiger la réponse.",
+     "c": "Les demandes hors devis sont distinguées des corrections.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que faire pour qu'une note d'intention reste la vôtre ?",
+     "o": [
+      "Demander un texte inspiré des grandes agences",
+      "Laisser l'assistant trouver les arguments",
+      "Reprendre le brief du client mot pour mot",
+      "Donner vos raisons et interdire d'en ajouter"
+     ],
+     "a": 3,
+     "e": "Le client questionne vos choix ; vous devez pouvoir les défendre."
+    },
+    {
+     "q": "Qui fixe les prix d'un devis préparé avec l'assistant ?",
+     "o": [
+      "L'assistant, d'après les tarifs du marché",
+      "Vous, l'assistant ne faisant que présenter",
+      "Le client, à partir d'une fourchette proposée",
+      "L'outil, selon la longueur de la demande"
+     ],
+     "a": 1,
+     "e": "Ses tarifs seraient inventés ou datés."
+    },
+    {
+     "q": "Qu'indiquer sur les droits dans un devis de création ?",
+     "o": [
+      "Que le client pourra tout faire du visuel, sans aucune limite",
+      "Seulement le prix global de la prestation",
+      "Les usages, supports, durée et territoire cédés",
+      "Que l'IA a conçu le visuel et n'a aucun droit"
+     ],
+     "a": 2,
+     "e": "Des usages désignés évitent les malentendus."
+    },
+    {
+     "q": "Le client envoie douze retours, dont une nouvelle déclinaison. Comment les traiter ?",
+     "o": [
+      "Trier entre corrections et demandes hors devis",
+      "Tout accepter dans le même budget pour préserver la relation",
+      "Faire répondre par l'assistant sans relire",
+      "Refuser en bloc tout changement demandé après la présentation"
+     ],
+     "a": 0,
+     "e": "Le tri protège le périmètre et la relation."
+    },
+    {
+     "q": "Dans un portfolio, l'assistant écrit « vos ventes ont doublé grâce à ce logo ». Que faire ?",
+     "o": [
+      "Garder, cela valorise votre travail",
+      "Remplacer par « vos ventes ont beaucoup augmenté »",
+      "Déplacer la phrase en petits caractères",
+      "Retirer ou prouver avec l'accord du client"
+     ],
+     "a": 3,
+     "e": "Un résultat non mesuré se retourne contre son auteur."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un devis peut préciser le nombre d'allers-retours inclus.",
+     "a": true,
+     "e": "Cette ligne évite que les retouches se prolongent sans fin."
+    },
+    {
+     "type": "cloze",
+     "q": "Un total de devis mis en forme par l'assistant se ___ dans un tableur.",
+     "o": [
+      "recalcule",
+      "arrondit",
+      "cache"
+     ],
+     "a": 0,
+     "e": "Une erreur d'addition engage votre prix."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'un devis.",
+     "items": [
+      "Lister les prestations",
+      "Fixer quantités et prix",
+      "Faire mettre en forme",
+      "Recalculer et vérifier les mentions"
+     ],
+     "e": "Le contrôle porte sur le document mis en forme."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque rubrique du devis à son rôle.",
+     "pairs": [
+      [
+       "Livrables",
+       "Ce que le client reçoit"
+      ],
+      [
+       "Exclusions",
+       "Ce qui sera facturé en plus"
+      ],
+      [
+       "Cession",
+       "Usages autorisés"
+      ]
+     ],
+     "e": "Chaque rubrique prévient un désaccord précis."
+    },
+    {
+     "type": "tf",
+     "q": "Présenter un travail d'équipe comme entièrement le vôtre est acceptable dans un portfolio.",
+     "a": false,
+     "e": "Indiquez votre part exacte ; la confiance en dépend."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la ligne du devis à corriger.",
+     "ctx": "Vos éléments : création d'un logo 800 euros, deux allers-retours, cession pour les supports imprimés et le site pendant trois ans.",
+     "seg": [
+      "Création d'un logo : 800 euros.",
+      "Deux allers-retours sont inclus.",
+      "Droits cédés pour les supports imprimés et le site pendant trois ans.",
+      "Retouches illimitées offertes après livraison."
+     ],
+     "a": 3,
+     "e": "Vous n'avez prévu que deux allers-retours : cet engagement a été ajouté."
+    }
+   ]
+  }
+ ],
+ "m5": {
+  "titre": "Votre assistant de création",
+  "taches": "les questions sur un nouveau brief ou la relecture d'un texte",
+  "ex1": "Chronométrez la relecture d'un texte fictif d'une page, avec et sans assistant.",
+  "ex2": "Rédigez la fiche d'une page de votre consigne de relecture : usage, texte, limites, contrôles et exemple fictif."
+ },
+ "scenario": {
+  "titre": "L'affiche d'un festival de quartier",
+  "intro": "Vous travaillez à votre compte comme graphiste. Une association vous commande l'affiche et la mise en page du programme de son festival de quartier. Le brief est mince, le budget aussi, et les fichiers partent chez l'imprimeur demain matin. Vous voulez avancer vite sans livrer n'importe quoi.",
+  "scenes": [
+   {
+    "t": "9 h. Le brief tient en quatre lignes : le nom du festival, le mois, « une ambiance festive » et « un budget modeste ». Rien sur le format, le public, les lieux d'affichage ni le nombre de couleurs.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Demander dix affiches à l'assistant et choisir la meilleure",
+      "p": 0,
+      "r": "Vous jugez des images sans savoir le format, le lieu ni le public. Le client refuse tout."
+     },
+     {
+      "t": "Faire lister les manques, puis poser les questions au client",
+      "p": 2,
+      "r": "Le client précise le format, deux couleurs et un public familial. Le travail part sur une base solide."
+     },
+     {
+      "t": "Commencer deux pistes en supposant un public étudiant",
+      "p": 1,
+      "r": "Le temps n'est pas perdu, mais une piste entière repose sur une hypothèse jamais confirmée."
+     }
+    ]
+   },
+   {
+    "t": "11 h. Vous avez les réponses du client. Vos premières demandes d'idées à l'assistant donnent des ballons, des notes de musique et des confettis, avec des accroches qui conviendraient à n'importe quelle fête.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Imposer des angles et refuser ces trois images",
+      "p": 2,
+      "r": "Une piste sur les fenêtres du quartier émerge. Les interdits ont déplacé la recherche."
+     },
+     {
+      "t": "Prendre les confettis, le client voulait du festif",
+      "p": 0,
+      "r": "L'affiche ressemble à toutes les autres et ne dit rien du quartier."
+     },
+     {
+      "t": "Demander des idées plus originales",
+      "p": 1,
+      "r": "Les réponses changent de mots sans changer d'angle ; vous perdez une demi-heure."
+     }
+    ]
+   },
+   {
+    "t": "14 h. Le président de l'association envoie le programme dans un courriel désordonné. L'assistant le remet en forme proprement et, au passage, ajoute un horaire de 19 h à un concert qui n'en avait pas.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Garder l'horaire, il paraît logique",
+      "p": 0,
+      "r": "Le public arrive après le concert. L'erreur est imprimée en trois cents exemplaires."
+     },
+     {
+      "t": "Faire lister les ajouts, puis confirmer avec l'association",
+      "p": 2,
+      "r": "L'horaire était faux. La liste des ajouts l'a révélé avant impression."
+     },
+     {
+      "t": "Supprimer l'horaire sans prévenir l'association",
+      "p": 1,
+      "r": "Aucune fausse information, mais le programme est incomplet."
+     }
+    ]
+   },
+   {
+    "t": "16 h. Pour le fond de l'affiche, vous pensez à une photo de façades prise par un photographe du quartier et vue sur son site. Elle serait idéale, mais vous n'avez aucun accord de sa part.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "La détourer et la retoucher pour la rendre méconnaissable",
+      "p": 0,
+      "r": "La retouche n'efface ni ses droits ni le risque de litige."
+     },
+     {
+      "t": "La remplacer par votre propre dessin des fenêtres",
+      "p": 2,
+      "r": "Le visuel vous appartient et sert mieux l'idée."
+     },
+     {
+      "t": "Lui écrire et livrer en attendant sa réponse",
+      "p": 1,
+      "r": "Le contact est le bon réflexe, mais livrer avant l'accord vous expose."
+     }
+    ]
+   },
+   {
+    "t": "18 h. Au moment d'envoyer les fichiers, vous relisez le contrat : il demande de signaler au client tout usage de l'IA. Vous l'avez utilisée pour chercher des idées et pour relire le programme.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Indiquer précisément ces deux usages",
+      "p": 2,
+      "r": "Le client est informé selon le contrat et vous pouvez répondre à ses questions."
+     },
+     {
+      "t": "Ne rien dire, le dessin est de votre main",
+      "p": 0,
+      "r": "Le contrat visait tout usage. Le silence met votre relation en péril."
+     },
+     {
+      "t": "Écrire « réalisé avec des outils numériques »",
+      "p": 1,
+      "r": "La formule est vraie mais trop vague pour ce que le contrat demande."
+     }
+    ]
+   }
+  ],
+  "bilan": "Un brief éclairci, des idées poussées hors des clichés, un programme contrôlé, des droits certains et un usage de l'IA dit au client : l'assistant accélère, la signature reste la vôtre."
+ },
+ "consignes": [
+  {
+   "t": "Questions sur un brief",
+   "u": "Quand un brief est trop court pour démarrer.",
+   "cadre": 1,
+   "p": "Je suis {métier exercé}. Voici le brief reçu, sans nom de personne : {brief}. Avant de proposer la moindre idée, liste les informations qui manquent, classées par importance, et formule pour chacune une question à poser au client. Pour les trois plus urgentes, dis quelle hypothèse tu ferais à défaut et ce qu'elle risque. N'invente aucun budget, délai, public ni contrainte.",
+   "v": "Retirez les questions déjà tranchées et confirmez les hypothèses avec le client."
+  },
+  {
+   "t": "Pistes créatives divergentes",
+   "u": "Pour élargir la recherche au début d'un projet.",
+   "cadre": 1,
+   "p": "Je travaille sur {type de projet} pour {public visé}. Faits observés sur le terrain : {notes de terrain}. Propose cinq pistes dont chacune part d'un angle différent : usage, matière, moment, contre-pied, détail du métier. Pour chaque piste : l'idée en une phrase, ce qu'elle abandonne, le principal risque. N'emploie aucune de ces formules ou images : {interdits}. Ne prétends pas qu'une idée est inédite.",
+   "v": "Vérifiez qu'aucune piste retenue ne reprend une création existante."
+  },
+  {
+   "t": "Correction sans réécriture",
+   "u": "Pour corriger un texte en gardant la voix de son auteur.",
+   "cadre": 1,
+   "p": "Corrige uniquement l'orthographe, la grammaire, la typographie et la ponctuation du texte suivant : {texte}. Registre et genre : {genre du texte}. Ne reformule pas, ne raccourcis pas, ne change aucun terme. Présente d'abord le texte corrigé, puis un tableau : passage d'origine, correction, règle en une phrase. Signale à part, sans les modifier, les passages ambigus ou les faits qui te semblent à vérifier.",
+   "v": "Lisez le tableau et comparez au hasard quelques passages non signalés."
+  },
+  {
+   "t": "Traduction avec glossaire",
+   "u": "Pour traduire un texte destiné à un public précis.",
+   "cadre": 1,
+   "p": "Traduis ce texte en {langue d'arrivée} pour {public et pays}. Texte : {texte à traduire}. Termes imposés, à employer partout de la même façon : {glossaire}. Ne traduis pas les noms propres sauf usage établi. N'omets et n'ajoute aucune phrase. Après la traduction, liste les jeux de mots, expressions sans équivalent, unités, ambiguïtés et choix que tu as faits, avec une autre possibilité pour chacun.",
+   "v": "Comparez paragraphe par paragraphe, surtout négations et chiffres, et faites relire par une personne compétente."
+  },
+  {
+   "t": "Liste de vérification des faits",
+   "u": "Avant de remettre un article, un cartel ou une légende.",
+   "cadre": 1,
+   "p": "Voici un texte destiné à {support} : {texte}. Relève chaque affirmation qu'un lecteur pourrait contester ou vérifier : dates, chiffres, noms, titres, citations, faits. Présente un tableau : passage exact, type, source à consulter, niveau de risque si l'information est fausse. Ne confirme aucune affirmation de mémoire et ne complète aucune citation. Signale les formulations qui présentent une opinion comme un fait.",
+   "v": "Confirmez chaque ligne à la source et retirez ce qui reste introuvable."
+  },
+  {
+   "t": "Note d'intention",
+   "u": "Pour présenter une proposition à un client.",
+   "cadre": 1,
+   "p": "Rédige une note d'une page présentant ma proposition à {type de client}. Besoin exprimé : {besoin}. Mes choix et mes raisons, en notes : {notes d'intention}. Structure : le besoin compris, la proposition, les raisons, les points à décider ensemble. Phrases courtes, vocabulaire accessible. N'ajoute aucune justification, référence ou résultat attendu que mes notes ne contiennent pas ; écris « à préciser » si un maillon manque.",
+   "v": "Assurez-vous de pouvoir défendre chaque phrase à l'oral."
+  },
+  {
+   "t": "Devis lisible",
+   "u": "Pour mettre en forme vos prestations et vos prix.",
+   "cadre": 1,
+   "p": "Présente sous forme de devis les éléments suivants, sans modifier un seul prix : {prestations et prix}. Ajoute une rubrique pour les livrables, le nombre d'allers-retours ({nombre d'allers-retours}), les droits cédés ({usages cédés}) et ce qui n'est pas inclus. Libellés compréhensibles par un non spécialiste. N'invente aucune mention légale, taux ni délai : liste à la fin ce que je dois vérifier ou ajouter.",
+   "v": "Recalculez les totaux et contrôlez les mentions obligatoires dans le texte officiel."
+  },
+  {
+   "t": "Trier les retours d'un client",
+   "u": "Après une présentation, quand les remarques s'accumulent.",
+   "cadre": 1,
+   "p": "Voici les retours d'un client, sans noms : {retours}. Périmètre prévu au devis : {périmètre}. Classe chaque retour : correction comprise, demande nouvelle, avis contradictoire, point à clarifier. Explique le classement en une ligne. Puis rédige une réponse courtoise qui confirme ce qui sera fait et pose les questions ouvertes. Ne promets aucune gratuité, aucun délai ni aucun prix que je n'ai pas indiqué.",
+   "v": "Vérifiez le classement et décidez seul de ce que vous offrez."
+  }
+ ]
+}

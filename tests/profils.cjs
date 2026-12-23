@@ -2,9 +2,10 @@
 // Usage : npx vite preview, puis node tests/profils.cjs <dossier_captures> http://localhost:4173/ <light|dark>
 // shortcut : Playwright de la machine, pas de dépendance du projet.
 const { chromium } = require('playwright');
+const choisirMetier = require('./metier.cjs');
 const fs = require('fs');
 const out = process.argv[2], url = process.argv[3], scheme = process.argv[4] || 'light';
-const content = JSON.parse(fs.readFileSync('src/data/content.json', 'utf8'));
+const content = require('./contenu.cjs');
 const items = [];
 for (const s of content.STEPS) {
   const add = (x, t) => items.push({ ...x, type: t || x.type, step: s.id });
@@ -30,7 +31,7 @@ const ok = (c, msg) => { if (!c) fails.push(msg); };
     await p.screenshot({ path: `${out}/${scheme}_${n}.png` });
   };
   const inSession = async () => (await p.locator('div.z-40').count()) > 0;
-  const dialog = () => p.getByRole('dialog');
+  const dialog = () => p.locator('[role=dialog]:not(.z-40)');
   const question = async () => (await p.locator(`${S} h2`).first().innerText()).trim();
   const answer = async (good) => {
     const it = find(await question());
@@ -39,6 +40,7 @@ const ok = (c, msg) => { if (!c) fails.push(msg); };
     if (it.type === 'tf') await btn((it.a === good) ? 'Vrai' : 'Faux').click();
     else if (it.type === 'mcq' || it.type === 'cloze') await btn(it.o[good ? it.a : (it.a + 1) % it.o.length]).click();
     else if (it.type === 'order') { const seq = good ? it.items : [...it.items].reverse(); for (const t of seq) { await p.locator('[aria-label="Éléments à placer"] button', { hasText: t }).first().click(); await p.waitForTimeout(100); } }
+    else if (it.type === 'spot') await btn(it.seg[good ? it.a : (it.a + 1) % it.seg.length]).click();
     else if (it.type === 'match') { const n = it.pairs.length; for (let i = 0; i < n; i++) { await btn(it.pairs[i][0]).click(); await btn(it.pairs[good ? i : (i + 1) % n][1]).click(); } }
     return it;
   };
@@ -56,7 +58,7 @@ const ok = (c, msg) => { if (!c) fails.push(msg); };
   ok(await p.getByRole('radiogroup', { name: 'Votre métier' }).count(), 'écran d’ouverture absent');
   ok(await p.getByRole('button', { name: 'Continuer', exact: true }).isDisabled(), 'Continuer actif sans métier choisi');
   await snap('p01_ouverture');
-  await p.getByRole('radio', { name: /Chargé de transfert/ }).click();
+  await choisirMetier(p, 'cdt');
   await snap('p02_ouverture_choix');
   await p.getByRole('button', { name: 'Continuer', exact: true }).click(); await p.waitForTimeout(400);
   await p.getByRole('radio', { name: 'Claude', exact: true }).click();
@@ -116,7 +118,7 @@ const ok = (c, msg) => { if (!c) fails.push(msg); };
   const h = p.getByRole('heading', { name: /^Voie Métier/ });
   ok(/Chargé de transfert/.test(await h.innerText()), 'titre de la voie Métier : ' + (await h.innerText()));
   await h.scrollIntoViewIfNeeded(); await p.mouse.wheel(0, -60); await snap('p10_voie_metier_cdt');
-  await startLesson(p.locator('section[aria-label="Bloc Métier : chargé de transfert"]'));
+  await startLesson(p.locator('section[aria-label="Bloc Métier\u00a0: chargé de transfert"]'));
   const it = find(await question());
   ok(it && it.step === 'mt1', 'leçon M1 : question hors mt1 (' + (it && it.step) + ')');
   await snap('p11_lecon_metier_cdt');
@@ -124,7 +126,7 @@ const ok = (c, msg) => { if (!c) fails.push(msg); };
 
   // 7. Changement de profil dans Profil : ingénieur brevet
   await p.getByRole('navigation').getByRole('button', { name: 'Profil' }).click(); await p.waitForTimeout(400);
-  await p.getByRole('radio', { name: /Ingénieur brevet/ }).click(); await p.waitForTimeout(400);
+  await choisirMetier(p, 'brevet'); await p.waitForTimeout(400);
   await p.getByRole('radiogroup', { name: 'Votre métier' }).scrollIntoViewIfNeeded(); await snap('p12_profil_metier');
   await p.getByRole('navigation').getByRole('button', { name: 'Parcours' }).click(); await p.waitForTimeout(500);
   ok(/Ingénieur brevet/.test(await p.getByRole('heading', { name: /^Voie Métier/ }).innerText()), 'voie Métier non mise à jour');

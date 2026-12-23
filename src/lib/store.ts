@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from "react"
-import { BYID, DEFIS, ITEMS, MAIN, PROFIL_IDS, STEPS, VIS, applyProfil, validDrill, type Item, type Step } from "./content"
+import { BYID, DEFIS, ITEMS, MAIN, NEWS, PROFIL, PROFIL_IDS, STEPS, VIS, applyProfil, chargerMetiers, metiersUtiles, validDrill, type Item, type Step } from "./content"
 
 /* Clé d'origine conservée : les progressions déjà enregistrées restent lisibles. */
 export const KEY = "parcours-ia-juriste-v2"
@@ -13,7 +13,7 @@ export const RANKS: [number, string][] = [
 ]
 export const INTERVALS = [1, 2, 4, 8, 16]
 export const GOALS = [10, 20, 30, 50]
-export const XP = { lesson: 10, review: 5, ex: 20, exam: 50, perfect: 20, step: 30, notions: 5, defi: 15 }
+export const XP = { lesson: 10, review: 5, ex: 20, exam: 50, perfect: 20, step: 30, notions: 5, defi: 15, sim: 20, atelier: 10 }
 export const HEARTS = 5
 
 export type StepState = {
@@ -26,18 +26,23 @@ export type StepState = {
   perfect: boolean
   val: boolean
   notions: boolean
+  /** Étape acquise par le test de positionnement. */
+  acquis?: boolean
 }
 export type Srs = { box: number; due: string; seen: number; ok: number; ko: number }
 /**
  * cadre : cran du cadre professionnel, 0 aucun outil, 1 Converser, 2 Joindre, 3 Intégrer, 4 Connecter, 5 Déléguer.
  * echelle : cran confirmé sur l'échelle en six crans (faux pour une progression de l'ancienne échelle 1 à 3, reprise puis à confirmer).
+ * theme, texte : apparence et taille du texte (0 normale, 1 grande, 2 très grande).
+ * ouvres : la série ne compte que les jours du lundi au vendredi.
  * profil : métier choisi à l'ouverture (vide tant qu'il n'est pas choisi).
  */
-export type Settings = { sound: boolean; haptics: boolean; cadre: number; echelle: boolean; outil: string; profil: string }
+export type Settings = { sound: boolean; haptics: boolean; cadre: number; echelle: boolean; outil: string; profil: string; theme: "auto" | "clair" | "sombre"; texte: number; ouvres: boolean }
 export type State = {
   updatedAt: number
   xp: number
-  streak: { count: number; lastDay: string }
+  /** gels : jours de protection en réserve, un gagné tous les sept jours de série, deux au plus. */
+  streak: { count: number; lastDay: string; gels: number }
   daily: { day: string; xp: number; goal: number }
   steps: Record<string, StepState>
   srs: Record<string, Srs>
@@ -67,12 +72,12 @@ function blankState(): State {
   return {
     updatedAt: 0,
     xp: 0,
-    streak: { count: 0, lastDay: "" },
+    streak: { count: 0, lastDay: "", gels: 1 },
     daily: { day: today(), xp: 0, goal: 20 },
     steps: {},
     srs: {},
     free: false,
-    settings: { sound: true, haptics: true, cadre: 1, echelle: false, outil: "", profil: "" },
+    settings: { sound: true, haptics: true, cadre: 1, echelle: false, outil: "", profil: "", theme: "auto", texte: 0, ouvres: false },
     defis: {},
   }
 }
@@ -81,7 +86,7 @@ export function normState(o: unknown): State {
   if (!isObj(o)) return b
   b.updatedAt = +o.updatedAt || 0
   b.xp = Math.max(0, +o.xp || 0)
-  if (isObj(o.streak)) b.streak = { count: +o.streak.count || 0, lastDay: String(o.streak.lastDay || "") }
+  if (isObj(o.streak)) b.streak = { count: +o.streak.count || 0, lastDay: String(o.streak.lastDay || ""), gels: Math.min(2, Math.max(0, Number.isFinite(+o.streak.gels) ? +o.streak.gels : 1)) }
   if (isObj(o.daily))
     b.daily = {
       day: String(o.daily.day || today()),
@@ -102,6 +107,7 @@ export function normState(o: unknown): State {
         perfect: !!x.perfect,
         val: !!x.val,
         notions: !!x.notions,
+        ...(x.acquis ? { acquis: true } : {}),
       }
     }
   if (isObj(o.srs))
@@ -119,6 +125,9 @@ export function normState(o: unknown): State {
       echelle: o.settings.echelle === true,
       outil: o.settings.outil === "Le Chat" ? "Vibe (Mistral)" : typeof o.settings.outil === "string" ? o.settings.outil.slice(0, 40) : "",
       profil: PROFIL_IDS.includes(o.settings.profil) ? o.settings.profil : "",
+      theme: o.settings.theme === "clair" || o.settings.theme === "sombre" ? o.settings.theme : "auto",
+      texte: [1, 2].includes(+o.settings.texte) ? +o.settings.texte : 0,
+      ouvres: o.settings.ouvres === true,
     }
   if (isObj(o.defis)) for (const k of Object.keys(o.defis)) b.defis[k] = String(o.defis[k])
   return b
@@ -158,6 +167,16 @@ load()
 applyProfil(R.state.settings.profil)
 registerCoach()
 
+/** Charge le contenu des métiers utiles, puis rafraîchit les écrans. L'échec (hors connexion avant la mise en cache) laisse le Socle utilisable. */
+export async function chargerContenu(profil = R.state.settings.profil) {
+  try {
+    if (await chargerMetiers(metiersUtiles(profil, R.state.srs))) emit()
+    return true
+  } catch {
+    return false
+  }
+}
+
 function save() {
   R.state.updatedAt = Date.now()
   try {
@@ -196,6 +215,7 @@ export function replaceRoot(o: any) {
     /* stockage indisponible */
   }
   emit()
+  void chargerContenu()
 }
 export function useStore() {
   useSyncExternalStore(
@@ -217,7 +237,7 @@ export function st(id: string): StepState {
 export const peek = (id: string): StepState =>
   S().steps[id] || { ex: {}, best: 0, passed: false, date: "", lessons: 0, xpEx: {}, perfect: false, val: false, notions: false }
 export const exDone = (s: Step) => s.ex.every((e, i) => e.opt || peek(s.id).ex[i])
-export const validated = (s: Step) => !!peek(s.id).passed && exDone(s)
+export const validated = (s: Step) => !!peek(s.id).acquis || (!!peek(s.id).passed && exDone(s))
 /* Seuils d'ouverture des voies. L'ancienne étape 05 validée ouvre aussi la voie Expert : les acquis de la V2 restent. */
 const GATE: Record<string, () => boolean> = {
   socle: () => true,
@@ -279,10 +299,21 @@ export function rankIndex(xp = S().xp) {
   })
   return r
 }
-export function streakNow() {
+/** Jours manqués entre la dernière activité et aujourd'hui (week-ends exclus si la série suit les jours ouvrés). */
+function manques() {
+  const { lastDay } = S().streak
+  if (!lastDay) return Infinity
   const t = today()
-  return S().streak.lastDay === t || S().streak.lastDay === addDays(t, -1) ? S().streak.count : 0
+  let n = 0
+  for (let d = addDays(lastDay, 1); d < t; d = addDays(d, 1)) {
+    const j = new Date(d + "T12:00").getDay()
+    if (!(S().settings.ouvres && (j === 0 || j === 6))) n++
+    if (n > 2) return Infinity
+  }
+  return n
 }
+/** Série en cours : elle tient tant que les jours manqués sont couverts par les jours de protection. */
+export const streakNow = () => (manques() <= S().streak.gels ? S().streak.count : 0)
 export function dailyXp() {
   return S().daily.day === today() ? S().daily.xp : 0
 }
@@ -294,6 +325,7 @@ export const NODE_KINDS: NodeKind[] = ["notions", "lecon", "ex", "exam"]
 export const NAME_NODE: Record<NodeKind, string> = { notions: "Notions", lecon: "Leçon", ex: "Exercices pratiques", exam: "Examen de validation" }
 export function nodeDone(s: Step, k: NodeKind) {
   const x = peek(s.id)
+  if (x.acquis) return true
   if (k === "notions") return x.notions || x.lessons > 0 || x.passed
   if (k === "lecon") return x.lessons > 0 || x.passed
   if (k === "ex") return exDone(s)
@@ -320,8 +352,13 @@ export function award(n: number): boolean {
   s.daily.xp += n
   let bumped = false
   if (s.streak.lastDay !== t) {
-    s.streak.count = s.streak.lastDay === addDays(t, -1) ? s.streak.count + 1 : 1
+    const m = manques()
+    const tenue = m <= s.streak.gels
+    if (tenue) s.streak.gels -= m
+    s.streak.count = tenue ? s.streak.count + 1 : 1
+    if (s.streak.count % 7 === 0) s.streak.gels = Math.min(2, s.streak.gels + 1)
     s.streak.lastDay = t
+    if (s.streak.count >= 7) s.defis["badge:serie"] ||= t
     bumped = true
   }
   commit()
@@ -380,6 +417,79 @@ export function setNote(id: string, text: string) {
   R.notes.updatedAt = Date.now()
   save()
 }
+/** Note de travail suivie par la synchronisation (favoris, consignes personnelles). */
+export function setNoteSync(id: string, v: string) {
+  R.notes[id] = v
+  R.notes.updatedAt = Date.now()
+  commit()
+}
+
+/* ---------- Mises en situation et atelier : une date par activité réussie, rangée avec les défis ---------- */
+export const fait = (cle: string) => S().defis[cle]
+export function marquer(cle: string, xp: number) {
+  if (S().defis[cle]) return 0
+  S().defis[cle] = today()
+  commit()
+  award(xp)
+  return xp
+}
+export const nbDefis = () => DEFIS.filter((d) => S().defis[d.id]).length
+
+/* ---------- Test de positionnement ---------- */
+/** S2 (règles et confidentialité) reste à suivre par tous : elle n'entre pas dans le test. */
+export const TEST_STEPS = MAIN.filter((s) => s.voie === "socle" && s.id !== "so2").map((s) => s.id)
+export const testIds = (id: string) => shuffle(BYID[id].quiz.map((_, i) => `q:${id}:${i}`)).slice(0, 2)
+export function appliquerTest(ids: string[]) {
+  for (const id of ids) if (!validated(BYID[id])) Object.assign(st(id), { acquis: true, date: today() })
+  S().defis["test:socle"] = today()
+  commit()
+}
+
+/* ---------- Consignes personnelles et favoris ---------- */
+export type Perso = { id: string; t: string; p: string }
+const lireListe = (k: string): any[] => {
+  try {
+    const v = safeParse(String(R.notes[k] || "[]"))
+    return Array.isArray(v) ? v : []
+  } catch {
+    return []
+  }
+}
+export const favoris = (): string[] => lireListe("consignes:fav").filter((x) => typeof x === "string")
+export const persos = (): Perso[] => lireListe("consignes:perso").filter((x) => isObj(x) && typeof x.t === "string" && typeof x.p === "string")
+export function basculerFavori(cle: string) {
+  const l = favoris()
+  setNoteSync("consignes:fav", JSON.stringify(l.includes(cle) ? l.filter((x) => x !== cle) : [...l, cle]))
+}
+export function enregistrerPerso(t: string, p: string) {
+  setNoteSync("consignes:perso", JSON.stringify([{ id: Date.now().toString(36), t: t.slice(0, 80), p: p.slice(0, 6000) }, ...persos()].slice(0, 100)))
+}
+export const supprimerPerso = (id: string) => setNoteSync("consignes:perso", JSON.stringify(persos().filter((x) => x.id !== id)))
+
+/* ---------- Badges : calculés depuis la progression, rien à stocker ---------- */
+export function badges(): { id: string; nom: string; desc: string; n: number; sur: number }[] {
+  const s = S()
+  const socle = MAIN.filter((x) => x.voie === "socle")
+  const metier = MAIN.filter((x) => x.voie === "metier")
+  const val = (l: Step[]) => l.filter(validated).length
+  const reponses = Object.values(s.srs).reduce((a, e) => a + e.ok, 0)
+  const pre = (p: string) => Object.keys(s.defis).filter((k) => k.startsWith(p)).length
+  const b = (id: string, nom: string, desc: string, n: number, sur: number) => ({ id, nom, desc, n: Math.min(n, sur), sur })
+  return [
+    b("premier", "Premier pas", "Valider une étape", VIS.filter(validated).length, 1),
+    b("regles", "Dans les règles", "Valider l'étape S2, utiliser l'IA dans les règles", BYID.so2 && validated(BYID.so2) ? 1 : 0, 1),
+    b("socle", "Socle complet", "Valider toutes les étapes du Socle", val(socle), socle.length),
+    b("metier", "Du métier", "Valider toutes les étapes de sa voie Métier", val(metier), Math.max(metier.length, 1)),
+    b("expert", "Curieux", "Valider une étape Expert", val(MAIN.filter((x) => x.voie === "expert")), 1),
+    b("sansfaute", "Sans faute", "Réussir trois examens sans erreur", Object.values(s.steps).filter((x) => x.perfect).length, 3),
+    b("serie", "Semaine tenue", "Atteindre sept jours de série", Math.max(streakNow(), s.defis["badge:serie"] ? 7 : 0), 7),
+    b("reponses", "Bonnes réponses", "Donner deux cents bonnes réponses", reponses, 200),
+    b("memoire", "Bonne mémoire", "Amener vingt questions en boîte 5", Object.values(s.srs).filter((e) => e.box === 5).length, 20),
+    b("situations", "Sang-froid", "Terminer deux mises en situation", pre("sim:"), 2),
+    b("atelier", "Bon rédacteur", "Réussir cinq missions de l'atelier", pre("at:"), 5),
+    b("defis", "Sur le terrain", "Relever dix défis", nbDefis(), 10),
+  ]
+}
 export function setGoal(g: number) {
   rollDay()
   S().daily.goal = g
@@ -401,6 +511,7 @@ export function setProfil(p: string) {
   applyProfil(p)
   registerCoach()
   commit()
+  void chargerContenu(p)
 }
 /** Profil métier déjà suggéré par les acquis : une progression sur la voie Métier d'origine indique un juriste. */
 export const profilSuggere = () => (Object.keys(S().steps).some((k) => /^me\d$/.test(k)) ? "juriste" : "")
@@ -430,9 +541,10 @@ export function shuffle<T>(a: T[]) {
 }
 export function dueIds() {
   const t = today()
-  /* Questions du coach et de l'actualité : dues dès leur arrivée. */
+  /* Questions du coach et de la dernière actualité : dues dès leur arrivée. Les semaines plus anciennes ne reviennent que si elles ont été commencées. */
   const fresh = (id: string) => id.startsWith("c:") || id.startsWith("n:")
-  const out = Object.keys(ITEMS).filter((id) => fresh(id) && (!S().srs[id] || S().srs[id].due <= t))
+  const semaine = `n:${NEWS[0]?.week}:`
+  const out = Object.keys(ITEMS).filter((id) => fresh(id) && (S().srs[id] ? S().srs[id].due <= t : id.startsWith("c:") || id.startsWith(semaine)))
   const rest = Object.keys(S().srs)
     .filter((id) => ITEMS[id] && !fresh(id) && S().srs[id].due <= t)
     .sort((a, b) => (S().srs[a].due < S().srs[b].due ? -1 : S().srs[a].due > S().srs[b].due ? 1 : S().srs[a].box - S().srs[b].box))
@@ -460,6 +572,13 @@ export function dailyIds(): { ids: string[]; label: string } {
   const s = currentStep() || MAIN[0]
   return { ids: shuffle(s.drills.map((_, i) => `d:${s.id}:${i}`)), label: "Premier entraînement" }
 }
+
+/** Questions ratées et pas encore consolidées, les plus fragiles d'abord. */
+export const erreurIds = () =>
+  Object.keys(S().srs)
+    .filter((k) => ITEMS[k] && S().srs[k].ko > 0 && S().srs[k].box <= 2)
+    .sort((a, b) => S().srs[b].ko - S().srs[a].ko)
+    .slice(0, 10)
 
 /* ---------- Séance terminée ---------- */
 export function finishLesson(s: Step) {
@@ -495,7 +614,7 @@ export function importJson(text: string): string | null {
   try {
     o = safeParse(text)
   } catch {
-    return "Fichier illisible : ce n'est pas un JSON valide. Rien n'a été modifié."
+    return "Fichier illisible : ce n'est pas un JSON valide. Rien n'a été modifié."
   }
   if (!isObj(o) || !isObj(o.state) || !isObj(o.state.steps)) return "Ce fichier ne contient pas de sauvegarde du parcours. Rien n'a été modifié."
   R.state = normState(o.state)
@@ -507,6 +626,7 @@ export function importJson(text: string): string | null {
   if (o.tutor) R.tutor = o.tutor
   registerCoach()
   commit()
+  void chargerContenu()
   return null
 }
 export function resetAll() {
@@ -516,4 +636,4 @@ export function resetAll() {
   commit()
 }
 
-export { BYID, STEPS }
+export { BYID, PROFIL, STEPS }

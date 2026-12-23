@@ -1,0 +1,1066 @@
+{
+ "steps": [
+  {
+   "id": "mt1",
+   "cote": "M1",
+   "titre": "Courriels de prospection avec l'IA",
+   "duree": "40 min",
+   "comp": [
+    "produire",
+    "formuler"
+   ],
+   "cadre": 1,
+   "obj": [
+    "Faire rédiger un premier courriel de prospection personnalisé",
+    "Adapter le message à chaque cible sans tout réécrire",
+    "Garder la main sur ce qui est dit et promis"
+   ],
+   "notions": [
+    [
+     "Le contexte d'abord",
+     "L'assistant ne connaît ni votre structure, ni votre interlocuteur, ni votre objectif. Donnez-les en tête de demande : la technologie en trois lignes publiques, l'entreprise visée, ce que vous attendez d'elle (un échange, une démonstration) et ce qui ne doit pas être dit. Une demande nue produit un texte générique qu'il faudra tout réécrire."
+    ],
+    [
+     "Personnaliser sans recopier",
+     "Donnez une base commune, puis pour chaque cible deux ou trois faits publics (son activité, un produit, une actualité trouvée en recherche web). Demandez une variante par cible : le message change d'accroche, pas de fond."
+    ],
+    [
+     "Le ton se règle",
+     "Précisez le registre et la longueur : « cent mots, courtois et direct, sans superlatif ». Un ancien courriel fictif qui a bien marché vaut souvent mieux qu'une description du ton voulu."
+    ],
+    [
+     "Relire comme l'auteur",
+     "Le document part sous votre nom. Relisez les chiffres, les dates, les noms et chaque engagement : l'assistant ajoute volontiers une promesse, un délai ou un chiffre que personne n'a décidé."
+    ],
+    [
+     "Données fictives ou publiques",
+     "Dans un outil non validé par l'entreprise, on travaille sur des documents publics ou sur des versions fictives de même structure. Une déclaration d'invention, un résultat non publié ou le nom d'un industriel en discussion ne va pas dans l'assistant, même sans les noms."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Cours AI Fluency : décrire la tâche, le ton et le format, puis évaluer la réponse."
+    ],
+    [
+     "msgenfr",
+     "Microsoft, cours d'IA générative en français : rédaction et synthèse."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Pour une technologie fictive (un capteur imaginaire de qualité de l'eau), faites rédiger un courriel de prospection de cent mots à partir de trois lignes de description publique.",
+     "c": "Le courriel tient en cent mots ; aucune information non publique ni promesse n'y figure."
+    },
+    {
+     "t": "Donnez deux entreprises fictives avec deux faits chacune et demandez une variante du courriel par entreprise.",
+     "c": "Seule l'accroche change ; vous savez quelle consigne l'a permis."
+    },
+    {
+     "t": "Facultatif : faites rédiger une relance à quinze jours, en deux tons.",
+     "c": "Vous savez quel ton vous enverriez et pourquoi.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que donner à l'assistant avant de demander un courriel de prospection ?",
+     "o": [
+      "Uniquement le nom de l'entreprise visée",
+      "Technologie publique, cible, attente et limites",
+      "La déclaration d'invention complète, pour qu'il ait tout le contexte",
+      "Une liste de formules de politesse à utiliser"
+     ],
+     "a": 1,
+     "e": "Avec ces éléments, le premier jet est presque toujours utilisable."
+    },
+    {
+     "q": "Comment obtenir une version par cible sans tout réécrire ?",
+     "o": [
+      "Recommencer une nouvelle conversation, de zéro, pour chaque cible",
+      "Donner une base commune et des faits propres à chaque cible",
+      "Demander dix variantes au hasard et choisir",
+      "Changer d'assistant pour chaque entreprise"
+     ],
+     "a": 1,
+     "e": "Le fond reste commun ; l'accroche s'appuie sur des faits de la cible."
+    },
+    {
+     "q": "L'assistant écrit « nous pouvons vous accorder une exclusivité ». Que faire ?",
+     "o": [
+      "Garder la phrase, elle rend l'offre attractive",
+      "La retirer, sauf si c'est décidé",
+      "La remplacer par « tout est négociable »",
+      "Demander à l'assistant de la justifier"
+     ],
+     "a": 1,
+     "e": "Aucun engagement ne part sans décision."
+    },
+    {
+     "q": "Quelle information ne doit jamais aller dans l'assistant non validé ?",
+     "o": [
+      "Le nom public de l'entreprise visée",
+      "Un résultat technique non publié",
+      "La longueur souhaitée du courriel",
+      "Le ton attendu pour la relance"
+     ],
+     "a": 1,
+     "e": "Ce qui n'est ni publié ni protégé reste hors de l'outil."
+    },
+    {
+     "q": "Comment régler le ton le plus sûrement ?",
+     "o": [
+      "Fournir un ancien courriel fictif comme modèle",
+      "Écrire la consigne en majuscules",
+      "Demander un ton « professionnel et adapté au destinataire »",
+      "Laisser l'assistant choisir seul"
+     ],
+     "a": 0,
+     "e": "Un exemple guide mieux qu'un adjectif."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un courriel de prospection rédigé par l'assistant peut partir sans relecture s'il est bien écrit.",
+     "a": false,
+     "e": "Il part sous votre nom : faits, chiffres et promesses se relisent."
+    },
+    {
+     "type": "cloze",
+     "q": "Pour personnaliser un courriel, donnez à l'assistant des faits ___ sur chaque cible.",
+     "o": [
+      "publics",
+      "supposés",
+      "confidentiels"
+     ],
+     "a": 0,
+     "e": "Des faits vérifiables, trouvés en recherche web par exemple."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'une campagne de prospection.",
+     "items": [
+      "Écrire la base commune",
+      "Ajouter les faits de chaque cible",
+      "Faire rédiger les variantes",
+      "Relire chaque engagement"
+     ],
+     "e": "La relecture ferme la boucle."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque consigne à son effet.",
+     "pairs": [
+      [
+       "Cent mots",
+       "Longueur maîtrisée"
+      ],
+      [
+       "Ancien courriel fictif",
+       "Ton reproduit"
+      ],
+      [
+       "Ce qui ne doit pas être dit",
+       "Pas de fuite ni de promesse"
+      ]
+     ],
+     "e": "Chaque consigne règle un défaut précis."
+    },
+    {
+     "type": "tf",
+     "q": "Préciser ce qui ne doit pas être dit fait partie d'une bonne consigne.",
+     "a": true,
+     "e": "Les limites évitent les promesses implicites et les fuites."
+    }
+   ],
+   "bloc": "Métier : chargé de transfert",
+   "voie": "metier",
+   "profil": "cdt"
+  },
+  {
+   "id": "mt2",
+   "cote": "M2",
+   "titre": "Proposition commerciale cohérente avec le business plan",
+   "duree": "50 min",
+   "comp": [
+    "produire",
+    "verifier"
+   ],
+   "cadre": 2,
+   "obj": [
+    "Faire structurer une proposition à partir d'un business plan fictif",
+    "Faire vérifier la cohérence des chiffres entre les deux documents",
+    "Garder la décision sur les conditions proposées"
+   ],
+   "notions": [
+    [
+     "Le plan avant le texte",
+     "Demandez d'abord un plan, corrigez-le, puis faites rédiger partie par partie. Corriger un plan de dix lignes prend une minute ; corriger un texte de deux pages construit sur un mauvais plan prend une heure."
+    ],
+    [
+     "Cohérence avec le business plan",
+     "Donnez les deux documents et demandez un tableau : chaque chiffre de la proposition, la ligne du business plan qui le justifie, et « non trouvé » s'il n'y en a pas. Les écarts sautent aux yeux, et les chiffres orphelins aussi."
+    ],
+    [
+     "Les chiffres se recalculent",
+     "L'assistant met en forme et compare ; il calcule mal de tête. Demandez-lui la formule plutôt que le résultat, et recalculez chaque total dans le tableur."
+    ],
+    [
+     "Demander ce qui manque",
+     "Demandez aussi ce qui n'y est pas : l'information absente, la rubrique oubliée, la question laissée sans réponse. Une absence ne se voit pas à la lecture rapide."
+    ],
+    [
+     "Données fictives ou publiques",
+     "Dans un outil non validé par l'entreprise, on travaille sur des documents publics ou sur des versions fictives de même structure. Un business plan réel, des conditions financières en négociation ou le nom d'un partenaire ne va pas dans l'assistant, même sans les noms."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Cours AI Fluency : décrire la tâche, le ton et le format, puis évaluer la réponse."
+    ],
+    [
+     "msgenfr",
+     "Microsoft, cours d'IA générative en français : rédaction et synthèse."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Rédigez un business plan fictif d'une demi-page (cinq lignes de chiffres). Faites produire le plan d'une proposition commerciale, corrigez-le, puis faites rédiger.",
+     "c": "Le plan a été corrigé avant la rédaction ; vous savez ce que vous avez changé."
+    },
+    {
+     "t": "Demandez le tableau de correspondance entre chaque chiffre de la proposition et le business plan.",
+     "c": "Chaque ligne a été vérifiée ; au moins un chiffre orphelin ou un écart a été trouvé, ou vous avez constaté qu'il n'y en avait pas."
+    },
+    {
+     "t": "Demandez ce qui manque à la proposition pour qu'un industriel puisse décider.",
+     "c": "Au moins une absence pertinente est confirmée par votre lecture."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Par quoi commencer une proposition commerciale avec l'assistant ?",
+     "o": [
+      "Demander directement le texte complet",
+      "Faire produire puis corriger un plan",
+      "Lui demander de fixer les prix",
+      "Lui donner le dossier du partenaire"
+     ],
+     "a": 1,
+     "e": "Un plan se corrige en une minute ; un texte construit sur un mauvais plan, en une heure."
+    },
+    {
+     "q": "Comment faire vérifier la cohérence avec le business plan ?",
+     "o": [
+      "Demander simplement si les deux documents sont cohérents entre eux",
+      "Un tableau chiffre par chiffre, avec la ligne qui le justifie",
+      "Relire les deux documents l'un après l'autre",
+      "Résumer les deux documents en cinq lignes"
+     ],
+     "a": 1,
+     "e": "Le tableau rend chaque écart visible et vérifiable."
+    },
+    {
+     "q": "L'assistant calcule un total de 412 000 €. Que faire ?",
+     "o": [
+      "Le reprendre, l'ordre de grandeur est plausible",
+      "Recalculer dans le tableur",
+      "Demander à l'assistant s'il est sûr",
+      "Arrondir à 400 000 €"
+     ],
+     "a": 1,
+     "e": "Il calcule mal de tête : la formule et le tableur font foi."
+    },
+    {
+     "q": "Que signifie « non trouvé » dans le tableau de correspondance ?",
+     "o": [
+      "Un chiffre de la proposition sans appui dans le business plan",
+      "Une erreur de l'assistant à ignorer",
+      "Un chiffre confidentiel à retirer du document avant tout envoi",
+      "Une ligne du business plan à supprimer"
+     ],
+     "a": 0,
+     "e": "Un chiffre orphelin doit être justifié ou retiré."
+    },
+    {
+     "q": "Qui décide des conditions proposées à l'industriel ?",
+     "o": [
+      "L'assistant, d'après le business plan",
+      "Vous et votre hiérarchie",
+      "Le premier relecteur venu",
+      "L'industriel, après lecture"
+     ],
+     "a": 1,
+     "e": "L'assistant structure et vérifie ; la décision reste humaine."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Demander « ces deux documents sont-ils cohérents ? » suffit à vérifier une proposition.",
+     "a": false,
+     "e": "Exigez un tableau chiffre par chiffre, sinon la réponse reste générale."
+    },
+    {
+     "type": "cloze",
+     "q": "Un chiffre de la proposition sans appui dans le business plan est un chiffre ___.",
+     "o": [
+      "orphelin",
+      "arrondi",
+      "confidentiel"
+     ],
+     "a": 0,
+     "e": "Il doit être justifié ou retiré."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'une proposition.",
+     "items": [
+      "Faire produire le plan",
+      "Corriger le plan",
+      "Faire rédiger partie par partie",
+      "Vérifier les chiffres avec le tableau"
+     ],
+     "e": "La vérification chiffrée clôt le travail."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque demande à son intérêt.",
+     "pairs": [
+      [
+       "Tableau de correspondance",
+       "Écarts visibles"
+      ],
+      [
+       "Ce qui manque",
+       "Absences repérées"
+      ],
+      [
+       "Formule plutôt que résultat",
+       "Calcul vérifiable"
+      ]
+     ],
+     "e": "Chaque demande vise un risque précis."
+    },
+    {
+     "type": "tf",
+     "q": "Un total calculé par l'assistant se recalcule dans le tableur.",
+     "a": true,
+     "e": "Une erreur de calcul est fréquente et peu visible."
+    }
+   ],
+   "bloc": "Métier : chargé de transfert",
+   "voie": "metier",
+   "profil": "cdt"
+  },
+  {
+   "id": "mt3",
+   "cote": "M3",
+   "titre": "Repérer des cibles et suivre un marché",
+   "duree": "45 min",
+   "comp": [
+    "verifier",
+    "dialoguer"
+   ],
+   "cadre": 1,
+   "obj": [
+    "Mener une recherche web contrôlée sur un secteur",
+    "Construire une liste de cibles vérifiée",
+    "Mettre en place une veille récurrente"
+   ],
+   "notions": [
+    [
+     "Recherche web activée",
+     "Pour des entreprises, un marché ou une actualité, activez la recherche web et exigez un lien par information. Sans recherche, l'assistant répond de mémoire : données datées, entreprises disparues, chiffres inventés."
+    ],
+    [
+     "Remonter à la source",
+     "Ouvrez chaque lien fourni : la page peut ne pas dire ce que l'assistant lui attribue. Un chiffre se cite depuis sa source d'origine, jamais depuis la réponse de l'assistant."
+    ],
+    [
+     "Une liste à vérifier",
+     "Demandez un tableau des entreprises (activité, taille, implantation, lien). Vérifiez chaque ligne : une entreprise peut avoir été rachetée, avoir changé d'activité ou ne pas exister. La liste est un point de départ, jamais une cible validée."
+    ],
+    [
+     "Veille récurrente",
+     "Enregistrez une consigne de veille (sujet, sources préférées, période, format) et relancez-la chaque mois. La consigne enregistrée garde la méthode d'une fois sur l'autre."
+    ],
+    [
+     "Dialoguer pour affiner",
+     "La première liste est large. Resserrez par relances ciblées : « seulement les PME », « seulement celles qui ont déjà acheté une licence », « classe par proximité avec notre technologie, en justifiant »."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Cours AI Fluency : décrire la tâche, le ton et le format, puis évaluer la réponse."
+    ],
+    [
+     "sk101",
+     "Claude 101 : usages quotidiens, projets et instructions."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Avec la recherche web activée, faites établir la liste de dix entreprises d'un secteur de votre choix, avec un lien par entreprise.",
+     "c": "Vous avez ouvert au moins cinq liens ; les erreurs sont notées dans le carnet."
+    },
+    {
+     "t": "Resserrez la liste par deux relances, puis demandez un classement justifié.",
+     "c": "Vous savez dire quelle relance a le plus amélioré la liste."
+    },
+    {
+     "t": "Facultatif : écrivez une consigne de veille mensuelle et enregistrez-la.",
+     "c": "La consigne est dans votre bibliothèque.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Pourquoi activer la recherche web pour une liste d'entreprises ?",
+     "o": [
+      "Pour obtenir une réponse plus longue",
+      "Sans elle, l'assistant répond de mémoire",
+      "Parce que l'outil refuse sinon de répondre",
+      "Pour masquer les entreprises disparues"
+     ],
+     "a": 1,
+     "e": "Sa mémoire s'arrête à une date de coupure."
+    },
+    {
+     "q": "Un article cité par l'assistant donne la taille d'un marché. Que faire ?",
+     "o": [
+      "La reprendre telle quelle",
+      "Remonter à l'étude d'origine et à son année",
+      "La diviser par deux par prudence",
+      "Demander à l'assistant s'il est certain de l'exactitude du chiffre"
+     ],
+     "a": 1,
+     "e": "Seule la source d'origine se cite."
+    },
+    {
+     "q": "La liste d'entreprises produite par l'assistant est :",
+     "o": [
+      "Une cible validée à contacter",
+      "Un point de départ à vérifier",
+      "Une liste complète du secteur",
+      "Une source citable en comité"
+     ],
+     "a": 1,
+     "e": "Chaque ligne se vérifie avant usage."
+    },
+    {
+     "q": "Comment resserrer une liste trop large ?",
+     "o": [
+      "Recommencer la même demande",
+      "Relancer avec un critère précis à chaque fois",
+      "Demander une liste deux fois plus longue pour avoir plus de choix",
+      "Changer d'assistant"
+     ],
+     "a": 1,
+     "e": "Une relance ciblée vaut mieux qu'une nouvelle demande vague."
+    },
+    {
+     "q": "Comment rendre une veille mensuelle régulière ?",
+     "o": [
+      "Reformuler la demande chaque mois",
+      "Enregistrer une consigne de veille réutilisable",
+      "Demander à l'assistant de s'en souvenir d'un mois sur l'autre",
+      "Changer d'assistant chaque mois"
+     ],
+     "a": 1,
+     "e": "La consigne enregistrée garde la méthode."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un chiffre repris par plusieurs articles est forcément fiable.",
+     "a": false,
+     "e": "Il peut circuler sans source ; remontez à l'origine."
+    },
+    {
+     "type": "cloze",
+     "q": "Avant de citer une information, ouvrez chaque ___ fourni par l'assistant.",
+     "o": [
+      "lien",
+      "onglet",
+      "menu"
+     ],
+     "a": 0,
+     "e": "La page peut ne pas dire ce qui lui est attribué."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre une recherche de cibles fiable.",
+     "items": [
+      "Activer la recherche web",
+      "Demander un tableau avec liens",
+      "Ouvrir chaque lien",
+      "Resserrer par relances"
+     ],
+     "e": "La vérification précède l'affinage."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque relance à son effet.",
+     "pairs": [
+      [
+       "Seulement les PME",
+       "Liste resserrée"
+      ],
+      [
+       "Classe en justifiant",
+       "Priorités explicites"
+      ],
+      [
+       "Un lien par ligne",
+       "Vérification possible"
+      ]
+     ],
+     "e": "Chaque relance précise la demande."
+    },
+    {
+     "type": "tf",
+     "q": "L'assistant voit les bases de données payantes auxquelles votre structure est abonnée.",
+     "a": false,
+     "e": "Il ne voit que le web public et ce que vous lui fournissez."
+    }
+   ],
+   "bloc": "Métier : chargé de transfert",
+   "voie": "metier",
+   "profil": "cdt"
+  },
+  {
+   "id": "mt4",
+   "cote": "M4",
+   "titre": "Présentations pour comités et industriels",
+   "duree": "45 min",
+   "comp": [
+    "produire",
+    "organiser"
+   ],
+   "cadre": 1,
+   "obj": [
+    "Faire produire une trame de présentation",
+    "Obtenir des titres qui portent le message",
+    "Préparer les objections avant la séance"
+   ],
+   "notions": [
+    [
+     "Le contexte d'abord",
+     "L'assistant ne connaît ni votre structure, ni votre interlocuteur, ni votre objectif. Donnez-les en tête de demande : le public (comité d'investissement, industriel, laboratoire), la décision attendue, la durée et les chiffres validés. Une demande nue produit un texte générique qu'il faudra tout réécrire."
+    ],
+    [
+     "Trame de présentation",
+     "Demandez un plan diapositive par diapositive : un titre qui affirme le message, trois idées au plus, le visuel suggéré, puis les notes de l'orateur. La mise en forme se fait ensuite dans l'outil de présentation de l'entreprise."
+    ],
+    [
+     "Titres affirmatifs",
+     "Un titre comme « Marché » ne dit rien ; « Le marché visé croît de façon régulière » porte le message. Demandez explicitement des titres en forme de phrase, puis vérifiez que chacun est vrai."
+    ],
+    [
+     "Contradicteur",
+     "Avant de présenter, demandez à l'assistant les trois objections les plus solides contre votre message. Il est plus utile de les découvrir à votre bureau qu'en séance."
+    ],
+    [
+     "Les chiffres se recalculent",
+     "L'assistant met en forme et compare ; il calcule mal de tête. Demandez-lui la formule plutôt que le résultat, et recalculez chaque total dans le tableur."
+    ]
+   ],
+   "res": [
+    [
+     "msgenfr",
+     "Microsoft, cours d'IA générative en français : rédaction et synthèse."
+    ],
+    [
+     "sk101",
+     "Claude 101 : usages quotidiens, projets et instructions."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Pour un projet fictif, faites produire la trame d'une présentation de huit diapositives à un comité, avec titres affirmatifs et notes de l'orateur.",
+     "c": "Chaque titre est une phrase vraie ; aucun chiffre n'a été inventé."
+    },
+    {
+     "t": "Demandez la version de la même trame pour un industriel, en six diapositives.",
+     "c": "Vous savez ce qui a changé entre les deux publics."
+    },
+    {
+     "t": "Demandez les trois objections les plus solides contre votre recommandation.",
+     "c": "Chaque objection a une réponse dans le carnet."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que donner à l'assistant avant de demander une trame ?",
+     "o": [
+      "Le titre de la présentation seulement",
+      "Public, décision attendue, durée et chiffres validés",
+      "Le dossier complet du projet, pour que rien ne soit oublié",
+      "Une présentation d'un concurrent"
+     ],
+     "a": 1,
+     "e": "Le public et la décision attendue structurent tout le reste."
+    },
+    {
+     "q": "Quel titre de diapositive est le plus utile ?",
+     "o": [
+      "Marché",
+      "Le marché visé croît de façon régulière",
+      "Données et chiffres clés du marché visé",
+      "Annexe 2"
+     ],
+     "a": 1,
+     "e": "Un titre affirmatif porte le message."
+    },
+    {
+     "q": "L'assistant propose un chiffre de marché pour illustrer une diapositive. Que faire ?",
+     "o": [
+      "Le garder s'il paraît plausible",
+      "Le remplacer par un chiffre sourcé que vous avez vérifié",
+      "L'arrondir pour qu'il paraisse moins précis et plus prudent",
+      "Le déplacer dans une annexe"
+     ],
+     "a": 1,
+     "e": "Un chiffre sans source est une invention."
+    },
+    {
+     "q": "Pourquoi demander les objections avant la séance ?",
+     "o": [
+      "Pour allonger la présentation",
+      "Pour préparer les réponses",
+      "Pour laisser l'assistant décider",
+      "Pour remplacer l'avis du comité"
+     ],
+     "a": 1,
+     "e": "On les découvre à son bureau plutôt qu'en séance."
+    },
+    {
+     "q": "Où se fait la mise en forme finale ?",
+     "o": [
+      "Dans l'assistant, diapositive par diapositive",
+      "Dans l'outil de présentation de l'entreprise",
+      "Dans un logiciel de dessin",
+      "Dans le courriel d'envoi"
+     ],
+     "a": 1,
+     "e": "L'assistant prépare le fond et la trame."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un titre de diapositive doit nommer le thème plutôt qu'affirmer un message.",
+     "a": false,
+     "e": "Le titre affirmatif dit ce que la diapositive démontre."
+    },
+    {
+     "type": "cloze",
+     "q": "Avant une séance, faites jouer à l'assistant le rôle de ___.",
+     "o": [
+      "contradicteur",
+      "secrétaire",
+      "traducteur"
+     ],
+     "a": 0,
+     "e": "Les objections se préparent à l'avance."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'une présentation.",
+     "items": [
+      "Fixer le message et le public",
+      "Faire produire la trame",
+      "Vérifier titres et chiffres",
+      "Préparer les objections"
+     ],
+     "e": "Le message précède la forme."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque public à la consigne utile.",
+     "pairs": [
+      [
+       "Comité",
+       "Décision attendue en tête"
+      ],
+      [
+       "Industriel",
+       "Valeur pour lui en premier"
+      ],
+      [
+       "Laboratoire",
+       "Suite donnée à ses travaux"
+      ]
+     ],
+     "e": "Le public règle l'angle de la trame."
+    },
+    {
+     "type": "tf",
+     "q": "Les notes de l'orateur peuvent être préparées avec l'assistant.",
+     "a": true,
+     "e": "Elles se relisent comme le reste."
+    }
+   ],
+   "bloc": "Métier : chargé de transfert",
+   "voie": "metier",
+   "profil": "cdt"
+  },
+  {
+   "id": "mt5",
+   "cote": "M5",
+   "titre": "Votre assistant de chargé de transfert",
+   "duree": "1 h",
+   "comp": [
+    "organiser",
+    "automatiser"
+   ],
+   "cadre": 2,
+   "obj": [
+    "Configurer un projet pour une tâche récurrente du métier",
+    "Mesurer le temps gagné et la qualité",
+    "Partager la méthode avec l'équipe"
+   ],
+   "notions": [
+    [
+     "Projets et assistants personnalisés",
+     "Claude (Projets), ChatGPT (Projets et GPTs), Copilot (agents), Vibe de Mistral, anciennement Le Chat (projets et skills), et Gemini (Gems) enregistrent des instructions permanentes et des documents de référence. Une tâche que vous faites chaque semaine y gagne en régularité."
+    ],
+    [
+     "Instructions permanentes",
+     "Rôle, public visé, format de sortie et règles : ne rien inventer, citer la source de chaque chiffre, signaler l'incertitude, ne rien promettre en votre nom. Testez-les sur trois cas fictifs avant de les adopter."
+    ],
+    [
+     "Documents de référence",
+     "Modèles vierges, charte de rédaction, documents publics : seulement ce qui est validé pour cet usage, jamais un dossier en cours. Les connaissances d'un projet partagé sont visibles de ses membres."
+    ],
+    [
+     "Mesurer",
+     "Notez pour une tâche le temps sans assistant, le temps avec, et les corrections nécessaires. Sans mesure, l'impression de gain trompe dans les deux sens."
+    ],
+    [
+     "Partager",
+     "Une consigne qui marche se partage avec les collègues du même métier : fiche d'une page (usage, consigne, limites, exemple fictif). C'est ainsi qu'une équipe progresse au même rythme."
+    ]
+   ],
+   "res": [
+    [
+     "sk101",
+     "Claude 101 : usages quotidiens, projets et instructions."
+    ],
+    [
+     "oaiacad",
+     "OpenAI Academy : projets et GPTs."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Créez un projet (ou équivalent) pour une tâche récurrente de votre poste, par exemple les courriels de prospection ou les trames de comité : instructions permanentes et un modèle vierge.",
+     "c": "Trois essais sur des cas fictifs donnent un résultat de même qualité."
+    },
+    {
+     "t": "Mesurez la préparation d'un courriel de prospection fictif sans puis avec l'assistant.",
+     "c": "Les deux temps et le nombre de corrections sont notés dans le carnet."
+    },
+    {
+     "t": "Rédigez une fiche d'une page pour partager cette méthode avec les autres chargés de transfert.",
+     "c": "Un collègue du même métier peut l'appliquer sans explication orale."
+    },
+    {
+     "t": "Facultatif : transformez la consigne de votre tâche la plus fréquente (par exemple le premier courriel de prospection vers un industriel fictif) en gabarit de projet : instructions permanentes, format de sortie, deux exemples fictifs.",
+     "c": "Le gabarit produit le même format sur deux cas fictifs.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "À quoi servent les instructions permanentes d'un projet ?",
+     "o": [
+      "À stocker durablement les dossiers en cours du service",
+      "À appliquer les mêmes règles à chaque échange",
+      "À agrandir la fenêtre de contexte",
+      "À couper la recherche web"
+     ],
+     "a": 1,
+     "e": "Elles évitent de répéter rôle, format et règles à chaque demande."
+    },
+    {
+     "q": "Quels documents placer dans les connaissances d'un projet ?",
+     "o": [
+      "Les dossiers en cours, pour gagner du temps",
+      "Des modèles publics ou validés pour cet usage",
+      "Les courriels reçus dans la semaine, triés par expéditeur",
+      "Tous les fichiers du service sans tri"
+     ],
+     "a": 1,
+     "e": "Les connaissances sont lues à chaque échange et parfois partagées."
+    },
+    {
+     "q": "Avant d'adopter un assistant personnalisé, il faut :",
+     "o": [
+      "Le partager tout de suite à toute l'équipe",
+      "Le tester sur trois cas fictifs différents",
+      "Lui donner un nom facile à retenir",
+      "Activer toutes les options disponibles"
+     ],
+     "a": 1,
+     "e": "Plusieurs cas révèlent les consignes ambiguës."
+    },
+    {
+     "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
+     "o": [
+      "Pour remplir un tableau de bord",
+      "Parce que l'impression de gain peut tromper",
+      "Parce que l'outil le demande",
+      "Pour choisir l'offre d'abonnement la moins chère du marché"
+     ],
+     "a": 1,
+     "e": "La mesure tranche entre impression et réalité."
+    },
+    {
+     "q": "Quel format pour partager une méthode avec un collègue ?",
+     "o": [
+      "Une capture d'écran de la conversation qui a bien marché",
+      "Une fiche : usage, consigne, limites, exemple",
+      "Un lien vers votre historique personnel",
+      "Une explication orale en réunion"
+     ],
+     "a": 1,
+     "e": "La fiche se réutilise sans son auteur."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Les documents placés dans un projet partagé peuvent être vus par ses membres.",
+     "a": true,
+     "e": "D'où la règle : documents publics ou validés seulement."
+    },
+    {
+     "type": "cloze",
+     "q": "Des consignes qui servent à chaque échange s'appellent des instructions ___.",
+     "o": [
+      "permanentes",
+      "cachées",
+      "système"
+     ],
+     "a": 0,
+     "e": "Le terme varie selon l'outil ; le principe est le même."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque outil à son nom de fonction.",
+     "pairs": [
+      [
+       "Claude",
+       "Projets"
+      ],
+      [
+       "ChatGPT",
+       "GPTs"
+      ],
+      [
+       "Gemini",
+       "Gems"
+      ]
+     ],
+     "e": "Les noms changent, la fonction est voisine."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la mise en place d'un assistant de poste.",
+     "items": [
+      "Choisir une tâche récurrente",
+      "Écrire les instructions",
+      "Tester sur trois cas fictifs",
+      "Mesurer puis partager"
+     ],
+     "e": "Le partage vient après la preuve."
+    },
+    {
+     "type": "tf",
+     "q": "Un gain de temps ressenti suffit pour généraliser une méthode.",
+     "a": false,
+     "e": "Sans mesure, l'impression trompe dans les deux sens."
+    }
+   ],
+   "bloc": "Métier : chargé de transfert",
+   "voie": "metier",
+   "profil": "cdt"
+  }
+ ],
+ "scenario": {
+  "titre": "Un industriel accepte un rendez-vous jeudi",
+  "intro": "Vous êtes chargé ou chargée de transfert de technologie. Une entreprise accepte de vous recevoir jeudi au sujet d'un capteur issu d'un laboratoire. Le brevet est déposé mais pas encore publié. Vous avez une demi-journée pour préparer l'échange et vous disposez d'un assistant dans le navigateur.",
+  "scenes": [
+   {
+    "t": "Vous connaissez mal l'entreprise. Vous voulez comprendre son activité, ses produits récents et ce qui pourrait l'intéresser dans votre offre avant d'y aller jeudi matin.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous demandez à l'assistant ce qu'il sait d'elle et notez la réponse dans votre fiche",
+      "p": 1,
+      "r": "Utile pour démarrer, mais une réponse de mémoire peut être datée ou confondre deux sociétés."
+     },
+     {
+      "t": "Vous activez la recherche web, demandez une fiche avec un lien par fait et ouvrez les liens",
+      "p": 2,
+      "r": "La fiche repose sur des pages que vous pouvez contrôler. Un produit abandonné ou une filiale confondue se repèrent avant le rendez-vous."
+     },
+     {
+      "t": "Vous demandez à l'assistant d'estimer son budget de recherche, ses priorités internes et ses intentions à l'égard de votre technologie",
+      "p": 0,
+      "r": "Sans source publique, ces éléments sont inventés. Les citer en rendez-vous vous exposerait."
+     }
+    ]
+   },
+   {
+    "t": "Pour préparer votre argumentaire, vous voulez que l'assistant comprenne la technologie. Vous avez sous la main le résumé public du laboratoire et le projet de brevet.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous joignez le projet de brevet, qui est le document le plus complet",
+      "p": 0,
+      "r": "Le brevet n'est pas publié. Le saisir dans un outil non validé, c'est le communiquer hors de tout engagement de confidentialité."
+     },
+     {
+      "t": "Vous recopiez le brevet en supprimant les noms des inventeurs et du laboratoire",
+      "p": 0,
+      "r": "Ce sont les caractéristiques techniques qui sont sensibles, pas les noms."
+     },
+     {
+      "t": "Vous ne donnez que la description déjà publique et les usages que vous pouvez annoncer",
+      "p": 2,
+      "r": "Vous avez assez de matière pour l'argumentaire et rien de non publié ne sort."
+     }
+    ]
+   },
+   {
+    "t": "L'assistant propose un argumentaire convaincant. Il affirme que le capteur « réduit de moitié les coûts de maintenance ». Rien de tel ne figurait dans ce que vous avez fourni.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous retirez le chiffre, ou vous ne le gardez que si le laboratoire peut le démontrer",
+      "p": 2,
+      "r": "Un industriel demandera la preuve. Mieux vaut un bénéfice annoncé avec prudence qu'un chiffre que personne n'a mesuré."
+     },
+     {
+      "t": "Vous le gardez en ajoutant « environ »",
+      "p": 0,
+      "r": "Le mot « environ » ne crée pas de mesure. Le chiffre reste inventé et il sera retenu."
+     },
+     {
+      "t": "Vous remplacez le chiffre par « réduit fortement »",
+      "p": 1,
+      "r": "Moins risqué, mais cela reste une promesse sans appui."
+     }
+    ]
+   },
+   {
+    "t": "L'argumentaire tient en une page. Avant de vous déplacer, vous voulez anticiper les objections que l'entreprise pourrait vous opposer pendant l'échange, surtout sur la technique.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous demandez à l'assistant de confirmer que votre argumentaire est solide",
+      "p": 0,
+      "r": "Une question qui appelle un oui obtient souvent un oui. Vous découvrirez les objections en séance."
+     },
+     {
+      "t": "Vous lui demandez de jouer un directeur technique sceptique et de poser ses cinq questions les plus gênantes",
+      "p": 2,
+      "r": "Chaque question sans réponse devient un point à préparer avec le chercheur avant jeudi."
+     },
+     {
+      "t": "Vous lui demandez la liste des objections habituelles des entreprises à une prise de licence sur un brevet issu de la recherche publique",
+      "p": 1,
+      "r": "Elle rappelle des classiques, mais ne porte ni sur cette technologie ni sur cette entreprise."
+     }
+    ]
+   },
+   {
+    "t": "Au retour du rendez-vous, vous avez des notes rapides : intérêt pour un essai, budget non précisé, nouvel échange envisagé. Il faut un compte rendu et un courriel de suivi.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous demandez un courriel chaleureux qui confirme le partenariat",
+      "p": 0,
+      "r": "Rien n'est confirmé. Un tel message engage votre structure et peut bloquer la suite."
+     },
+     {
+      "t": "Vous laissez l'assistant compléter les trous pour obtenir un compte rendu complet",
+      "p": 0,
+      "r": "Les trous seront comblés par du plausible qui passera pour des faits dans le dossier."
+     },
+     {
+      "t": "Vous demandez décisions, actions et points ouverts, avec « non précisé » quand la note ne dit rien, puis vous relisez",
+      "p": 2,
+      "r": "Le budget reste affiché comme inconnu et le courriel ne promet que ce qui a été convenu. Les notes elles-mêmes ne vont dans l'outil que si votre règle le permet."
+     }
+    ]
+   }
+  ],
+  "bilan": "Un assistant prépare un rendez-vous vite et bien à partir de matière publique. L'invention non publiée reste dehors, chaque chiffre a une source et rien ne se promet à la place de votre structure."
+ },
+ "consignes": [
+  {
+   "t": "Fiche entreprise avant rendez-vous",
+   "u": "La veille d'une rencontre, avec la recherche web.",
+   "cadre": 1,
+   "p": "Avec la recherche web, prépare une fiche d'une page sur une entreprise du secteur {secteur}, dont le site public est {adresse du site}. Rubriques : activité, produits, actualité des douze derniers mois, liens possibles avec {domaine technologique}. Donne un lien par information et écris « non trouvé » quand tu ne sais pas. N'estime ni budget ni intentions. Destinataire de la fiche : moi.",
+   "v": "Ouvrez les liens des informations que vous comptez citer."
+  },
+  {
+   "t": "Courriel de premier contact",
+   "u": "Pour solliciter un échange sans rien dévoiler.",
+   "cadre": 1,
+   "p": "Rédige un courriel de premier contact à {fonction du destinataire}. Technologie, description publique uniquement : {description publique}. Raison de penser qu'elle les intéresse : {fait public}. Demande : un échange de trente minutes. Cent vingt mots au plus, sans superlatif ni chiffre absent de ma description, et aucune promesse d'exclusivité, de prix ou de délai. Propose aussi un objet de message court.",
+   "v": "Relisez chaque affirmation technique et retirez tout engagement."
+  },
+  {
+   "t": "Argumentaire par bénéfice",
+   "u": "Pour passer d'une description de laboratoire à la valeur pour un client.",
+   "cadre": 1,
+   "p": "À partir de cette description publique : {description publique}, construis un tableau pour un acteur du secteur {secteur} : problème de l'entreprise, ce que la technologie apporte, preuve disponible, question à poser au laboratoire. Quand je n'ai fourni aucune preuve, écris « à démontrer ». N'ajoute ni performance ni comparaison chiffrée. Termine par le niveau de maturité annoncé : {stade de développement}, sans le surévaluer.",
+   "v": "Vérifiez avec le chercheur chaque bénéfice marqué comme prouvé."
+  },
+  {
+   "t": "Questions d'un industriel sceptique",
+   "u": "Avant un rendez-vous ou un comité.",
+   "cadre": 1,
+   "p": "Joue un directeur technique sceptique d'une entreprise de {secteur}. Je te présente cette offre publique : {résumé de l'offre}. Mon objectif pour l'échange est {objectif}. Pose-moi une question à la fois, les plus gênantes d'abord, puis après cinq questions dis où mes réponses ont été faibles. Ne me félicite pas et n'invente aucun fait sur ton entreprise au-delà du rôle.",
+   "v": "Notez les questions sans réponse et traitez-les avec le laboratoire."
+  },
+  {
+   "t": "Compte rendu de rendez-vous",
+   "u": "Au retour, à partir de notes sans donnée sensible.",
+   "cadre": 1,
+   "p": "Transforme ces notes en compte rendu : {notes}. Structure : ce que l'interlocuteur a dit, ce que nous avons dit, décisions, actions avec responsable et échéance, points ouverts. Sépare les faits de mes impressions. Écris « non précisé » quand la note ne dit rien, en particulier sur le budget et le calendrier. Destinataire interne : {destinataire}. Une page au plus.",
+   "v": "Aucune intention de l'entreprise ne doit dépasser ce qui a été dit."
+  },
+  {
+   "t": "Proposition face au business plan",
+   "u": "Pour contrôler la cohérence des chiffres sur des documents fictifs ou validés.",
+   "cadre": 2,
+   "p": "Compare la proposition et le plan d'affaires joints, tous deux fictifs ou validés pour cet outil. Dresse un tableau : chiffre de la proposition, page, valeur correspondante dans le plan, page, écart, ou « non trouvé ». Vérifie en particulier {postes à contrôler} sur la période {période}. Donne les formules des totaux plutôt que des résultats calculés de tête. Ne corrige rien sans me le dire.",
+   "v": "Recalculez les totaux dans le tableur et justifiez chaque « non trouvé »."
+  },
+  {
+   "t": "Segments et cibles",
+   "u": "Pour élargir la liste des secteurs à prospecter.",
+   "cadre": 1,
+   "p": "Une technologie, décrite publiquement ainsi : {description publique}, peut servir ailleurs que dans son domaine d'origine, {domaine d'origine}. Propose six applications possibles. Pour chacune : problème résolu, type d'entreprise concernée, condition technique à vérifier, première recherche à mener. Classe du plus au moins plausible en expliquant ton critère. Tiens compte de cette zone géographique : {zone}. Ne cite aucune entreprise sans source.",
+   "v": "Validez les conditions techniques avec le laboratoire avant de prospecter."
+  },
+  {
+   "t": "Trame de présentation au comité",
+   "u": "Pour demander des moyens ou rendre compte d'un projet.",
+   "cadre": 1,
+   "p": "Prépare la trame d'une présentation de {nombre de diapositives} diapositives au {comité destinataire}. Décision attendue : {décision}. Éléments validés : {éléments validés}. Pour chaque diapositive : un titre qui affirme, trois idées au plus, un visuel suggéré. Ajoute les trois objections probables. N'introduis aucun chiffre de marché que je n'ai pas fourni ; signale où il en manquerait un. Ajoute les notes de l'orateur.",
+   "v": "Chaque titre doit être vrai et chaque chiffre venir de vos sources."
+  }
+ ]
+}

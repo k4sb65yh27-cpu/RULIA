@@ -1,11 +1,11 @@
 import { Mascot } from "@/components/Mascot"
 import { useEffect, useRef, useState } from "react"
 import { motion, useReducedMotion } from "motion/react"
-import { BookOpen, Check, ClipboardCheck, Lock, Star, Trophy } from "lucide-react"
+import { BookOpen, Check, ChevronRight, ClipboardCheck, Compass, Lock, MessagesSquare, Star, Trophy } from "lucide-react"
 import { Drawer, DrawerContent, DrawerDescription, DrawerHeader, DrawerTitle } from "@/components/ui/drawer"
-import { BYID, PROFIL, UNITS, VOIES, profilOf, type Step, type Unit } from "@/lib/content"
+import { BYID, DEFAUT, PROFIL, UNITS, VOIES, profilOf, scenarioOf, type Step, type Unit } from "@/lib/content"
 import { CadreNote } from "@/components/CadreNote"
-import { NAME_NODE, NODE_KINDS, XP, beyondCadre, currentNode, nodeDone, peek, unlocked, useStore, validated, voieOpen, type NodeKind } from "@/lib/store"
+import { NAME_NODE, NODE_KINDS, XP, beyondCadre, fait, currentNode, nodeDone, peek, unlocked, useStore, validated, voieOpen, type NodeKind } from "@/lib/store"
 import { sfx } from "@/lib/sound"
 
 const ICON: Record<NodeKind, typeof Star> = { notions: BookOpen, lecon: Star, ex: ClipboardCheck, exam: Trophy }
@@ -15,8 +15,8 @@ const OFFS = [0, 52, 78, 52, 0, -52, -78, -52]
 
 export type Go = (a: { kind: NodeKind | "guide"; step: Step; tab?: string }) => void
 
-export function PathView({ onGo }: { onGo: Go }) {
-  useStore()
+export function PathView({ onGo, onSituation, onTest }: { onGo: Go; onSituation: (id: string) => void; onTest: () => void }) {
+  const root = useStore()
   const cur = currentNode()
   const [open, setOpen] = useState<{ step: Step; kind: NodeKind } | null>(null)
   const curRef = useRef<HTMLButtonElement>(null)
@@ -28,7 +28,24 @@ export function PathView({ onGo }: { onGo: Go }) {
   let n = 0
   return (
     <div className="mx-auto w-full max-w-xl pb-10 lg:pt-4">
+      <nav aria-label="Aller à une voie" className="mx-4 mt-4 grid grid-cols-3 gap-2">
+        {VOIES.map((v) => (
+          <button key={v.id} type="button" className="min-h-11 rounded-xl border-2 border-b-4 border-line bg-card text-sm font-extrabold" onClick={() => document.getElementById(`voie-${v.id}`)?.scrollIntoView({ block: "start", behavior: "auto" })}>
+            {v.nom}
+          </button>
+        ))}
+      </nav>
       <Nouveautes />
+      {!root.state.defis["test:socle"] && !UNITS.some((u) => u.steps.some(validated)) && (
+        <button type="button" onClick={onTest} className="tile mx-4 mt-4 !w-auto">
+          <Compass className="size-7 shrink-0 text-teal" aria-hidden="true" />
+          <span className="flex-1">
+            <span className="block font-black">Déjà à l'aise avec un assistant ?</span>
+            <span className="block text-sm font-semibold text-muted-foreground">Un test de 5 à 8 minutes vous évite les étapes déjà acquises.</span>
+          </span>
+          <ChevronRight className="size-5 shrink-0" aria-hidden="true" />
+        </button>
+      )}
       {UNITS.map((u, ui) => (
         <section key={u.name} aria-label={`Bloc ${u.name}`} className="mb-8">
           {u.steps[0].voie !== UNITS[ui - 1]?.steps[0].voie && <VoieIntro voie={u.steps[0].voie} />}
@@ -79,6 +96,9 @@ export function PathView({ onGo }: { onGo: Go }) {
               </div>
             )
           })}
+          {u.steps[0].voie !== UNITS[ui + 1]?.steps[0].voie && ["socle", "metier"].includes(u.steps[0].voie) && (
+            <SituationTile id={u.steps[0].voie === "socle" ? "socle" : PROFIL || DEFAUT} onOpen={onSituation} />
+          )}
         </section>
       ))}
 
@@ -91,14 +111,29 @@ export function PathView({ onGo }: { onGo: Go }) {
   )
 }
 
+function SituationTile({ id, onOpen }: { id: string; onOpen: (id: string) => void }) {
+  const sc = scenarioOf(id)
+  if (!sc) return null
+  return (
+    <button type="button" onClick={() => onOpen(id)} className="tile mx-4 mt-16 !w-auto" data-state={fait(`sim:${id}`) ? "good" : undefined}>
+      <MessagesSquare className="size-7 shrink-0" aria-hidden="true" />
+      <span className="flex-1">
+        <span className="block text-sm font-bold opacity-75">Mise en situation{fait(`sim:${id}`) ? " · terminée" : ` · +${XP.sim} XP`}</span>
+        <span className="block font-black">{sc.titre}</span>
+      </span>
+      <ChevronRight className="size-5 shrink-0" aria-hidden="true" />
+    </button>
+  )
+}
+
 function VoieIntro({ voie }: { voie: string }) {
   const v = VOIES.find((x) => x.id === voie)
   if (!v) return null
   const open = voieOpen(voie)
   /* Voie Métier : titre et description du profil choisi. */
-  const p = voie === "metier" ? profilOf(PROFIL || "support") : undefined
+  const p = voie === "metier" ? profilOf(PROFIL || DEFAUT) : undefined
   return (
-    <div className="mx-4 mt-8 mb-2 first:mt-4">
+    <div id={`voie-${voie}`} className="mx-4 mt-8 mb-2 scroll-mt-20 first:mt-4">
       <h2 className="text-2xl font-black">Voie {v.nom}{p ? ` · ${p.court}` : ""}</h2>
       <p className="mt-1 text-[0.95rem] text-muted-foreground">
         {p ? p.voie : v.desc} {!open && <span className="font-extrabold text-foreground">{v.open}</span>}
@@ -109,7 +144,7 @@ function VoieIntro({ voie }: { voie: string }) {
 
 function UnitBanner({ u }: { u: Unit }) {
   const total = u.steps.length
-  const [voie, title] = u.name.includes(" : ") ? u.name.split(" : ") : ["", u.name]
+  const [voie, title] = u.name.includes(" : ") ? u.name.split(" : ") : ["", u.name]
   const done = u.steps.filter(validated).length
   return (
     <div className="sticky top-[60px] z-10 bg-background/95 px-4 pt-3 pb-1 backdrop-blur-sm xl:top-0 xl:pt-5">
@@ -205,11 +240,25 @@ function NodeSheet({ step, kind, onGo }: { step: Step; kind: NodeKind; onGo: Go 
   const done = nodeDone(step, kind)
   const nq = Math.min(10, step.quiz.length + step.drills.length)
   const req = step.ex.filter((e) => !e.opt).length
+  if (x.acquis && !x.passed)
+    return (
+      <div className="mx-auto w-full max-w-md px-5 pb-6">
+        <DrawerHeader className="px-0 text-left">
+          <p className="text-sm font-bold text-muted-foreground">Étape {step.cote} · {step.titre}</p>
+          <DrawerTitle className="text-2xl font-black">Acquise par le test</DrawerTitle>
+          <DrawerDescription className="text-[0.95rem] font-semibold">Vous pouvez quand même suivre la leçon ou passer l'examen : le score figurera dans votre attestation.</DrawerDescription>
+        </DrawerHeader>
+        <div className="grid gap-3">
+          <button type="button" onClick={() => onGo({ kind, step })} className="btn3d w-full">{NAME_NODE[kind] === "Examen de validation" ? "Passer l'examen" : NAME_NODE[kind]}</button>
+          <button type="button" onClick={() => onGo({ kind: "guide", step })} className="min-h-11 font-extrabold text-teal">Guide de l'étape</button>
+        </div>
+      </div>
+    )
   const desc: Record<NodeKind, string> = {
     notions: `${step.notions.length} fiches à lire, une à la fois. +${XP.notions} XP la première fois.`,
-    lecon: `${nq} questions, 5 vies. +${XP.lesson} XP par bonne réponse au premier essai.${x.lessons ? ` Leçons terminées : ${x.lessons}.` : ""}`,
+    lecon: `${nq} questions, 5 vies. +${XP.lesson} XP par bonne réponse au premier essai.${x.lessons ? ` Leçons terminées : ${x.lessons}.` : ""}`,
     ex: `${req} exercice${req > 1 ? "s" : ""} obligatoire${req > 1 ? "s" : ""} à faire hors de l'application, puis à cocher. +${XP.ex} XP chacun.`,
-    exam: `${step.quiz.length} questions, réussite à 80 %. +${XP.exam} XP, +${XP.perfect} XP sans faute.${x.best ? ` Meilleur score : ${Math.round(x.best * 100)} %.` : ""}`,
+    exam: `${step.quiz.length} questions, réussite à 80 %. +${XP.exam} XP, +${XP.perfect} XP sans faute.${x.best ? ` Meilleur score : ${Math.round(x.best * 100)} %.` : ""}`,
   }
   const cta: Record<NodeKind, string> = {
     notions: done ? "Relire" : "Lire les notions",
@@ -257,14 +306,14 @@ const NOUVEAUTES = [
     avant: "so10",
     cible: "so11",
     texte:
-      "Deux étapes s'ajoutent à la fin du Socle : S11, obtenir le bon résultat en un minimum d'échanges, et S12, gérer ses tokens et ses limites d'usage. Vos acquis sont conservés. Les compétences Formuler, Dialoguer, Comprendre et Organiser comptent désormais ces étapes pour le niveau Autonomie. Le glossaire passe aussi à 69 termes.",
+      "Deux étapes s'ajoutent à la fin du Socle : S11, obtenir le bon résultat en un minimum d'échanges, et S12, gérer ses tokens et ses limites d'usage. Vos acquis sont conservés. Les compétences Formuler, Dialoguer, Comprendre et Organiser comptent désormais ces étapes pour le niveau Autonomie. Le glossaire passe aussi à 69 termes.",
   },
   {
     cle: "parcours-ia-nouveautes-2026-12-03",
     avant: "so12",
     cible: "so13",
     texte:
-      "Une étape s'ajoute à la fin du Socle : S13, les réflexes qui changent le résultat (corriger à la source, ne pas souffler la réponse, marquer le texte collé, savoir ce qui sort de la conversation, contourner les détecteurs d'IA). Vos acquis sont conservés. Les compétences Dialoguer, Vérifier et Protéger comptent désormais cette étape pour le niveau Autonomie. Quatre défis et trois termes du glossaire s'ajoutent.",
+      "Une étape s'ajoute à la fin du Socle : S13, les réflexes qui changent le résultat (corriger à la source, ne pas souffler la réponse, marquer le texte collé, savoir ce qui sort de la conversation, contourner les détecteurs d'IA). Vos acquis sont conservés. Les compétences Dialoguer, Vérifier et Protéger comptent désormais cette étape pour le niveau Autonomie. Quatre défis et trois termes du glossaire s'ajoutent.",
   },
 ]
 const vue = (cle: string) => {

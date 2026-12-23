@@ -12,9 +12,9 @@ const [out, url, w, scheme] = [process.argv[2], process.argv[3], +process.argv[4
   await p.goto(url); await p.waitForTimeout(1000); await prep(p);
   const nav = () => p.getByRole('navigation', { name: 'Navigation principale' });
   const shot = async (n) => { await p.waitForTimeout(600); const sw = await p.evaluate(() => document.documentElement.scrollWidth); if (sw > w) errs.push(`débordement ${n}: ${sw}`); await p.screenshot({ path: `${out}/${w}_${scheme}_${n}.png` }); };
-  for (const [t, n] of [['Réviser', 'reviser'], ['Glossaire', 'glossaire'], ['Profil', 'profil']]) { await nav().getByRole('button', { name: new RegExp('^' + t) }).click(); await shot(n); }
+  for (const [t, n] of [["S'exercer", 'reviser'], ['Ressources', 'glossaire'], ['Profil', 'profil']]) { await nav().getByRole('button', { name: new RegExp(t) }).click(); await shot(n); }
   await p.getByRole('textbox').first().isVisible().catch(() => {});
-  await nav().getByRole('button', { name: /^Glossaire/ }).click(); await p.waitForTimeout(400);
+  await nav().getByRole('button', { name: /^Ressources/ }).click(); await p.getByRole('button', { name: 'Glossaire', exact: true }).click(); await p.waitForTimeout(400);
   await p.getByRole('button', { name: /Token/ }).first().click(); await shot('glossaire_ouvert');
   await nav().getByRole('button', { name: /^Parcours/ }).click(); await p.waitForTimeout(500);
   await p.getByRole('button', { name: /Notions/ }).first().click(); await shot('tiroir');

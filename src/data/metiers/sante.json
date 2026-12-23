@@ -1,0 +1,1119 @@
+{
+ "steps": [
+  {
+   "id": "sante1",
+   "cote": "M1",
+   "titre": "Écrire aux familles et aux patients en langage simple",
+   "duree": "40 min",
+   "comp": [
+    "produire",
+    "formuler"
+   ],
+   "obj": [
+    "Faire rédiger un courrier type à partir d'une situation sans personne identifiable",
+    "Obtenir une information claire pour un lecteur peu à l'aise avec l'écrit",
+    "Vérifier ce que le message affirme ou promet avant qu'il parte"
+   ],
+   "notions": [
+    [
+     "Aucune donnée de patient",
+     "Une donnée de santé est une donnée sensible au sens du RGPD. Dans un outil non validé par votre établissement, rien sur un patient ou un usager réel, même sans son nom : un âge, une pathologie, un service et une date suffisent souvent à reconnaître quelqu'un."
+    ],
+    [
+     "Décrire la situation type",
+     "Partez du courrier que vous envoyez souvent, pas d'un dossier. « Rédigez un message aux familles d'un service de soins de suite pour annoncer de nouveaux horaires de visite. Ton posé, phrases courtes, cent vingt mots, avec un contact entre crochets. » Vous complétez les crochets hors de l'outil."
+    ],
+    [
+     "Demander un langage simple",
+     "Indiquez qui lira : une personne âgée, un aidant fatigué, un parent qui maîtrise mal le français. Demandez une idée par phrase, des mots courants, les actions à faire dans l'ordre, et chaque terme médical expliqué entre parenthèses. Puis relisez : simplifier peut changer le sens."
+    ],
+    [
+     "Ce qui ne part pas sans vous",
+     "L'assistant ajoute volontiers une phrase rassurante, un délai de rappel ou un conseil de santé. « Tout se passera bien » ou « vous serez rappelé demain » vous engagent. Supprimez ce que personne n'a décidé, et renvoyez les questions médicales vers le soignant compétent."
+    ],
+    [
+     "Traduction et interprétariat",
+     "L'assistant peut préparer une version en langue étrangère d'une information générale, comme un plan d'accès ou une consigne d'accueil. Pour un consentement, une annonce ou une consigne de soin, passez par les solutions d'interprétariat de l'établissement : une erreur de sens peut nuire à la personne."
+    ]
+   ],
+   "res": [
+    [
+     "cnil",
+     "Les repères de la CNIL sur l'intelligence artificielle et les données personnelles."
+    ],
+    [
+     "cnilaff",
+     "Une affiche pour rappeler à l'équipe les bons réflexes de vie privée."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Faites rédiger un message aux familles sur un changement d'horaires de visite, avec des contacts entre crochets.",
+     "c": "Le message tient en cent vingt mots et ne contient aucune personne, aucun service réel ni aucune promesse non décidée."
+    },
+    {
+     "t": "Collez une consigne publique ou fictive de préparation à un examen et demandez une version en langage simple.",
+     "c": "Vous avez comparé les deux versions ligne par ligne : aucune étape, aucune durée ni aucune interdiction n'a changé."
+    },
+    {
+     "t": "Facultatif : faites produire deux variantes du même message, l'une pour un proche, l'autre pour un partenaire professionnel.",
+     "c": "Vous pouvez dire ce qui change entre les deux et pourquoi.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Vous voulez une réponse à une famille mécontente. Que donnez-vous à l'assistant ?",
+     "o": [
+      "Le courriel reçu, après avoir effacé le nom de famille",
+      "Le courriel entier avec la mention « confidentiel »",
+      "La situation type, sans aucun élément identifiant",
+      "Les transmissions de la semaine pour le contexte"
+     ],
+     "a": 2,
+     "e": "Effacer un nom ne suffit pas : les détails du récit désignent encore la personne."
+    },
+    {
+     "q": "Comment obtenir un texte lisible par une personne peu à l'aise avec l'écrit ?",
+     "o": [
+      "Décrire le lecteur et exiger phrases courtes, mots courants, actions dans l'ordre",
+      "Demander un texte « professionnel et complet »",
+      "Demander de tout réunir en un seul paragraphe dense, pour que la personne n'ait qu'un bloc à lire",
+      "Réduire la police"
+     ],
+     "a": 0,
+     "e": "Le lecteur décrit et les règles précises guident bien mieux qu'un adjectif."
+    },
+    {
+     "q": "L'assistant ajoute « un soignant vous rappellera dans la journée ». Que faites-vous ?",
+     "o": [
+      "Vous gardez la phrase, elle rassure la famille",
+      "Vous la retirez sauf si ce rappel est réellement organisé",
+      "Vous écrivez « dans la journée si possible »",
+      "Vous demandez à l'assistant si ce délai lui paraît réaliste pour un service comme le vôtre"
+     ],
+     "a": 1,
+     "e": "Un délai écrit devient une attente que l'équipe devra tenir."
+    },
+    {
+     "q": "Pour quel document la traduction par l'assistant est-elle à exclure ?",
+     "o": [
+      "Un plan d'accès au bâtiment",
+      "Une affiche sur les horaires de la cafétéria et de l'accueil",
+      "Une invitation à la fête du service",
+      "Le recueil d'un consentement aux soins"
+     ],
+     "a": 3,
+     "e": "Un consentement engage la personne : il passe par les voies d'interprétariat prévues."
+    },
+    {
+     "q": "Après une simplification, que vérifiez-vous en premier ?",
+     "o": [
+      "Que les consignes, durées et interdictions sont restées les mêmes",
+      "Que le texte est plus court que l'original",
+      "Que le ton est chaleureux, que la mise en page est aérée et que le message donne envie d'être lu",
+      "Que chaque phrase commence par « vous »"
+     ],
+     "a": 0,
+     "e": "Une simplification peut faire disparaître une condition ou inverser une consigne."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Retirer le nom suffit pour confier la situation d'un patient à un assistant non validé.",
+     "a": false,
+     "e": "Âge, pathologie, date et lieu peuvent suffire à l'identifier."
+    },
+    {
+     "type": "cloze",
+     "q": "Dans un courrier type, les éléments propres à la personne restent entre ___ et se remplissent hors de l'outil.",
+     "o": [
+      "crochets",
+      "lignes",
+      "majuscules"
+     ],
+     "a": 0,
+     "e": "La trame sort de l'assistant ; les données, elles, n'y entrent pas."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'un courrier type.",
+     "items": [
+      "Décrire le lecteur et la situation type",
+      "Faire rédiger un premier jet",
+      "Retirer ce que personne n'a décidé",
+      "Compléter les crochets hors de l'outil"
+     ],
+     "e": "Les données de la personne n'arrivent qu'à la fin, dans votre logiciel."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque consigne à son effet.",
+     "pairs": [
+      [
+       "Une idée par phrase",
+       "Lecture plus facile"
+      ],
+      [
+       "Contact entre crochets",
+       "Aucune donnée réelle saisie"
+      ],
+      [
+       "Cent vingt mots",
+       "Message tenant sur une page"
+      ]
+     ],
+     "e": "Une consigne précise règle un problème précis."
+    },
+    {
+     "type": "tf",
+     "q": "Une information générale sur l'accès au service peut être préparée avec l'assistant.",
+     "a": true,
+     "e": "Elle ne porte sur personne ; elle se relit comme tout document diffusé."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à retirer avant l'envoi.",
+     "ctx": "Vous avez demandé un message aux familles : à partir de lundi, les visites ont lieu de 14 h à 19 h. Rien d'autre n'a été décidé.",
+     "seg": [
+      "Madame, Monsieur,",
+      "à partir de lundi, les visites ont lieu de 14 h à 19 h.",
+      "En dehors de ces horaires, des dérogations seront accordées sur simple demande.",
+      "Pour toute question, contactez l'accueil au [numéro]."
+     ],
+     "a": 2,
+     "e": "Aucune dérogation n'a été décidée : la phrase crée un droit que l'équipe devrait ensuite refuser ou assumer."
+    }
+   ],
+   "bloc": "Métier : santé et social",
+   "voie": "metier",
+   "profil": "sante",
+   "cadre": 1
+  },
+  {
+   "id": "sante2",
+   "cote": "M2",
+   "titre": "Lire un protocole ou une recommandation",
+   "duree": "45 min",
+   "comp": [
+    "produire",
+    "verifier"
+   ],
+   "obj": [
+    "Faire extraire d'un document publié ce qui concerne votre poste",
+    "Obtenir un tableau qui renvoie au passage exact",
+    "Repérer ce que le document ne dit pas"
+   ],
+   "notions": [
+    [
+     "Des documents publiés seulement",
+     "Recommandations de la Haute Autorité de santé, guides d'une agence sanitaire, référentiels en accès libre : ces textes peuvent être joints. Un protocole interne ne l'est que si votre établissement l'autorise pour cet outil. Un compte rendu ou une prescription, jamais dans un outil non validé."
+    ],
+    [
+     "Un tableau avec citations",
+     "Ne demandez pas un résumé, demandez un tableau. « À partir du document joint, listez les actions attendues : qui, quand, quoi, et la phrase exacte avec sa page. Écrivez « non précisé » quand le texte ne le dit pas. » Chaque ligne se contrôle alors en quelques secondes."
+    ],
+    [
+     "Retrouver chaque passage",
+     "Une citation peut être reformulée, raccourcie ou tirée d'une autre partie. Cherchez-la dans le document d'origine avec la fonction de recherche. Regardez aussi les tableaux, les encadrés et les notes de bas de page : ils se lisent mal et portent souvent les exceptions."
+    ],
+    [
+     "Comparer deux versions",
+     "Pour une mise à jour, joignez les deux textes publiés et demandez ce qui est ajouté, supprimé ou modifié, avec les deux formulations côte à côte. Vérifiez la date de chaque version sur le site de l'éditeur : l'assistant ne sait pas laquelle est en vigueur."
+    ],
+    [
+     "Lire n'est pas appliquer",
+     "L'assistant vous aide à vous repérer dans un texte. Il ne décide ni d'un diagnostic, ni d'une posologie, ni d'une évaluation sociale, et ne dit pas si la recommandation vaut pour une personne donnée. Cette application reste un acte professionnel, dans les limites de votre fonction."
+    ]
+   ],
+   "res": [
+    [
+     "cnilfiches",
+     "Les fiches pratiques de la CNIL sur l'usage de l'IA et des données."
+    ],
+    [
+     "gemsrc",
+     "Comment afficher les sources d'une réponse dans Gemini et la vérifier."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Joignez une recommandation publiée sur un sujet de votre pratique et demandez le tableau qui, quand, quoi, avec citation et page.",
+     "c": "Cinq lignes ont été retrouvées mot pour mot dans le document."
+    },
+    {
+     "t": "Demandez ce que le document ne précise pas et qu'une équipe devrait pourtant décider.",
+     "c": "Au moins une absence est confirmée par votre propre lecture, ou vous avez montré qu'elle était traitée."
+    },
+    {
+     "t": "Facultatif : comparez deux versions publiées d'un même guide.",
+     "c": "Chaque différence annoncée a été vérifiée dans les deux textes.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Quel document pouvez-vous joindre à un assistant non validé ?",
+     "o": [
+      "Une recommandation nationale en accès libre",
+      "Un compte rendu d'hospitalisation sans le nom",
+      "Une synthèse sociale dont les initiales sont changées",
+      "La feuille de transmissions de la nuit"
+     ],
+     "a": 0,
+     "e": "Seul le texte public ne porte sur aucune personne."
+    },
+    {
+     "q": "Quelle demande rend la vérification la plus rapide ?",
+     "o": [
+      "Résumez ce document en dix lignes",
+      "Dites-moi tout ce qu'il faut retenir de ce texte pour mon service, avec vos conseils pour l'appliquer",
+      "Faites un tableau avec la phrase exacte et la page pour chaque action",
+      "Expliquez ce document simplement"
+     ],
+     "a": 2,
+     "e": "La citation et la page transforment la relecture en contrôle ligne par ligne."
+    },
+    {
+     "q": "Une citation du tableau est introuvable dans le document. Que faites-vous ?",
+     "o": [
+      "Vous la gardez, le sens est plausible",
+      "Vous demandez à l'assistant de confirmer que la phrase figure bien dans le document joint",
+      "Vous la notez comme « probable »",
+      "Vous écartez la ligne tant que le passage n'est pas retrouvé"
+     ],
+     "a": 3,
+     "e": "Une confirmation de l'assistant n'est pas une preuve ; seul le document l'est."
+    },
+    {
+     "q": "Comment savoir quelle version d'une recommandation est en vigueur ?",
+     "o": [
+      "En le demandant à l'assistant, qui a lu les deux",
+      "En vérifiant sur le site de l'organisme qui la publie",
+      "En prenant le fichier le plus long des deux",
+      "En gardant celle qui circule déjà dans le service et que les collègues connaissent"
+     ],
+     "a": 1,
+     "e": "Le site de l'éditeur indique les mises à jour et les retraits."
+    },
+    {
+     "q": "Un collègue demande si la recommandation s'applique à une personne précise. Qui répond ?",
+     "o": [
+      "L'assistant, à partir du tableau",
+      "L'assistant, si on lui donne l'âge et les antécédents",
+      "Le professionnel compétent, au vu de la situation",
+      "La personne qui a fait le résumé du document"
+     ],
+     "a": 2,
+     "e": "L'application à une personne relève du jugement clinique ou social, pas de l'outil."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Une citation fournie par l'assistant se vérifie dans le document d'origine.",
+     "a": true,
+     "e": "Elle peut être reformulée ou tirée d'un autre passage."
+    },
+    {
+     "type": "cloze",
+     "q": "Quand le texte ne répond pas, l'assistant doit écrire « ___ » au lieu de compléter.",
+     "o": [
+      "à deviner",
+      "non précisé",
+      "habituellement"
+     ],
+     "a": 1,
+     "e": "Sans cette règle, il comble les vides avec des généralités."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la lecture d'une recommandation avec l'assistant.",
+     "items": [
+      "Vérifier la version sur le site de l'éditeur",
+      "Joindre le document publié",
+      "Demander le tableau avec citations",
+      "Retrouver les passages dans le texte"
+     ],
+     "e": "On s'assure d'abord de lire le bon texte."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque demande à ce qu'elle permet.",
+     "pairs": [
+      [
+       "Phrase exacte et page",
+       "Contrôle rapide"
+      ],
+      [
+       "Colonne « qui »",
+       "Répartition des rôles"
+      ],
+      [
+       "Ce qui n'est pas précisé",
+       "Points à décider en équipe"
+      ]
+     ],
+     "e": "Chaque colonne du tableau sert à quelque chose."
+    },
+    {
+     "type": "tf",
+     "q": "L'assistant peut fixer la posologie d'un traitement à partir d'un protocole joint.",
+     "a": false,
+     "e": "La posologie relève de la prescription et du professionnel habilité."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à vérifier avant de diffuser.",
+     "ctx": "Guide fictif joint : « La chambre est aérée chaque jour. Les poignées de porte sont désinfectées matin et soir. La fréquence pour les télécommandes n'est pas précisée. »",
+     "seg": [
+      "La chambre est aérée chaque jour.",
+      "Les poignées de porte sont désinfectées matin et soir.",
+      "Les télécommandes sont désinfectées une fois par jour.",
+      "Ces points peuvent être repris dans la fiche d'entretien."
+     ],
+     "a": 2,
+     "e": "Le guide ne donne aucune fréquence pour les télécommandes : l'assistant l'a inventée."
+    }
+   ],
+   "bloc": "Métier : santé et social",
+   "voie": "metier",
+   "profil": "sante",
+   "cadre": 2
+  },
+  {
+   "id": "sante3",
+   "cote": "M3",
+   "titre": "Chercher une information de santé et la vérifier",
+   "duree": "45 min",
+   "comp": [
+    "verifier",
+    "dialoguer"
+   ],
+   "obj": [
+    "Formuler une recherche précise sans donnée de personne",
+    "Remonter jusqu'à la source officielle",
+    "Distinguer ce qui est établi de ce qui reste à confirmer"
+   ],
+   "notions": [
+    [
+     "La question sans la personne",
+     "Posez la question générale, pas le cas. « Quelles sources officielles françaises décrivent la conservation d'un vaccin après ouverture ? Donnez le lien, l'organisme et la date de chaque page. Si vous ne trouvez rien, dites-le. » Aucun âge, traitement ou antécédent d'une personne réelle."
+    ],
+    [
+     "Recherche web obligatoire",
+     "Sans recherche web, l'assistant répond de mémoire : information périmée, référence inventée, produit confondu avec un autre. Activez la recherche, exigez un lien par affirmation et traitez une réponse sans lien comme une rumeur de couloir, à vérifier avant tout usage."
+    ],
+    [
+     "Les sources qui font foi",
+     "Selon le sujet : la base de données publique des médicaments, l'agence du médicament (ANSM), la Haute Autorité de santé, Santé publique France, l'Assurance Maladie, service-public.fr pour les droits, Légifrance pour les textes. Un forum, un site marchand ou un blog ne suffisent pas."
+    ],
+    [
+     "Ouvrir et lire la page",
+     "Un lien peut mener à une page qui dit autre chose, qui concerne un autre pays ou qui a été remplacée. Lisez le passage, la date de mise à jour et le public visé. Une consigne pour l'adulte ne vaut pas forcément pour l'enfant ou la personne enceinte."
+    ],
+    [
+     "Quand transmettre la question",
+     "Interaction, dose, symptôme inquiétant, droit d'une personne à une aide : la recherche prépare la question, elle ne la tranche pas. Adressez-la au pharmacien, au médecin, à l'assistant de service social ou à votre cadre, avec la source trouvée."
+    ]
+   ],
+   "res": [
+    [
+     "shas",
+     "Repères pour l'usage de l'IA en contexte de soins : responsabilité du professionnel, formation, habilitation des systèmes à haut risque, RGPD, analyse d'impact, gouvernance et charte d'établissement."
+    ],
+    [
+     "legi",
+     "Le texte officiel et sa version en vigueur, pour les règles qui touchent votre exercice."
+    ],
+    [
+     "gemsrc",
+     "Comment contrôler les sources données dans une réponse de Gemini."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Avec la recherche web, posez une question générale de santé et demandez lien, organisme et date pour chaque affirmation.",
+     "c": "Chaque lien a été ouvert et le passage correspondant retrouvé."
+    },
+    {
+     "t": "Posez la même question sans recherche web et comparez les deux réponses.",
+     "c": "Au moins une différence ou une absence de source est notée, avec ce que dit la page officielle."
+    },
+    {
+     "t": "Facultatif : préparez la question à transmettre au professionnel compétent.",
+     "c": "La question tient en cinq lignes, cite la source et ne contient aucune donnée de personne.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Quelle formulation est acceptable dans un outil non validé ?",
+     "o": [
+      "Mme X, 84 ans, peut-elle écraser ses comprimés ?",
+      "Un de nos résidents diabétiques refuse son repas depuis hier, que faut-il faire ?",
+      "Voici l'ordonnance sans le nom, y a-t-il un problème ?",
+      "Où trouver la règle officielle sur l'écrasement des comprimés ?"
+     ],
+     "a": 3,
+     "e": "La question porte sur la règle générale, pas sur une personne."
+    },
+    {
+     "q": "Une réponse affirme une durée de conservation sans aucun lien. Que faites-vous ?",
+     "o": [
+      "Vous l'appliquez si elle paraît cohérente",
+      "Vous ne l'utilisez pas avant de l'avoir trouvée dans une source officielle",
+      "Vous demandez à l'assistant s'il en est certain",
+      "Vous la comparez avec votre souvenir de formation et l'appliquez si les deux concordent"
+     ],
+     "a": 1,
+     "e": "Une affirmation sans source vérifiée ne guide aucun acte."
+    },
+    {
+     "q": "Pour une information sur un médicament, où vérifier ?",
+     "o": [
+      "Dans la base de données publique des médicaments",
+      "Sur un forum de patients très fréquenté",
+      "Sur le site d'une pharmacie en ligne bien notée",
+      "Dans la réponse d'un second assistant interrogé à part"
+     ],
+     "a": 0,
+     "e": "La base publique reprend les informations officielles sur le médicament."
+    },
+    {
+     "q": "La page citée existe, mais elle vise les adultes et votre question concerne un enfant. Que concluez-vous ?",
+     "o": [
+      "La consigne s'applique avec une dose réduite",
+      "La consigne vaut pour tous, sauf mention contraire",
+      "La source ne répond pas à votre question",
+      "L'assistant a forcément vérifié le public visé par la page"
+     ],
+     "a": 2,
+     "e": "Le public visé fait partie de l'information."
+    },
+    {
+     "q": "Que joindre à la question transmise au pharmacien ?",
+     "o": [
+      "La conversation complète avec l'assistant",
+      "La question précise et le lien vers la source officielle",
+      "Le résumé de l'assistant, sans le lien",
+      "La réponse de l'assistant, présentée comme un premier avis qu'il suffirait de confirmer"
+     ],
+     "a": 1,
+     "e": "Le pharmacien part de la source, pas de la reformulation."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un lien donné par l'assistant prouve que l'information est exacte.",
+     "a": false,
+     "e": "La page doit être ouverte : elle peut dire autre chose ou dater."
+    },
+    {
+     "type": "cloze",
+     "q": "Sans recherche web, l'assistant répond de ___.",
+     "o": [
+      "la base officielle",
+      "votre dossier",
+      "mémoire"
+     ],
+     "a": 2,
+     "e": "Sa mémoire peut être périmée ou fausse."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la vérification d'une information.",
+     "items": [
+      "Formuler la question générale",
+      "Chercher avec liens et dates",
+      "Lire la page officielle",
+      "Transmettre ou noter la source"
+     ],
+     "e": "On ne transmet qu'après avoir lu."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque besoin à la source à consulter.",
+     "pairs": [
+      [
+       "Notice d'un médicament",
+       "Base publique des médicaments"
+      ],
+      [
+       "Texte réglementaire",
+       "Légifrance"
+      ],
+      [
+       "Démarche pour un usager",
+       "Service-public.fr"
+      ]
+     ],
+     "e": "Chaque sujet a sa source de référence."
+    },
+    {
+     "type": "tf",
+     "q": "La date de mise à jour d'une page de santé se contrôle.",
+     "a": true,
+     "e": "Une recommandation peut avoir été révisée ou remplacée."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la phrase qui pose problème.",
+     "ctx": "Vous avez demandé où trouver les repères officiels sur l'hydratation des personnes âgées. La recherche a renvoyé une page publique qui conseille de proposer à boire régulièrement, sans chiffre.",
+     "seg": [
+      "Une page publique aborde l'hydratation des personnes âgées.",
+      "Elle conseille de proposer à boire régulièrement.",
+      "Elle fixe un minimum de deux litres par jour pour tous.",
+      "Le lien est à ouvrir pour vérifier sa date."
+     ],
+     "a": 2,
+     "e": "La page ne donne aucun chiffre, et les besoins varient d'une personne à l'autre."
+    }
+   ],
+   "bloc": "Métier : santé et social",
+   "voie": "metier",
+   "profil": "sante",
+   "cadre": 1
+  },
+  {
+   "id": "sante4",
+   "cote": "M4",
+   "titre": "Préparer supports d'équipe, réunions et affiches",
+   "duree": "50 min",
+   "comp": [
+    "produire",
+    "organiser"
+   ],
+   "obj": [
+    "Bâtir un ordre du jour réaliste",
+    "Transformer un texte public en affiche lisible",
+    "Produire un support qui se discute en équipe"
+   ],
+   "notions": [
+    [
+     "Partir de vos décisions",
+     "Donnez le but, le public, la durée et les messages déjà arrêtés. « Réunion d'équipe de 45 minutes, objectif : ajuster la circulation de l'information entre jour et nuit. Proposez un ordre du jour minuté, avec pour chaque point la décision attendue. » L'assistant organise, vous choisissez."
+    ],
+    [
+     "Une affiche, un message",
+     "Une affiche de prévention se lit en passant. Demandez un titre qui dit quoi faire, trois actions au plus, des verbes à l'infinitif et une ligne pour le contact ou la source. Fournissez le texte officiel de référence, puis vérifiez que chaque conseil y figure bien."
+    ],
+    [
+     "Trame de compte rendu",
+     "Demandez une trame vide : présents par fonction, points abordés, décisions, qui fait quoi, échéance. Vous la remplissez dans vos outils habituels. Dans un assistant non validé, n'y collez pas vos notes de réunion dès qu'elles évoquent un patient, un usager ou un collègue."
+    ],
+    [
+     "Accessibilité des supports",
+     "Demandez des phrases courtes, des titres clairs, aucune information portée par la seule couleur et un texte de remplacement pour chaque image. Imprimez l'affiche et lisez-la à deux mètres : si le message ne passe pas, retirez du texte."
+    ],
+    [
+     "Relire comme le responsable",
+     "Un support affiché dans un service est pris pour une consigne. Faites-le valider selon le circuit habituel (cadre, hygiéniste, direction, qualité). Gardez la référence du texte source en bas de page pour pouvoir le mettre à jour quand elle change."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Cours AI Fluency : décrire la tâche et le format, puis évaluer le résultat."
+    ],
+    [
+     "msgenfr",
+     "Cours d'IA générative de Microsoft en français : rédaction et résumé."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Faites bâtir l'ordre du jour minuté d'une réunion d'équipe fictive de 45 minutes.",
+     "c": "La somme des temps ne dépasse pas la durée et chaque point annonce une décision ou une information."
+    },
+    {
+     "t": "À partir d'une page publique de prévention, faites préparer une affiche de trois actions.",
+     "c": "Chaque action figure dans la page source, dont la référence est portée en bas."
+    },
+    {
+     "t": "Facultatif : faites produire le plan de cinq diapositives pour présenter l'affiche à l'équipe.",
+     "c": "Chaque titre énonce un message et a été vérifié.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que donner à l'assistant pour obtenir un ordre du jour utile ?",
+     "o": [
+      "Le titre de la réunion",
+      "But, public, durée et décisions attendues",
+      "Les comptes rendus nominatifs des trois derniers mois",
+      "La liste complète du personnel du service"
+     ],
+     "a": 1,
+     "e": "Ces éléments suffisent, sans aucune donnée sur quiconque."
+    },
+    {
+     "q": "L'affiche proposée contient sept conseils. Que faites-vous ?",
+     "o": [
+      "Vous réduisez la taille des caractères",
+      "Vous ajoutez des couleurs pour les distinguer",
+      "Vous la gardez telle quelle, car une affiche complète évite d'avoir à en produire une seconde",
+      "Vous demandez de garder trois actions, choisies par vous"
+     ],
+     "a": 3,
+     "e": "Une affiche chargée ne se lit pas."
+    },
+    {
+     "q": "Vos notes de réunion évoquent la situation d'une résidente. Que faites-vous ?",
+     "o": [
+      "Vous les collez après avoir retiré son prénom",
+      "Vous les collez en demandant de ne rien retenir",
+      "Vous demandez une trame vide et la remplissez hors de l'outil",
+      "Vous les dictez à l'assistant à voix haute, ce qui évite de les enregistrer comme un fichier"
+     ],
+     "a": 2,
+     "e": "La trame s'obtient sans les notes."
+    },
+    {
+     "q": "Un conseil de l'affiche n'apparaît pas dans le texte source. Que faites-vous ?",
+     "o": [
+      "Vous le retirez ou le faites valider avec une source",
+      "Vous le laissez, il relève du bon sens",
+      "Vous demandez à l'assistant d'ajouter une référence officielle qui justifie ce conseil",
+      "Vous le placez en plus petits caractères en bas"
+     ],
+     "a": 0,
+     "e": "Une référence demandée après coup risque d'être inventée."
+    },
+    {
+     "q": "Pourquoi noter la source en bas d'un support affiché ?",
+     "o": [
+      "Pour que le support paraisse plus sérieux aux visiteurs",
+      "Parce que l'assistant l'exige",
+      "Pour se dispenser du circuit de validation interne, puisque la source est indiquée",
+      "Pour le vérifier et le mettre à jour quand le texte change"
+     ],
+     "a": 3,
+     "e": "Sans référence, personne ne saura qu'une affiche est devenue périmée."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Une affiche produite avec l'assistant suit le même circuit de validation qu'une autre.",
+     "a": true,
+     "e": "Ce qui est affiché est lu comme une consigne du service."
+    },
+    {
+     "type": "cloze",
+     "q": "Sur une affiche, aucune information ne doit reposer sur la seule ___.",
+     "o": [
+      "ponctuation",
+      "couleur",
+      "image de fond"
+     ],
+     "a": 1,
+     "e": "Certains lecteurs distinguent mal les couleurs."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la création d'une affiche de prévention.",
+     "items": [
+      "Choisir le texte officiel de référence",
+      "Faire proposer titre et actions",
+      "Vérifier chaque conseil",
+      "Faire valider avant affichage"
+     ],
+     "e": "La validation porte sur un texte déjà contrôlé."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque support à la demande adaptée.",
+     "pairs": [
+      [
+       "Ordre du jour",
+       "Points minutés et décisions attendues"
+      ],
+      [
+       "Affiche",
+       "Trois actions en verbes"
+      ],
+      [
+       "Compte rendu",
+       "Trame vide avec responsables"
+      ]
+     ],
+     "e": "La forme attendue se dit dans la consigne."
+    },
+    {
+     "type": "tf",
+     "q": "Coller les notes d'une réunion clinique dans un outil non validé est acceptable si elle est courte.",
+     "a": false,
+     "e": "La longueur n'y change rien : ce sont des données de santé."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à corriger sur l'affiche.",
+     "ctx": "Texte source fictif fourni : « Se frictionner les mains en entrant et en sortant de la chambre. Laisser sécher sans essuyer. »",
+     "seg": [
+      "Friction des mains, les bons gestes.",
+      "Se frictionner les mains en entrant dans la chambre.",
+      "Se frictionner les mains en sortant.",
+      "Essuyer l'excédent avec du papier."
+     ],
+     "a": 3,
+     "e": "Le texte source demande de laisser sécher sans essuyer : l'affiche dit l'inverse."
+    }
+   ],
+   "bloc": "Métier : santé et social",
+   "voie": "metier",
+   "profil": "sante",
+   "cadre": 1
+  },
+  {
+   "id": "sante5",
+   "cote": "M5",
+   "titre": "Votre assistant de poste en santé et social",
+   "duree": "1 h",
+   "comp": [
+    "organiser",
+    "automatiser"
+   ],
+   "cadre": 2,
+   "obj": [
+    "Configurer un projet pour une tâche récurrente du métier",
+    "Mesurer le temps gagné et la qualité",
+    "Partager la méthode avec l'équipe"
+   ],
+   "notions": [
+    [
+     "Projets et assistants personnalisés",
+     "Claude (Projets), ChatGPT (Projets et GPTs), Copilot (agents), Vibe de Mistral, anciennement Le Chat (projets et skills), et Gemini (Gems) enregistrent des instructions permanentes et des documents de référence. Une tâche que vous faites chaque semaine y gagne en régularité."
+    ],
+    [
+     "Instructions permanentes",
+     "Rôle, public visé, format de sortie et règles : ne rien inventer, citer la source de chaque chiffre, signaler l'incertitude, ne rien promettre en votre nom. Testez-les sur trois cas fictifs avant de les adopter."
+    ],
+    [
+     "Documents de référence",
+     "Modèles vierges, charte de rédaction, documents publics : seulement ce qui est validé pour cet usage, jamais un dossier en cours. Les connaissances d'un projet partagé sont visibles de ses membres."
+    ],
+    [
+     "Mesurer",
+     "Notez pour une tâche le temps sans assistant, le temps avec, et les corrections nécessaires. Sans mesure, l'impression de gain trompe dans les deux sens."
+    ],
+    [
+     "Partager",
+     "Une consigne qui marche se partage avec les collègues du même métier : fiche d'une page (usage, consigne, limites, exemple fictif). C'est ainsi qu'une équipe progresse au même rythme."
+    ]
+   ],
+   "res": [
+    [
+     "sk101",
+     "Claude 101 : usages quotidiens, projets et instructions."
+    ],
+    [
+     "oaiacad",
+     "OpenAI Academy : projets et GPTs."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Créez un projet (ou équivalent) pour une tâche récurrente de votre poste, par exemple les courriers types aux familles ou les trames de réunion d'équipe : instructions permanentes et un modèle vierge.",
+     "c": "Trois essais sur des cas fictifs donnent un résultat de même qualité."
+    },
+    {
+     "t": "Chronométrez la préparation d'un courrier type avec et sans assistant, sur un cas fictif.",
+     "c": "Les deux temps et le nombre de corrections sont notés dans le carnet."
+    },
+    {
+     "t": "Rédigez la fiche d'une page : usage, consigne, données interdites, vérifications, exemple fictif.",
+     "c": "Un collègue du même métier peut l'appliquer sans explication orale."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "À quoi servent les instructions permanentes d'un projet ?",
+     "o": [
+      "À stocker durablement les dossiers en cours du service",
+      "À appliquer les mêmes règles à chaque échange",
+      "À agrandir la fenêtre de contexte",
+      "À couper la recherche web"
+     ],
+     "a": 1,
+     "e": "Elles évitent de répéter rôle, format et règles à chaque demande."
+    },
+    {
+     "q": "Quels documents placer dans les connaissances d'un projet ?",
+     "o": [
+      "Les dossiers en cours, pour gagner du temps",
+      "Des modèles publics ou validés pour cet usage",
+      "Les courriels reçus dans la semaine, triés par expéditeur",
+      "Tous les fichiers du service sans tri"
+     ],
+     "a": 1,
+     "e": "Les connaissances sont lues à chaque échange et parfois partagées."
+    },
+    {
+     "q": "Avant d'adopter un assistant personnalisé, il faut :",
+     "o": [
+      "Le partager tout de suite à toute l'équipe",
+      "Le tester sur trois cas fictifs différents",
+      "Lui donner un nom facile à retenir",
+      "Activer toutes les options disponibles"
+     ],
+     "a": 1,
+     "e": "Plusieurs cas révèlent les consignes ambiguës."
+    },
+    {
+     "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
+     "o": [
+      "Pour remplir un tableau de bord",
+      "Parce que l'impression de gain peut tromper",
+      "Parce que l'outil le demande",
+      "Pour choisir l'offre d'abonnement la moins chère du marché"
+     ],
+     "a": 1,
+     "e": "La mesure tranche entre impression et réalité."
+    },
+    {
+     "q": "Quel format pour partager une méthode avec un collègue ?",
+     "o": [
+      "Une capture d'écran de la conversation qui a bien marché",
+      "Une fiche : usage, consigne, limites, exemple",
+      "Un lien vers votre historique personnel",
+      "Une explication orale en réunion"
+     ],
+     "a": 1,
+     "e": "La fiche se réutilise sans son auteur."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Les documents placés dans un projet partagé peuvent être vus par ses membres.",
+     "a": true,
+     "e": "D'où la règle : documents publics ou validés seulement."
+    },
+    {
+     "type": "cloze",
+     "q": "Des consignes qui servent à chaque échange s'appellent des instructions ___.",
+     "o": [
+      "permanentes",
+      "cachées",
+      "système"
+     ],
+     "a": 0,
+     "e": "Le terme varie selon l'outil ; le principe est le même."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque outil à son nom de fonction.",
+     "pairs": [
+      [
+       "Claude",
+       "Projets"
+      ],
+      [
+       "ChatGPT",
+       "GPTs"
+      ],
+      [
+       "Gemini",
+       "Gems"
+      ]
+     ],
+     "e": "Les noms changent, la fonction est voisine."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la mise en place d'un assistant de poste.",
+     "items": [
+      "Choisir une tâche récurrente",
+      "Écrire les instructions",
+      "Tester sur trois cas fictifs",
+      "Mesurer puis partager"
+     ],
+     "e": "Le partage vient après la preuve."
+    },
+    {
+     "type": "tf",
+     "q": "Un gain de temps ressenti suffit pour généraliser une méthode.",
+     "a": false,
+     "e": "Sans mesure, l'impression trompe dans les deux sens."
+    }
+   ],
+   "bloc": "Métier : santé et social",
+   "voie": "metier",
+   "profil": "sante"
+  }
+ ],
+ "scenario": {
+  "titre": "Une matinée dans un service de soins de suite",
+  "intro": "Vous êtes infirmier ou infirmière référent dans un service de soins de suite. Entre deux tournées, il faut informer les familles d'un changement, préparer la réunion de l'équipe et répondre à une question sur un traitement. Vous disposez d'un assistant grand public, non validé par l'établissement.",
+  "scenes": [
+   {
+    "t": "Les horaires de visite changent lundi. La cadre de santé vous demande de préparer un message aux familles avant midi, alors que la tournée n'est pas terminée et que trois proches attendent déjà une réponse à l'accueil.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Coller la liste des résidents et de leurs proches pour personnaliser chaque message",
+      "p": 0,
+      "r": "Vous venez de confier des données de santé et de contact à un outil non validé. La personnalisation se fait ensuite, dans le logiciel de l'établissement."
+     },
+     {
+      "t": "Décrire la situation type et demander un message court avec des crochets",
+      "p": 2,
+      "r": "Vous obtenez une trame claire en quelques secondes, sans aucune donnée. Vous la complétez dans vos outils."
+     },
+     {
+      "t": "Demander seulement « un message sur les nouveaux horaires de visite », sans préciser le lecteur ni le ton voulu",
+      "p": 1,
+      "r": "Aucun risque, mais le texte est vague et invente des horaires à corriger. Précisez lecteurs, ton et longueur."
+     }
+    ]
+   },
+   {
+    "t": "L'assistant vous rend un premier jet clair et bien tourné. Il se termine pourtant par cette phrase : « Des visites de nuit restent possibles sur demande. » Personne dans le service n'a décidé une telle chose.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Supprimer la phrase et vérifier le reste avant de soumettre à la cadre",
+      "p": 2,
+      "r": "Vous évitez une promesse intenable. La relecture porte aussi sur les horaires et le contact."
+     },
+     {
+      "t": "Garder la phrase, les familles l'apprécieront",
+      "p": 0,
+      "r": "Une famille se présentera la nuit avec votre message. L'assistant n'a pas le pouvoir d'ouvrir ce droit."
+     },
+     {
+      "t": "Écrire « parfois possibles »",
+      "p": 1,
+      "r": "La promesse est atténuée mais toujours inventée. Retirez ce qui n'est pas décidé."
+     }
+    ]
+   },
+   {
+    "t": "La réunion d'équipe commence à 14 heures. Une collègue pressée vous propose de coller la transmission de la nuit, après avoir retiré les noms, pour que l'assistant en tire l'ordre du jour et les points à discuter.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Accepter, puisque les noms sont retirés",
+      "p": 0,
+      "r": "Chambre, pathologie et incident suffisent à reconnaître les personnes. La donnée reste une donnée de santé."
+     },
+     {
+      "t": "Refuser tout usage de l'assistant pour la réunion",
+      "p": 1,
+      "r": "Prudent, mais vous vous privez d'une aide sans risque : un ordre du jour se construit sans les transmissions."
+     },
+     {
+      "t": "Demander un ordre du jour à partir des seuls thèmes généraux, et garder les situations pour l'oral",
+      "p": 2,
+      "r": "L'assistant structure la réunion ; les situations se discutent entre soignants, dans les outils prévus."
+     }
+    ]
+   },
+   {
+    "t": "Au détour du couloir, un proche demande si le comprimé du soir peut être écrasé, car l'avaler devient difficile. Le médicament est courant, vous avez une idée de la réponse, mais un doute subsiste.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Demander à l'assistant si ce comprimé peut être écrasé et transmettre aussitôt sa réponse au proche",
+      "p": 0,
+      "r": "Une réponse fausse peut modifier l'effet du traitement. La décision relève du prescripteur et du pharmacien."
+     },
+     {
+      "t": "Vérifier dans les sources officielles et demander l'avis du pharmacien avant de répondre",
+      "p": 2,
+      "r": "La recherche prépare la question, le professionnel compétent la tranche, et le proche reçoit une réponse fiable."
+     },
+     {
+      "t": "Lire la notice officielle et répondre au proche sans solliciter le pharmacien",
+      "p": 1,
+      "r": "La notice est une bonne source, mais elle ne tient pas compte de la situation de la personne. Demandez l'avis du pharmacien ou du prescripteur."
+     }
+    ]
+   },
+   {
+    "t": "La réunion a décidé d'une affiche sur l'hydratation, à placer près de la salle à manger. Il vous reste vingt minutes avant la prochaine tournée et la cadre de santé quitte le service dans une heure.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Faire rédiger l'affiche à partir d'une page officielle, vérifier chaque conseil et la soumettre à la cadre",
+      "p": 2,
+      "r": "Le support est court, sourcé et validé. Il pourra être mis à jour."
+     },
+     {
+      "t": "Imprimer directement la première version, elle est bien tournée",
+      "p": 0,
+      "r": "Une consigne inexacte affichée sera suivie par toute l'équipe et les familles."
+     },
+     {
+      "t": "Demander à l'assistant de tout écrire de mémoire, puis relire vite",
+      "p": 1,
+      "r": "La relecture aide, mais sans texte de référence vous ne pouvez pas confirmer les conseils."
+     }
+    ]
+   }
+  ],
+  "bilan": "L'assistant rend service pour la forme : courriers, ordres du jour, affiches. Les personnes restent hors de l'outil, les décisions de soin et d'évaluation restent aux professionnels, et tout se vérifie à la source."
+ },
+ "consignes": [
+  {
+   "t": "Message aux familles",
+   "u": "Pour annoncer un changement d'organisation à tous les proches.",
+   "cadre": 1,
+   "p": "Vous m'aidez à rédiger un message aux familles d'un service de type {type de service}. Objet : {changement}, à partir de {date d'effet}. Lecteurs : des proches qui n'ont pas de formation médicale. Écrivez au plus {nombre de mots} mots, ton posé, phrases courtes, une idée par phrase. N'ajoutez ni promesse, ni délai, ni conseil de santé que je n'ai pas donné. Laissez le contact entre crochets. Terminez par la liste des informations qui vous manquent.",
+   "v": "Les horaires, dates et engagements correspondent à ce qui a été décidé."
+  },
+  {
+   "t": "Information en langage simple",
+   "u": "Pour rendre lisible une consigne générale déjà validée.",
+   "cadre": 1,
+   "p": "Réécrivez en langage simple le texte ci-dessous, destiné à {public}. Texte : {texte validé}. Gardez toutes les consignes, durées et interdictions, sans rien ajouter. Une phrase par action, dans l'ordre où la personne les fera. Expliquez entre parenthèses chaque terme médical. Présentez ensuite un tableau : phrase d'origine, phrase simplifiée. Signalez les passages ambigus au lieu de les trancher vous-même.",
+   "v": "Chaque consigne d'origine se retrouve, sans condition perdue ni inversée."
+  },
+  {
+   "t": "Tableau des actions d'une recommandation",
+   "u": "Quand vous devez tirer d'un texte publié ce qui concerne l'équipe.",
+   "cadre": 2,
+   "p": "Vous lisez le document joint, publié par {organisme}, sur {sujet}. Relevez les actions qui concernent la fonction de {fonction}. Présentez un tableau : action, à quel moment, par qui, phrase exacte du document, page. Écrivez « non précisé » quand le texte ne répond pas. N'ajoutez aucune connaissance extérieure et ne donnez aucun avis sur une situation individuelle. Terminez par les passages que vous avez eu du mal à lire.",
+   "v": "Retrouvez chaque phrase citée à la page indiquée et contrôlez la version du document."
+  },
+  {
+   "t": "Recherche de sources officielles",
+   "u": "Pour vérifier une règle ou une information générale de santé.",
+   "cadre": 1,
+   "p": "Avec la recherche web, trouvez ce que disent les sources officielles françaises sur {question générale}, pour le public suivant : {population concernée}. Privilégiez {organismes de référence}. Pour chaque affirmation, donnez le lien, l'organisme, la date de mise à jour et le passage cité. Séparez ce qui est écrit dans ces pages de ce que vous en déduisez. Si aucune source officielle ne répond, dites-le sans compléter de mémoire.",
+   "v": "Ouvrez chaque lien et vérifiez le passage, la date et le public visé."
+  },
+  {
+   "t": "Ordre du jour de réunion d'équipe",
+   "u": "Avant une réunion, à partir des thèmes sans situation individuelle.",
+   "cadre": 1,
+   "p": "Préparez l'ordre du jour d'une réunion d'équipe de {durée}, réunissant {fonctions présentes}. But : {objectif}. Thèmes à traiter : {thèmes généraux}. Proposez un déroulé minuté avec, pour chaque point, ce qui est attendu (information, échange ou décision) et la question à poser. Réservez cinq minutes au relevé des décisions. Ne créez ni thème ni échéance que je n'ai pas donnés.",
+   "v": "La somme des temps tient dans la durée et aucun thème n'a été ajouté."
+  },
+  {
+   "t": "Affiche de prévention",
+   "u": "Pour un support lisible en passant dans le service ou à l'accueil.",
+   "cadre": 1,
+   "p": "Préparez le texte d'une affiche pour {public} sur {sujet de prévention}. Appuyez-vous uniquement sur ce texte de référence : {texte officiel}. Donnez un titre qui dit quoi faire, trois actions au plus commençant par un verbe, une ligne de contact entre crochets et la référence de la source. Mots courants, aucune information portée par la couleur seule. Indiquez à côté de chaque action le passage qui la justifie.",
+   "v": "Chaque action figure dans le texte de référence et l'affiche est validée avant diffusion."
+  },
+  {
+   "t": "Trame de compte rendu",
+   "u": "Pour préparer un document vide à remplir hors de l'assistant.",
+   "cadre": 1,
+   "p": "Créez une trame vide de compte rendu pour une réunion de type {type de réunion}, dans un service de {type de service}. Rubriques : présents par fonction, points abordés, décisions, actions avec responsable désigné par sa fonction et échéance, points reportés. Ajoutez sous chaque rubrique une ligne d'aide à la rédaction, factuelle et sans jugement sur les personnes. La trame doit tenir sur {nombre de pages} page au plus.",
+   "v": "La trame ne contient aucune donnée et ses rubriques suivent l'usage de votre service."
+  },
+  {
+   "t": "Partenaires et relais",
+   "u": "Pour un courrier type à un partenaire, sans situation individuelle.",
+   "cadre": 1,
+   "p": "Rédigez un courrier type adressé à {type de partenaire} pour {objet du courrier}. Expéditeur : {fonction}. Ton professionnel et courtois, {nombre de mots} mots au plus. Ne mentionnez aucune personne accompagnée. N'affirmez aucune capacité d'accueil, aucun délai ni aucun droit que je n'ai pas fourni : mettez un crochet à compléter à la place. Terminez par la liste des informations à vérifier avant l'envoi.",
+   "v": "Aucune situation personnelle ni engagement non décidé ne figure dans le courrier."
+  }
+ ]
+}

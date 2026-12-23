@@ -2,6 +2,8 @@
 # Usage : python3 scripts/check-profils.py
 import json, re, copy
 c = json.load(open('src/data/content.json'))
+import glob
+for f in sorted(glob.glob('src/data/metiers/*.json')): c['STEPS'] += json.load(open(f))['steps']
 T = re.compile(r"juriste|contrat|clause|cassation|\barrêt\b|jurisprudence|Légifrance|Judilibre|\bNDA\b|avocat|juridique|tribunal|code civil|\bCPI\b|pourvoi", re.I)
 def setp(o, path, v):
   ks = path.split('.')

@@ -1,0 +1,190 @@
+{
+"id": "commerce",
+"nom": "Commerce, hôtellerie et restauration",
+"court": "Commerce et restauration",
+"famille": "terrain",
+"desc": "L'IA pour répondre aux clients, préparer le planning, vérifier une règle et former.",
+"voie": "Utiliser l'IA dans un commerce, un hôtel ou un restaurant : avis et messages, planning et marges, règles à vérifier, fiches et menus, assistant de poste.",
+"mots": ["vendeur", "vendeuse", "responsable de magasin", "adjoint de magasin", "chef de rayon", "hôte de caisse", "hôtesse de caisse", "commerçant", "commerçante", "gérant de boutique", "serveur", "serveuse", "chef de rang", "cuisinier", "cuisinière", "chef de cuisine", "pâtissier", "boulanger", "boucher", "barman", "réceptionniste", "gouvernante d'hôtel", "restaurateur", "restauratrice", "gérant de restaurant", "fleuriste", "coiffeur", "coiffeuse"],
+"etapes": [
+{
+"titre": "Avis en ligne, messages clients et affichettes",
+"duree": "40 min",
+"cadre": 1,
+"obj": ["Répondre à un avis sans s'emporter ni trop promettre", "Rédiger un message client court, lisible sur téléphone", "Préparer une affichette claire à partir de faits exacts"],
+"notions": [
+["Dire la situation en trois lignes", "Avant de demander un texte, dites qui vous êtes, ce qui s'est passé et ce que vous voulez obtenir. Depuis un téléphone, la dictée suffit. « Restaurant de quartier, un avis se plaint de quarante minutes d'attente samedi soir, je veux présenter des excuses sans offrir de repas. Réponse de soixante mots. »"],
+["Répondre à un avis en public", "La réponse est lue par les futurs clients autant que par l'auteur. Demandez un ton calme, un remerciement, un fait et une suite possible. Ne reprenez aucun détail sur la personne (date de séjour, accompagnants, achat, santé) : proposez plutôt un contact direct."],
+["Ne rien promettre à votre place", "L'assistant glisse volontiers un geste commercial, un remboursement ou un « cela n'arrivera plus ». Indiquez dans la demande ce que vous pouvez offrir, ou que vous n'offrez rien, puis relisez chaque engagement avant de publier."],
+["L'affichette tient en trois lignes", "Une affichette se lit en marchant. Donnez les faits exacts (jour, horaire, ce qui change, ce que le client doit faire) et demandez un titre de cinq mots, deux phrases au plus et une version pour l'ardoise. Vérifiez le jour et l'heure avant d'imprimer."],
+["Les clients restent hors de l'outil", "Sans outil validé par l'entreprise, ne collez ni nom, ni numéro de téléphone, ni fiche de réservation ou carte de fidélité. Remplacez par « un client » et ajoutez le nom vous-même dans votre messagerie, après avoir copié le texte."]
+],
+"res": [["skfluency", "Décrire la tâche, le ton et le format, puis juger la réponse reçue."], ["cnilpme", "Les précautions à prendre avec les données des clients dans une petite entreprise."]],
+"ex": [
+{"t": "Rédigez un avis fictif mécontent (attente, erreur de commande ou article abîmé), puis faites préparer une réponse publique de soixante mots.", "c": "La réponse reste calme, ne promet rien que vous n'ayez décidé et ne donne aucun détail sur le client."},
+{"t": "Faites rédiger un message pour prévenir d'un retard de commande, puis demandez une version deux fois plus courte.", "c": "Le message tient sur un écran de téléphone et dit quoi, quand et que faire."},
+{"t": "Facultatif : préparez une affichette annonçant un changement d'horaires fictif.", "c": "Un collègue la lit en cinq secondes et redit le bon jour et la bonne heure.", "opt": true}
+],
+"quiz": [
+{"q": "Un avis dit : « Accueil glacial, je ne reviendrai pas. » Quelle demande donnera la meilleure réponse ?", "o": ["« Réponds à cet avis de la façon la plus professionnelle possible »", "« Réponse de 60 mots, calme, sans offre, avec un contact direct »", "« Montre à ce client qu'il exagère, mais poliment et avec humour »", "« Écris une longue réponse qui détaille toute notre démarche qualité »"], "a": 1, "e": "Longueur, ton, limites et suite à donner évitent la réponse passe-partout."},
+{"q": "La réponse proposée se termine par « nous vous offrons le dessert à votre prochaine visite ». Vous n'avez rien décidé.", "o": ["Je la garde, un dessert coûte peu et calme le client", "Je la publie et je préviens l'équipe ensuite", "Je retire l'offre avant de publier", "Je demande à l'assistant si ce geste est habituel dans le métier"], "a": 2, "e": "Un geste commercial engage l'établissement : c'est à vous de le décider, avec les règles de la maison."},
+{"q": "Un client écrit qu'il a été malade après un repas chez vous. Que faites-vous avec l'assistant ?", "o": ["Je lui fais rédiger une réponse qui explique que la cuisine n'y est pour rien", "J'alerte le responsable ; une réponse sobre vient ensuite", "Je colle la réservation complète pour qu'il retrouve ce qui a été servi", "Je lui demande quelle maladie peut correspondre aux symptômes"], "a": 1, "e": "Un soupçon d'intoxication se traite par la procédure interne. L'assistant ne conclut ni sur la cause ni sur la santé du client."},
+{"q": "Que peut-on coller sans risque dans un assistant non validé par l'entreprise ?", "o": ["La liste des clients fidèles avec leurs numéros", "La photo du cahier de réservations de la semaine", "Le texte d'un avis, sans le nom de son auteur", "Le courriel d'une cliente avec son adresse de livraison"], "a": 2, "e": "Retirez tout ce qui désigne la personne. Une photo de cahier contient autant de données qu'un fichier."},
+{"q": "Pour une affichette de fermeture exceptionnelle, qu'apportez-vous à l'assistant ?", "o": ["Le jour, les horaires et la solution de repli", "Seulement le mot « fermeture », il complétera", "Les affichettes des commerces voisins à imiter", "Le motif détaillé avec le nom de la personne absente"], "a": 0, "e": "Sans les faits, l'assistant les invente. Le motif personnel d'un salarié n'a rien à faire sur une vitrine."}
+],
+"drills": [
+{"type": "tf", "q": "Une réponse à un avis peut rappeler la date et la composition de la table pour montrer qu'on a vérifié.", "a": false, "e": "Ces détails identifient le client en public. Proposez un échange direct."},
+{"type": "cloze", "q": "Avant de publier, relisez chaque ___ que la réponse prend au nom de la maison.", "o": ["engagement", "adjectif", "paragraphe"], "a": 0, "e": "Remboursement, geste ou délai : rien ne part sans décision."},
+{"type": "order", "q": "Remettez dans l'ordre le traitement d'un avis mécontent.", "items": ["Vérifier les faits auprès de l'équipe", "Décider ce qu'on propose", "Faire rédiger la réponse", "Relire puis publier"], "e": "L'assistant rédige après que vous avez vérifié et décidé."},
+{"type": "match", "q": "Associez chaque précision à son effet.", "pairs": [["Soixante mots", "Lisible sur téléphone"], ["Aucun geste offert", "Pas de promesse"], ["Jour et heure exacts", "Pas de date inventée"]], "e": "Chaque précision ferme la porte à un défaut."},
+{"type": "tf", "q": "On peut dicter sa demande au téléphone, à condition de relire le texte produit.", "a": true, "e": "La dictée va vite ; les noms de produits et les chiffres sont souvent mal saisis, d'où la relecture."},
+{"type": "spot", "q": "Touchez le passage à retirer avant de publier.", "ctx": "Avis : attente trop longue samedi soir. Vous voulez présenter des excuses et inviter à vous appeler. Aucun geste commercial prévu.", "seg": ["Bonjour et merci d'avoir pris le temps de nous écrire.", "Nous sommes désolés pour l'attente de samedi soir.", "Votre prochain repas vous sera offert pour nous faire pardonner.", "Appelez-nous si vous souhaitez en parler de vive voix."], "a": 2, "e": "Le repas offert n'a jamais été décidé : l'assistant l'a ajouté."}
+]
+},
+{
+"titre": "Planning, inventaire, marges et recettes",
+"duree": "45 min",
+"cadre": 1,
+"obj": ["Préparer une trame de planning avec des contraintes écrites", "Faire ressortir les écarts d'un inventaire", "Recalculer une marge ou une recette sans se fier à la réponse"],
+"notions": [
+["Écrire toutes les contraintes", "Pour un planning, l'assistant ne devine rien. Listez les postes à tenir par créneau, les disponibilités, les repos, les compétences (ouverture, caisse, cuisine) et remplacez les prénoms par A, B, C. Demandez ensuite la liste des contraintes qu'il n'a pas réussi à respecter."],
+["Le planning proposé se contrôle", "Une grille bien présentée peut oublier un repos ou laisser une ouverture sans personne. Comptez les heures de chacun, vérifiez chaque créneau et confrontez le résultat aux règles de durée du travail applicables chez vous. L'assistant ne les garantit pas : le responsable valide."],
+["Inventaire et écarts", "Collez pour chaque article le stock de départ, les réceptions, les ventes et le comptage. « Calcule le stock théorique (départ + réceptions - ventes), puis l'écart avec le comptage, dans un tableau avec la formule. » Un écart se vérifie en réserve avant toute explication."],
+["Marge et taux de marque", "Deux taux se confondent souvent. Achat 6 € HT, vente 10 € HT : la marge est de 4 €, soit 40 % du prix de vente (taux de marque) et environ 67 % du prix d'achat (taux de marge). Dites lequel vous voulez, travaillez hors taxes et refaites le calcul."],
+["Adapter une recette", "Pour passer de 4 à 30 couverts, demandez le coefficient (30 divisé par 4, soit 7,5) et le tableau des quantités : 250 g de farine deviennent 1 875 g. Assaisonnements, levure et temps de cuisson ne suivent pas toujours la règle : le cuisinier ajuste et goûte."]
+],
+"res": [["msgenfr", "Rédiger et structurer des demandes précises, avec des tableaux."], ["misprompt", "Comment décrire les contraintes et le format attendu."]],
+"ex": [
+{"t": "Décrivez une semaine fictive pour quatre personnes A à D (postes, repos, indisponibilités) et faites proposer une grille.", "c": "Chaque créneau est couvert ou signalé comme non couvert ; vous avez recompté les heures de chacun."},
+{"t": "Donnez cinq articles fictifs avec stock, réceptions, ventes et comptage, et faites calculer les écarts.", "c": "Deux lignes recalculées à la calculatrice donnent le même résultat."},
+{"t": "Facultatif : faites adapter une recette fictive de 4 à 25 couverts avec le coût par portion.", "c": "Le coefficient 6,25 est vérifié et un ingrédient à ajuster à la main est repéré.", "opt": true}
+],
+"quiz": [
+{"q": "Un article est acheté 8 € HT et vendu 12 € HT. L'assistant annonce « 50 % de marge sur le prix de vente ».", "o": ["C'est juste, 4 € représentent la moitié de 8 €", "C'est faux : sur le prix de vente, environ 33 %", "C'est faux : sur le prix de vente, on obtient 40 %", "C'est juste si l'on compte la TVA dans le prix de vente"], "a": 1, "e": "4 € divisés par 12 € font environ 33 %. Les 50 % correspondent au taux calculé sur le prix d'achat."},
+{"q": "Comment demander un planning ?", "o": ["« Fais le planning de la semaine pour mon équipe, au mieux »", "En collant la photo du planning affiché avec les noms et les numéros", "Avec créneaux, postes, repos et indisponibilités, sans les noms", "En demandant un planning type de restaurant, sans rien préciser"], "a": 2, "e": "Sans contraintes écrites, la grille obtenue ne correspond à aucune équipe réelle."},
+{"q": "Stock de départ 48, réception 72, ventes 95, comptage 21. Quel écart ?", "o": ["Il manque 4 unités", "Il y a 4 unités en trop", "Il manque 2 unités", "Aucun écart, le compte est bon"], "a": 0, "e": "Théorique : 48 + 72 - 95 = 25. On en compte 21, il en manque 4."},
+{"q": "L'assistant explique l'écart par un « vol probable ». Que faites-vous ?", "o": ["Je le note tel quel dans le rapport d'inventaire", "Je demande à l'assistant qui, dans l'équipe, travaillait ce jour-là", "Je vérifie réserve, réceptions, casse et saisies", "Je corrige le stock sans chercher, l'écart reste faible"], "a": 2, "e": "Rien dans les chiffres ne dit la cause. Accuser sur cette base serait grave."},
+{"q": "Une recette pour 4 passe à 30 couverts. Qu'est-ce qui demande votre jugement ?", "o": ["La multiplication de la farine par 7,5", "La conversion des grammes en kilos", "La mise en tableau des ingrédients", "Le sel et le temps de cuisson"], "a": 3, "e": "Les quantités se multiplient, mais l'assaisonnement et la cuisson se contrôlent en cuisine."}
+],
+"drills": [
+{"type": "tf", "q": "Un planning proposé par l'assistant respecte forcément les règles de repos.", "a": false, "e": "Il peut les ignorer ou les appliquer de travers. Contrôlez avant d'afficher."},
+{"type": "cloze", "q": "Le taux de marque se calcule en divisant la marge par le prix de ___ hors taxes.", "o": ["vente", "achat", "revient"], "a": 0, "e": "Sur le prix d'achat, on parle de taux de marge."},
+{"type": "order", "q": "Remettez dans l'ordre le contrôle d'un inventaire.", "items": ["Saisir départ, réceptions, ventes et comptage", "Faire calculer le stock théorique et les écarts", "Recalculer les lignes en écart", "Vérifier en réserve et sur les bons de livraison"], "e": "On vérifie le calcul avant de chercher la cause sur place."},
+{"type": "match", "q": "Associez chaque besoin à la demande adaptée.", "pairs": [["Planning", "Contraintes non respectées"], ["Inventaire", "Stock théorique et écart"], ["Recette", "Coefficient et quantités"]], "e": "Chaque tâche a sa vérification."},
+{"type": "tf", "q": "Remplacer les prénoms de l'équipe par des lettres permet quand même d'obtenir un planning utilisable.", "a": true, "e": "Les contraintes suffisent ; vous remettez les prénoms chez vous."},
+{"type": "spot", "q": "Touchez le résultat à corriger.", "ctx": "Plat vendu 16 € HT. Coût des ingrédients pour 10 portions : 48 € HT.", "seg": ["Le coût matière d'une portion est de 4,80 €.", "La différence avec le prix de vente est de 12,20 €.", "Le coût matière représente 30 % du prix de vente.", "Ce calcul ne compte ni le personnel ni les charges."], "a": 1, "e": "16 - 4,80 = 11,20 €, et non 12,20 €."}
+]
+},
+{
+"titre": "Chercher une règle et la vérifier",
+"duree": "45 min",
+"cadre": 1,
+"obj": ["Poser une question précise sur une règle du métier", "Vérifier la réponse dans un texte ou un site officiel", "Traiter les allergènes à partir des fiches de la maison"],
+"notions": [
+["Une question précise", "Dites votre activité, le produit, le mode de vente et votre pays. « Commerce en France, je vends des sandwichs préparés sur place, non emballés. Quelles informations dois-je donner au client ? Indique pour chaque point le texte officiel et un lien, et dis ce dont tu n'es pas sûr. »"],
+["La réponse est une piste", "L'assistant peut mêler des règles anciennes, celles d'un autre pays ou d'un autre type de vente. Activez la recherche web, ouvrez les liens et lisez le passage. Sans texte retrouvé, l'information reste à confirmer auprès de votre organisation professionnelle ou de l'administration."],
+["Allergènes, jamais de mémoire", "La liste des allergènes d'un plat vient de vos recettes, des étiquettes et des fiches des fournisseurs. Ne la demandez jamais à l'assistant : il ignore votre sauce, votre fournisseur et vos contacts en cuisine. Au client qui demande, on répond avec le document tenu à jour."],
+["Prix et affichage", "Pour une question de prix (affichage, promotion, écart entre rayon et caisse), demandez la règle avec sa source officielle et les cas particuliers. Puis vérifiez sur Légifrance ou sur le site de l'administration chargée de la consommation avant de changer vos étiquettes."],
+["Garder la preuve", "Une fois la règle vérifiée, notez la page consultée, la date de consultation et ce que vous avez appliqué. La prochaine fois, vous repartez de là en vérifiant seulement que le texte n'a pas changé, et un collègue peut suivre le même chemin."]
+],
+"res": [["legi", "Les textes en vigueur : étiquetage, information du consommateur, prix."], ["gemsrc", "Comment ouvrir les sources d'une réponse et la contrôler."]],
+"ex": [
+{"t": "Posez une question sur l'information à donner pour un produit vendu non emballé, en demandant un lien officiel par point.", "c": "Vous avez ouvert chaque lien et noté ce qui est confirmé et ce qui ne l'est pas."},
+{"t": "À partir d'une recette et de deux étiquettes fictives, faites mettre en tableau les ingrédients, puis marquez vous-même les allergènes avec votre liste officielle.", "c": "Aucun allergène n'a été repris d'une réponse de mémoire ; les mentions « peut contenir » sont relevées."},
+{"t": "Facultatif : vérifiez une règle sur l'affichage des prix et notez la page consultée.", "c": "Un collègue retrouve la même page avec votre note.", "opt": true}
+],
+"quiz": [
+{"q": "Un client allergique demande si la sauce contient des fruits à coque. Que faites-vous ?", "o": ["Je demande à l'assistant ce que contient en général ce type de sauce", "Je consulte la fiche allergènes tenue à jour", "Je réponds non, la recette n'en mentionne pas dans son nom", "Je fais confirmer par une recherche web sur la recette classique"], "a": 1, "e": "Seuls vos documents décrivent ce qui est servi. En cas de doute, on ne garantit rien et on appelle la cuisine."},
+{"q": "L'assistant cite un article et un numéro de décret sur l'étiquetage, sans lien.", "o": ["La précision du numéro montre qu'il est fiable", "Je l'affiche en réserve pour que l'équipe l'applique", "Je le cherche sur un site officiel avant tout", "Je demande à l'assistant de confirmer qu'il existe bien"], "a": 2, "e": "Une référence précise peut être inventée ou périmée. Redemander à l'assistant ne la vérifie pas."},
+{"q": "Quelle question donnera la réponse la plus exploitable ?", "o": ["« Quelles sont les règles dans la restauration ? »", "« Ai-je le droit de vendre ça ? Réponds par oui ou par non »", "« Donne-moi absolument tout ce qu'un commerçant doit savoir sur les prix »", "« En France, produit, mode de vente : règle et source officielle »"], "a": 3, "e": "Pays, produit et mode de vente changent souvent la règle applicable."},
+{"q": "Deux sites trouvés par la recherche se contredisent sur une durée de conservation.", "o": ["Je prends la durée la plus longue pour éviter le gaspillage", "Je demande à l'assistant de faire la moyenne", "Je m'en remets au plan sanitaire et aux fiches produit", "Je retiens le site qui apparaît en premier dans la réponse"], "a": 2, "e": "La conservation se décide avec les documents d'hygiène de l'établissement et les indications du fabricant."},
+{"q": "Que notez-vous après avoir vérifié une règle ?", "o": ["La page officielle et la date de consultation", "La réponse de l'assistant, en capture d'écran", "Le nom de l'outil utilisé et rien d'autre", "Une phrase de mémoire sur le cahier de liaison"], "a": 0, "e": "La trace pointe vers la source, pas vers la réponse de l'assistant."}
+],
+"drills": [
+{"type": "tf", "q": "L'assistant peut établir la liste des allergènes d'un plat d'après son nom.", "a": false, "e": "Recettes, étiquettes et fiches fournisseurs sont les seules références."},
+{"type": "cloze", "q": "Une règle donnée par l'assistant se confirme dans un texte ou sur un site ___.", "o": ["officiel", "populaire", "récent"], "a": 0, "e": "Une page récente ou très vue peut se tromper."},
+{"type": "order", "q": "Remettez dans l'ordre la recherche d'une règle.", "items": ["Préciser activité, produit et pays", "Demander la règle avec ses sources", "Ouvrir et lire la page officielle", "Noter la source et appliquer"], "e": "On applique après avoir lu, jamais avant."},
+{"type": "match", "q": "Associez chaque question à la bonne référence.", "pairs": [["Allergènes d'un plat", "Recette et fiches fournisseurs"], ["Texte en vigueur", "Légifrance"], ["Procédure de la maison", "Responsable et documents internes"]], "e": "L'assistant ne remplace aucune de ces références."},
+{"type": "tf", "q": "Indiquer le mode de vente (emballé, à la coupe, sur place) aide à obtenir la bonne règle.", "a": true, "e": "Les obligations diffèrent souvent selon la façon de vendre."},
+{"type": "spot", "q": "Touchez le passage qui ne doit pas être dit au client.", "ctx": "Fiche du jour : la tarte contient gluten, oeuf et lait. L'étiquette du fond de tarte indique « traces possibles de fruits à coque ».", "seg": ["La tarte contient du gluten, de l'oeuf et du lait.", "Le fond de tarte porte une mention de traces possibles de fruits à coque.", "Vous pouvez donc la prendre sans crainte si vous êtes allergique aux fruits à coque.", "La cuisine peut vous montrer la fiche."], "a": 2, "e": "La mention de traces interdit toute garantie."}
+]
+},
+{
+"titre": "Fiches de poste, saisonniers et menus traduits",
+"duree": "45 min",
+"cadre": 1,
+"obj": ["Transformer vos gestes habituels en fiche de poste", "Préparer l'accueil d'un saisonnier en quelques jours", "Faire traduire un menu puis le faire relire"],
+"notions": [
+["Partir de votre façon de faire", "Dictez les gestes dans l'ordre, comme vous les montreriez, puis demandez la mise en forme. « Voici comment nous fermons la caisse. Fais une fiche d'une page, une action par ligne, sans ajouter d'étape ; signale en fin de fiche ce qui te semble manquer. »"],
+["Une fiche se teste", "Faites suivre la fiche par la personne la plus nouvelle, sans l'aider. Chaque hésitation montre une ligne à préciser. Les consignes d'hygiène et de sécurité sont reprises mot pour mot des documents de la maison, jamais complétées par l'assistant."],
+["Former un saisonnier", "Demandez un programme sur trois jours : ce qu'il faut savoir avant le premier service, ce qui s'apprend en doublon, les questions de contrôle. Faites aussi préparer des mises en situation de client mécontent ou pressé, à jouer à deux avant l'ouverture."],
+["Traduire un menu", "Donnez pour chaque plat ses ingrédients et le mode de cuisson, pas seulement le nom. Demandez de garder les spécialités locales et de les expliquer en dix mots. Faites relire par quelqu'un qui maîtrise la langue ; les allergènes restent reportés depuis vos fiches et contrôlés un par un."],
+["Retraduire pour contrôler", "Si personne ne parle la langue, copiez la traduction dans une nouvelle conversation et demandez son sens en français. Les contresens grossiers apparaissent, par exemple un nom de coupe ou de poisson confondu. Ce test ne remplace pas la relecture par un locuteur."]
+],
+"res": [["msgenfr", "Produire un document structuré à partir de notes."], ["oaiprompt", "Donner un exemple et un format pour obtenir la fiche voulue."]],
+"ex": [
+{"t": "Dictez une tâche de votre poste (mise en place, ouverture, réassort) et faites-en une fiche d'une page.", "c": "Aucune étape inventée ; une personne nouvelle peut la suivre."},
+{"t": "Faites traduire un menu fictif de cinq plats avec leurs ingrédients, puis demandez le sens en français dans une autre conversation.", "c": "Les écarts sont relevés et la liste des points à faire relire est écrite."},
+{"t": "Facultatif : préparez trois jours d'intégration pour un saisonnier fictif.", "c": "Chaque journée a un objectif observable et une question de contrôle.", "opt": true}
+],
+"quiz": [
+{"q": "Quelle matière donne la meilleure fiche de poste ?", "o": ["Le seul intitulé du poste, l'assistant connaît le métier", "Une fiche trouvée sur internet pour une autre enseigne", "Vos gestes dictés dans l'ordre, puis mis en forme", "La liste complète des salariés et leurs horaires"], "a": 2, "e": "La valeur de la fiche vient de votre manière de faire."},
+{"q": "Le menu traduit propose « lawyer salad » pour une salade d'avocat.", "o": ["Je garde, le client anglophone comprendra l'idée", "Je demande un menu plus long pour lever l'ambiguïté", "Je corrige et je fais relire tout le menu", "Je laisse le seul nom français sans aucune explication"], "a": 2, "e": "Le fruit se dit avocado. Une erreur visible en annonce souvent d'autres."},
+{"q": "Qu'ajoutez-vous à la demande de traduction d'un plat au nom local ?", "o": ["Ses ingrédients et sa cuisson", "Son prix et sa marge", "Le prénom du chef qui l'a créé", "La mention « traduis mot à mot »"], "a": 0, "e": "Sans ingrédients, l'assistant devine la composition à partir du nom."},
+{"q": "La fiche produite ajoute « désinfecter pendant cinq minutes ». Vos consignes n'en disent rien.", "o": ["Je la garde, plus on désinfecte, mieux c'est", "Je la retire et je vérifie la fiche du produit", "Je la passe à dix minutes par précaution", "Je la garde en la signalant comme un conseil facultatif"], "a": 1, "e": "Le temps d'action dépend du produit utilisé ; il se lit sur sa fiche."},
+{"q": "Comment vérifier qu'un saisonnier a compris la fiche ?", "o": ["Lui faire signer la fiche le premier jour", "Lui demander s'il a des questions", "L'observer faire la tâche avec la fiche", "Lui envoyer un résumé plus court sur son téléphone"], "a": 2, "e": "L'observation montre ce que la signature ne montre pas."}
+],
+"drills": [
+{"type": "tf", "q": "Une retraduction en français suffit à valider un menu en langue étrangère.", "a": false, "e": "Elle repère les gros contresens ; un locuteur doit relire."},
+{"type": "cloze", "q": "Les consignes d'hygiène d'une fiche viennent des documents de la ___.", "o": ["maison", "conversation", "concurrence"], "a": 0, "e": "L'assistant met en forme, il ne fixe pas les règles d'hygiène."},
+{"type": "order", "q": "Remettez dans l'ordre la création d'une fiche de poste.", "items": ["Dicter les gestes dans l'ordre", "Faire mettre en forme", "Corriger les ajouts et les oublis", "Faire essayer par un nouveau"], "e": "L'essai sur le terrain vient en dernier."},
+{"type": "match", "q": "Associez chaque support à son contrôle.", "pairs": [["Fiche de poste", "Essai par un nouveau"], ["Menu traduit", "Relecture par un locuteur"], ["Affiche allergènes", "Comparaison avec les fiches"]], "e": "Chaque support a sa preuve."},
+{"type": "tf", "q": "L'assistant peut jouer un client mécontent pour entraîner un nouvel employé.", "a": true, "e": "C'est un entraînement sans risque, à partir d'un cas fictif."},
+{"type": "spot", "q": "Touchez la ligne à corriger dans le menu traduit.", "ctx": "Plat : filet de cabillaud au four, beurre citronné, pommes de terre. Prix : 17 €.", "seg": ["Oven-baked cod fillet,", "served with rice,", "and lemon butter,", "17 €."], "a": 1, "e": "L'accompagnement est la pomme de terre, pas le riz."}
+]
+}
+],
+"m5": {"titre": "Votre assistant de magasin ou de salle", "taches": "les réponses aux avis ou les fiches de mise en place", "ex1": "Chronométrez les réponses à trois avis fictifs avec et sans assistant.", "ex2": "Rédigez la fiche d'une page qu'un collègue ouvrira sur son téléphone : usage, consigne, limites, exemple fictif."},
+"scenario": {
+"titre": "Samedi matin avant le service",
+"intro": "Vous êtes adjoint de salle dans un restaurant. Le responsable arrive à onze heures. D'ici là, il faut traiter un avis sévère, combler une absence, renseigner une réservation avec allergie, sortir la carte en anglais et accueillir un saisonnier. Vous avez votre téléphone et un assistant.",
+"scenes": [
+{"t": "Un avis publié cette nuit parle d'un plat servi froid et d'un serveur « désagréable », qu'il désigne par son prénom. Trois personnes l'ont déjà approuvé. La personne visée prend son service à midi et ne l'a pas encore lu.", "q": "Que faites-vous ?", "c": [
+{"t": "Je fais rédiger une réponse calme, sans le prénom, avec un contact direct", "p": 2, "r": "La réponse protège votre collègue et ouvre un échange hors de la place publique."},
+{"t": "Je demande à l'assistant de défendre le serveur point par point en citant son prénom", "p": 0, "r": "Le prénom est repris en public et la discussion s'envenime. Les faits n'étaient même pas vérifiés."},
+{"t": "Je copie un remerciement standard et je publie", "p": 1, "r": "Rien de grave, mais le client voit une réponse automatique qui ignore son reproche."}
+]},
+{"t": "Une personne de l'équipe prévient par téléphone qu'elle sera absente au service du soir. La salle est presque complète et le planning de la semaine compte six personnes, avec des repos déjà posés et des disponibilités différentes.", "q": "Comment utilisez-vous l'assistant ?", "c": [
+{"t": "Je colle le planning avec noms et numéros et je lui laisse choisir", "p": 0, "r": "Des données personnelles sortent de l'entreprise et il choisit sans connaître les règles ni les accords de chacun."},
+{"t": "Je donne les créneaux et les disponibilités avec des lettres, puis je vérifie les repos", "p": 2, "r": "Vous obtenez des options rapides et vous gardez la décision, à confirmer avec le responsable."},
+{"t": "Je lui fais écrire un message à toute l'équipe pour demander un volontaire", "p": 1, "r": "Le message est utile, mais vous n'avez pas regardé qui peut travailler sans rogner son repos."}
+]},
+{"t": "Une réservation pour midi signale une allergie au sésame. Le plat du jour est servi avec une nouvelle sauce préparée à partir d'un produit que le fournisseur vient de changer, et le chef est occupé en cuisine.", "q": "Que faites-vous ?", "c": [
+{"t": "Je demande à l'assistant si ce genre de sauce contient du sésame", "p": 0, "r": "Il répond sur une sauce en général, pas sur la vôtre. Une erreur peut envoyer quelqu'un à l'hôpital."},
+{"t": "Je déconseille le plat du jour sans autre vérification", "p": 1, "r": "Prudent, mais les autres plats n'ont pas été contrôlés et la personne reste sans réponse fiable."},
+{"t": "Je lis les étiquettes et la fiche avec la cuisine", "p": 2, "r": "La réponse repose sur ce qui est réellement servi. L'assistant n'avait rien à faire ici."}
+]},
+{"t": "Un groupe de clients anglophones est attendu à treize heures. La carte du jour n'existe qu'en français et compte deux spécialités régionales dont le nom ne dit rien de la composition. Un collègue parle bien anglais et arrive à midi.", "q": "Comment la préparez-vous ?", "c": [
+{"t": "Je donne plats et ingrédients, je fais traduire, puis un collègue anglophone relit", "p": 2, "r": "La traduction part de la vraie composition et la relecture attrape les faux amis."},
+{"t": "Je fais traduire les seuls noms des plats et j'imprime", "p": 0, "r": "Les spécialités sont devinées d'après leur nom et des erreurs partent sur les tables."},
+{"t": "Je fais traduire avec les ingrédients et j'imprime sans relecture, faute de temps avant le service", "p": 1, "r": "La base est bonne, mais un contresens peut passer. Faites au moins relire les plats sensibles."}
+]},
+{"t": "Le saisonnier arrive en avance pour son premier jour. Il n'a jamais fait de service en salle, commence ce soir en doublon et vous n'avez que vingt minutes avant la mise en place pour préparer de quoi le guider.", "q": "Que préparez-vous ?", "c": [
+{"t": "Un manuel de dix pages généré sur le métier de serveur", "p": 0, "r": "Il décrit un restaurant qui n'existe pas et personne ne le lira avant la mise en place."},
+{"t": "Une fiche d'une page tirée de vos gestes, puis un service en doublon", "p": 2, "r": "La fiche donne les repères de la maison et le doublon montre ce qu'elle ne dit pas."},
+{"t": "Un doublon seul, sans rien d'écrit", "p": 1, "r": "Le doublon est utile, mais tout repose sur la mémoire et sur la disponibilité du collègue."}
+]}
+],
+"bilan": "L'assistant fait gagner du temps sur les textes et les grilles. Ce qui est servi, qui travaille et ce qu'on promet au client se vérifient dans vos documents et se décident par des personnes."
+},
+"consignes": [
+{"t": "Répondre à un avis", "u": "Quand un avis en ligne appelle une réponse publique.", "cadre": 1, "p": "Je travaille dans un {type d'établissement}. Voici un avis reçu, sans le nom de son auteur : {texte de l'avis}. Ce que nous avons vérifié : {faits vérifiés}. Rédige une réponse publique de 70 mots au plus, calme et courtoise : remercie, reconnais ce qui est établi, propose un contact direct. N'offre aucun geste commercial, ne promets rien, ne reprends aucun détail sur la personne et n'invente aucun fait. Signale ce qui te manque.", "v": "Qu'aucune promesse ni aucun détail sur le client n'a été ajouté."},
+{"t": "Prévenir un client", "u": "Retard, rupture ou changement sur une commande ou une réservation.", "cadre": 1, "p": "Rédige un message destiné à un client à propos de {sujet du changement}. Faits exacts : {ce qui se passe et quand}. Solution que nous proposons : {solution décidée}. Le message se lit sur un téléphone : 50 mots au plus, l'information principale en première phrase, ce que le client doit faire, une formule polie. Ne propose rien d'autre que la solution indiquée et n'ajoute ni date ni délai. Donne aussi une version par SMS plus courte.", "v": "La date, l'heure et la solution annoncée."},
+{"t": "Affichette ou ardoise", "u": "Annoncer une information en vitrine, en caisse ou à l'accueil.", "cadre": 1, "p": "Prépare une affichette pour {information à annoncer}, destinée à {public}. Faits à reprendre sans les modifier : {jour, horaires et conditions}. Donne un titre de cinq mots au plus, deux phrases courtes, puis une variante très brève pour l'ardoise. Ton accueillant, sans superlatif ni promesse. N'ajoute aucune condition, aucun prix et aucune date que je n'ai pas fournis ; liste à la fin les informations qui te semblent manquer.", "v": "Que jour, horaires et conditions sont exactement les vôtres."},
+{"t": "Trame de planning", "u": "Préparer une semaine avant de la valider.", "cadre": 1, "p": "Aide-moi à préparer un planning. Créneaux et postes à tenir : {créneaux et postes}. Personnes désignées par des lettres, avec disponibilités et compétences : {disponibilités}. Règles à respecter : {règles de repos et de durée}. Propose un tableau jour par jour, puis le total d'heures de chacun. Liste les créneaux non couverts et les règles que tu n'as pas pu respecter, sans les contourner. Je vérifierai et je déciderai.", "v": "Les totaux d'heures, les repos et chaque créneau."},
+{"t": "Écarts d'inventaire", "u": "Après un comptage, pour voir ce qu'il faut recontrôler.", "cadre": 1, "p": "Voici un inventaire : pour chaque article, stock de départ, réceptions, ventes et quantité comptée. {données d'inventaire}. Calcule le stock théorique (départ plus réceptions moins ventes), puis l'écart avec le comptage. Présente un tableau avec la formule, classé par écart, pour la période {période}. Ne propose aucune cause comme certaine : indique seulement les vérifications à faire. Signale toute ligne incomplète au lieu de la compléter.", "v": "Deux ou trois lignes recalculées à la main."},
+{"t": "Adapter une recette", "u": "Changer le nombre de couverts et connaître le coût par portion.", "cadre": 1, "p": "Voici une recette prévue pour {nombre initial de couverts} : {ingrédients et quantités}. Prix d'achat hors taxes : {prix des ingrédients}. Adapte-la pour {nombre voulu de couverts}. Montre le coefficient, un tableau des quantités et le coût matière par portion avec le détail du calcul. Indique les éléments qui ne se multiplient pas simplement (assaisonnement, levure, cuisson). Ne donne aucune liste d'allergènes : je la tiens de mes fiches.", "v": "Le coefficient, les unités et le coût par portion."},
+{"t": "Chercher une règle", "u": "Question sur l'étiquetage, l'information du client ou les prix.", "cadre": 1, "p": "Activité : {type de commerce}, en France. Ma question : {question précise}, pour {produit et mode de vente}. Cherche sur le web et privilégie les sites officiels. Réponds en points courts ; pour chacun, donne la source, un lien et le passage qui l'appuie. Distingue ce qui est confirmé par un texte officiel de ce qui ne l'est pas. Si tu ne trouves pas de source, dis-le. Termine par ce que je dois vérifier avant d'appliquer.", "v": "Chaque lien ouvert et le passage relu sur un site officiel."},
+{"t": "Fiche de poste", "u": "Mettre par écrit une tâche pour un nouveau ou un saisonnier.", "cadre": 1, "p": "Voici comment nous faisons la tâche {nom de la tâche}, dictée dans l'ordre : {gestes dictés}. Transforme-la en fiche d'une page pour {profil de la personne formée} : une action par ligne, verbes à l'infinitif, mots simples, points de vigilance à part. N'ajoute aucune étape, durée ou règle d'hygiène. À la fin, pose les questions sur ce qui te paraît manquer et propose trois questions pour vérifier la compréhension.", "v": "Qu'aucune étape ni règle n'a été ajoutée."}
+]
+}

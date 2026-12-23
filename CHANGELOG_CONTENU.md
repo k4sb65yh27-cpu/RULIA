@@ -1,5 +1,23 @@
 # Journal des mises à jour du contenu
 
+## Tous métiers (23 décembre 2026)
+
+### Ajouts
+
+- 22 métiers (scripts/content/metiers/*.json), cinq étapes chacun, en plus des quatre métiers existants : 26 métiers en six familles. Sources officielles par secteur dans `_sources.json` quand il en existe une ; aucune source propre au secteur pour direction, communication, vente, ingénierie, maturation et incubation.
+- Une mise en situation de cinq décisions et huit consignes à compléter par métier, une mise en situation commune.
+- Exercices « repérer le passage fautif » dans le Socle.
+- Espaces insécables posées par build.py sur les textes affichés.
+
+### Changements
+
+- « Fonctions support et direction » devient « Assistanat et fonctions support » (identifiant et progression conservés) ; la direction a son propre métier.
+- Actualité : seule la dernière semaine arrive en révision sans avoir été commencée.
+
+### Limites
+
+- Contenu rédigé avec un assistant d'IA et contrôlé par des tests et une relecture automatique, sans relecture par un praticien de chaque métier.
+
 ## 2026-S52 (20 décembre 2026)
 
 ### Veille

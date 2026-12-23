@@ -1,0 +1,1119 @@
+{
+ "steps": [
+  {
+   "id": "public1",
+   "cote": "M1",
+   "titre": "Écrire aux usagers en langage clair",
+   "duree": "40 min",
+   "comp": [
+    "produire",
+    "formuler"
+   ],
+   "obj": [
+    "Transformer un courrier administratif en texte compréhensible",
+    "Préparer des réponses types sans donnée d'usager",
+    "Vérifier chaque droit, délai et pièce annoncés"
+   ],
+   "notions": [
+    [
+     "L'usager d'abord",
+     "Dites à l'assistant qui lit et ce qu'il doit faire. « Réécrivez ce courrier type pour une personne peu familière de l'administration : d'abord la réponse, puis la démarche, les pièces, le délai entre crochets et le contact. Phrases courtes, aucun sigle non expliqué. » L'ordre compte autant que les mots."
+    ],
+    [
+     "Aucune donnée d'usager",
+     "Nom, adresse, situation familiale, revenus, santé, immatriculation, numéro de dossier : rien de cela dans un outil non validé par votre collectivité ou votre service. Demandez un courrier type avec des crochets, puis complétez dans le logiciel métier, là où les données sont protégées."
+    ],
+    [
+     "Ce qui ne doit pas changer",
+     "Une réécriture claire garde le sens juridique : conditions, exceptions, délais, voies de recours. Demandez la liste des passages modifiés et comparez. Les formules obligatoires de vos modèles se conservent telles quelles ; en cas de doute, faites relire par la personne chargée des affaires juridiques."
+    ],
+    [
+     "Ne rien promettre",
+     "L'assistant aime arranger : « votre demande sera acceptée », « nous vous rappellerons sous huit jours », « aucune autre pièce ne sera demandée ». Chacune de ces phrases engage le service. Gardez seulement ce que la règle ou la procédure prévoit, vérifié par vous."
+    ],
+    [
+     "Neutralité et ton",
+     "Le service public répond à tous de la même manière. Demandez un ton courtois, sans jugement ni familiarité, et une formulation qui ne suppose ni la situation familiale ni le sexe de la personne quand on l'ignore. Un courrier de refus reste factuel et indique les suites possibles."
+    ]
+   ],
+   "res": [
+    [
+     "cnil",
+     "Les repères de la CNIL sur l'intelligence artificielle et les données personnelles."
+    ],
+    [
+     "skfluency",
+     "Cours AI Fluency : décrire la tâche et le lecteur, puis évaluer la réponse."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Prenez un courrier type vierge ou un texte public d'administration et demandez une version en langage clair, avec la liste des changements.",
+     "c": "Aucune condition, aucun délai ni aucune voie de recours n'a disparu ou changé de sens."
+    },
+    {
+     "t": "Faites rédiger une réponse type à une question fréquente du guichet, avec des crochets pour les éléments propres à chaque demande.",
+     "c": "La réponse tient en une page et ne contient aucune donnée ni promesse non prévue."
+    },
+    {
+     "t": "Facultatif : demandez la même information sous forme de fiche à remettre au guichet.",
+     "c": "La fiche donne la démarche dans l'ordre et les pièces à apporter, vérifiées dans votre procédure.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que coller dans l'assistant pour préparer une réponse à un usager ?",
+     "o": [
+      "Sa lettre, après avoir masqué le nom",
+      "Sa lettre accompagnée de la fiche de son dossier, pour une réponse sur mesure",
+      "La question type, sans élément identifiant",
+      "Son numéro de dossier et la question"
+     ],
+     "a": 2,
+     "e": "Une lettre masquée contient encore des détails qui identifient la personne."
+    },
+    {
+     "q": "Dans quel ordre présenter un courrier clair ?",
+     "o": [
+      "La réponse, la démarche, les pièces, le contact",
+      "Références, textes applicables, puis réponse",
+      "Formules de politesse, historique, puis réponse",
+      "Les exceptions d'abord, la règle ensuite"
+     ],
+     "a": 0,
+     "e": "Le lecteur cherche d'abord la réponse et ce qu'il doit faire."
+    },
+    {
+     "q": "La version claire a supprimé la mention des voies de recours. Que faites-vous ?",
+     "o": [
+      "Vous acceptez, le texte est plus lisible",
+      "Vous la rétablissez telle que prévue au modèle",
+      "Vous la remplacez par « contactez-nous »",
+      "Vous la renvoyez sur le site internet de la collectivité, pour alléger le courrier"
+     ],
+     "a": 1,
+     "e": "La clarté ne retire aucune information due à l'usager."
+    },
+    {
+     "q": "L'assistant écrit « votre dossier sera traité sous quinze jours ». Que faites-vous ?",
+     "o": [
+      "Vous gardez ce délai, qui paraît raisonnable pour un service administratif",
+      "Vous écrivez « rapidement » à la place",
+      "Vous doublez le délai par prudence",
+      "Vous ne l'écrivez que s'il est prévu et tenable"
+     ],
+     "a": 3,
+     "e": "Un délai annoncé par le service est attendu par l'usager."
+    },
+    {
+     "q": "Quel avantage a un courrier type à crochets ?",
+     "o": [
+      "La structure sort de l'outil, les données n'y entrent pas",
+      "Il évite toute relecture avant l'envoi",
+      "Il permet de répondre aux usagers sans avoir à connaître la règle applicable",
+      "Il rend la signature inutile"
+     ],
+     "a": 0,
+     "e": "Les données se saisissent dans le logiciel du service."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un texte en langage clair peut perdre une condition importante.",
+     "a": true,
+     "e": "D'où la comparaison avec l'original, passage par passage."
+    },
+    {
+     "type": "cloze",
+     "q": "Les éléments propres à l'usager se saisissent entre ___, dans vos outils.",
+     "o": [
+      "crochets",
+      "guillemets",
+      "paragraphes"
+     ],
+     "a": 0,
+     "e": "La trame vient de l'assistant, les données restent chez vous."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la réécriture d'un courrier type.",
+     "items": [
+      "Décrire le lecteur et son action",
+      "Faire réécrire le modèle vierge",
+      "Comparer avec l'original",
+      "Faire valider puis mettre en service"
+     ],
+     "e": "Un modèle diffusé se valide avant usage."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque vérification à son risque.",
+     "pairs": [
+      [
+       "Délai",
+       "Attente impossible à tenir"
+      ],
+      [
+       "Liste des pièces",
+       "Usager obligé de revenir"
+      ],
+      [
+       "Voies de recours",
+       "Droit mal informé"
+      ]
+     ],
+     "e": "Chaque oubli a une conséquence concrète."
+    },
+    {
+     "type": "tf",
+     "q": "Masquer le nom d'un usager suffit pour confier sa lettre à un outil non validé.",
+     "a": false,
+     "e": "Adresse, faits et situation permettent souvent de l'identifier."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à retirer.",
+     "ctx": "Vous avez fourni ceci : la demande de salle se fait par formulaire, à déposer à l'accueil. La mairie répond par écrit. Aucun délai n'est fixé.",
+     "seg": [
+      "Pour réserver la salle, remplissez le formulaire.",
+      "Déposez-le ensuite à l'accueil de la mairie.",
+      "Vous recevrez une réponse sous huit jours.",
+      "La réponse vous sera adressée par écrit."
+     ],
+     "a": 2,
+     "e": "Aucun délai n'est fixé : l'assistant en a inventé un."
+    }
+   ],
+   "bloc": "Métier : services publics",
+   "voie": "metier",
+   "profil": "public",
+   "cadre": 1
+  },
+  {
+   "id": "public2",
+   "cote": "M2",
+   "titre": "Lire un dossier, une délibération, un règlement",
+   "duree": "45 min",
+   "comp": [
+    "produire",
+    "verifier"
+   ],
+   "obj": [
+    "Extraire d'un document public les points utiles à votre tâche",
+    "Comparer deux textes dans un tableau avec citations",
+    "Repérer les absences et les contradictions"
+   ],
+   "notions": [
+    [
+     "Ce qui peut être joint",
+     "Délibérations publiées, règlement intérieur d'un équipement, cahier des charges public, rapport mis en ligne : ces documents peuvent être joints. Un dossier d'usager, une pièce d'identité, un document de séance non public ou un marché en cours d'analyse restent hors d'un outil non validé."
+    ],
+    [
+     "Une grille avant la lecture",
+     "Dites ce que vous cherchez. « Dans le règlement joint, relevez dans un tableau : qui peut demander, conditions, pièces, délais, exceptions, avec l'article et la phrase exacte. Écrivez « non trouvé » quand rien n'est dit. » Sans grille, le résumé choisit à votre place."
+    ],
+    [
+     "Comparer deux versions",
+     "Joignez l'ancien et le nouveau texte, puis demandez les différences ligne par ligne : ajouté, supprimé, modifié, avec les deux rédactions côte à côte. Une différence d'un seul mot, « peut » au lieu de « doit », change tout : relisez ces lignes dans les originaux."
+    ],
+    [
+     "Contrôler les citations",
+     "Recherchez chaque phrase citée dans le document. Vérifiez le numéro d'article, les renvois vers d'autres textes et les annexes, souvent mal lues. Un document scanné ou un tableau peut être mal compris : en cas de chiffre important, ouvrez la page."
+    ],
+    [
+     "L'instruction reste la vôtre",
+     "L'assistant peut vous aider à repérer les critères d'un règlement public. Il n'instruit pas la demande d'une personne, ne conclut pas à un accord ou à un refus et ne motive pas la décision. Cela revient à l'agent compétent et à l'autorité qui signe."
+    ]
+   ],
+   "res": [
+    [
+     "legi",
+     "Les codes et textes officiels dans leur version en vigueur."
+    ],
+    [
+     "cnildeploy",
+     "Les précisions de la CNIL sur le déploiement d'une IA générative dans une organisation."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Joignez une délibération ou un règlement publié et demandez le tableau des conditions, pièces et délais avec citations.",
+     "c": "Cinq lignes ont été retrouvées dans le texte, à l'article indiqué."
+    },
+    {
+     "t": "Comparez deux versions d'un règlement public, réelles ou fictives, en demandant ajouts, suppressions et modifications.",
+     "c": "Chaque différence a été vérifiée ; un changement de verbe ou de condition a été recherché."
+    },
+    {
+     "t": "Facultatif : demandez les questions qu'un usager se poserait et auxquelles le texte ne répond pas.",
+     "c": "Au moins une question est confirmée comme sans réponse après lecture.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Quel document pouvez-vous joindre à un assistant non validé ?",
+     "o": [
+      "Une délibération publiée par la commune",
+      "La demande d'aide d'une famille, sans le nom",
+      "Les offres reçues pour un marché en cours",
+      "La main courante de la police municipale"
+     ],
+     "a": 0,
+     "e": "Seul un document public, sans dossier en cours, convient ici."
+    },
+    {
+     "q": "Quelle demande facilite le contrôle ?",
+     "o": [
+      "Résumez ce règlement",
+      "Dites-moi ce qui est important pour un agent d'accueil et comment l'appliquer",
+      "Un tableau avec l'article et la phrase exacte",
+      "Expliquez ce règlement avec des exemples"
+     ],
+     "a": 2,
+     "e": "Avec la citation, chaque ligne se vérifie vite."
+    },
+    {
+     "q": "Que signifie « non trouvé » dans le tableau ?",
+     "o": [
+      "La règle n'existe nulle part",
+      "L'usager est dispensé de remplir la condition, puisque le texte n'en parle pas",
+      "Le service peut décider librement",
+      "Le document fourni ne le précise pas, à vérifier ailleurs"
+     ],
+     "a": 3,
+     "e": "Le silence d'un texte ne vaut ni interdiction ni dispense."
+    },
+    {
+     "q": "Dans une comparaison, « doit » est devenu « peut ». Que faites-vous ?",
+     "o": [
+      "Rien, la phrase garde le même sujet",
+      "Vous vérifiez dans les deux textes et signalez le changement",
+      "Vous demandez à l'assistant de choisir le verbe qui correspond le mieux à l'esprit",
+      "Vous retenez la version la plus souple"
+     ],
+     "a": 1,
+     "e": "Une obligation devenue une faculté change la règle appliquée."
+    },
+    {
+     "q": "Un instructeur demande à l'assistant s'il faut refuser un dossier. Que faut-il en penser ?",
+     "o": [
+      "C'est acceptable si le dossier est anonyme",
+      "C'est acceptable pour un premier avis écrit",
+      "La décision et sa motivation reviennent à l'administration",
+      "L'assistant peut le faire si le règlement est joint et que la demande est bien décrite"
+     ],
+     "a": 2,
+     "e": "L'outil aide à lire la règle, pas à trancher un cas."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un tableau avec l'article et la citation permet de vérifier ligne par ligne.",
+     "a": true,
+     "e": "C'est plus sûr qu'un résumé."
+    },
+    {
+     "type": "cloze",
+     "q": "Quand le document ne dit rien, l'assistant doit écrire « ___ ».",
+     "o": [
+      "accordé",
+      "non trouvé",
+      "sans objet"
+     ],
+     "a": 1,
+     "e": "Sinon il comble le vide avec une règle supposée."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la comparaison de deux règlements.",
+     "items": [
+      "Identifier les dates des deux versions",
+      "Joindre les textes publics",
+      "Demander le tableau des différences",
+      "Vérifier chaque ligne dans les originaux"
+     ],
+     "e": "On sait d'abord ce que l'on compare."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque colonne à son usage.",
+     "pairs": [
+      [
+       "Article",
+       "Retrouver la règle"
+      ],
+      [
+       "Phrase exacte",
+       "Contrôler la formulation"
+      ],
+      [
+       "Exceptions",
+       "Traiter les cas particuliers"
+      ]
+     ],
+     "e": "Le tableau se construit selon la tâche."
+    },
+    {
+     "type": "tf",
+     "q": "L'assistant peut rédiger seul la motivation d'un refus individuel.",
+     "a": false,
+     "e": "La motivation engage l'administration et s'appuie sur l'examen du dossier par l'agent."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à vérifier.",
+     "ctx": "Article fictif joint : « La salle est prêtée aux associations de la commune. Une attestation d'assurance est exigée. La demande est faite un mois avant. »",
+     "seg": [
+      "La salle est prêtée aux associations de la commune.",
+      "Elle est aussi ouverte aux particuliers pour les fêtes de famille.",
+      "Une attestation d'assurance est exigée.",
+      "La demande se fait un mois avant."
+     ],
+     "a": 1,
+     "e": "L'article ne mentionne que les associations de la commune."
+    }
+   ],
+   "bloc": "Métier : services publics",
+   "voie": "metier",
+   "profil": "public",
+   "cadre": 2
+  },
+  {
+   "id": "public3",
+   "cote": "M3",
+   "titre": "Trouver un texte officiel et sa version en vigueur",
+   "duree": "45 min",
+   "comp": [
+    "verifier",
+    "dialoguer"
+   ],
+   "obj": [
+    "Formuler une question juridique ou administrative précise",
+    "Remonter au texte officiel à jour",
+    "Distinguer la règle, le commentaire et la supposition"
+   ],
+   "notions": [
+    [
+     "Cadrer la question",
+     "Précisez la matière, le type de structure et la situation générale. « Pour une commune, quels textes officiels encadrent l'affichage des actes ? Donnez les liens Légifrance, les numéros d'articles et la date de version. Signalez ce qui dépend d'un règlement local. » Aucun dossier individuel dans la question."
+    ],
+    [
+     "La mémoire ne suffit pas",
+     "Sans recherche web, l'assistant peut citer un article abrogé, renuméroté ou qui n'a jamais existé, avec beaucoup d'assurance. Activez la recherche et demandez un lien par référence. Une référence sans lien se traite comme une piste à vérifier."
+    ],
+    [
+     "Vérifier la version",
+     "Ouvrez l'article sur Légifrance et regardez son état et ses dates de vigueur. Pensez aux décrets d'application et aux textes modificatifs. Pour une règle locale, la version qui compte est celle qui a été régulièrement adoptée et publiée par votre collectivité."
+    ],
+    [
+     "Texte, fiche pratique, avis",
+     "Service-public.fr explique une démarche, une circulaire oriente les services, un article de presse commente. Ils aident à comprendre mais ne remplacent pas le texte. Demandez à l'assistant d'indiquer la nature de chaque source et vérifiez-la."
+    ],
+    [
+     "Savoir passer la main",
+     "Interprétation incertaine, contentieux possible, pouvoirs de police, commande publique, personnel : transmettez au service juridique, à votre hiérarchie, au centre de gestion ou à la préfecture selon les cas. Joignez la question, les liens consultés et la date de consultation."
+    ]
+   ],
+   "res": [
+    [
+     "sdgafp",
+     "Fiche de la DGAFP sur l'intégration de l'IA en gestion des ressources humaines publiques : association des agents, équipe dédiée, cartographie des risques, charte d'utilisation, formation et expérimentation par fonctions socles."
+    ],
+    [
+     "legi",
+     "Le texte officiel, son état et ses versions successives."
+    ],
+    [
+     "gemsrc",
+     "Comment contrôler les sources affichées dans une réponse de Gemini."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Avec la recherche web, posez une question générale sur une règle de votre service et demandez liens, articles et version.",
+     "c": "Chaque article a été ouvert sur le site officiel et son état en vigueur vérifié."
+    },
+    {
+     "t": "Demandez la même réponse sans recherche web, puis comparez les références.",
+     "c": "Vous notez toute référence fausse, ancienne ou invérifiable, ou leur absence après contrôle."
+    },
+    {
+     "t": "Facultatif : rédigez la note de transmission au service juridique.",
+     "c": "Elle tient en dix lignes avec la question, les liens, la date et ce qui reste incertain.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "L'assistant cite un article avec son numéro, sans lien. Que faites-vous ?",
+     "o": [
+      "Vous le citez, le numéro est précis",
+      "Vous demandez à l'assistant de confirmer que cet article est bien en vigueur",
+      "Vous le citez au conditionnel",
+      "Vous l'ouvrez sur le site officiel avant tout usage"
+     ],
+     "a": 3,
+     "e": "Un numéro précis peut être faux ou renvoyer à un texte abrogé."
+    },
+    {
+     "q": "Que vérifier après avoir ouvert un article ?",
+     "o": [
+      "Sa longueur et son style",
+      "Son état et ses dates de vigueur",
+      "Le nombre de sites qui le citent",
+      "Qu'il figure dans la réponse en premier"
+     ],
+     "a": 1,
+     "e": "Seule la version applicable au moment utile compte."
+    },
+    {
+     "q": "Une fiche pratique et le texte semblent diverger. Que faites-vous ?",
+     "o": [
+      "Vous vous reportez au texte et signalez la question",
+      "Vous suivez la fiche, plus lisible",
+      "Vous prenez la réponse de l'assistant pour départager",
+      "Vous choisissez la solution la plus favorable"
+     ],
+     "a": 0,
+     "e": "La fiche explique ; le texte fait foi, et un doute se remonte."
+    },
+    {
+     "q": "Quelle question convient à un outil non validé ?",
+     "o": [
+      "Monsieur X peut-il obtenir ce permis ?",
+      "Voici le dossier de mon voisin de bureau, est-il complet ?",
+      "Quels textes encadrent l'affichage des actes d'une commune ?",
+      "Cet agent du service mérite-t-il la sanction que sa hiérarchie envisage ?"
+     ],
+     "a": 2,
+     "e": "Elle porte sur la règle, pas sur une personne."
+    },
+    {
+     "q": "Pourquoi noter la date de consultation ?",
+     "o": [
+      "Pour allonger la note de synthèse",
+      "Parce que le texte peut changer ensuite",
+      "Pour prouver à la hiérarchie le temps qui a été consacré à la recherche",
+      "Parce que l'assistant l'exige"
+     ],
+     "a": 1,
+     "e": "Celui qui relit saura quelle version a été examinée."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un assistant sans recherche web peut citer un article abrogé comme en vigueur.",
+     "a": true,
+     "e": "Sa mémoire n'est pas tenue à jour article par article."
+    },
+    {
+     "type": "cloze",
+     "q": "Pour vérifier la version d'un article de code, on consulte ___.",
+     "o": [
+      "un forum",
+      "la conversation",
+      "Légifrance"
+     ],
+     "a": 2,
+     "e": "Le site officiel indique l'état et les dates de vigueur."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la recherche d'une règle.",
+     "items": [
+      "Formuler la question générale",
+      "Chercher avec liens",
+      "Vérifier la version officielle",
+      "Noter la source et la date"
+     ],
+     "e": "La note reflète ce qui a été contrôlé."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque source à sa nature.",
+     "pairs": [
+      [
+       "Code sur Légifrance",
+       "Texte de la règle"
+      ],
+      [
+       "Fiche service-public.fr",
+       "Explication d'une démarche"
+      ],
+      [
+       "Article de presse",
+       "Commentaire"
+      ]
+     ],
+     "e": "Seul le premier fait foi."
+    },
+    {
+     "type": "tf",
+     "q": "Une fiche pratique remplace le texte officiel dans une décision.",
+     "a": false,
+     "e": "La décision se fonde sur le texte applicable."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la phrase à ne pas reprendre telle quelle.",
+     "ctx": "La recherche a renvoyé un seul résultat : une page officielle indiquant que les actes de la commune doivent être portés à la connaissance du public. Elle ne donne ni durée ni article.",
+     "seg": [
+      "Une page officielle traite de la publicité des actes.",
+      "Les actes doivent être portés à la connaissance du public.",
+      "La durée d'affichage obligatoire est de six mois.",
+      "Le texte applicable reste à retrouver sur Légifrance."
+     ],
+     "a": 2,
+     "e": "La page ne donne aucune durée : ce chiffre n'a pas de source."
+    }
+   ],
+   "bloc": "Métier : services publics",
+   "voie": "metier",
+   "profil": "public",
+   "cadre": 1
+  },
+  {
+   "id": "public4",
+   "cote": "M4",
+   "titre": "Notes, comptes rendus et réunions publiques",
+   "duree": "50 min",
+   "comp": [
+    "produire",
+    "organiser"
+   ],
+   "obj": [
+    "Structurer une note d'aide à la décision",
+    "Préparer une trame de compte rendu et un support public",
+    "Anticiper les questions des habitants ou des élus"
+   ],
+   "notions": [
+    [
+     "Une note qui sert la décision",
+     "Donnez le destinataire, la question à trancher, les faits publics et les options envisagées. Demandez un plan : contexte, options, avantages et limites, points à vérifier. L'assistant structure ; la recommandation et les chiffres restent les vôtres, et la décision revient à l'autorité compétente."
+    ],
+    [
+     "Compte rendu sans matière sensible",
+     "Pour une réunion interne, demandez une trame vide : points, décisions, responsables par fonction, échéances. Ne collez pas vos notes ni une transcription dans un outil non validé, surtout s'il y est question d'agents, d'usagers ou de sujets non publics."
+    ],
+    [
+     "Réunion publique",
+     "Partez du message à retenir et du public. « Cinq diapositives pour présenter aux habitants des travaux de voirie : titres en phrases, mots courants, calendrier entre crochets, contact. » Ajoutez une diapositive sur ce qui n'est pas encore décidé, pour ne pas laisser croire le contraire."
+    ],
+    [
+     "Préparer les questions",
+     "Demandez les questions qu'un riverain, un commerçant, un parent ou un élu d'opposition pourrait poser, puis préparez vos réponses à partir des documents du dossier. Pour une question sans réponse arrêtée, dites-le et indiquez quand l'information sera donnée."
+    ],
+    [
+     "Vérifier avant de diffuser",
+     "Contrôlez montants, dates, noms de lieux, compétences de chaque institution et formulations engageantes. Vérifiez que la communication reste neutre et respecte les règles en vigueur, notamment en période électorale. Faites valider selon le circuit de la collectivité."
+    ]
+   ],
+   "res": [
+    [
+     "msgenfr",
+     "Cours d'IA générative de Microsoft en français : rédaction et résumé."
+    ],
+    [
+     "anssi",
+     "Les recommandations de sécurité de l'ANSSI pour un système d'IA générative."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "À partir d'un projet fictif, faites produire le plan d'une note à un élu avec deux options.",
+     "c": "La note distingue faits, options et points à vérifier, et ne tranche pas à la place du destinataire."
+    },
+    {
+     "t": "Faites préparer cinq diapositives pour une réunion publique fictive et six questions d'habitants.",
+     "c": "Chaque titre est vrai, ce qui n'est pas décidé est dit, et chaque question a une réponse ou un renvoi."
+    },
+    {
+     "t": "Facultatif : demandez une trame de compte rendu et remplissez-la hors de l'assistant.",
+     "c": "La trame fait apparaître décisions, responsables et échéances, sans donnée saisie dans l'outil.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que demander pour une note destinée à un élu ?",
+     "o": [
+      "La décision que la collectivité doit prendre",
+      "Contexte, options, limites et points à vérifier",
+      "Un texte le plus long possible pour tout couvrir",
+      "Une note favorable à l'option préférée du service"
+     ],
+     "a": 1,
+     "e": "Une note éclaire le choix sans le faire."
+    },
+    {
+     "q": "Comment obtenir un compte rendu d'une réunion sensible ?",
+     "o": [
+      "Coller la transcription en retirant les noms",
+      "Dicter les débats puis faire résumer",
+      "Envoyer les notes en précisant qu'elles sont internes",
+      "Demander une trame et la remplir hors de l'outil"
+     ],
+     "a": 3,
+     "e": "La trame s'obtient sans le contenu."
+    },
+    {
+     "q": "Le projet n'est pas voté. Comment le présenter aux habitants ?",
+     "o": [
+      "Comme acquis, pour éviter les débats",
+      "En ne donnant aucune information",
+      "En disant ce qui est décidé et ce qui ne l'est pas",
+      "Avec le calendrier ferme que l'assistant propose, pour rassurer les riverains"
+     ],
+     "a": 2,
+     "e": "La clarté sur l'état du projet évite les fausses attentes."
+    },
+    {
+     "q": "À quoi sert de demander les questions probables ?",
+     "o": [
+      "À préparer des réponses fondées sur le dossier",
+      "À les éviter pendant la réunion",
+      "À laisser l'assistant répondre en direct",
+      "À raccourcir la présentation au strict minimum"
+     ],
+     "a": 0,
+     "e": "On découvre les points faibles avant la séance."
+    },
+    {
+     "q": "Quel élément vérifier en priorité sur un support public ?",
+     "o": [
+      "La police de caractères",
+      "Le nombre d'images",
+      "L'ordre des logos en bas de page et la couleur du bandeau de titre",
+      "Montants, dates et engagements annoncés"
+     ],
+     "a": 3,
+     "e": "Ce sont les points que le public retiendra et opposera."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un support de réunion publique distingue ce qui est décidé de ce qui est à l'étude.",
+     "a": true,
+     "e": "Sinon une hypothèse est prise pour un engagement."
+    },
+    {
+     "type": "cloze",
+     "q": "La décision revient à l'autorité ___, pas à l'assistant.",
+     "o": [
+      "informatique",
+      "compétente",
+      "la plus rapide"
+     ],
+     "a": 1,
+     "e": "L'outil prépare les éléments du choix."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'une réunion publique.",
+     "items": [
+      "Fixer le message et le public",
+      "Construire le plan du support",
+      "Préparer les réponses aux questions",
+      "Faire valider et présenter"
+     ],
+     "e": "La validation porte sur un ensemble complet."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque support à sa demande.",
+     "pairs": [
+      [
+       "Note à un élu",
+       "Options et points à vérifier"
+      ],
+      [
+       "Compte rendu",
+       "Trame avec décisions et échéances"
+      ],
+      [
+       "Réunion publique",
+       "Titres clairs et mots courants"
+      ]
+     ],
+     "e": "La forme suit l'usage."
+    },
+    {
+     "type": "tf",
+     "q": "Coller dans un outil non validé les débats d'une commission à huis clos est acceptable.",
+     "a": false,
+     "e": "Ce qui n'est pas public reste hors de l'outil."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à corriger avant la réunion.",
+     "ctx": "Éléments fournis : les travaux de la rue sont envisagés au printemps. Le conseil municipal n'a pas encore voté.",
+     "seg": [
+      "La commune étudie la réfection de la rue.",
+      "Les travaux pourraient avoir lieu au printemps.",
+      "Le conseil municipal a validé le projet.",
+      "Vos remarques sont les bienvenues."
+     ],
+     "a": 2,
+     "e": "Le vote n'a pas eu lieu : annoncer une validation est faux et engage la commune."
+    }
+   ],
+   "bloc": "Métier : services publics",
+   "voie": "metier",
+   "profil": "public",
+   "cadre": 1
+  },
+  {
+   "id": "public5",
+   "cote": "M5",
+   "titre": "Votre assistant de service",
+   "duree": "1 h",
+   "comp": [
+    "organiser",
+    "automatiser"
+   ],
+   "cadre": 2,
+   "obj": [
+    "Configurer un projet pour une tâche récurrente du métier",
+    "Mesurer le temps gagné et la qualité",
+    "Partager la méthode avec l'équipe"
+   ],
+   "notions": [
+    [
+     "Projets et assistants personnalisés",
+     "Claude (Projets), ChatGPT (Projets et GPTs), Copilot (agents), Vibe de Mistral, anciennement Le Chat (projets et skills), et Gemini (Gems) enregistrent des instructions permanentes et des documents de référence. Une tâche que vous faites chaque semaine y gagne en régularité."
+    ],
+    [
+     "Instructions permanentes",
+     "Rôle, public visé, format de sortie et règles : ne rien inventer, citer la source de chaque chiffre, signaler l'incertitude, ne rien promettre en votre nom. Testez-les sur trois cas fictifs avant de les adopter."
+    ],
+    [
+     "Documents de référence",
+     "Modèles vierges, charte de rédaction, documents publics : seulement ce qui est validé pour cet usage, jamais un dossier en cours. Les connaissances d'un projet partagé sont visibles de ses membres."
+    ],
+    [
+     "Mesurer",
+     "Notez pour une tâche le temps sans assistant, le temps avec, et les corrections nécessaires. Sans mesure, l'impression de gain trompe dans les deux sens."
+    ],
+    [
+     "Partager",
+     "Une consigne qui marche se partage avec les collègues du même métier : fiche d'une page (usage, consigne, limites, exemple fictif). C'est ainsi qu'une équipe progresse au même rythme."
+    ]
+   ],
+   "res": [
+    [
+     "sk101",
+     "Claude 101 : usages quotidiens, projets et instructions."
+    ],
+    [
+     "oaiacad",
+     "OpenAI Academy : projets et GPTs."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Créez un projet (ou équivalent) pour une tâche récurrente de votre poste, par exemple les réponses types aux usagers ou les notes à un élu : instructions permanentes et un modèle vierge.",
+     "c": "Trois essais sur des cas fictifs donnent un résultat de même qualité."
+    },
+    {
+     "t": "Chronométrez la rédaction d'une réponse type avec et sans assistant, sur un cas fictif.",
+     "c": "Les deux temps et le nombre de corrections sont notés dans le carnet."
+    },
+    {
+     "t": "Rédigez la fiche d'une page : usage, consigne, données interdites, vérifications, exemple fictif.",
+     "c": "Un collègue du même métier peut l'appliquer sans explication orale."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "À quoi servent les instructions permanentes d'un projet ?",
+     "o": [
+      "À stocker durablement les dossiers en cours du service",
+      "À appliquer les mêmes règles à chaque échange",
+      "À agrandir la fenêtre de contexte",
+      "À couper la recherche web"
+     ],
+     "a": 1,
+     "e": "Elles évitent de répéter rôle, format et règles à chaque demande."
+    },
+    {
+     "q": "Quels documents placer dans les connaissances d'un projet ?",
+     "o": [
+      "Les dossiers en cours, pour gagner du temps",
+      "Des modèles publics ou validés pour cet usage",
+      "Les courriels reçus dans la semaine, triés par expéditeur",
+      "Tous les fichiers du service sans tri"
+     ],
+     "a": 1,
+     "e": "Les connaissances sont lues à chaque échange et parfois partagées."
+    },
+    {
+     "q": "Avant d'adopter un assistant personnalisé, il faut :",
+     "o": [
+      "Le partager tout de suite à toute l'équipe",
+      "Le tester sur trois cas fictifs différents",
+      "Lui donner un nom facile à retenir",
+      "Activer toutes les options disponibles"
+     ],
+     "a": 1,
+     "e": "Plusieurs cas révèlent les consignes ambiguës."
+    },
+    {
+     "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
+     "o": [
+      "Pour remplir un tableau de bord",
+      "Parce que l'impression de gain peut tromper",
+      "Parce que l'outil le demande",
+      "Pour choisir l'offre d'abonnement la moins chère du marché"
+     ],
+     "a": 1,
+     "e": "La mesure tranche entre impression et réalité."
+    },
+    {
+     "q": "Quel format pour partager une méthode avec un collègue ?",
+     "o": [
+      "Une capture d'écran de la conversation qui a bien marché",
+      "Une fiche : usage, consigne, limites, exemple",
+      "Un lien vers votre historique personnel",
+      "Une explication orale en réunion"
+     ],
+     "a": 1,
+     "e": "La fiche se réutilise sans son auteur."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Les documents placés dans un projet partagé peuvent être vus par ses membres.",
+     "a": true,
+     "e": "D'où la règle : documents publics ou validés seulement."
+    },
+    {
+     "type": "cloze",
+     "q": "Des consignes qui servent à chaque échange s'appellent des instructions ___.",
+     "o": [
+      "permanentes",
+      "cachées",
+      "système"
+     ],
+     "a": 0,
+     "e": "Le terme varie selon l'outil ; le principe est le même."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque outil à son nom de fonction.",
+     "pairs": [
+      [
+       "Claude",
+       "Projets"
+      ],
+      [
+       "ChatGPT",
+       "GPTs"
+      ],
+      [
+       "Gemini",
+       "Gems"
+      ]
+     ],
+     "e": "Les noms changent, la fonction est voisine."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la mise en place d'un assistant de poste.",
+     "items": [
+      "Choisir une tâche récurrente",
+      "Écrire les instructions",
+      "Tester sur trois cas fictifs",
+      "Mesurer puis partager"
+     ],
+     "e": "Le partage vient après la preuve."
+    },
+    {
+     "type": "tf",
+     "q": "Un gain de temps ressenti suffit pour généraliser une méthode.",
+     "a": false,
+     "e": "Sans mesure, l'impression trompe dans les deux sens."
+    }
+   ],
+   "bloc": "Métier : services publics",
+   "voie": "metier",
+   "profil": "public"
+  }
+ ],
+ "scenario": {
+  "titre": "Un matin au secrétariat de mairie",
+  "intro": "Vous assurez le secrétariat d'une petite commune. Ce matin : un courrier à un usager, un règlement de salle à relire, une question sur une règle d'affichage et une réunion publique à préparer. Vous disposez d'un assistant grand public, non validé par la collectivité.",
+  "scenes": [
+   {
+    "t": "Un habitant conteste par lettre le refus d'une réservation de salle. Le maire passe au secrétariat et souhaite qu'une réponse claire, courtoise et juridiquement prudente soit prête à la signature avant ce soir.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Coller sa lettre entière dans l'assistant pour qu'il rédige la réponse",
+      "p": 0,
+      "r": "La lettre contient son identité et sa situation. Elles n'ont pas à sortir des outils de la mairie."
+     },
+     {
+      "t": "Demander une trame neutre de réponse à une contestation, avec crochets, puis la compléter vous-même",
+      "p": 2,
+      "r": "Vous gagnez une structure claire sans exposer l'usager. Le fond reste instruit par la mairie."
+     },
+     {
+      "t": "Demander seulement « une lettre de refus polie pour une réservation de salle », sans structure ni crochets",
+      "p": 1,
+      "r": "Aucune donnée n'est exposée, mais le texte sera vague et pourra inventer un motif à retirer."
+     }
+    ]
+   },
+   {
+    "t": "Le projet de réponse est bien construit. Il indique toutefois que l'habitant peut former un recours « dans les deux mois auprès du préfet », alors que vous n'avez donné aucune information sur les voies de recours.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vérifier les voies de recours dans le modèle de la mairie ou le texte officiel avant de garder la mention",
+      "p": 2,
+      "r": "Une voie de recours fausse peut faire perdre un droit. Elle se reprend d'une source sûre."
+     },
+     {
+      "t": "Garder la phrase, elle sonne juste",
+      "p": 0,
+      "r": "Une formule plausible n'est pas une formule exacte : la commune en répondrait."
+     },
+     {
+      "t": "Supprimer toute mention de recours",
+      "p": 1,
+      "r": "Vous évitez l'erreur, mais l'usager risque de ne pas recevoir une information qui lui est due."
+     }
+    ]
+   },
+   {
+    "t": "Le nouveau règlement de la salle communale vient d'être adopté et publié. Les associations vous demandent ce qui change pour elles, et vous devez le comparer à l'ancien texte avant de leur écrire.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Demander simplement si le nouveau est meilleur",
+      "p": 0,
+      "r": "L'assistant donne une opinion sans montrer les changements. Vous ne pouvez rien vérifier."
+     },
+     {
+      "t": "Lui faire résumer le nouveau règlement en dix lignes, puis le comparer de mémoire à l'ancien",
+      "p": 1,
+      "r": "Le résumé renseigne, mais il ne montre pas ce qui a changé."
+     },
+     {
+      "t": "Joindre les deux textes et demander les différences avec articles et citations",
+      "p": 2,
+      "r": "Chaque changement se vérifie dans les originaux, et vous pouvez prévenir les associations."
+     }
+    ]
+   },
+   {
+    "t": "Un élu appelle entre deux rendez-vous et vous demande combien de temps un acte doit rester affiché ou publié. Il veut la réponse tout de suite, car un habitant doit passer dans l'après-midi.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Donner le chiffre que l'assistant avance de mémoire, sans le contrôler",
+      "p": 0,
+      "r": "Une durée inventée ou périmée peut fragiliser un acte."
+     },
+     {
+      "t": "Chercher avec liens, ouvrir le texte sur Légifrance et indiquer la version consultée",
+      "p": 2,
+      "r": "La réponse prend quelques minutes de plus et peut être justifiée."
+     },
+     {
+      "t": "Répondre que vous ne savez pas, sans chercher",
+      "p": 1,
+      "r": "Honnête, mais une recherche contrôlée était à portée de main."
+     }
+    ]
+   },
+   {
+    "t": "La réunion publique sur des travaux de voirie a lieu jeudi. Les plans sont connus, mais le calendrier n'est pas arrêté et le financement doit encore être voté. Le maire vous demande un support.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Faire préparer un support qui distingue ce qui est décidé de ce qui est à l'étude, puis le faire valider",
+      "p": 2,
+      "r": "Les habitants savent où en est le projet et la commune ne promet rien de trop."
+     },
+     {
+      "t": "Laisser l'assistant proposer un calendrier précis pour rassurer les riverains présents",
+      "p": 0,
+      "r": "Des dates inventées seront retenues comme des engagements."
+     },
+     {
+      "t": "Présenter uniquement les plans",
+      "p": 1,
+      "r": "Sans message ni état d'avancement, les questions resteront sans réponse préparée."
+     }
+    ]
+   }
+  ],
+  "bilan": "L'assistant aide à écrire clair, à lire et à préparer. Les dossiers restent dans les outils du service, chaque règle se vérifie à la source et la décision appartient à l'autorité compétente."
+ },
+ "consignes": [
+  {
+   "t": "Courrier en langage clair",
+   "u": "Pour réécrire un modèle de courrier vierge.",
+   "cadre": 1,
+   "p": "Réécrivez en langage clair le modèle de courrier suivant, destiné à {public} : {modèle vierge}. Présentez d'abord la réponse ou l'objet, puis ce que la personne doit faire, les pièces, le délai et le contact. Conservez à l'identique les conditions, les voies de recours et les mentions obligatoires. Aucun droit ni délai ajouté. Donnez ensuite un tableau des passages modifiés et signalez ceux qu'un juriste devrait relire.",
+   "v": "Conditions, délais et voies de recours sont identiques au modèle d'origine."
+  },
+  {
+   "t": "Réponse type à une question fréquente",
+   "u": "Pour le guichet, le téléphone ou la messagerie.",
+   "cadre": 1,
+   "p": "Rédigez une réponse type à cette question fréquente : {question générale}. Service : {type de service}. Appuyez-vous uniquement sur ces informations : {règle et démarche validées}. Ton courtois et neutre, phrases courtes, {nombre de mots} mots au plus. Mettez entre crochets ce qui dépend de chaque demande. N'annoncez aucun résultat ni délai absent de mes informations, et listez ce qui vous manque.",
+   "v": "La démarche et les pièces correspondent à la procédure en vigueur."
+  },
+  {
+   "t": "Extraire les règles d'un texte",
+   "u": "Pour préparer l'application d'un règlement ou d'une délibération publics.",
+   "cadre": 2,
+   "p": "Lisez le document public joint sur {sujet}. Présentez un tableau : personnes concernées, conditions, pièces, délais, exceptions, avec le numéro d'article et la phrase exacte. Écrivez « non trouvé » quand le texte ne dit rien. N'ajoutez aucune règle extérieure et n'examinez aucun cas individuel. Terminez par les contradictions ou ambiguïtés repérées, à l'attention d'un agent de {fonction}. Ne concluez sur aucun droit.",
+   "v": "Chaque citation se retrouve à l'article indiqué."
+  },
+  {
+   "t": "Comparer deux versions",
+   "u": "Quand un règlement ou une délibération a été modifié.",
+   "cadre": 2,
+   "p": "Comparez les deux documents publics joints : la version de {date ancienne} et celle de {date nouvelle}. Dressez un tableau : article, ancienne rédaction, nouvelle rédaction, nature du changement (ajout, suppression, modification). Relevez en particulier les changements d'obligation, de délai, de montant et de public concerné. Citez mot pour mot, sans interpréter l'intention. Signalez les passages illisibles. Indiquez les articles restés inchangés.",
+   "v": "Contrôlez dans les originaux chaque ligne qui change une obligation, un montant ou un délai."
+  },
+  {
+   "t": "Recherche d'un texte officiel",
+   "u": "Pour trouver la règle applicable et sa version.",
+   "cadre": 1,
+   "p": "Avec la recherche web, recherchez les textes officiels français qui encadrent {question générale} pour une structure de type {type de structure}. Privilégiez {sites officiels}. Pour chaque référence : lien, numéro d'article, nature de la source, date de version et passage cité. Séparez le texte de la règle des commentaires. Si vous ne trouvez pas de source officielle, dites-le et indiquez à quel service poser la question.",
+   "v": "Ouvrez chaque lien et vérifiez l'état en vigueur avant de vous en servir."
+  },
+  {
+   "t": "Plan d'une note d'aide à la décision",
+   "u": "Avant de rédiger pour un élu ou une direction.",
+   "cadre": 1,
+   "p": "Construisez le plan d'une note destinée à {fonction du destinataire} sur la question suivante : {question à trancher}. Faits publics disponibles : {faits}. Options envisagées : {options}. Rubriques : contexte, options avec avantages et limites, incidences à chiffrer par le service, points juridiques à vérifier. Ne créez aucun chiffre et ne choisissez pas d'option. Terminez par les informations qui manquent pour décider.",
+   "v": "Les faits sont exacts et aucune option n'est présentée comme décidée."
+  },
+  {
+   "t": "Support de réunion publique",
+   "u": "Pour expliquer un projet aux habitants.",
+   "cadre": 1,
+   "p": "Préparez le plan de {nombre de diapositives} diapositives pour présenter {projet} à {public}. Pour chacune : un titre en forme de phrase, trois idées au plus, un visuel suggéré. Distinguez clairement ce qui est décidé, à l'étude et inconnu, à partir de ces seuls éléments : {éléments validés}. Ton neutre, mots courants. Ajoutez les questions probables du public sans inventer de réponse.",
+   "v": "Aucune date, aucun montant ni engagement ne dépasse ce qui est validé."
+  },
+  {
+   "t": "Trame de compte rendu",
+   "u": "Pour une réunion à consigner hors de l'assistant.",
+   "cadre": 1,
+   "p": "Créez une trame vide de compte rendu pour une réunion de type {type de réunion} dans {type de structure}. Rubriques : présents par fonction, ordre du jour, points abordés, décisions, actions avec responsable désigné par sa fonction et échéance, points à soumettre à {instance}. Ajoutez une consigne de rédaction neutre et factuelle sous chaque rubrique. La trame tient sur deux pages au plus.",
+   "v": "La trame suit les usages de votre collectivité et ne contient aucune donnée."
+  }
+ ]
+}

@@ -7,8 +7,9 @@ import revisions
 import reperes
 import cadre as echelle
 import pack
+import metiers
 from metier import METIER
-from metier_profils import METIER_PROFILS
+from metier_profils import METIER_PROFILS, COMP as MCOMP
 from profils import PROFILS, OV, DEFI_OV
 from extra import *
 import os
@@ -109,6 +110,8 @@ reperes.apply(steps, DEFIS, GLOSS, SRC, CADRES)
 CADRE_NOTE = reperes.CADRE_NOTE
 # Version grand public (09/12/2026) : sources rééquilibrées, étape PI du pack, familles de profils.
 pack.apply(steps, SRC, PROFILS)
+# Tous les métiers (23/12/2026) : 22 métiers ajoutés, mises en situation, consignes prêtes à l'emploi, exercices « repérer ».
+ATELIER, SCENARIO_SOCLE = metiers.apply(steps, SRC, PROFILS, MCOMP)
 # Échelle du cadre professionnel en six crans (07/12/2026), en dernier.
 echelle.apply(steps, DEFIS, GLOSS, NEWS, CADRES, reperes.REPERE, VOIES)
 CADRE_NOTE = echelle.CADRE_NOTE
@@ -127,9 +130,26 @@ bias = [(s['id'], q['q'][:50]) for s in steps if NEUF(s) for q in quizzes(s)
         if all(len(q['o'][q['a']]) > len(o) for j, o in enumerate(q['o']) if j != q['a'])]
 biasx = [(s['id'], q['q'][:50]) for s in steps if not NEUF(s) for q in quizzes(s)
         if all(len(q['o'][q['a']]) > len(o) for j, o in enumerate(q['o']) if j != q['a'])]
-out = {"SRC": SRC, "STEPS": steps, "GLOSS": GLOSS, "GLOSS_THEMES": THEMES, "COMPS": COMPS, "LEVELS": LEVELS, "VOIES": VOIES,
-       "CADRES": CADRES, "CADRE_NOTE": CADRE_NOTE, "DEFIS": DEFIS, "NEWS": NEWS, "PROFILS": PROFILS, "FAMILLES": pack.FAMILLES, "REPERE": reperes.REPERE}
-json.dump(out, open(P, 'w'), ensure_ascii=False, indent=1)
+# Espaces insécables devant ; : ! ? » et après «, sur les textes affichés seulement (ni clés, ni adresses).
+import re
+def insec(x):
+  if isinstance(x, str): return x if x.startswith('http') else re.sub(r'« ', '«\u00a0', re.sub(r'(?<=\S) (?=[;:!?»](?:[\s.,)]|$))', '\u00a0', x))
+  if isinstance(x, list): return [insec(v) for v in x]
+  if isinstance(x, dict): return {k: insec(v) for k, v in x.items()}
+  return x
+# Découpage : le tronc commun dans content.json, un fichier par métier chargé à la demande (src/data/metiers/<id>.json).
+import glob
+for f in glob.glob('../../src/data/metiers/*.json'): os.remove(f)
+os.makedirs('../../src/data/metiers', exist_ok=True)
+tronc = [s for s in steps if not s.get('profil')]
+index = {s['id']: {"p": s['profil'], "cote": s['cote'], "titre": s['titre']} for s in steps if s.get('profil')}
+for p in PROFILS:
+  json.dump(insec({"steps": [s for s in steps if s.get('profil') == p['id']], **ATELIER[p['id']]}),
+            open(f"../../src/data/metiers/{p['id']}.json", 'w'), ensure_ascii=False, indent=1)
+out = {"SRC": SRC, "STEPS": tronc, "INDEX": index, "GLOSS": GLOSS, "GLOSS_THEMES": THEMES, "COMPS": COMPS, "LEVELS": LEVELS, "VOIES": VOIES,
+       "CADRES": CADRES, "CADRE_NOTE": CADRE_NOTE, "DEFIS": DEFIS, "NEWS": NEWS, "PROFILS": PROFILS, "FAMILLES": metiers.FAMILLES, "REPERE": reperes.REPERE,
+       "SCENARIO": SCENARIO_SOCLE}
+json.dump(insec(out), open(P, 'w'), ensure_ascii=False, indent=1)
 print(len(steps), 'étapes ; biais longueur (contenu neuf, variantes comprises) :', len(bias), 'sur', sum(1 for s in steps if NEUF(s) for _ in quizzes(s)))
 for b in bias: print(' ', b)
 print('biais longueur (Expert et bonus, variantes comprises) :', len(biasx), 'sur', sum(1 for s in steps if not NEUF(s) for _ in quizzes(s)))

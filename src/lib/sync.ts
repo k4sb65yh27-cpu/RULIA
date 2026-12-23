@@ -60,7 +60,7 @@ export function merge(a: Root, b: Root): Root {
     steps[k] = {
       ex: or(x.ex, y.ex), xpEx: or(x.xpEx, y.xpEx), best: Math.max(x.best, y.best), passed: x.passed || y.passed,
       date: [x.date, y.date].filter(Boolean).sort()[0] || "", lessons: Math.max(x.lessons, y.lessons),
-      perfect: x.perfect || y.perfect, val: x.val || y.val, notions: x.notions || y.notions,
+      perfect: x.perfect || y.perfect, val: x.val || y.val, notions: x.notions || y.notions, ...(x.acquis || y.acquis ? { acquis: true } : {}),
     }
   }
   const srs: Record<string, any> = { ...A.srs }

@@ -1,0 +1,1119 @@
+{
+ "steps": [
+  {
+   "id": "vente1",
+   "cote": "M1",
+   "titre": "Prospection et réclamations avec l'IA",
+   "duree": "40 min",
+   "comp": [
+    "produire",
+    "formuler"
+   ],
+   "obj": [
+    "Faire rédiger un courriel de prospection fondé sur des faits",
+    "Répondre à une réclamation sans reconnaître ni promettre à tort",
+    "Régler le ton et la longueur du message"
+   ],
+   "notions": [
+    [
+     "Ce qu'il faut donner",
+     "Pour une prospection, précisez l'offre en trois lignes, le profil du prospect fictif, un fait public qui justifie le contact, l'action attendue et la longueur. Exemple : « Courriel de 90 mots à un responsable de cantine, propose quinze minutes d'échange, aucun superlatif, aucun prix »."
+    ],
+    [
+     "Une accroche qui s'appuie sur un fait",
+     "Une phrase passe-partout se repère tout de suite. Partez d'un élément vérifié : une ouverture de site annoncée, un service proposé. Si vous n'avez rien, dites-le à l'assistant plutôt que de le laisser supposer les difficultés du prospect."
+    ],
+    [
+     "Répondre à une réclamation",
+     "Donnez les faits établis, ce que la procédure autorise et ce qui reste à vérifier. Demandez une réponse qui reconnaît le désagrément, explique la prochaine étape et annonce un délai seulement s'il est tenable. Un remboursement, un geste ou une responsabilité ne s'écrivent que s'ils sont décidés."
+    ],
+    [
+     "Le ton sur un client mécontent",
+     "Demandez des phrases courtes, sans formules creuses ni justification défensive. Faites ensuite relire : « Mets-toi à la place du client et dis ce qui pourrait l'agacer ». Vous repérez souvent une tournure qui sonne comme un reproche."
+    ],
+    [
+     "Données des clients",
+     "Nom, coordonnées, historique d'achats et détail d'un litige sont des données personnelles ou confidentielles. Dans un outil non validé, remplacez-les par « Madame X », « commande C » et des faits modifiés. Une information sur la santé n'a rien à faire dans la consigne."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Cours AI Fluency : décrire la tâche, le ton et le format, puis évaluer la réponse."
+    ],
+    [
+     "cnilaff",
+     "Les réflexes à garder sur les données personnelles avec une IA générative."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Faites rédiger un courriel de prospection de 90 mots pour une offre fictive, à partir d'un seul fait public inventé pour l'exercice.",
+     "c": "Le message reprend le fait, propose une action précise et ne contient ni prix ni promesse."
+    },
+    {
+     "t": "Rédigez une réclamation fictive (colis abîmé) et demandez une réponse à partir de trois faits et d'une règle de traitement.",
+     "c": "La réponse n'accorde rien qui ne figure dans la règle donnée."
+    },
+    {
+     "t": "Facultatif : demandez à l'assistant de lire la réponse comme le client.",
+     "c": "Au moins une tournure est améliorée ou confirmée par votre jugement.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que donner en priorité pour un courriel de prospection ?",
+     "o": [
+      "Offre, cible, fait vérifié et action attendue",
+      "La liste complète de votre fichier de prospects",
+      "Uniquement le nom de votre société",
+      "Un modèle trouvé en ligne, à recopier sans le modifier"
+     ],
+     "a": 0,
+     "e": "Ces quatre éléments suffisent à un message qui ne ressemble pas à un envoi en masse."
+    },
+    {
+     "q": "La réponse proposée dit « nous vous remboursons sous 48 heures ». Rien n'est décidé. Que faire ?",
+     "o": [
+      "La garder pour calmer le client",
+      "Remplacer 48 heures par une semaine",
+      "Retirer et dire la suite réelle",
+      "Ajouter « sauf exception » à la fin"
+     ],
+     "a": 2,
+     "e": "Un engagement écrit peut vous être opposé. N'annoncez que ce qui est acquis."
+    },
+    {
+     "q": "Vous n'avez aucun fait sur le prospect. Que demander à l'assistant ?",
+     "o": [
+      "De deviner ses difficultés d'après son secteur",
+      "Un message sobre, sans supposition",
+      "D'inventer une actualité crédible pour accrocher",
+      "De citer un concurrent comme référence cliente"
+     ],
+     "a": 1,
+     "e": "Une fausse connaissance du prospect se voit et coûte la relation."
+    },
+    {
+     "q": "Comment repérer un ton défensif dans une réponse à réclamation ?",
+     "o": [
+      "Compter le nombre de phrases",
+      "Demander à l'assistant une note de politesse sur vingt",
+      "Ajouter davantage de formules d'excuses",
+      "Faire relire du point de vue du client"
+     ],
+     "a": 3,
+     "e": "Le changement de point de vue fait ressortir les tournures qui heurtent."
+    },
+    {
+     "q": "Quelle information retirer avant de coller une réclamation dans un outil non validé ?",
+     "o": [
+      "La nature générale du problème signalé",
+      "La règle de traitement publique",
+      "Nom, coordonnées et numéro de contrat",
+      "Le ton souhaité pour la réponse"
+     ],
+     "a": 2,
+     "e": "Ces éléments identifient la personne et n'aident pas à rédiger."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un assistant peut ajouter un délai que personne ne vous a donné.",
+     "a": true,
+     "e": "Il complète avec ce qui paraît habituel. Relisez chaque date et chaque engagement."
+    },
+    {
+     "type": "cloze",
+     "q": "Dans une réponse à une réclamation, un geste commercial ne s'écrit que s'il est ___.",
+     "o": [
+      "décidé",
+      "probable",
+      "souhaité"
+     ],
+     "a": 0,
+     "e": "Sinon, annoncez seulement que la demande est étudiée."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre le traitement d'une réclamation écrite.",
+     "items": [
+      "Établir les faits",
+      "Vérifier ce que la procédure autorise",
+      "Faire rédiger la réponse",
+      "Relire les engagements et envoyer"
+     ],
+     "e": "La rédaction vient après les faits."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque situation à la consigne utile.",
+     "pairs": [
+      [
+       "Prospect inconnu",
+       "Aucune supposition"
+      ],
+      [
+       "Client en colère",
+       "Phrases courtes, sans défense"
+      ],
+      [
+       "Relance d'un devis",
+       "Rappeler la date de validité"
+      ]
+     ],
+     "e": "Chaque cas a son piège."
+    },
+    {
+     "type": "tf",
+     "q": "Coller l'historique complet du client améliore toujours la réponse sans inconvénient.",
+     "a": false,
+     "e": "On ne donne que les faits utiles, dans un outil autorisé."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à retirer avant l'envoi.",
+     "ctx": "Réclamation fictive : colis reçu abîmé. Procédure : demander une photo, puis étudier un remplacement. Aucun geste n'est décidé.",
+     "seg": [
+      "Bonjour, nous sommes désolés d'apprendre que votre colis est arrivé abîmé.",
+      "Pourriez-vous nous envoyer une photo du colis et de son contenu ?",
+      "Un bon d'achat de 20 € vous sera offert.",
+      "Nous étudierons ensuite un remplacement."
+     ],
+     "a": 2,
+     "e": "Aucun bon d'achat n'a été décidé : c'est un engagement inventé."
+    }
+   ],
+   "bloc": "Métier : vente et relation client",
+   "voie": "metier",
+   "profil": "vente",
+   "cadre": 1
+  },
+  {
+   "id": "vente2",
+   "cote": "M2",
+   "titre": "Préparer un rendez-vous et rédiger le compte rendu",
+   "duree": "45 min",
+   "comp": [
+    "produire",
+    "verifier"
+   ],
+   "obj": [
+    "Faire préparer des questions utiles avant un rendez-vous",
+    "Transformer des notes en compte rendu exploitable",
+    "Distinguer ce qui a été dit de ce qui est supposé"
+   ],
+   "notions": [
+    [
+     "Préparer les questions",
+     "Donnez le contexte fictif, ce que vous savez du client et votre objectif. Exemple : « Prépare douze questions ouvertes pour comprendre son besoin de maintenance, classées par thème, puis trois objections probables. Ne suppose rien sur son budget »."
+    ],
+    [
+     "S'entraîner à l'entretien",
+     "Demandez à l'assistant de jouer le client, avec un caractère précis : pressé, méfiant sur le prix. Répondez, puis demandez ce qui était faible. Ses réactions sont plausibles, pas prédictives : le vrai client fera autrement."
+    ],
+    [
+     "Des notes au compte rendu",
+     "Collez vos notes anonymisées et imposez les rubriques : participants par fonction, besoins exprimés, objections, engagements de chaque côté, prochaine étape avec date. Demandez « non évoqué » pour les rubriques vides et la citation de vos notes pour chaque engagement."
+    ],
+    [
+     "Dit, compris ou supposé",
+     "« Le budget sera revu en fin d'année » ne signifie pas que la commande est acquise. Demandez à l'assistant de séparer les propos du client, votre interprétation et les points à confirmer. Le prévisionnel en sera plus juste."
+    ],
+    [
+     "Ce qu'on n'écrit pas sur une personne",
+     "Un compte rendu peut être lu par le client. Pas de jugement sur sa personne, sa santé, ses opinions ou sa vie privée. Notez des faits professionnels utiles au suivi, et supprimez le reste, même si c'était dans vos notes."
+    ]
+   ],
+   "res": [
+    [
+     "mslearn",
+     "Microsoft Learn : affiner une demande au fil de l'échange (module en anglais)."
+    ],
+    [
+     "cnilpme",
+     "CNIL : les réflexes de protection des données dans une petite structure."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Préparez un rendez-vous fictif : douze questions, puis un jeu de rôle avec un client méfiant.",
+     "c": "Trois questions sont gardées et une réponse faible est retravaillée."
+    },
+    {
+     "t": "À partir de dix lignes de notes en vrac, demandez un compte rendu avec les rubriques imposées.",
+     "c": "Chaque engagement renvoie à une ligne des notes et les rubriques vides sont indiquées."
+    },
+    {
+     "t": "Facultatif : faites rédiger le courriel de suite au client.",
+     "c": "Il ne reprend que les points confirmés.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Quelle consigne produit des questions utiles pour un rendez-vous ?",
+     "o": [
+      "« Donne-moi des questions commerciales »",
+      "Contexte, objectif, thèmes et limites",
+      "« Fais-moi vendre à tous les coups »",
+      "Une liste de vos produits, sans autre précision"
+     ],
+     "a": 1,
+     "e": "Sans objectif, les questions restent celles de n'importe quel entretien."
+    },
+    {
+     "q": "Vos notes disent « rappeler après le comité ». Le compte rendu annonce un accord. Que faire ?",
+     "o": [
+      "Corriger : rien n'est accordé, noter le rappel prévu",
+      "Garder, le client semblait favorable",
+      "Écrire « accord probable à 80 % »",
+      "Demander à l'assistant de justifier l'accord par le ton"
+     ],
+     "a": 0,
+     "e": "Un compte rendu rapporte ce qui a été dit."
+    },
+    {
+     "q": "À quoi sert le jeu de rôle avec l'assistant ?",
+     "o": [
+      "À prévoir exactement la réaction du client",
+      "À obtenir l'autorisation de négocier une remise plus forte",
+      "À vous entraîner et repérer vos réponses faibles",
+      "À remplacer la connaissance du dossier"
+     ],
+     "a": 2,
+     "e": "C'est un entraînement, pas une prédiction."
+    },
+    {
+     "q": "Comment traiter une rubrique dont vos notes ne disent rien ?",
+     "o": [
+      "La remplir avec ce qui se dit habituellement",
+      "La supprimer pour que le compte rendu paraisse complet",
+      "Laisser l'assistant proposer le plus probable",
+      "Écrire « non évoqué »"
+     ],
+     "a": 3,
+     "e": "L'absence est une information : il faudra poser la question."
+    },
+    {
+     "q": "Quelle mention retirer d'un compte rendu ?",
+     "o": [
+      "Le besoin exprimé sur les délais",
+      "« Semble fragile depuis son arrêt maladie »",
+      "La date convenue pour le prochain échange",
+      "L'objection formulée sur le coût annuel du contrat proposé"
+     ],
+     "a": 1,
+     "e": "C'est une donnée de santé, sensible, sans utilité pour le suivi commercial."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Les réactions d'un client joué par l'assistant annoncent ce que dira le vrai client.",
+     "a": false,
+     "e": "Elles servent à s'entraîner, sans valeur de prévision."
+    },
+    {
+     "type": "cloze",
+     "q": "Un compte rendu distingue les propos du client de votre ___.",
+     "o": [
+      "interprétation",
+      "signature",
+      "agenda"
+     ],
+     "a": 0,
+     "e": "Le lecteur sait ainsi ce qui reste à confirmer."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre le travail autour d'un rendez-vous.",
+     "items": [
+      "Préparer les questions",
+      "Mener l'entretien",
+      "Faire structurer les notes",
+      "Envoyer les points confirmés"
+     ],
+     "e": "Le client reçoit ce que vous avez vérifié."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque phrase à sa nature.",
+     "pairs": [
+      [
+       "« Nous renouvelons en juin »",
+       "Propos du client"
+      ],
+      [
+       "Le prix le préoccupe sans doute",
+       "Interprétation"
+      ],
+      [
+       "Qui signe le contrat ?",
+       "Point à confirmer"
+      ]
+     ],
+     "e": "Trois statuts à ne pas mélanger."
+    },
+    {
+     "type": "tf",
+     "q": "Demander la ligne de notes qui fonde chaque engagement aide à détecter une invention.",
+     "a": true,
+     "e": "Un engagement sans appui dans vos notes se supprime."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage qui n'est pas fondé.",
+     "ctx": "Notes : le client trouve la maintenance actuelle lente. Il en parlera à sa direction. Il n'a donné ni budget ni date de décision. Vous enverrez une documentation.",
+     "seg": [
+      "Le client juge la maintenance actuelle trop lente.",
+      "Il doit en parler à sa direction.",
+      "La commande sera signée le mois prochain.",
+      "Une documentation lui sera envoyée."
+     ],
+     "a": 2,
+     "e": "Aucune commande ni date n'ont été évoquées."
+    }
+   ],
+   "bloc": "Métier : vente et relation client",
+   "voie": "metier",
+   "profil": "vente",
+   "cadre": 1
+  },
+  {
+   "id": "vente3",
+   "cote": "M3",
+   "titre": "Connaître un marché ou un prospect",
+   "duree": "45 min",
+   "comp": [
+    "verifier",
+    "dialoguer"
+   ],
+   "obj": [
+    "Mener une recherche sur des sources publiques",
+    "Vérifier les informations avant de les utiliser",
+    "Distinguer une information sur l'entreprise d'une donnée sur une personne"
+   ],
+   "notions": [
+    [
+     "Une question précise",
+     "Indiquez le secteur, la zone, la période et ce que vous voulez décider. Exemple : « Cherche sur le web les informations publiques sur la restauration collective dans ma région, pour choisir dix établissements à contacter. Un lien et une date par information, non trouvé sinon »."
+    ],
+    [
+     "Recherche activée, liens exigés",
+     "Sans recherche web, l'assistant répond de mémoire avec des effectifs périmés ou des sociétés inventées. Activez-la, puis ouvrez les pages. Un chiffre de marché se cite depuis l'organisme qui l'a produit, avec son année et son périmètre."
+    ],
+    [
+     "Les sources qui tiennent",
+     "L'annuaire public des entreprises fondé sur la base Sirene, les statistiques de l'Insee, le site de la société et ses communiqués donnent des repères vérifiables. Un article ancien ou un site qui recopie sans dater mérite la prudence."
+    ],
+    [
+     "L'entreprise, pas la vie des gens",
+     "Rechercher l'activité d'un prospect est courant. Compiler des informations sur la vie privée d'un interlocuteur ne l'est pas. Des coordonnées professionnelles restent des données personnelles : respectez les règles de prospection et le droit d'opposition, à vérifier auprès de la CNIL."
+    ],
+    [
+     "Conclure prudemment",
+     "Demandez de séparer ce que les sources disent, ce qu'on peut en déduire et ce qu'il faudrait demander. Une entreprise qui recrute n'a pas forcément un budget d'achat. Vos hypothèses deviennent des questions pour le rendez-vous."
+    ]
+   ],
+   "res": [
+    [
+     "insee",
+     "Insee : la base Sirene et les statistiques par secteur."
+    ],
+    [
+     "cnil",
+     "CNIL : les règles applicables aux données personnelles, dont la prospection."
+    ],
+    [
+     "gemsrc",
+     "Google : faire vérifier une réponse de Gemini et ouvrir les sources."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Lancez une recherche sur un secteur de votre région et demandez un tableau avec lien et date.",
+     "c": "Trois informations sont vérifiées sur la page d'origine."
+    },
+    {
+     "t": "Sur un prospect fictif, rédigez une fiche d'une page en trois parties : faits, déductions, questions.",
+     "c": "Aucune déduction n'est rangée parmi les faits et aucune donnée privée n'y figure."
+    },
+    {
+     "t": "Facultatif : demandez quelles informations de la fiche peuvent être périmées.",
+     "c": "Les points à actualiser sont listés et datés.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Quelle demande de recherche est la mieux cadrée ?",
+     "o": [
+      "« Dis-moi tout sur ce marché »",
+      "Secteur, zone, période, usage prévu et liens",
+      "« Trouve-moi des clients faciles »",
+      "Le nom d'une personne pour tout savoir sur elle"
+     ],
+     "a": 1,
+     "e": "Le cadrage écarte le remplissage."
+    },
+    {
+     "q": "L'assistant donne une taille de marché sans source. Que faire ?",
+     "o": [
+      "La reprendre en précisant « environ »",
+      "La citer en attribuant le chiffre à l'assistant lui-même",
+      "La diviser par deux, par prudence",
+      "Ne pas l'utiliser tant que la source n'est pas retrouvée"
+     ],
+     "a": 3,
+     "e": "Un chiffre sans origine ne se défend pas devant un client ou un directeur."
+    },
+    {
+     "q": "Quelle information a sa place dans une fiche prospect ?",
+     "o": [
+      "Un second site annoncé par l'entreprise",
+      "Les loisirs du responsable des achats sur ses réseaux",
+      "La situation familiale de votre interlocuteur",
+      "Une rumeur sur sa santé"
+     ],
+     "a": 0,
+     "e": "L'activité de l'entreprise est utile ; la vie privée n'a pas à être collectée."
+    },
+    {
+     "q": "Un prospect recrute trois techniciens. Que peut-on écrire ?",
+     "o": [
+      "Il dispose d'un budget pour notre offre",
+      "Il recrute ; un besoin reste à vérifier",
+      "Il va changer de fournisseur cette année",
+      "Il est en difficulté avec son prestataire actuel"
+     ],
+     "a": 1,
+     "e": "Le fait est le recrutement ; le reste sont des hypothèses."
+    },
+    {
+     "q": "Comment traiter un article sans date ?",
+     "o": [
+      "Le considérer comme récent puisqu'il est en ligne",
+      "Demander à l'assistant de lui attribuer une date",
+      "Chercher une source datée avant de l'utiliser",
+      "L'utiliser seulement si le chiffre vous arrange"
+     ],
+     "a": 2,
+     "e": "Sans date, on ne sait pas si l'information vaut encore."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Une coordonnée professionnelle nominative n'est pas une donnée personnelle.",
+     "a": false,
+     "e": "Elle permet d'identifier une personne : le RGPD s'applique."
+    },
+    {
+     "type": "cloze",
+     "q": "Un chiffre de marché se cite avec sa source, son année et son ___.",
+     "o": [
+      "périmètre",
+      "logo",
+      "format"
+     ],
+     "a": 0,
+     "e": "Deux chiffres sur des périmètres différents ne se comparent pas."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'une fiche prospect.",
+     "items": [
+      "Définir ce qu'on cherche",
+      "Lancer la recherche web",
+      "Ouvrir et vérifier les sources",
+      "Rédiger faits, déductions et questions"
+     ],
+     "e": "La fiche se construit sur du vérifié."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque source à ce qu'elle apporte.",
+     "pairs": [
+      [
+       "Base Sirene",
+       "Identité et activité déclarée"
+      ],
+      [
+       "Statistiques de l'Insee",
+       "Repères sur un secteur"
+      ],
+      [
+       "Site de la société",
+       "Offre et annonces récentes"
+      ]
+     ],
+     "e": "Trois angles complémentaires."
+    },
+    {
+     "type": "tf",
+     "q": "Demander de séparer faits et déductions limite les conclusions hâtives.",
+     "a": true,
+     "e": "Les déductions deviennent des questions à poser."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la conclusion à ne pas garder.",
+     "ctx": "Sources vérifiées : l'entreprise fictive annonce l'ouverture d'un entrepôt et publie deux offres d'emploi de caristes. Rien sur ses fournisseurs.",
+     "seg": [
+      "L'entreprise annonce l'ouverture d'un entrepôt.",
+      "Elle publie deux offres d'emploi de caristes.",
+      "Elle est mécontente de son fournisseur actuel.",
+      "Ses besoins en équipement sont à explorer en rendez-vous."
+     ],
+     "a": 2,
+     "e": "Aucune source ne parle de ses fournisseurs."
+    }
+   ],
+   "bloc": "Métier : vente et relation client",
+   "voie": "metier",
+   "profil": "vente",
+   "cadre": 1
+  },
+  {
+   "id": "vente4",
+   "cote": "M4",
+   "titre": "Propositions et argumentaires sans promesse inventée",
+   "duree": "45 min",
+   "comp": [
+    "produire",
+    "organiser"
+   ],
+   "obj": [
+    "Bâtir une proposition à partir du besoin exprimé",
+    "Construire un argumentaire fondé sur des preuves",
+    "Contrôler chaque engagement et chaque chiffre"
+   ],
+   "notions": [
+    [
+     "Partir du besoin, pas du catalogue",
+     "Donnez le compte rendu anonymisé, les éléments autorisés de votre offre et les conditions validées. Demandez un plan : besoin reformulé, solution, périmètre et exclusions, calendrier, prix, prochaine étape. Corrigez le plan avant la rédaction."
+    ],
+    [
+     "Une preuve pour chaque argument",
+     "Exemple : « Présente chaque argument dans un tableau : bénéfice pour ce client, preuve tirée des documents fournis, limite. Écris sans preuve quand il n'y en a pas ». Ces arguments-là se retirent ou se vérifient avant d'être prononcés."
+    ],
+    [
+     "Les promesses se glissent partout",
+     "« Garanti », « illimité », « sans interruption », « immédiatement » engagent l'entreprise. Demandez à l'assistant de lister tous les engagements du texte, puis comparez-les à vos conditions de vente. La comparaison avec un concurrent doit être exacte et vérifiable, sinon supprimez-la."
+    ],
+    [
+     "Recalculer le prix",
+     "Faites poser la formule et contrôlez dans le tableur. Pour 24 postes à 35 € par mois sur 12 mois, le total est de 10 080 € hors taxes. Vérifiez aussi la remise, la taxe et la durée de validité, qui viennent de vos règles."
+    ],
+    [
+     "Adapter sans inventer",
+     "Demandez une version pour le dirigeant, centrée sur le coût et le risque, et une pour l'utilisateur, centrée sur l'usage. Les faits restent identiques dans les deux. Comparez-les : un argument qui n'apparaît que d'un côté doit avoir sa preuve."
+    ]
+   ],
+   "res": [
+    [
+     "msprompt",
+     "Microsoft : composer une demande claire avec objectif, contexte et format attendu."
+    ],
+    [
+     "oaiprompt",
+     "OpenAI : conseils pour préciser public, format et longueur."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "À partir d'un compte rendu fictif et d'une fiche d'offre, faites bâtir le plan puis la proposition.",
+     "c": "Chaque partie répond à un besoin exprimé et les exclusions sont écrites."
+    },
+    {
+     "t": "Demandez la liste des engagements contenus dans le texte et comparez-la aux conditions fictives.",
+     "c": "Tout engagement non prévu est retiré ou reformulé."
+    },
+    {
+     "t": "Facultatif : produisez deux versions, dirigeant et utilisateur.",
+     "c": "Les faits et les prix sont identiques dans les deux.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que fournir avant de demander une proposition ?",
+     "o": [
+      "Le seul nom du client",
+      "Besoin exprimé, offre autorisée et conditions validées",
+      "Les propositions complètes envoyées à d'autres clients",
+      "Le tarif d'un concurrent trouvé sur un forum"
+     ],
+     "a": 1,
+     "e": "L'assistant ne doit composer qu'avec ce que vous pouvez tenir."
+    },
+    {
+     "q": "24 postes à 35 € hors taxes par mois pendant 12 mois. Quel total hors taxes ?",
+     "o": [
+      "8 400 €",
+      "10 800 €",
+      "840 €",
+      "10 080 €"
+     ],
+     "a": 3,
+     "e": "24 fois 35 font 840 € par mois, soit 10 080 € sur 12 mois."
+    },
+    {
+     "q": "L'argumentaire affirme « zéro panne ». Que faire ?",
+     "o": [
+      "La retirer, dire ce qui est prévu",
+      "La garder en petits caractères",
+      "La remplacer par « presque zéro panne, sauf exception »",
+      "L'ajouter aux conditions de vente"
+     ],
+     "a": 0,
+     "e": "Aucune offre ne se promet sans limite ; décrivez le délai d'intervention prévu, s'il existe."
+    },
+    {
+     "q": "Comment repérer les engagements cachés dans un texte ?",
+     "o": [
+      "Relire uniquement la partie consacrée au prix",
+      "Demander si le texte est prudent",
+      "Les lister, puis comparer",
+      "Faire confiance si le ton reste mesuré et courtois"
+     ],
+     "a": 2,
+     "e": "Une liste explicite se contrôle ligne à ligne."
+    },
+    {
+     "q": "Un argument est marqué « sans preuve ». Que faire ?",
+     "o": [
+      "Le mettre en tête, il est très convaincant",
+      "Le vérifier ou le retirer",
+      "Demander à l'assistant d'en fabriquer une",
+      "Le garder à l'oral seulement, sans l'écrire"
+     ],
+     "a": 1,
+     "e": "Un argument oral engage aussi votre crédibilité, et parfois l'entreprise."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Une comparaison avec un concurrent peut être reprise si elle paraît vraisemblable.",
+     "a": false,
+     "e": "Elle doit être exacte et vérifiable, sinon elle expose l'entreprise."
+    },
+    {
+     "type": "cloze",
+     "q": "Une bonne proposition écrit ce qu'elle comprend et aussi ses ___.",
+     "o": [
+      "exclusions",
+      "ambitions",
+      "couleurs"
+     ],
+     "a": 0,
+     "e": "Les exclusions évitent les malentendus après signature."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'une proposition.",
+     "items": [
+      "Reprendre le besoin exprimé",
+      "Valider le plan",
+      "Faire rédiger",
+      "Contrôler prix et engagements"
+     ],
+     "e": "Le contrôle précède l'envoi."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque formulation au problème qu'elle pose.",
+     "pairs": [
+      [
+       "« Garanti à vie »",
+       "Durée non prévue"
+      ],
+      [
+       "« Le moins cher »",
+       "Comparaison non prouvée"
+      ],
+      [
+       "« Dès demain »",
+       "Délai non confirmé"
+      ]
+     ],
+     "e": "Trois façons de promettre trop."
+    },
+    {
+     "type": "tf",
+     "q": "Les versions destinées à deux lecteurs doivent reposer sur les mêmes faits.",
+     "a": true,
+     "e": "Seuls l'angle et l'ordre changent."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à corriger avant l'envoi.",
+     "ctx": "Offre : maintenance de 24 postes à 35 € HT par poste et par mois, sur 12 mois. Intervention sous deux jours ouvrés.",
+     "seg": [
+      "Notre offre couvre la maintenance de vos 24 postes.",
+      "Elle est facturée 35 € HT par poste et par mois.",
+      "Le total annuel s'élève à 10 080 € HT.",
+      "Nous intervenons dans l'heure suivant votre appel."
+     ],
+     "a": 3,
+     "e": "L'offre prévoit deux jours ouvrés, pas une heure."
+    }
+   ],
+   "bloc": "Métier : vente et relation client",
+   "voie": "metier",
+   "profil": "vente",
+   "cadre": 1
+  },
+  {
+   "id": "vente5",
+   "cote": "M5",
+   "titre": "Votre assistant commercial",
+   "duree": "1 h",
+   "comp": [
+    "organiser",
+    "automatiser"
+   ],
+   "cadre": 2,
+   "obj": [
+    "Configurer un projet pour une tâche récurrente du métier",
+    "Mesurer le temps gagné et la qualité",
+    "Partager la méthode avec l'équipe"
+   ],
+   "notions": [
+    [
+     "Projets et assistants personnalisés",
+     "Claude (Projets), ChatGPT (Projets et GPTs), Copilot (agents), Vibe de Mistral, anciennement Le Chat (projets et skills), et Gemini (Gems) enregistrent des instructions permanentes et des documents de référence. Une tâche que vous faites chaque semaine y gagne en régularité."
+    ],
+    [
+     "Instructions permanentes",
+     "Rôle, public visé, format de sortie et règles : ne rien inventer, citer la source de chaque chiffre, signaler l'incertitude, ne rien promettre en votre nom. Testez-les sur trois cas fictifs avant de les adopter."
+    ],
+    [
+     "Documents de référence",
+     "Modèles vierges, charte de rédaction, documents publics : seulement ce qui est validé pour cet usage, jamais un dossier en cours. Les connaissances d'un projet partagé sont visibles de ses membres."
+    ],
+    [
+     "Mesurer",
+     "Notez pour une tâche le temps sans assistant, le temps avec, et les corrections nécessaires. Sans mesure, l'impression de gain trompe dans les deux sens."
+    ],
+    [
+     "Partager",
+     "Une consigne qui marche se partage avec les collègues du même métier : fiche d'une page (usage, consigne, limites, exemple fictif). C'est ainsi qu'une équipe progresse au même rythme."
+    ]
+   ],
+   "res": [
+    [
+     "sk101",
+     "Claude 101 : usages quotidiens, projets et instructions."
+    ],
+    [
+     "oaiacad",
+     "OpenAI Academy : projets et GPTs."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Créez un projet (ou équivalent) pour une tâche récurrente de votre poste, par exemple les comptes rendus de visite ou les réponses aux réclamations courantes : instructions permanentes et un modèle vierge.",
+     "c": "Trois essais sur des cas fictifs donnent un résultat de même qualité."
+    },
+    {
+     "t": "Chronométrez la rédaction d'un compte rendu de rendez-vous avec et sans assistant, sur un cas fictif.",
+     "c": "Les deux temps et le nombre de corrections sont notés dans le carnet."
+    },
+    {
+     "t": "Rédigez la fiche d'une page de la consigne retenue : usage, données à masquer, engagements interdits, exemple fictif.",
+     "c": "Un collègue du même métier peut l'appliquer sans explication orale."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "À quoi servent les instructions permanentes d'un projet ?",
+     "o": [
+      "À stocker durablement les dossiers en cours du service",
+      "À appliquer les mêmes règles à chaque échange",
+      "À agrandir la fenêtre de contexte",
+      "À couper la recherche web"
+     ],
+     "a": 1,
+     "e": "Elles évitent de répéter rôle, format et règles à chaque demande."
+    },
+    {
+     "q": "Quels documents placer dans les connaissances d'un projet ?",
+     "o": [
+      "Les dossiers en cours, pour gagner du temps",
+      "Des modèles publics ou validés pour cet usage",
+      "Les courriels reçus dans la semaine, triés par expéditeur",
+      "Tous les fichiers du service sans tri"
+     ],
+     "a": 1,
+     "e": "Les connaissances sont lues à chaque échange et parfois partagées."
+    },
+    {
+     "q": "Avant d'adopter un assistant personnalisé, il faut :",
+     "o": [
+      "Le partager tout de suite à toute l'équipe",
+      "Le tester sur trois cas fictifs différents",
+      "Lui donner un nom facile à retenir",
+      "Activer toutes les options disponibles"
+     ],
+     "a": 1,
+     "e": "Plusieurs cas révèlent les consignes ambiguës."
+    },
+    {
+     "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
+     "o": [
+      "Pour remplir un tableau de bord",
+      "Parce que l'impression de gain peut tromper",
+      "Parce que l'outil le demande",
+      "Pour choisir l'offre d'abonnement la moins chère du marché"
+     ],
+     "a": 1,
+     "e": "La mesure tranche entre impression et réalité."
+    },
+    {
+     "q": "Quel format pour partager une méthode avec un collègue ?",
+     "o": [
+      "Une capture d'écran de la conversation qui a bien marché",
+      "Une fiche : usage, consigne, limites, exemple",
+      "Un lien vers votre historique personnel",
+      "Une explication orale en réunion"
+     ],
+     "a": 1,
+     "e": "La fiche se réutilise sans son auteur."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Les documents placés dans un projet partagé peuvent être vus par ses membres.",
+     "a": true,
+     "e": "D'où la règle : documents publics ou validés seulement."
+    },
+    {
+     "type": "cloze",
+     "q": "Des consignes qui servent à chaque échange s'appellent des instructions ___.",
+     "o": [
+      "permanentes",
+      "cachées",
+      "système"
+     ],
+     "a": 0,
+     "e": "Le terme varie selon l'outil ; le principe est le même."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque outil à son nom de fonction.",
+     "pairs": [
+      [
+       "Claude",
+       "Projets"
+      ],
+      [
+       "ChatGPT",
+       "GPTs"
+      ],
+      [
+       "Gemini",
+       "Gems"
+      ]
+     ],
+     "e": "Les noms changent, la fonction est voisine."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la mise en place d'un assistant de poste.",
+     "items": [
+      "Choisir une tâche récurrente",
+      "Écrire les instructions",
+      "Tester sur trois cas fictifs",
+      "Mesurer puis partager"
+     ],
+     "e": "Le partage vient après la preuve."
+    },
+    {
+     "type": "tf",
+     "q": "Un gain de temps ressenti suffit pour généraliser une méthode.",
+     "a": false,
+     "e": "Sans mesure, l'impression trompe dans les deux sens."
+    }
+   ],
+   "bloc": "Métier : vente et relation client",
+   "voie": "metier",
+   "profil": "vente"
+  }
+ ],
+ "scenario": {
+  "titre": "Un client à reconquérir",
+  "intro": "Vous êtes technico-commercial dans une entreprise fictive de matériel de cuisine collective. Un client s'est plaint d'une livraison incomplète et vous le voyez cet après-midi. Il envisage d'équiper un second site. Une erreur de plus lui ferait sans doute changer de fournisseur. Vous disposez de l'assistant validé par l'entreprise.",
+  "scenes": [
+   {
+    "t": "Au courrier, la réclamation : deux bacs manquants. Le dépôt confirme un oubli, sans date de réexpédition pour l'instant. Le client attend une réponse ce matin.",
+    "q": "Que répondez-vous ?",
+    "c": [
+     {
+      "t": "Faire promettre une livraison demain pour rassurer",
+      "p": 0,
+      "r": "Rien n'est prévu pour demain. La seconde déception sera pire que la première."
+     },
+     {
+      "t": "Confirmer l'oubli et annoncer quand vous donnerez la date",
+      "p": 2,
+      "r": "Le client sait où il en est et attend votre appel. Vous ne promettez que ce que vous maîtrisez."
+     },
+     {
+      "t": "Accuser réception avec une formule d'excuses et transmettre au dépôt",
+      "p": 1,
+      "r": "La demande avance, mais le client ne sait ni quoi ni quand."
+     }
+    ]
+   },
+   {
+    "t": "Vous préparez le rendez-vous de l'après-midi. Vous connaissez bien le site actuel, mais très mal le projet de second site dont le client a parlé.",
+    "q": "Comment vous y prenez-vous ?",
+    "c": [
+     {
+      "t": "Demander une recherche web sourcée sur l'entreprise, puis des questions ouvertes",
+      "p": 2,
+      "r": "Vous trouvez l'annonce du site et préparez des questions sur ses volumes et son calendrier."
+     },
+     {
+      "t": "Demander à l'assistant d'estimer le budget du client",
+      "p": 0,
+      "r": "Il avance un montant sans fondement. Il vous orienterait vers la mauvaise gamme."
+     },
+     {
+      "t": "Demander dix questions commerciales générales",
+      "p": 1,
+      "r": "Elles évitent le silence, sans rien apprendre de précis sur le nouveau site."
+     }
+    ]
+   },
+   {
+    "t": "Le rendez-vous est passé. Le client a dit : « Envoyez-moi quelque chose, je verrai avec la direction. » Votre responsable attend le compte rendu ce soir.",
+    "q": "Comment rédigez-vous le compte rendu ?",
+    "c": [
+     {
+      "t": "Écrire que le second site est acquis, car l'échange était bon",
+      "p": 0,
+      "r": "Le prévisionnel annonce une vente qui n'est pas là. La direction commerciale compte dessus."
+     },
+     {
+      "t": "Coller les notes et garder le résumé sans le relire",
+      "p": 1,
+      "r": "Le résumé est propre, mais transforme « je verrai » en « intéressé ». Une nuance perdue."
+     },
+     {
+      "t": "Imposer les rubriques et marquer ce qui n'a pas été dit",
+      "p": 2,
+      "r": "Budget et date de décision apparaissent « non évoqués ». Vous savez quoi demander."
+     }
+    ]
+   },
+   {
+    "t": "Vous préparez la proposition. L'assistant écrit « installation gratuite et garantie étendue », deux avantages que vous n'aviez pas mentionnés. L'envoi est prévu demain matin.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Lister les engagements et les comparer aux conditions validées",
+      "p": 2,
+      "r": "Ni la gratuité ni l'extension ne sont prévues. Vous les retirez avant que le client les lise."
+     },
+     {
+      "t": "Garder ces avantages pour emporter la vente",
+      "p": 0,
+      "r": "Le client accepte, et l'entreprise doit financer ce que personne n'avait décidé."
+     },
+     {
+      "t": "Retirer la garantie mais laisser la gratuité, qui semble mineure",
+      "p": 1,
+      "r": "Un engagement est évité, l'autre reste et coûtera une journée de technicien."
+     }
+    ]
+   },
+   {
+    "t": "Le client demande en retour ce que propose un concurrent sur la même gamme. Vous n'avez aucun document récent sur cette offre. La décision approche.",
+    "q": "Comment répondez-vous ?",
+    "c": [
+     {
+      "t": "Faire rédiger un comparatif à partir de ce que l'assistant sait du concurrent",
+      "p": 0,
+      "r": "Deux caractéristiques sont fausses. Le client, qui les connaît, ne vous croit plus."
+     },
+     {
+      "t": "Présenter vos points vérifiés et proposer des critères pour comparer",
+      "p": 2,
+      "r": "Le client compare sur ses besoins, et chaque élément avancé se vérifie."
+     },
+     {
+      "t": "Répondre que vous ne commentez jamais la concurrence",
+      "p": 1,
+      "r": "Vous ne risquez aucune erreur, mais vous n'aidez pas le client à choisir."
+     }
+    ]
+   }
+  ],
+  "bilan": "L'assistant prépare, structure et rédige vite. Vous gardez la main sur les faits, les délais, les engagements et ce que le client a réellement dit, car ils vous engagent. Le doute se vérifie."
+ },
+ "consignes": [
+  {
+   "t": "Courriel de prospection",
+   "u": "Pour un premier contact avec un prospect.",
+   "cadre": 1,
+   "p": "Tu rédiges un courriel de prospection. Mon offre : {offre en trois lignes}. Destinataire fictif : {fonction et type d'entreprise}. Fait public vérifié qui motive le contact : {fait vérifié}. Action attendue : {action souhaitée}. 90 mots au plus, objet compris, ton direct et courtois, sans superlatif. N'invente ni référence client, ni chiffre, ni difficulté du destinataire. N'annonce aucun prix. Propose ensuite deux autres objets, et signale ce qui te manque pour personnaliser davantage.",
+   "v": "Le fait cité est exact et le message n'affirme rien sur le prospect que vous ne sachiez."
+  },
+  {
+   "t": "Réponse à une réclamation",
+   "u": "Quand un client signale un problème.",
+   "cadre": 1,
+   "p": "Aide-moi à répondre à une réclamation. Faits établis : {faits établis}. Ce que notre procédure permet : {règle de traitement}. Points encore à vérifier : {points à vérifier}. Rédige une réponse de 120 mots au plus : reconnais le désagrément, dis ce qui est fait et quelle est la prochaine étape. Phrases courtes, aucune justification défensive. Ne reconnais aucune responsabilité, n'accorde aucun geste et ne donne aucun délai que je n'ai pas fournis. Liste ensuite les engagements contenus dans ta réponse.",
+   "v": "Chaque engagement listé est autorisé et tenable."
+  },
+  {
+   "t": "Préparer un rendez-vous",
+   "u": "La veille d'une visite ou d'un appel important.",
+   "cadre": 1,
+   "p": "Je rencontre {type de client} pour {objectif du rendez-vous}. Ce que je sais : {éléments connus}. Prépare dix questions ouvertes classées par thème, trois objections probables avec une façon d'y répondre appuyée sur mes éléments, et les informations à obtenir avant de partir. Ne suppose ni budget, ni décideur, ni calendrier. Indique « à vérifier » pour toute affirmation sur le client qui ne vient pas de moi.",
+   "v": "Les réponses aux objections reposent sur des éléments exacts de votre offre."
+  },
+  {
+   "t": "Entretien en jeu de rôle",
+   "u": "Pour s'entraîner avant une négociation.",
+   "cadre": 1,
+   "p": "Joue le rôle de {profil du client}, qui se montre {attitude}. Contexte : {contexte fictif}. Objet de l'entretien : {objectif}. Nous dialoguons réplique par réplique ; reste dans le rôle et n'accepte pas trop facilement. Quand j'écris « stop », sors du rôle et donne trois points réussis, trois points faibles avec une reformulation, et les questions que je n'ai pas posées. N'affirme pas que le vrai client réagira ainsi.",
+   "v": "Gardez seulement les reformulations que vous pourriez dire et tenir."
+  },
+  {
+   "t": "Compte rendu de visite",
+   "u": "Juste après un rendez-vous, à partir de vos notes.",
+   "cadre": 1,
+   "p": "Voici mes notes anonymisées : {notes}. Rédige un compte rendu destiné à {destinataire}. Rubriques : participants par fonction, besoins exprimés, objections, engagements de chaque côté, prochaine étape avec sa date. Écris « non évoqué » pour une rubrique vide. Sépare propos du client, interprétation et points à confirmer. Cite la ligne de mes notes pour chaque engagement. Aucun jugement sur les personnes, aucune information de santé ou de vie privée.",
+   "v": "Comparez chaque engagement et chaque date avec vos notes et votre mémoire de l'échange."
+  },
+  {
+   "t": "Fiche marché ou prospect",
+   "u": "Avant d'approcher un nouveau secteur ou une entreprise.",
+   "cadre": 1,
+   "p": "Cherche sur le web des informations publiques sur {secteur ou entreprise fictive} dans {zone géographique}, pour décider de {décision à prendre}. Présente trois parties : faits avec un lien et une date par ligne, déductions possibles, questions à poser. Écris « non trouvé » quand aucune source ne répond. Ne collecte rien sur la vie privée de personnes. Signale les informations anciennes ou issues de sources qui se recopient.",
+   "v": "Ouvrez les sources des informations que vous comptez citer."
+  },
+  {
+   "t": "Proposition commerciale",
+   "u": "Après un rendez-vous où le besoin a été exprimé.",
+   "cadre": 1,
+   "p": "Bâtis une proposition à partir de ces éléments. Besoin exprimé : {besoin du client}. Offre autorisée : {contenu de l'offre}. Conditions validées : {prix et conditions}. Propose d'abord un plan et attends mon accord. Puis rédige : besoin reformulé, solution, ce qui est compris, exclusions, calendrier, prix avec le détail du calcul, prochaine étape. Aucune promesse, gratuité ou garantie absente des conditions. Écris « à compléter » où une information manque et liste les engagements à la fin.",
+   "v": "Recalculez le prix et rapprochez chaque engagement des conditions de vente."
+  },
+  {
+   "t": "Argumentaire avec preuves",
+   "u": "Pour préparer des réponses aux objections.",
+   "cadre": 1,
+   "p": "Mon offre : {description de l'offre}. Preuves disponibles : {preuves disponibles}. Profil du client : {profil du client}. Objections entendues : {objections}. Construis un tableau : objection ou besoin, argument, preuve exacte tirée de mes éléments, limite à reconnaître. Marque « sans preuve » quand c'est le cas. Pas de comparaison avec un concurrent sans source fournie, pas de « toujours » ni de « garanti ». Termine par les trois arguments les plus solides et ce qu'il faudrait obtenir pour renforcer les autres.",
+   "v": "Chaque preuve existe et dit bien ce que l'argument lui fait dire."
+  }
+ ]
+}

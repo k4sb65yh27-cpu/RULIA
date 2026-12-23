@@ -1,0 +1,949 @@
+{
+ "id": "btp",
+ "nom": "Bâtiment et artisanat",
+ "court": "Bâtiment et artisanat",
+ "famille": "terrain",
+ "desc": "L'IA pour les devis, les messages clients, le chantier et les appels d'offres.",
+ "voie": "Utiliser l'IA dans le bâtiment : devis et messages clients, documents et métrés, règles à vérifier, comptes rendus et offres, assistant de poste.",
+ "mots": [
+  "maçon",
+  "maçonne",
+  "électricien",
+  "électricienne",
+  "plombier",
+  "plombière",
+  "chauffagiste",
+  "couvreur",
+  "couvreuse",
+  "menuisier",
+  "menuisière",
+  "peintre en bâtiment",
+  "carreleur",
+  "carreleuse",
+  "plaquiste",
+  "charpentier",
+  "charpentière",
+  "chef de chantier",
+  "cheffe de chantier",
+  "conducteur de travaux",
+  "conductrice de travaux",
+  "artisan",
+  "artisane",
+  "métreur",
+  "métreuse"
+ ],
+ "etapes": [
+  {
+   "titre": "Devis expliqués et messages aux clients",
+   "duree": "40 min",
+   "cadre": 1,
+   "obj": [
+    "Dicter une demande claire depuis le chantier",
+    "Expliquer un devis à un client sans jargon",
+    "Relire chaque prix, délai et engagement avant envoi"
+   ],
+   "notions": [
+    [
+     "Parler à l'assistant",
+     "Sur le téléphone, dictez comme à un collègue, en quatre temps : qui reçoit, ce qui s'est passé, ce que vous voulez obtenir, le ton. « Message à une cliente : je décale la pose de mardi à jeudi, le carrelage n'est pas livré, demande si le matin convient. Court et poli. » Relisez la transcription."
+    ],
+    [
+     "Expliquer un devis",
+     "Collez les lignes du devis sans le nom ni l'adresse du client et demandez une explication en mots simples : « Explique chaque poste en une phrase à un particulier, sans changer les quantités ni les prix, et signale les mots qu'il risque de ne pas comprendre. » Le devis, lui, reste celui de votre logiciel."
+    ],
+    [
+     "Aucun engagement de plus",
+     "L'assistant aime rassurer : « travaux garantis », « terminé vendredi », « sans supplément ». Chacune de ces phrases peut vous être opposée. Gardez un délai, une remise ou une garantie seulement si vous l'avez décidé, et formulez la réserve quand une chose dépend d'une livraison ou d'une découverte."
+    ],
+    [
+     "Répondre à un mécontentement",
+     "Donnez les faits, ce que vous proposez et ce que vous refusez, puis demandez une réponse calme, sans reconnaître un tort qui n'est pas établi. S'il y a un litige, une assurance en jeu ou une menace de recours, l'assistant ne suffit pas : prenez conseil avant d'écrire."
+    ],
+    [
+     "Protéger ses clients",
+     "Nom, adresse, téléphone, code d'entrée, photos de l'intérieur d'un logement : ce sont des données personnelles. N'en mettez pas dans un outil non validé. Écrivez « la cliente », « la maison », puis complétez le message sur votre téléphone au moment de l'envoi."
+    ]
+   ],
+   "res": [
+    [
+     "cnilpme",
+     "Les réflexes à avoir avant de confier des informations à un assistant dans une petite entreprise."
+    ],
+    [
+     "msgenfr",
+     "Cours d'IA générative en français, dont la rédaction avec un assistant."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Dictez une demande de report de rendez-vous fictive en quatre temps et faites rédiger le message.",
+     "c": "Le message tient en cinq lignes, la date est juste et aucune promesse n'a été ajoutée."
+    },
+    {
+     "t": "Collez cinq lignes d'un devis fictif de salle de bains et demandez l'explication pour un particulier.",
+     "c": "Les quantités et les prix sont identiques à vos lignes."
+    },
+    {
+     "t": "Facultatif : faites rédiger la réponse à un client fictif qui juge la facture trop élevée.",
+     "c": "La réponse explique sans concéder une remise que vous n'avez pas décidée.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Vous dictez un message au client depuis l'échafaudage. Que dire d'abord ?",
+     "o": [
+      "Seulement « écris un message au client »",
+      "Qui reçoit, les faits, le but et le ton",
+      "Toute l'histoire du chantier depuis le début",
+      "Le numéro de téléphone et l'adresse du client"
+     ],
+     "a": 1,
+     "e": "Quatre éléments suffisent ; sans eux, le message sonne faux."
+    },
+    {
+     "q": "Le message proposé ajoute « fin des travaux garantie vendredi ». Que faire ?",
+     "o": [
+      "Laisser, le client sera content",
+      "Remplacer vendredi par « très vite »",
+      "La retirer si rien ne l'assure",
+      "Ajouter « normalement » et envoyer"
+     ],
+     "a": 2,
+     "e": "Une date écrite devient un engagement aux yeux du client."
+    },
+    {
+     "q": "Comment faire expliquer un devis sans risque ?",
+     "o": [
+      "Demander à l'assistant de refaire le devis en entier",
+      "Coller les lignes, chiffres à ne pas toucher",
+      "Lui demander les prix du marché à la place des vôtres",
+      "Coller tout le dossier client avec les photos"
+     ],
+     "a": 1,
+     "e": "On lui demande d'expliquer, pas de chiffrer."
+    },
+    {
+     "q": "Que retirer avant de coller un échange avec un client ?",
+     "o": [
+      "Les prix des fournitures que vous avez posées",
+      "La date du rendez-vous",
+      "La description des travaux à réaliser",
+      "Son nom, son adresse et le code d'entrée"
+     ],
+     "a": 3,
+     "e": "L'assistant n'a pas besoin de savoir qui c'est pour bien écrire."
+    },
+    {
+     "q": "Un client menace d'un recours pour une infiltration. Le bon usage de l'assistant ?",
+     "o": [
+      "Préparer un brouillon de faits, puis prendre conseil",
+      "Envoyer sa réponse tout de suite pour calmer",
+      "Lui demander qui est responsable",
+      "Lui faire écrire que vous reconnaissez le défaut et le réparez"
+     ],
+     "a": 0,
+     "e": "La responsabilité et l'assurance ne se règlent pas avec un texte généré."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "La dictée vocale peut transformer un prix ou une mesure : il faut relire les chiffres.",
+     "a": true,
+     "e": "Dans le bruit d'un chantier, « six » peut devenir « dix » et un prix perdre sa virgule."
+    },
+    {
+     "type": "cloze",
+     "q": "L'assistant peut expliquer les lignes d'un devis, mais il ne doit pas les ___.",
+     "o": [
+      "modifier",
+      "lire",
+      "résumer"
+     ],
+     "a": 0,
+     "e": "Les quantités et les prix restent ceux que vous avez établis."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre l'envoi d'un message client.",
+     "items": [
+      "Dicter faits et but",
+      "Lire le brouillon proposé",
+      "Corriger dates et engagements",
+      "Envoyer au client"
+     ],
+     "e": "La correction passe toujours avant l'envoi."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque consigne à son effet.",
+     "pairs": [
+      [
+       "« En cinq lignes »",
+       "Lu sur un téléphone"
+      ],
+      [
+       "« Sans jargon »",
+       "Compris par un particulier"
+      ],
+      [
+       "« Ne promets rien »",
+       "Pas d'engagement ajouté"
+      ]
+     ],
+     "e": "Chaque précision évite un défaut fréquent."
+    },
+    {
+     "type": "tf",
+     "q": "Un message bien tourné peut partir sans relecture s'il est court.",
+     "a": false,
+     "e": "Même en trois lignes, une date ou un montant faux peut vous coûter cher."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à corriger avant l'envoi.",
+     "ctx": "Vous aviez dicté : carrelage non livré, pose décalée de mardi à jeudi matin, demander si cela convient.",
+     "seg": [
+      "Bonjour, le carrelage ne nous a pas été livré.",
+      "Je vous propose de décaler la pose à jeudi matin.",
+      "Pour ce désagrément, une remise de 10 % sera appliquée.",
+      "Ce créneau vous convient-il ?"
+     ],
+     "a": 2,
+     "e": "Vous n'avez décidé aucune remise : la phrase vous engagerait."
+    }
+   ]
+  },
+  {
+   "titre": "Cahier des charges, planning et devis fournisseurs",
+   "duree": "45 min",
+   "cadre": 2,
+   "obj": [
+    "Extraire d'un cahier des charges ce qui concerne votre lot",
+    "Comparer deux devis fournisseurs à périmètre égal",
+    "Recalculer les métrés et les totaux avant de commander"
+   ],
+   "notions": [
+    [
+     "Lire pour son lot",
+     "Joignez le document que vous avez le droit de partager et demandez : « Liste tout ce qui concerne le lot plomberie, avec la page et la phrase exacte : fournitures, délais, pièces à remettre, points à la charge d'un autre lot. » Ouvrez ensuite les pages citées, et parcourez les plans vous-même."
+    ],
+    [
+     "Comparer des devis",
+     "Demandez un tableau ligne par ligne : désignation, référence, unité, quantité, prix hors taxes, livraison, délai, durée de validité. Un prix à la boîte contre un prix au mètre carré ne se compare pas. Exigez la mention « non précisé » quand un devis est muet."
+    ],
+    [
+     "Métrés recalculés",
+     "Donnez les cotes et demandez le détail. Un mur de 12 m sur 2,5 m fait 30 m² ; moins une porte de 0,9 sur 2,1 m, soit 1,89 m², et une fenêtre de 1,2 sur 1,25 m, soit 1,5 m², il reste 26,61 m². Refaites le calcul, puis ajoutez vos chutes."
+    ],
+    [
+     "Planning",
+     "Collez la liste des tâches, leur durée et ce qui doit être fini avant chacune. L'assistant repère les enchaînements impossibles et les livraisons à commander tôt. Il ignore la météo, le temps de séchage de votre produit et l'absence d'un compagnon si vous ne le dites pas."
+    ],
+    [
+     "Photos et plans",
+     "Une photo d'un plan froissé ou d'une étiquette prise de biais est souvent mal lue : un 1 devient un 7, une unité disparaît. Faites répéter les cotes relevées et comparez avec l'original. On ne commande ni ne coupe sur une cote lue par l'assistant seul."
+    ]
+   ],
+   "res": [
+    [
+     "gemsrc",
+     "Comment contrôler les sources d'une réponse, exemple avec Gemini."
+    ],
+    [
+     "oaiprompt",
+     "Des conseils pour formuler une demande précise, en anglais."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Sur un cahier des charges fictif de deux pages, faites lister ce qui relève de votre métier avec les passages cités.",
+     "c": "Chaque ligne se retrouve dans le document ; vous avez vérifié qu'aucune exigence ne manque."
+    },
+    {
+     "t": "Inventez deux devis fournisseurs aux unités différentes et demandez le tableau comparatif.",
+     "c": "Les prix sont ramenés à la même unité et la livraison est comptée."
+    },
+    {
+     "t": "Facultatif : faites calculer la surface nette d'une pièce fictive à partir de ses cotes.",
+     "c": "Chaque ligne du détail concorde avec votre propre calcul.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Deux devis de carrelage : l'un au mètre carré, l'autre à la boîte. Que demander ?",
+     "o": [
+      "Lequel est le moins cher, sans plus",
+      "Ramener à la même quantité, livraison comprise",
+      "La moyenne des deux prix affichés sur les devis",
+      "Le prix habituel de ce carrelage"
+     ],
+     "a": 1,
+     "e": "On compare ce que coûtera la même surface posée, livrée."
+    },
+    {
+     "q": "Comment obtenir d'un cahier des charges ce qui vous concerne ?",
+     "o": [
+      "Demander un résumé général du document",
+      "Lui demander ce que demande d'habitude ce genre de cahier",
+      "Demander votre lot, avec page et phrase exacte",
+      "Lui donner seulement le titre du chantier"
+     ],
+     "a": 2,
+     "e": "Le passage cité permet de vérifier en une minute sur le téléphone."
+    },
+    {
+     "q": "L'assistant donne 32 m² à commander sans détail. Que faire ?",
+     "o": [
+      "Commander 32 m², le calcul est simple",
+      "Demander s'il est sûr du chiffre",
+      "Ajouter dix mètres carrés par prudence",
+      "Exiger le détail et refaire le calcul"
+     ],
+     "a": 3,
+     "e": "Sans le détail, on ne voit ni l'ouverture oubliée ni la cote mal lue."
+    },
+    {
+     "q": "Que vérifier après la lecture d'une photo de plan ?",
+     "o": [
+      "Que le résultat est bien présenté",
+      "Chaque cote et unité sur le plan d'origine",
+      "Que l'assistant a répondu vite et sans hésiter",
+      "La couleur du plan"
+     ],
+     "a": 1,
+     "e": "Une cote mal lue fait couper ou commander faux."
+    },
+    {
+     "q": "Un devis ne dit rien sur la livraison. Quelle consigne évite le piège ?",
+     "o": [
+      "« Écris « non précisé » et liste les questions à poser »",
+      "« Suppose que la livraison est comprise »",
+      "« Ajoute un forfait moyen de transport d'après ton expérience »",
+      "« Ignore la ligne livraison »"
+     ],
+     "a": 0,
+     "e": "Un silence se traite par une question au fournisseur, pas par une supposition."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Pour comparer deux devis, il suffit de regarder le total en bas de page.",
+     "a": false,
+     "e": "Quantités, unités, livraison ou taxes peuvent différer."
+    },
+    {
+     "type": "cloze",
+     "q": "Un mur de 4 m sur 2,5 m a une surface de ___.",
+     "o": [
+      "10 m²",
+      "6,5 m²",
+      "13 m²"
+     ],
+     "a": 0,
+     "e": "4 multiplié par 2,5 donne 10 ; 6,5 est la somme et 13 le périmètre du rectangle."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'une commande.",
+     "items": [
+      "Relever les cotes",
+      "Faire détailler le métré",
+      "Refaire le calcul",
+      "Passer la commande"
+     ],
+     "e": "On ne commande qu'après avoir recalculé."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque élément à la question à se poser.",
+     "pairs": [
+      [
+       "Prix",
+       "Hors taxes ou toutes taxes ?"
+      ],
+      [
+       "Quantité",
+       "Dans quelle unité ?"
+      ],
+      [
+       "Délai",
+       "À partir de quelle date ?"
+      ],
+      [
+       "Validité",
+       "Jusqu'à quand ?"
+      ]
+     ],
+     "e": "Ces quatre questions évitent la plupart des mauvaises comparaisons."
+    },
+    {
+     "type": "tf",
+     "q": "Un assistant peut aider à repérer qu'une tâche du planning dépend d'une livraison.",
+     "a": true,
+     "e": "À condition de lui donner les dépendances et les délais connus."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la ligne à corriger avant de commander.",
+     "ctx": "Devis A : 32 m² à 24 € hors taxes le m², livraison 60 €. Devis B : 23 boîtes à 33 € hors taxes, livraison comprise, pour la même surface.",
+     "seg": [
+      "Devis A, fourniture : 32 × 24 = 768 €.",
+      "Devis A, avec livraison : 828 €.",
+      "Devis B : 23 × 33 = 759 €, livraison comprise.",
+      "Le devis A est donc le moins cher des deux."
+     ],
+     "a": 3,
+     "e": "759 € est inférieur à 828 € : c'est le devis B qui coûte le moins, avant de comparer les délais."
+    }
+   ]
+  },
+  {
+   "titre": "Chercher une règle technique et la vérifier",
+   "duree": "45 min",
+   "cadre": 1,
+   "obj": [
+    "Poser une question technique qui oriente vers les bons documents",
+    "Contrôler toute règle dans le texte ou la notice en vigueur",
+    "Savoir quand appeler un spécialiste au lieu de demander à l'assistant"
+   ],
+   "notions": [
+    [
+     "Chercher, pas décider",
+     "L'assistant aide à savoir quoi chercher : le bon mot, le type de document, les questions à se poser. « Pour une terrasse carrelée sur chape, quels documents techniques et quelles notices dois-je consulter, et quels points vérifier ? Ne donne aucune valeur de mémoire. »"
+    ],
+    [
+     "DTU, normes et avis",
+     "Un numéro de DTU ou de norme cité par un assistant peut être faux, ancien ou hors de votre cas. Contrôlez la référence auprès de l'organisme qui diffuse ces textes, de votre organisation professionnelle ou du bureau d'études, et lisez la partie qui correspond à votre ouvrage."
+    ],
+    [
+     "La notice du produit",
+     "Dosage, temps de séchage, section, pente, distance de sécurité : la fiche technique du produit que vous posez et le texte applicable font foi. Cherchez le modèle exact. Deux colles d'une même gamme peuvent avoir des conditions d'emploi différentes."
+    ],
+    [
+     "Recherche web avec liens",
+     "Si l'outil cherche sur le web, demandez le lien de chaque information et ouvrez-le. Un forum, une vidéo ou un site de vente ne vaut pas la notice du fabricant. Regardez à quel produit, à quel pays et à quelle date se rapporte la page."
+    ],
+    [
+     "Quand s'arrêter",
+     "Électricité, gaz, structure porteuse, toiture, amiante possible dans un bâtiment ancien : ne demandez pas à l'assistant si ça passe. Il ne voit pas l'ouvrage et ne porte pas la responsabilité. Arrêtez, faites vérifier par la personne compétente, habilitée ou diagnostiqueur selon le cas."
+    ]
+   ],
+   "res": [
+    [
+     "legi",
+     "Les textes de droit français en vigueur, quand la règle renvoie à un arrêté ou à un code."
+    ],
+    [
+     "misprompt",
+     "Rédiger une consigne claire et lui interdire de combler les trous, en anglais."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Posez une question fictive de pose et demandez seulement la liste des documents à consulter et des points à vérifier.",
+     "c": "La réponse ne sert qu'à orienter ; vous avez retrouvé au moins un des documents cités à sa source."
+    },
+    {
+     "t": "Prenez la notice publique d'un produit courant et comparez-la avec ce que l'assistant répond de mémoire sur son séchage.",
+     "c": "Les écarts sont notés et seule la notice est retenue."
+    },
+    {
+     "t": "Facultatif : faites préparer les questions à poser au fournisseur ou au bureau d'études.",
+     "c": "Chaque question est précise et mentionne le support et l'usage.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "L'assistant cite un DTU avec son numéro. Que faites-vous ?",
+     "o": [
+      "Vous l'inscrivez sur le devis",
+      "Vous demandez un résumé du DTU et vous le suivez",
+      "Vous vérifiez la référence à la source",
+      "Vous le gardez si le numéro a l'air cohérent"
+     ],
+     "a": 2,
+     "e": "Un numéro plausible ne prouve ni que le texte existe ni qu'il s'applique à votre cas."
+    },
+    {
+     "q": "Où prendre le temps de séchage d'un mortier avant de carreler ?",
+     "o": [
+      "Sur la fiche technique du produit posé",
+      "Dans la réponse de l'assistant si elle est chiffrée",
+      "Sur un forum où plusieurs personnes sont d'accord",
+      "Dans la moyenne des produits semblables"
+     ],
+     "a": 0,
+     "e": "Le délai dépend du produit et des conditions : la fiche le dit."
+    },
+    {
+     "q": "Quelle demande est la plus sûre ?",
+     "o": [
+      "« Quelle section de câble je mets ? »",
+      "« Confirme que mon montage est conforme »",
+      "« Quels documents consulter et quoi vérifier ? »",
+      "« Donne la règle de mémoire, je te fais confiance »"
+     ],
+     "a": 2,
+     "e": "L'assistant oriente ; la valeur et la conformité viennent des textes et des gens compétents."
+    },
+    {
+     "q": "Vous ouvrez une cloison et trouvez un matériau suspect dans une maison ancienne. Que faites-vous ?",
+     "o": [
+      "Envoyer une photo à l'assistant et suivre son avis",
+      "Arrêter et faire faire un repérage",
+      "Continuer doucement en arrosant",
+      "Demander à l'assistant à quoi ressemble l'amiante"
+     ],
+     "a": 1,
+     "e": "Une photo ne permet pas d'identifier un matériau ; le repérage est le seul moyen."
+    },
+    {
+     "q": "Un lien proposé mène à un site marchand. Que vaut-il ?",
+     "o": [
+      "Autant qu'une notice officielle",
+      "Plus, car il est récent et illustré",
+      "Rien à vérifier, l'assistant l'a choisi",
+      "Une piste à confirmer par la notice"
+     ],
+     "a": 3,
+     "e": "Un vendeur peut reprendre une fiche ancienne ou celle d'un autre modèle."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un assistant qui répond avec assurance sur une règle de pose se trompe rarement.",
+     "a": false,
+     "e": "Le ton ne change pas quand la réponse est fausse."
+    },
+    {
+     "type": "cloze",
+     "q": "La valeur à appliquer se lit dans la notice du produit ou dans le texte ___.",
+     "o": [
+      "en vigueur",
+      "le plus court",
+      "le plus partagé"
+     ],
+     "a": 0,
+     "e": "Un texte remplacé ne s'applique plus de la même façon."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la vérification d'une règle technique.",
+     "items": [
+      "Décrire le support et l'usage",
+      "Demander les documents à consulter",
+      "Ouvrir la source en vigueur",
+      "Appliquer ou faire confirmer"
+     ],
+     "e": "La source est lue avant de poser."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque question à la bonne source.",
+     "pairs": [
+      [
+       "Dosage d'un produit",
+       "Fiche technique du fabricant"
+      ],
+      [
+       "Règle de mise en œuvre",
+       "DTU ou texte applicable"
+      ],
+      [
+       "Ouverture dans un mur porteur",
+       "Bureau d'études"
+      ],
+      [
+       "Matériau suspect",
+       "Diagnostiqueur"
+      ]
+     ],
+     "e": "Aucune de ces réponses ne se prend dans la mémoire de l'assistant."
+    },
+    {
+     "type": "tf",
+     "q": "Indiquer le support, la pièce et l'exposition aide l'assistant à orienter la recherche.",
+     "a": true,
+     "e": "Intérieur ou extérieur, pièce humide ou sèche : les documents à consulter changent."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à ne pas suivre.",
+     "ctx": "Votre question : quoi vérifier avant de carreler une terrasse extérieure sur dalle béton. Aucune fiche produit fournie.",
+     "seg": [
+      "Vérifiez l'état et la planéité de la dalle.",
+      "Contrôlez la pente pour l'évacuation de l'eau.",
+      "Toute colle sèche en 24 heures, jointoyez le lendemain.",
+      "Consultez le DTU applicable et la fiche de votre colle."
+     ],
+     "a": 2,
+     "e": "Aucun produit n'est désigné : ce délai ne repose sur rien. Il se lit sur la fiche de la colle choisie."
+    }
+   ]
+  },
+  {
+   "titre": "Comptes rendus de chantier et appels d'offres",
+   "duree": "50 min",
+   "cadre": 2,
+   "obj": [
+    "Tirer un compte rendu clair de notes ou d'une dictée",
+    "Préparer une réponse simple à un appel d'offres",
+    "Ne présenter que des moyens, références et qualifications réels"
+   ],
+   "notions": [
+    [
+     "Compte rendu dicté",
+     "En fin de réunion, dictez en vrac puis demandez : présents par fonction, points vus, décisions, qui fait quoi et pour quand, réserves, prochaine date. « Ne transforme pas une discussion en décision. Si personne n'est désigné, écris à préciser. » Envoyez-le le jour même après relecture."
+    ],
+    [
+     "Photos et réserves",
+     "Une réserve se décrit avec le lieu, l'ouvrage, ce qui est constaté et l'action attendue. L'assistant formule, vous constatez. Les photos de personnes ou de l'intérieur d'un logement occupé ne se partagent pas avec un outil non validé ; joignez-les vous-même au document final."
+    ],
+    [
+     "Lire la consultation",
+     "Joignez le règlement de consultation, s'il peut être partagé, et demandez la liste des pièces à remettre, la date et l'heure limites, les critères de jugement et la visite éventuelle, avec la page de chaque point. Vérifiez ces lignes dans le document : une pièce oubliée peut écarter l'offre."
+    ],
+    [
+     "La note sur vos méthodes",
+     "Donnez vos faits : effectif, matériel, organisation du chantier, sécurité, gestion des déchets. Demandez un plan qui suit les critères, puis une rédaction partie par partie. « Utilise uniquement ces informations et mets [à compléter] ailleurs. »"
+    ],
+    [
+     "Rien d'inventé",
+     "Pour remplir une page, l'assistant peut vous attribuer une qualification, des chantiers de référence, un délai ou une démarche environnementale que vous n'avez pas. Une fausse déclaration peut faire écarter l'offre et engage votre responsabilité. Surlignez chaque affirmation et cherchez la pièce qui la prouve."
+    ]
+   ],
+   "res": [
+    [
+     "cnilpme",
+     "Les précautions sur les données avant d'utiliser un assistant dans une petite entreprise."
+    ],
+    [
+     "msprompt",
+     "Formuler une demande de rédaction avec objectif, contexte et attentes."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Dictez une réunion de chantier fictive de cinq points et faites produire le compte rendu.",
+     "c": "Chaque décision a un responsable par sa fonction et une date, ou la mention à préciser."
+    },
+    {
+     "t": "À partir d'un règlement de consultation fictif d'une page, faites lister les pièces et les critères avec leur emplacement.",
+     "c": "La liste a été vérifiée ligne par ligne dans le document."
+    },
+    {
+     "t": "Facultatif : faites rédiger la partie organisation de chantier à partir de six faits.",
+     "c": "Aucune affirmation ne dépasse les six faits.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Vous dictez le compte rendu en sortant de réunion. Quelle consigne ajouter ?",
+     "o": [
+      "« Ne fais d'une discussion aucune décision »",
+      "« Rends le texte plus long et plus formel »",
+      "« Attribue chaque tâche au plus probable des présents »",
+      "« Ajoute les points habituels d'une réunion de chantier »"
+     ],
+     "a": 0,
+     "e": "Un compte rendu envoyé fait foi entre les parties : il doit dire ce qui a été décidé."
+    },
+    {
+     "q": "Que demander en premier sur un appel d'offres ?",
+     "o": [
+      "De rédiger tout de suite la note technique complète",
+      "Le prix à proposer pour gagner",
+      "Les pièces, la date limite et les critères",
+      "Un modèle de lettre très enthousiaste"
+     ],
+     "a": 2,
+     "e": "Une offre incomplète ou tardive n'est pas examinée, si bien écrite soit-elle."
+    },
+    {
+     "q": "La note proposée mentionne une qualification que vous n'avez pas. Que faire ?",
+     "o": [
+      "La garder, le dossier paraît plus solide",
+      "La retirer du document",
+      "Écrire « en cours » sans démarche engagée",
+      "La laisser en petits caractères en annexe"
+     ],
+     "a": 1,
+     "e": "Une fausse déclaration engage votre responsabilité."
+    },
+    {
+     "q": "Quelles photos pouvez-vous donner à un outil non validé ?",
+     "o": [
+      "Celles du salon habité du client, car c'est bien plus parlant",
+      "Celles de l'équipe au travail, sans les noms",
+      "Celles qui montrent la plaque d'adresse",
+      "Aucune avec des personnes ou un logement"
+     ],
+     "a": 3,
+     "e": "Un visage ou un intérieur identifie des personnes, même sans nom."
+    },
+    {
+     "q": "Comment garder le plan de la note collé aux attentes ?",
+     "o": [
+      "Suivre les critères de jugement du règlement",
+      "Reprendre la note d'un ancien chantier",
+      "Laisser l'assistant choisir les rubriques",
+      "Commencer par l'histoire détaillée de l'entreprise"
+     ],
+     "a": 0,
+     "e": "Le lecteur note selon ses critères : facilitez-lui le travail."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un compte rendu peut désigner les participants par leur fonction dans l'assistant, les noms étant ajoutés ensuite.",
+     "a": true,
+     "e": "La structure et le texte n'ont pas besoin des noms."
+    },
+    {
+     "type": "cloze",
+     "q": "Quand une information manque dans la note, demandez la mention ___.",
+     "o": [
+      "[à compléter]",
+      "[probable]",
+      "[standard]"
+     ],
+     "a": 0,
+     "e": "Vous voyez tout de suite ce qu'il reste à fournir."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la réponse à un appel d'offres.",
+     "items": [
+      "Lister pièces, date et critères",
+      "Bâtir le plan sur les critères",
+      "Rédiger avec vos faits",
+      "Vérifier et déposer"
+     ],
+     "e": "On part de ce qui est demandé, pas de ce qu'on a envie de dire."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque rubrique du compte rendu à un exemple.",
+     "pairs": [
+      [
+       "Constat",
+       "Fissure sur l'enduit, façade nord"
+      ],
+      [
+       "Décision",
+       "Reprise de l'enduit acceptée"
+      ],
+      [
+       "Action",
+       "Le façadier reprend avant vendredi"
+      ]
+     ],
+     "e": "Trois choses différentes, trois lignes différentes."
+    },
+    {
+     "type": "tf",
+     "q": "Les chantiers de référence proposés par l'assistant peuvent être repris s'ils ressemblent aux vôtres.",
+     "a": false,
+     "e": "Seuls les chantiers réellement réalisés se citent."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à vérifier avant d'envoyer le compte rendu.",
+     "ctx": "Notes : réunion sur place ; le plombier pose les arrivées d'eau lundi ; le choix du receveur de douche est discuté mais pas tranché.",
+     "seg": [
+      "Réunion tenue sur place.",
+      "Le plombier pose les arrivées d'eau lundi.",
+      "Le client a retenu le receveur extra-plat.",
+      "Prochain point à fixer."
+     ],
+     "a": 2,
+     "e": "Le choix n'était pas tranché. L'écrire comme acquis peut déclencher une mauvaise commande."
+    }
+   ]
+  }
+ ],
+ "m5": {
+  "titre": "Votre assistant de chantier",
+  "taches": "les messages aux clients ou les comptes rendus de chantier",
+  "ex1": "Chronométrez la rédaction d'un compte rendu avec et sans assistant, sur un chantier fictif.",
+  "ex2": "Rédigez la fiche d'une page de la consigne que vous dictez pour prévenir un client."
+ },
+ "scenario": {
+  "titre": "Une salle de bains à refaire, et un client pressé",
+  "intro": "Vous êtes artisan carreleur et travaillez avec un compagnon. Vous rénovez la salle de bains d'une maison ancienne, occupée par son propriétaire. Ce matin, sur votre téléphone, il faut prévenir le client, commander le carrelage et vérifier un point technique avant la pose.",
+  "scenes": [
+   {
+    "t": "La livraison du receveur est repoussée. La pose que vous aviez annoncée pour mardi ne pourra se faire que plus tard, et le fournisseur ne donne aucune date ferme. Le client a prévu d'être chez lui ce jour-là.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Dicter les faits, demander un message court sans date promise, relire, puis envoyer.",
+      "p": 2,
+      "r": "Le client sait où il en est et vous n'êtes lié à aucune date que vous ne maîtrisez pas."
+     },
+     {
+      "t": "Demander à l'assistant un message rassurant pour le client et l'envoyer tel quel pour ne pas perdre de temps.",
+      "p": 0,
+      "r": "Il annonce la pose jeudi. Jeudi, rien n'est livré et le client a pris sa journée."
+     },
+     {
+      "t": "Attendre d'avoir une date sûre du fournisseur avant de prévenir qui que ce soit.",
+      "p": 1,
+      "r": "Pas de fausse promesse, mais le client s'est organisé pour mardi et vous en veut de l'apprendre tard."
+     }
+    ]
+   },
+   {
+    "t": "Il faut commander le carrelage des murs avant midi pour être livré à temps. Vous avez relevé les cotes de la pièce, avec sa porte et sa fenêtre, et deux fournisseurs vous ont envoyé leurs offres, présentées différemment.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Faire calculer la surface et commander directement le chiffre annoncé, sans le détail.",
+      "p": 0,
+      "r": "La fenêtre n'a pas été déduite dans un mur et une cloison a été oubliée dans un autre. La commande est à refaire."
+     },
+     {
+      "t": "Demander le détail du métré, le refaire, puis comparer les offres livraison comprise.",
+      "p": 2,
+      "r": "Vous commandez la bonne quantité, chutes prévues, au coût réel le plus bas."
+     },
+     {
+      "t": "Comparer seulement les prix au mètre carré des deux offres.",
+      "p": 1,
+      "r": "Utile, mais l'une facture la livraison et l'autre non : l'écart s'inverse."
+     }
+    ]
+   },
+   {
+    "t": "La pose se fera dans la douche, une zone très exposée à l'eau, sur un support que vous rencontrez rarement. Vous hésitez sur la préparation à prévoir et votre compagnon attend pour commencer l'après-midi.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Demander à l'assistant quelle étanchéité mettre et appliquer sa réponse.",
+      "p": 0,
+      "r": "Il propose un produit non adapté à votre support. L'eau passe quelques mois plus tard."
+     },
+     {
+      "t": "Faire comme sur le dernier chantier, sans relire de document.",
+      "p": 1,
+      "r": "L'expérience compte, mais le support et la colle ne sont peut-être pas les mêmes."
+     },
+     {
+      "t": "Demander quels documents consulter, puis lire la fiche du produit et le texte applicable.",
+      "p": 2,
+      "r": "La fiche précise une préparation du support que vous alliez sauter."
+     }
+    ]
+   },
+   {
+    "t": "En déposant l'ancien revêtement, votre compagnon découvre derrière le doublage une plaque d'un matériau qui vous paraît suspect. La maison est ancienne et aucun document de repérage ne vous a été remis avant le chantier.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Arrêter à cet endroit et demander un repérage par un professionnel avant de continuer.",
+      "p": 2,
+      "r": "Vous protégez votre compagnon, le client et vous. Aucune photo n'aurait remplacé le prélèvement."
+     },
+     {
+      "t": "Envoyer une photo à l'assistant pour savoir si c'est de l'amiante.",
+      "p": 0,
+      "r": "Il répond que ça n'y ressemble pas. Une photo ne permet pas de le dire."
+     },
+     {
+      "t": "Arrêter à cet endroit et prévenir le client, sans demander de repérage.",
+      "p": 1,
+      "r": "Personne n'est exposé davantage, mais le chantier reste bloqué tant que le matériau n'est pas identifié."
+     }
+    ]
+   },
+   {
+    "t": "La reprise du support, chiffrée et acceptée par écrit avant d'être faite, fait monter la facture au-dessus du devis initial. Le client envoie un message assez sec pour demander pourquoi le montant a changé.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Faire écrire que la différence est offerte pour éviter la discussion.",
+      "p": 0,
+      "r": "Vous perdez le prix d'un travail nécessaire, sur une phrase que l'assistant a proposée."
+     },
+     {
+      "t": "Envoyer le montant sans explication, le client verra bien.",
+      "p": 1,
+      "r": "Exact, mais le client conteste faute de comprendre."
+     },
+     {
+      "t": "Donner les faits et le montant convenu, faire expliquer simplement, relire avant envoi.",
+      "p": 2,
+      "r": "Une explication claire, liée à un accord écrit, évite le plus souvent le conflit."
+     }
+    ]
+   }
+  ],
+  "bilan": "Sur un chantier, l'assistant rédige, explique et met en tableau. Les dates, les prix et les promesses restent les vôtres, les règles techniques se lisent à la source, et un doute sur le bâti arrête le travail."
+ },
+ "consignes": [
+  {
+   "t": "Message à un client",
+   "u": "Pour prévenir d'un retard, d'une visite ou d'un changement.",
+   "cadre": 1,
+   "p": "Rédige un message court à envoyer par texto à mon client. Situation : {faits}. Ce que j'attends : {objectif du message}. Ton : {ton souhaité}. Cinq lignes au plus, mots simples, une seule question à la fin. N'ajoute aucune date, remise, garantie ou excuse que je n'ai pas indiquée. S'il te manque une information pour écrire sans inventer, pose-la-moi avant.",
+   "v": "Vérifiez la date, le montant et qu'aucune promesse ne s'est glissée."
+  },
+  {
+   "t": "Expliquer un devis",
+   "u": "Quand un particulier ne comprend pas les lignes.",
+   "cadre": 1,
+   "p": "Voici les lignes d'un devis de {métier}, sans les coordonnées du client : {lignes du devis}. Explique chaque ligne à un particulier en une ou deux phrases : à quoi elle sert et pourquoi elle est nécessaire d'après ce que j'indique ici : {contraintes du chantier}. Ne change aucun prix, quantité ou total, n'ajoute aucune prestation. Signale les lignes que tu ne comprends pas.",
+   "v": "Contrôlez que les chiffres sont identiques et que chaque explication est vraie pour ce chantier."
+  },
+  {
+   "t": "Comparer deux devis fournisseurs",
+   "u": "Avant de commander du matériel.",
+   "cadre": 2,
+   "p": "Compare les deux devis joints pour {fourniture} et une quantité de {quantité nécessaire}. Tableau : désignation, référence, unité, quantité, prix hors taxes, livraison, délai, validité, total pour la même quantité avec le détail du calcul. Ramène à la même unité. Écris « non précisé » quand un devis est muet et liste les questions à poser à chaque fournisseur. Ne recommande pas, présente les écarts.",
+   "v": "Refaites les totaux à la calculatrice et vérifiez les références."
+  },
+  {
+   "t": "Métré détaillé",
+   "u": "Pour préparer une commande à partir de vos cotes.",
+   "cadre": 1,
+   "p": "Calcule la surface nette à partir de ces cotes en mètres : {cotes des murs ou du sol}. Ouvertures à déduire : {ouvertures}. Ajoute à part une marge de chutes de {pourcentage de chutes}. Montre chaque multiplication et chaque soustraction, puis le total sans et avec chutes. N'invente aucune cote : si une manque ou paraît incohérente, demande-la. Présente le résultat en liste lisible sur un téléphone.",
+   "v": "Refaites le calcul et comparez les cotes avec votre relevé."
+  },
+  {
+   "t": "Quoi vérifier avant de poser",
+   "u": "Quand vous hésitez sur une règle technique.",
+   "cadre": 1,
+   "p": "Je dois réaliser {ouvrage} sur {support}, en {emplacement ou exposition}. Liste les points à vérifier avant de commencer et, pour chacun, le type de document à consulter : fiche technique du fabricant, DTU ou texte applicable, avis d'un spécialiste. Ne donne aucune valeur, dosage, délai ou numéro de norme de mémoire. Signale ce qui relève de la sécurité ou d'une personne habilitée.",
+   "v": "Lisez les documents en vigueur correspondant à votre produit avant de poser."
+  },
+  {
+   "t": "Compte rendu de chantier",
+   "u": "Après une réunion ou une visite.",
+   "cadre": 1,
+   "p": "Transforme cette dictée en compte rendu de chantier : {notes de réunion}. Date : {date de la réunion}. Rubriques : présents par fonction, points vus, décisions, actions avec responsable par fonction et échéance, réserves, prochaine réunion. Ne présente pas une discussion comme une décision et n'ajoute aucun point. Écris « à préciser » quand un responsable ou une date manque. Phrases courtes.",
+   "v": "Relisez les décisions et les échéances avant d'envoyer le jour même."
+  },
+  {
+   "t": "Préparer un appel d'offres",
+   "u": "Pour ne rien oublier avant de répondre.",
+   "cadre": 2,
+   "p": "Voici le règlement de consultation joint pour {objet des travaux}, que je suis autorisé à partager. Liste les pièces à remettre, la date et l'heure limites, le mode de dépôt, la visite éventuelle, les critères de jugement avec leur poids s'il est écrit, et les points à vérifier pour un lot {corps de métier}. Donne la page et la phrase de chaque élément. Ce qui n'est pas dans le document : écris « non trouvé ».",
+   "v": "Vérifiez dans le document la date limite et chaque pièce demandée."
+  },
+  {
+   "t": "Note sur votre organisation",
+   "u": "Pour la partie technique d'une offre simple.",
+   "cadre": 1,
+   "p": "Aide-moi à rédiger la note sur mon organisation pour {objet des travaux}. Critères du client : {critères de jugement}. Mes informations réelles : {effectif, matériel et méthodes}. Propose d'abord un plan qui suit les critères, attends mon accord, puis rédige en deux pages au plus. N'attribue à mon entreprise aucune qualification, référence, garantie ou délai absent de mes informations : mets [à compléter].",
+   "v": "Surlignez chaque affirmation et vérifiez que vous pouvez la prouver."
+  }
+ ]
+}

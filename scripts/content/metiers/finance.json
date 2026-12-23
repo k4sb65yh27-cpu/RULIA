@@ -1,0 +1,941 @@
+{
+ "id": "finance",
+ "nom": "Gestion, comptabilité et finance",
+ "court": "Gestion et finance",
+ "famille": "entreprise",
+ "desc": "L'IA pour relancer, analyser des écarts, vérifier une règle et présenter des résultats.",
+ "voie": "Utiliser l'IA dans la gestion et la finance : relances et commentaires, formules et écarts, recherche de règles, présentations de résultats, assistant de poste.",
+ "mots": [
+  "comptable",
+  "aide-comptable",
+  "aide comptable",
+  "chef comptable",
+  "cheffe comptable",
+  "contrôleur de gestion",
+  "contrôleuse de gestion",
+  "trésorier",
+  "trésorière",
+  "auditeur",
+  "auditrice",
+  "assistant de gestion",
+  "assistante de gestion",
+  "assistant comptable",
+  "assistante comptable",
+  "directeur financier",
+  "directrice financière",
+  "analyste financier",
+  "analyste financière",
+  "collaborateur comptable",
+  "collaboratrice comptable",
+  "gestionnaire comptable",
+  "chargé de recouvrement",
+  "chargée de recouvrement",
+  "fiscaliste"
+ ],
+ "etapes": [
+  {
+   "titre": "Relances et commentaires de gestion avec l'IA",
+   "duree": "40 min",
+   "cadre": 1,
+   "obj": [
+    "Faire rédiger une relance de facture juste et graduée",
+    "Faire commenter des écarts à partir de chiffres et de causes fournis",
+    "Repérer ce que l'assistant ajoute de lui-même"
+   ],
+   "notions": [
+    [
+     "Des faits, pas seulement une demande",
+     "Pour une relance, donnez le numéro fictif de la facture, son montant TTC, son échéance, les relances déjà faites et la suite décidée. Sans ces faits, l'assistant comble les vides : il invente des pénalités, un délai de paiement ou une menace que personne n'a validée."
+    ],
+    [
+     "Graduer le ton",
+     "Une première relance rappelle, une deuxième demande une date de règlement, une dernière annonce la suite réellement prévue. Dites à quel niveau vous êtes et ce que la relation permet. Exemple : « Deuxième relance, courtoise et ferme, 90 mots, demande une date de virement, aucune menace »."
+    ],
+    [
+     "Le commentaire suit les causes",
+     "L'assistant voit qu'un écart existe, pas pourquoi. Fournissez le tableau et les causes que vous connaissez, puis demandez : « Commente uniquement avec les causes listées ; pour les autres écarts, écris cause à confirmer ». Vous évitez l'explication plausible et fausse."
+    ],
+    [
+     "Favorable ou défavorable",
+     "Un écart positif n'a pas le même sens sur un produit et sur une charge. Indiquez la convention utilisée dans votre service et la nature de chaque ligne, sinon l'assistant peut saluer une hausse de frais comme une bonne nouvelle."
+    ],
+    [
+     "Données fictives dans un outil non validé",
+     "Nom de client, coordonnées bancaires, salaires et résultats non publiés restent hors d'un outil que l'entreprise n'a pas validé. Remplacez par « Client A », des montants arrondis ou modifiés, et gardez la structure : la méthode apprise reste la même."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Cours AI Fluency : décrire la tâche, le ton et le format, puis évaluer la réponse."
+    ],
+    [
+     "cnilaff",
+     "Les réflexes à garder sur les données personnelles avec une IA générative."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Faites rédiger les première et deuxième relances d'une facture fictive de 4 860 € TTC, échue depuis 18 jours.",
+     "c": "Chaque courriel reprend le montant exact et n'annonce ni pénalité ni délai que vous n'avez pas donné."
+    },
+    {
+     "t": "Donnez un tableau fictif de cinq lignes budget et réalisé, avec deux causes connues, et faites rédiger le commentaire.",
+     "c": "Les écarts sans cause fournie sont signalés « à confirmer »."
+    },
+    {
+     "t": "Facultatif : demandez le même commentaire en trois lignes pour la direction.",
+     "c": "Aucun chiffre ni cause nouveaux n'apparaissent dans la version courte.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que donner à l'assistant pour une relance de facture ?",
+     "o": [
+      "Le nom complet du client et son relevé d'identité bancaire",
+      "Référence fictive, montant, échéance et suite décidée",
+      "Seulement la phrase « relance ce client »",
+      "Tout l'historique comptable du compte"
+     ],
+     "a": 1,
+     "e": "Avec ces quatre éléments, il n'a rien à inventer sur la facture."
+    },
+    {
+     "q": "Le commentaire proposé attribue la baisse du chiffre d'affaires à la météo. Vous n'en avez rien dit. Que faire ?",
+     "o": [
+      "Garder la phrase, elle paraît vraisemblable",
+      "Demander à l'assistant d'insister davantage sur ce point",
+      "Retirer la cause, ou la confirmer avant de l'écrire",
+      "Ajouter un pourcentage pour la rendre plus solide"
+     ],
+     "a": 2,
+     "e": "Une cause plausible reste une invention tant que vous ne l'avez pas vérifiée."
+    },
+    {
+     "q": "Les frais de transport dépassent le budget. Comment éviter un commentaire à contresens ?",
+     "o": [
+      "Préciser qu'il s'agit d'une charge et donner la convention",
+      "Demander un ton positif pour l'ensemble du document",
+      "Supprimer la ligne du tableau avant de la coller",
+      "Laisser l'assistant deviner le sens de chaque ligne d'après son intitulé"
+     ],
+     "a": 0,
+     "e": "Sur une charge, un dépassement est en général défavorable : dites-le."
+    },
+    {
+     "q": "Pour une dernière relance, la suite à annoncer est :",
+     "o": [
+      "La plus dissuasive que l'assistant puisse formuler",
+      "Celle qu'un autre service a employée une fois",
+      "Une saisie immédiate, pour obtenir une réponse",
+      "Celle que votre procédure prévoit réellement"
+     ],
+     "a": 3,
+     "e": "N'annoncez que ce que l'entreprise fera. Une menace en l'air abîme la relation et votre crédibilité."
+    },
+    {
+     "q": "Quelle donnée remplacer avant de coller un tableau dans un outil non validé ?",
+     "o": [
+      "Les intitulés génériques des colonnes",
+      "Les noms des clients et leurs encours",
+      "La mention « budget » ou « réalisé »",
+      "Le format d'affichage des montants"
+     ],
+     "a": 1,
+     "e": "Noms et encours identifient des tiers et la situation de l'entreprise."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Une relance bien rédigée peut partir sans comparer le montant à la facture.",
+     "a": false,
+     "e": "Un chiffre recopié de travers décrédibilise la relance : comparez au document source."
+    },
+    {
+     "type": "cloze",
+     "q": "Quand la cause d'un écart n'est pas connue, demandez à l'assistant d'écrire « cause à ___ ».",
+     "o": [
+      "confirmer",
+      "inventer",
+      "masquer"
+     ],
+     "a": 0,
+     "e": "La mention vous indique où aller chercher l'information."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la rédaction d'un commentaire de gestion.",
+     "items": [
+      "Vérifier les chiffres du tableau source",
+      "Noter les causes connues",
+      "Faire rédiger à partir du tableau et des causes",
+      "Relire chaque cause et chaque montant"
+     ],
+     "e": "On ne commente que des chiffres vérifiés, et l'on relit à la fin."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque relance à son contenu.",
+     "pairs": [
+      [
+       "Première",
+       "Simple rappel de l'échéance"
+      ],
+      [
+       "Deuxième",
+       "Demande d'une date de règlement"
+      ],
+      [
+       "Dernière",
+       "Annonce de la suite prévue"
+      ]
+     ],
+     "e": "La graduation préserve la relation tant qu'elle peut l'être."
+    },
+    {
+     "type": "tf",
+     "q": "Préciser la nature d'une ligne, charge ou produit, aide l'assistant à juger le sens d'un écart.",
+     "a": true,
+     "e": "Sans cela, une hausse peut être présentée à tort comme favorable."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à retirer avant l'envoi.",
+     "ctx": "Facture fictive F-2041 de 4 860 € TTC, échue depuis 18 jours. Première relance. Aucune pénalité n'a été décidée pour ce courrier.",
+     "seg": [
+      "Madame, Monsieur, sauf erreur de notre part, la facture F-2041 de 4 860 € TTC reste impayée.",
+      "Son échéance est dépassée de 18 jours.",
+      "Sans règlement sous 48 heures, vos prochaines commandes seront bloquées.",
+      "Si le virement est déjà parti, merci de nous en indiquer la date."
+     ],
+     "a": 2,
+     "e": "Le blocage des commandes et le délai de 48 heures ne figurent nulle part : personne ne les a décidés."
+    }
+   ]
+  },
+  {
+   "titre": "Formules, analyse d'écarts et recalcul",
+   "duree": "50 min",
+   "cadre": 2,
+   "obj": [
+    "Obtenir une formule de tableur adaptée à vos colonnes",
+    "Faire analyser des écarts en gardant le calcul dans le tableur",
+    "Contrôler un résultat par un cas test et un total"
+   ],
+   "notions": [
+    [
+     "Décrire le tableau",
+     "Une formule juste dépend de la structure : nom des colonnes, première ligne de données, langue du tableur, cas particuliers. Exemple : « Tableur en français. Budget en B, réalisé en C, données dès la ligne 2. Écart en % du budget, vide si le budget vaut zéro. Explique la formule »."
+    ],
+    [
+     "La formule plutôt que le résultat",
+     "L'assistant calcule mal de tête, surtout sur de longues colonnes. Demandez la formule, collez-la dans le tableur et laissez celui-ci calculer. Sur la formule =SI(B2=0;\"\";(C2-B2)/B2), vous pouvez lire ce qui est fait et le corriger."
+    ],
+    [
+     "Tester sur des cas limites",
+     "Avant d'étirer une formule, essayez-la sur trois lignes dont vous connaissez la réponse : un cas ordinaire, un budget à zéro, une valeur négative comme un avoir. Une formule qui passe le cas ordinaire peut échouer sur les deux autres."
+    ],
+    [
+     "Contrôles de cohérence",
+     "Demandez la liste des contrôles à poser : total du détail égal au total général, somme des écarts par ligne égale à l'écart global, doublons de numéros de pièce, montants au format texte. Ces contrôles restent dans le classeur et servent à chaque clôture."
+    ],
+    [
+     "Fichier joint, fichier préparé",
+     "Avant de joindre un classeur, vérifiez que l'outil est validé, puis travaillez sur une copie fictive : onglets cachés, commentaires et colonnes masquées partent avec le fichier. Demandez ensuite quelles cellules ont été lues, et comparez."
+    ]
+   ],
+   "res": [
+    [
+     "mslearn",
+     "Microsoft Learn : affiner une demande au fil de l'échange (module en anglais)."
+    ],
+    [
+     "cnildeploy",
+     "Les points à examiner avant d'autoriser un outil d'IA sur des fichiers."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Décrivez un tableau fictif budget et réalisé et demandez la formule d'écart en pourcentage, avec le cas du budget nul.",
+     "c": "La formule donne le bon résultat sur trois lignes calculées à la main."
+    },
+    {
+     "t": "Joignez un classeur fictif de dix lignes contenant un doublon et un montant saisi en texte, puis demandez les contrôles à mener.",
+     "c": "Les deux anomalies sont retrouvées par une formule ou un filtre, et vérifiées par vous."
+    },
+    {
+     "t": "Facultatif : faites expliquer pas à pas une formule imbriquée fictive.",
+     "c": "Vous pouvez reformuler chaque étape avec vos mots.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Qu'indiquer pour obtenir une formule utilisable du premier coup ?",
+     "o": [
+      "La taille approximative du fichier",
+      "Colonnes, ligne de départ, langue et cas à part",
+      "Le nom de l'entreprise et le service qui va recevoir le tableau",
+      "Seulement le mot « écart »"
+     ],
+     "a": 1,
+     "e": "Les noms de fonctions et les séparateurs changent selon la langue et les réglages."
+    },
+    {
+     "q": "Budget 250 000 €, réalisé 232 500 €. Quel écart en pourcentage du budget ?",
+     "o": [
+      "Moins 7,5 %",
+      "Plus 7,0 %",
+      "Moins 17,5 %",
+      "Moins 7,0 %"
+     ],
+     "a": 3,
+     "e": "232 500 moins 250 000 donne moins 17 500, soit moins 7,0 % du budget."
+    },
+    {
+     "q": "La formule proposée affiche une erreur quand le budget vaut zéro. Que demander ?",
+     "o": [
+      "De traiter ce cas, par une cellule vide ou une mention",
+      "De remplacer tous les zéros par des uns",
+      "De supprimer les lignes concernées du tableau",
+      "De calculer les pourcentages à la main dans la conversation"
+     ],
+     "a": 0,
+     "e": "Le cas est prévisible : il se traite dans la formule, sans toucher aux données."
+    },
+    {
+     "q": "L'assistant annonce le total d'une colonne de 300 lignes collées. Comment le traiter ?",
+     "o": [
+      "Le reporter tel quel dans le commentaire",
+      "Lui demander s'il a bien vérifié son addition",
+      "Le refaire avec une somme du tableur",
+      "L'accepter si l'ordre de grandeur paraît cohérent"
+     ],
+     "a": 2,
+     "e": "Seule la somme calculée par le tableur fait foi."
+    },
+    {
+     "q": "Avant de joindre un classeur à un outil validé, que contrôler ?",
+     "o": [
+      "La couleur des onglets",
+      "Onglets cachés et colonnes masquées",
+      "La police utilisée dans les titres de colonnes",
+      "Le nombre de décimales affichées dans les cellules"
+     ],
+     "a": 1,
+     "e": "Ce que vous ne voyez pas à l'écran est aussi transmis."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Une formule qui fonctionne sur la première ligne fonctionne forcément sur toutes.",
+     "a": false,
+     "e": "Zéros, avoirs, textes et références non figées font échouer des lignes plus bas."
+    },
+    {
+     "type": "cloze",
+     "q": "Pour vérifier une formule, on la compare à un calcul fait à la main sur quelques lignes ___.",
+     "o": [
+      "connues",
+      "masquées",
+      "coloriées"
+     ],
+     "a": 0,
+     "e": "Sans réponse attendue, un test ne prouve rien."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la mise en place d'une formule.",
+     "items": [
+      "Décrire les colonnes",
+      "Obtenir la formule et son explication",
+      "La tester sur des cas limites",
+      "L'étirer et contrôler le total"
+     ],
+     "e": "On teste avant d'étendre à tout le tableau."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque contrôle à l'anomalie qu'il repère.",
+     "pairs": [
+      [
+       "Total du détail et total général",
+       "Ligne oubliée"
+      ],
+      [
+       "Recherche de doublons",
+       "Pièce saisie deux fois"
+      ],
+      [
+       "Test de format",
+       "Montant saisi en texte"
+      ]
+     ],
+     "e": "Chaque contrôle vise une erreur précise."
+    },
+    {
+     "type": "tf",
+     "q": "Demander l'explication d'une formule aide à repérer une référence de cellule mal placée.",
+     "a": true,
+     "e": "Une formule que vous comprenez se corrige et se transmet."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage faux.",
+     "ctx": "Budget des frais de déplacement : 40 000 €. Réalisé : 46 000 €. Il s'agit d'une charge.",
+     "seg": [
+      "Les frais de déplacement atteignent 46 000 € pour un budget de 40 000 €.",
+      "Ils le dépassent de 13 %.",
+      "Cela représente 6 000 € de plus.",
+      "S'agissant d'une charge, ce dépassement est défavorable."
+     ],
+     "a": 1,
+     "e": "6 000 € rapportés à 40 000 € font 15 %. Treize pour cent, c'est l'écart rapporté au réalisé."
+    }
+   ]
+  },
+  {
+   "titre": "Chercher une règle comptable ou fiscale et la vérifier",
+   "duree": "45 min",
+   "cadre": 1,
+   "obj": [
+    "Formuler une question de règle avec son contexte utile",
+    "Retrouver le texte officiel derrière la réponse",
+    "Savoir quand transmettre la question à un spécialiste"
+   ],
+   "notions": [
+    [
+     "Une question située",
+     "La réponse dépend de la situation : type de structure, régime d'imposition, nature de l'opération, exercice concerné. Exemple : « Société fictive soumise à l'impôt sur les sociétés, achat d'un matériel. Charge ou immobilisation ? Liste les critères, les textes à consulter et ce qui te manque pour répondre »."
+    ],
+    [
+     "Recherche web et liens",
+     "Seuils, taux et délais changent. Activez la recherche web et demandez un lien officiel pour chaque affirmation : Légifrance, BOFiP pour la doctrine fiscale, Autorité des normes comptables pour le plan comptable général. Sans recherche, la réponse peut reposer sur une règle périmée."
+    ],
+    [
+     "Lire la source",
+     "Ouvrez chaque lien et retrouvez le passage. Contrôlez que le texte est en vigueur pour l'exercice traité et qu'il vise bien votre cas. Une référence d'article qui a l'air exacte peut ne pas exister ou traiter d'autre chose."
+    ],
+    [
+     "Faire apparaître les exceptions",
+     "Demandez les conditions, les exceptions et les cas où la réponse changerait. Demandez aussi : « Qu'est-ce qui te permettrait de conclure le contraire ? ». Une règle donnée sans ses conditions est la source d'erreur la plus courante."
+    ],
+    [
+     "La décision reste au professionnel",
+     "L'assistant aide à comprendre et à préparer la question. Le traitement retenu relève de vous, de votre responsable, de l'expert-comptable ou du commissaire aux comptes selon l'enjeu. Gardez dans le dossier le texte consulté et la raison du choix, pas la conversation seule."
+    ]
+   ],
+   "res": [
+    [
+     "legi",
+     "Légifrance : le Code général des impôts et le Code de commerce dans leur version en vigueur."
+    ],
+    [
+     "gemsrc",
+     "Google : faire vérifier une réponse de Gemini et ouvrir les sources."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Posez une question de règle sur une opération fictive et demandez les critères, les textes et les informations manquantes.",
+     "c": "La réponse cite au moins un texte officiel que vous avez ouvert et retrouvé."
+    },
+    {
+     "t": "Pour la même question, demandez les exceptions et les cas qui changeraient la réponse.",
+     "c": "Au moins une condition est vérifiée dans la source et notée."
+    },
+    {
+     "t": "Facultatif : rédigez la note de trois lignes à transmettre à un expert-comptable.",
+     "c": "Elle expose les faits, la question et les textes déjà lus.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Pourquoi préciser le régime d'imposition et l'exercice dans la question ?",
+     "o": [
+      "Parce que la règle applicable peut en dépendre",
+      "Pour que la réponse soit plus longue et plus détaillée",
+      "Pour éviter d'avoir à ouvrir les sources",
+      "Parce que l'assistant connaît déjà votre société"
+     ],
+     "a": 0,
+     "e": "Sans ces éléments, l'assistant choisit une hypothèse sans toujours le dire."
+    },
+    {
+     "q": "L'assistant cite un article avec son numéro. Que faire ?",
+     "o": [
+      "Le citer, un numéro précis est un gage de fiabilité",
+      "Demander à l'assistant de confirmer la citation",
+      "L'ouvrir et lire la version applicable",
+      "Vérifier seulement que le code cité existe bien"
+     ],
+     "a": 2,
+     "e": "Un numéro précis peut être inventé ou viser un autre sujet."
+    },
+    {
+     "q": "Une page de blog et le BOFiP se contredisent. Que retenir d'abord ?",
+     "o": [
+      "La page la mieux classée par le moteur de recherche utilisé",
+      "Le texte officiel, et un avis si le doute reste",
+      "Une moyenne entre les deux lectures",
+      "La réponse que l'assistant préfère"
+     ],
+     "a": 1,
+     "e": "On remonte à la source officielle ; le doute persistant se tranche avec un spécialiste."
+    },
+    {
+     "q": "Quelle demande fait le mieux apparaître les risques d'une réponse ?",
+     "o": [
+      "« Es-tu certain de ta réponse ? »",
+      "« Réponds en une seule phrase »",
+      "« Reformule de façon plus affirmative »",
+      "« Quand cela changerait-il ? »"
+     ],
+     "a": 3,
+     "e": "La question oblige à exposer les conditions, là où « es-tu certain » invite à confirmer."
+    },
+    {
+     "q": "Que conserver dans le dossier après la recherche ?",
+     "o": [
+      "La conversation complète, sans autre pièce",
+      "Le texte consulté, sa date et la raison du choix",
+      "Seulement la conclusion proposée par l'assistant",
+      "Rien, la règle se retrouvera toujours"
+     ],
+     "a": 1,
+     "e": "Un contrôle ou un audit demande la source et le raisonnement."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Une réponse sans recherche web peut s'appuyer sur un seuil qui a changé.",
+     "a": true,
+     "e": "La mémoire du modèle s'arrête à une date et mélange parfois les versions."
+    },
+    {
+     "type": "cloze",
+     "q": "La doctrine de l'administration fiscale se consulte au ___.",
+     "o": [
+      "BOFiP",
+      "Sirene",
+      "Kbis"
+     ],
+     "a": 0,
+     "e": "Le Bulletin officiel des finances publiques publie les commentaires de l'administration."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre le traitement d'une question de règle.",
+     "items": [
+      "Exposer la situation",
+      "Demander critères et textes",
+      "Lire les textes officiels",
+      "Décider ou transmettre"
+     ],
+     "e": "La décision vient après la lecture."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque source à son contenu.",
+     "pairs": [
+      [
+       "Légifrance",
+       "Codes et lois"
+      ],
+      [
+       "BOFiP",
+       "Doctrine fiscale"
+      ],
+      [
+       "Autorité des normes comptables",
+       "Plan comptable général"
+      ]
+     ],
+     "e": "Trois portes d'entrée officielles."
+    },
+    {
+     "type": "tf",
+     "q": "Un lien fourni par l'assistant prouve que la page dit ce qu'il affirme.",
+     "a": false,
+     "e": "Il faut ouvrir la page : le lien peut être mort, ancien ou hors sujet."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la conclusion qui n'est pas fondée.",
+     "ctx": "Vous avez décrit l'achat d'un ordinateur sans donner son prix, sa durée d'utilisation ni les règles internes de votre société.",
+     "seg": [
+      "Le classement en charge ou en immobilisation dépend notamment de la durée d'utilisation et du montant.",
+      "Vos règles internes et la tolérance fiscale en vigueur sont à vérifier.",
+      "Votre ordinateur doit donc être passé en charge.",
+      "Indiquez son prix et sa durée d'utilisation prévue pour poursuivre."
+     ],
+     "a": 2,
+     "e": "Ni le prix ni la durée ne sont connus : rien ne permet de conclure."
+    }
+   ]
+  },
+  {
+   "titre": "Synthèses et présentations de résultats",
+   "duree": "45 min",
+   "cadre": 1,
+   "obj": [
+    "Faire ressortir le message principal d'un tableau de résultats",
+    "Bâtir une présentation qui tient en quelques diapositives",
+    "Préparer les questions de la direction"
+   ],
+   "notions": [
+    [
+     "Le lecteur avant le contenu",
+     "Une note pour la direction, un point pour les chefs de service et une annexe d'audit ne disent pas la même chose. Indiquez qui lit, la décision attendue et le temps disponible. Exemple : « Direction, dix minutes, arbitrer le budget transport. Trois messages, puis les chiffres qui les prouvent »."
+    ],
+    [
+     "Des titres qui affirment",
+     "Un titre comme « Résultats » ne dit rien. « La marge recule à cause du coût du transport » porte le message. Demandez des titres en forme de phrase, puis vérifiez que les chiffres de la diapositive les démontrent vraiment."
+    ],
+    [
+     "Cohérence des chiffres",
+     "Demandez un tableau reliant chaque chiffre de la synthèse à sa ligne dans le tableau source, avec « non trouvé » le cas échéant. Contrôlez les unités, k€ ou €, et les arrondis : un total arrondi doit rester compatible avec ses parties."
+    ],
+    [
+     "Constat, cause, proposition",
+     "Séparez ce qui est mesuré, ce qui l'explique et ce que vous proposez. L'assistant glisse facilement d'une coïncidence à une cause. Une cause non vérifiée se présente comme une hypothèse, avec la façon de la confirmer."
+    ],
+    [
+     "Préparer les questions",
+     "Avant la réunion, demandez : « Tu es un directeur financier sceptique. Pose les cinq questions les plus gênantes sur cette synthèse ». Préparez vos réponses avec vos documents, et dites « je vérifie » quand la réponse n'y est pas."
+    ]
+   ],
+   "res": [
+    [
+     "msgenfr",
+     "Microsoft, cours d'IA générative en français : leçons sur la rédaction et la synthèse."
+    ],
+    [
+     "oaiprompt",
+     "OpenAI : conseils pour préciser public, format et longueur."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "À partir d'un tableau fictif de résultats trimestriels, demandez trois messages puis un plan en quatre diapositives.",
+     "c": "Chaque titre est une phrase vraie au vu des chiffres."
+    },
+    {
+     "t": "Demandez le tableau reliant chaque chiffre de la synthèse à sa source.",
+     "c": "Toutes les lignes sont vérifiées et les unités concordent."
+    },
+    {
+     "t": "Facultatif : faites jouer un directeur sceptique et répondez à ses cinq questions.",
+     "c": "Chaque réponse s'appuie sur un document ou annonce une vérification.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que préciser avant de demander une synthèse de résultats ?",
+     "o": [
+      "La police et les couleurs de la diapositive",
+      "Le lecteur, la décision attendue et la durée",
+      "Le nombre de pages du tableau source",
+      "L'outil comptable qui a produit les chiffres du trimestre"
+     ],
+     "a": 1,
+     "e": "La même matière se raconte différemment selon qui décide quoi."
+    },
+    {
+     "q": "Quel titre de diapositive retenir ?",
+     "o": [
+      "« Analyse des charges du trimestre écoulé »",
+      "« Transport : chiffres et commentaires »",
+      "« Point sur la situation financière générale de la période »",
+      "« Le coût du transport dépasse le budget de 15 % »"
+     ],
+     "a": 3,
+     "e": "Le titre énonce le message ; la diapositive le prouve."
+    },
+    {
+     "q": "La synthèse affiche 1,2 M€ quand le tableau indique 1 148 k€. Que faire ?",
+     "o": [
+      "Corriger en 1,1 M€ et arrondir partout de même",
+      "Laisser les deux chiffres, chacun dans son format",
+      "Demander à l'assistant lequel paraît le plus juste",
+      "Arrondir à 1 M€ pour simplifier la lecture"
+     ],
+     "a": 0,
+     "e": "1 148 k€ s'arrondit à 1,1 M€ : 1,2 est faux, et la règle d'arrondi doit être la même partout."
+    },
+    {
+     "q": "Les ventes baissent le mois d'un changement de tarif. Comment l'écrire ?",
+     "o": [
+      "Le changement de tarif a fait chuter les ventes",
+      "La baisse n'a aucun rapport avec le changement de tarif",
+      "Elle coïncide avec le tarif, lien à vérifier",
+      "Supprimer l'information pour éviter le débat"
+     ],
+     "a": 2,
+     "e": "Deux faits simultanés ne prouvent pas une cause."
+    },
+    {
+     "q": "À quoi sert de faire jouer un directeur sceptique ?",
+     "o": [
+      "À découvrir les objections avant la réunion",
+      "À faire valider les chiffres par l'assistant",
+      "À remplacer la relecture par votre responsable",
+      "À allonger la présentation avec de nouvelles diapositives"
+     ],
+     "a": 0,
+     "e": "L'objection découverte à votre bureau se prépare ; en séance, elle se subit."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un titre affirmatif dispense de vérifier les chiffres qui le soutiennent.",
+     "a": false,
+     "e": "Plus le titre affirme, plus la preuve doit être solide."
+    },
+    {
+     "type": "cloze",
+     "q": "Une cause qui n'est pas encore vérifiée se présente comme une ___.",
+     "o": [
+      "hypothèse",
+      "certitude",
+      "moyenne"
+     ],
+     "a": 0,
+     "e": "Indiquez aussi comment vous la vérifierez."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'une présentation de résultats.",
+     "items": [
+      "Définir le lecteur et la décision",
+      "Choisir les messages",
+      "Construire les diapositives",
+      "Contrôler les chiffres avec la source"
+     ],
+     "e": "Le message commande le plan, le contrôle termine."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque élément à son exemple.",
+     "pairs": [
+      [
+       "Constat",
+       "Les frais de transport montent de 15 %"
+      ],
+      [
+       "Cause",
+       "Deux livraisons urgentes par avion"
+      ],
+      [
+       "Proposition",
+       "Fixer un seuil d'accord préalable"
+      ]
+     ],
+     "e": "Les trois registres restent distincts."
+    },
+    {
+     "type": "tf",
+     "q": "Indiquer l'unité, k€ ou M€, fait partie du contrôle d'une synthèse.",
+     "a": true,
+     "e": "Les erreurs d'unité se voient mal et coûtent cher."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à corriger avant la réunion.",
+     "ctx": "Chiffre d'affaires du trimestre : 232 500 € pour un budget de 250 000 €. Aucune information sur les causes ni sur le trimestre suivant.",
+     "seg": [
+      "Le chiffre d'affaires du trimestre atteint 232 500 €.",
+      "Il est inférieur de 17 500 € au budget, soit 7 %.",
+      "Les causes de l'écart restent à analyser.",
+      "Ce retard sera toutefois rattrapé au trimestre prochain."
+     ],
+     "a": 3,
+     "e": "Rien ne permet d'annoncer un rattrapage : c'est une prévision inventée."
+    }
+   ]
+  }
+ ],
+ "m5": {
+  "titre": "Votre assistant de gestion",
+  "taches": "les relances de factures ou les commentaires d'écarts du mois",
+  "ex1": "Chronométrez la rédaction d'un commentaire d'écarts avec et sans assistant, sur un cas fictif.",
+  "ex2": "Rédigez la fiche d'une page de la consigne retenue : usage, données interdites, contrôles de chiffres, exemple fictif."
+ },
+ "scenario": {
+  "titre": "Une clôture mensuelle sous tension",
+  "intro": "Vous travaillez au contrôle de gestion d'une société fictive de distribution. La directrice attend à 14 heures une synthèse du mois. Le transport dérape, un client tarde à payer et vous disposez de l'assistant validé par l'entreprise ainsi que d'un classeur de suivi.",
+  "scenes": [
+   {
+    "t": "Il est 9 heures. Le classeur du mois compte 400 lignes de charges. Avant d'écrire le moindre commentaire, vous devez obtenir les écarts au budget par famille de charges.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Coller les 400 lignes et demander les totaux par famille",
+      "p": 0,
+      "r": "Les totaux obtenus sont approximatifs et l'un d'eux est faux. L'addition appartient au tableur."
+     },
+     {
+      "t": "Demander la formule et contrôler le total",
+      "p": 2,
+      "r": "La formule fonctionne et le total des familles égale le total du classeur. Vous partez d'une base sûre."
+     },
+     {
+      "t": "Demander la formule par famille et l'étirer sans autre contrôle",
+      "p": 1,
+      "r": "La formule est bonne, mais une famille mal orthographiée échappe au calcul. Un contrôle du total l'aurait montré."
+     }
+    ]
+   },
+   {
+    "t": "Le transport affiche 20 700 € pour 18 000 € de budget. Vous savez que deux livraisons urgentes ont eu lieu, sans connaître leur montant.",
+    "q": "Comment faire rédiger le commentaire ?",
+    "c": [
+     {
+      "t": "Donner le fait et laisser son montant à confirmer",
+      "p": 2,
+      "r": "Le commentaire signale 2 700 € de dépassement, soit 15 %, cite les urgences et laisse leur poids à vérifier."
+     },
+     {
+      "t": "Coller les deux chiffres et demander à l'assistant d'expliquer pourquoi",
+      "p": 0,
+      "r": "Il évoque le carburant et les tarifs, que personne n'a constatés. La directrice pourrait décider sur une fausse cause."
+     },
+     {
+      "t": "Écrire que les urgences expliquent les 2 700 €",
+      "p": 1,
+      "r": "La piste est bonne, mais vous n'avez pas le montant des courses. Vérifiez-le avant d'attribuer tout l'écart."
+     }
+    ]
+   },
+   {
+    "t": "Un client fictif doit 4 860 € depuis 18 jours. Le commercial qui suit ce compte vous demande une relance « qui fasse peur », à envoyer avant midi.",
+    "q": "Que répondez-vous ?",
+    "c": [
+     {
+      "t": "Demander à l'assistant une relance menaçant d'un recours immédiat",
+      "p": 0,
+      "r": "La menace n'est pas décidée et la procédure ne la prévoit pas à ce stade. Le commercial devra rattraper la relation."
+     },
+     {
+      "t": "Envoyer le modèle automatique du mois dernier sans le relire",
+      "p": 1,
+      "r": "Le message part vite, mais vérifiez qu'il porte le bon montant et la bonne échéance."
+     },
+     {
+      "t": "Faire rédiger une relance ferme et exacte",
+      "p": 2,
+      "r": "Le courriel rappelle montant et retard et demande une date de virement. Il reste crédible et conforme."
+     }
+    ]
+   },
+   {
+    "t": "La directrice vous demande si une dépense d'aménagement des bureaux peut passer en charges ce mois-ci, pour simplifier la clôture et la présentation. Elle attend une réponse aujourd'hui.",
+    "q": "Comment traitez-vous la question ?",
+    "c": [
+     {
+      "t": "Demander à l'assistant de trancher puis reporter sa réponse au journal",
+      "p": 0,
+      "r": "La réponse est affirmative et ne connaît ni la nature des travaux ni vos règles. Le traitement pourrait être repris au contrôle."
+     },
+     {
+      "t": "Réunir les faits, lire les textes, demander un avis",
+      "p": 2,
+      "r": "Vous montrez les critères et ce qui manque. La décision est prise par les personnes qui en répondent."
+     },
+     {
+      "t": "Répondre qu'il faut toujours immobiliser par prudence",
+      "p": 1,
+      "r": "Vous évitez une décision hâtive, mais cette règle générale est fausse : tout dépend des critères."
+     }
+    ]
+   },
+   {
+    "t": "Il est 13 heures. La synthèse est rédigée, les titres sont nets et les formules ont été testées ce matin. Il vous reste une heure avant la réunion.",
+    "q": "Quel dernier contrôle faites-vous ?",
+    "c": [
+     {
+      "t": "Relier chaque chiffre à sa source",
+      "p": 2,
+      "r": "Vous corrigez un arrondi et annoncez clairement les deux points encore à confirmer."
+     },
+     {
+      "t": "Demander à l'assistant si tout est cohérent",
+      "p": 1,
+      "r": "Il signale une tournure à revoir mais laisse passer un arrondi faux. La question était trop générale."
+     },
+     {
+      "t": "Envoyer, puisque les formules étaient contrôlées",
+      "p": 0,
+      "r": "Le texte reprend un chiffre d'une version antérieure du classeur. La directrice le découvre en réunion."
+     }
+    ]
+   }
+  ],
+  "bilan": "Le tableur calcule, l'assistant formule, vous vérifiez et décidez. Une cause, une menace ou une règle que personne n'a établie ne doit pas sortir de votre bureau, même quand la phrase est bien écrite."
+ },
+ "consignes": [
+  {
+   "t": "Relance de facture",
+   "u": "Quand une facture est échue et qu'il faut écrire au client.",
+   "cadre": 1,
+   "p": "Tu m'aides à relancer un client. Facture fictive {référence}, montant {montant TTC}, échue depuis {nombre de jours} jours. Niveau de relance : {première, deuxième ou dernière}. Suite prévue par notre procédure : {suite prévue}. Rédige un courriel courtois et ferme de 100 mots au plus, avec un objet. Demande une date de règlement et prévois le cas où le paiement est déjà parti. N'ajoute ni pénalité, ni délai, ni menace que je n'ai pas donnés. S'il te manque une information, liste-la à la fin.",
+   "v": "Le montant, l'ancienneté du retard et la suite annoncée correspondent à la facture et à la procédure."
+  },
+  {
+   "t": "Commentaire d'écarts",
+   "u": "Pour commenter un tableau budget et réalisé en clôture.",
+   "cadre": 1,
+   "p": "Voici un tableau fictif budget et réalisé : {tableau}. Causes connues : {causes connues}. Lecteur : {destinataire}. Rédige un commentaire de 150 mots au plus. Pour chaque écart significatif, au-delà de {seuil}, indique le montant, le pourcentage du budget et le sens, favorable ou défavorable, selon qu'il s'agit d'un produit ou d'une charge. Utilise seulement les causes listées ; sinon écris « cause à confirmer ». Présente tes calculs dans un tableau séparé pour que je les contrôle. N'invente aucune prévision.",
+   "v": "Recalculez les écarts dans le tableur et vérifiez que chaque cause citée vient de votre liste."
+  },
+  {
+   "t": "Formule de tableur",
+   "u": "Quand vous savez ce que vous voulez calculer sans savoir l'écrire.",
+   "cadre": 1,
+   "p": "J'utilise {tableur} en version française. Mes colonnes : {description des colonnes}. Les données commencent en ligne {première ligne}. Je veux obtenir : {calcul voulu}. Propose une formule, explique-la étape par étape en français simple et indique les références à figer avant de l'étirer. Traite les cas de cellule vide, de zéro et de valeur négative. Donne trois lignes de test avec le résultat attendu. Si ma description ne suffit pas, pose tes questions avant de répondre et ne suppose pas la structure.",
+   "v": "La formule donne les résultats attendus sur vos lignes de test."
+  },
+  {
+   "t": "Contrôles avant clôture",
+   "u": "Pour dresser la liste des vérifications d'un classeur.",
+   "cadre": 2,
+   "p": "Je joins un classeur fictif : {contenu du classeur}. Il sert à {usage du classeur}. Propose une liste de contrôles de cohérence : totaux, doublons, montants au format texte, dates hors période, signes incohérents. Pour chaque contrôle, donne la formule ou le filtre à utiliser et ce qu'un résultat anormal signifierait. Signale les anomalies que tu repères en citant l'onglet et la cellule. Ne modifie aucune valeur et ne présente comme certain que ce que tu as lu.",
+   "v": "Retrouvez chaque anomalie signalée dans la cellule citée avant de la corriger."
+  },
+  {
+   "t": "Question de règle",
+   "u": "Avant de traiter une opération comptable ou fiscale inhabituelle.",
+   "cadre": 1,
+   "p": "Contexte fictif : {type de structure}, {régime d'imposition}. Opération : {description de l'opération}. Exercice concerné : {exercice}. Quels critères déterminent le traitement comptable et fiscal ? Appuie-toi sur une recherche web et donne pour chaque point un lien vers une source officielle (Légifrance, BOFiP, Autorité des normes comptables). Indique les conditions, les exceptions, les informations qui te manquent et les cas où la réponse changerait. Ne tranche pas si les faits ne suffisent pas.",
+   "v": "Ouvrez chaque source et vérifiez qu'elle est en vigueur et vise bien votre cas."
+  },
+  {
+   "t": "Synthèse pour la direction",
+   "u": "Pour transformer un tableau de résultats en messages.",
+   "cadre": 1,
+   "p": "Voici des résultats fictifs : {tableau des résultats}. Lecteur : {destinataire}. Décision attendue : {décision attendue}. Propose trois messages classés par importance, chacun en une phrase, suivi des chiffres qui le prouvent. Sépare constat, cause et proposition. Une cause que je n'ai pas fournie doit être présentée comme une hypothèse à vérifier. Garde une seule unité et une seule règle d'arrondi. Termine par la liste des informations qui manquent pour décider.",
+   "v": "Chaque chiffre se retrouve dans le tableau source avec la bonne unité."
+  },
+  {
+   "t": "Plan de présentation",
+   "u": "Pour préparer un point de résultats en réunion.",
+   "cadre": 1,
+   "p": "Je présente {sujet} à {public} en {durée} minutes. Voici mes messages et mes chiffres : {messages et chiffres}. Propose un plan diapositive par diapositive, avec pour chacune un titre qui affirme le message, trois éléments au plus, le graphique ou tableau conseillé et deux phrases de commentaire oral. N'ajoute aucun chiffre ni aucune cause. Signale les titres que les chiffres fournis ne suffisent pas à démontrer, et ce qu'il faudrait pour les appuyer.",
+   "v": "Chaque titre est démontré par sa diapositive et le temps annoncé est tenable."
+  },
+  {
+   "t": "Questions difficiles",
+   "u": "La veille d'une réunion de résultats.",
+   "cadre": 1,
+   "p": "Tu joues un membre de la direction exigeant, attentif à la trésorerie et aux écarts. Voici ma synthèse fictive : {synthèse}. La réunion porte sur {objet de la réunion}. Pose les cinq questions les plus gênantes, une par une, et attends ma réponse avant la suivante. Après chaque réponse, dis en deux phrases ce qui reste faible et quel document la renforcerait. N'invente pas de chiffre pour m'aider ; si ma réponse n'est pas prouvée, dis-le.",
+   "v": "Vérifiez dans vos documents les réponses que vous comptez donner en séance."
+  }
+ ]
+}

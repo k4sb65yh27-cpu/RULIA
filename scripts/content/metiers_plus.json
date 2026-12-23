@@ -1,0 +1,1088 @@
+{
+ "metiers": {
+  "juriste": {
+   "mots": [
+    "juriste en propriété intellectuelle",
+    "juriste propriété intellectuelle",
+    "juriste en propriété industrielle",
+    "juriste pi",
+    "juriste valorisation",
+    "juriste en valorisation",
+    "juriste en valorisation de la recherche",
+    "juriste transfert de technologie",
+    "juriste en transfert de technologie",
+    "juriste contrats de recherche",
+    "juriste en contrats de recherche",
+    "juriste recherche",
+    "juriste innovation",
+    "juriste licences",
+    "juriste contrats de licence",
+    "juriste marques",
+    "juriste en droit d'auteur",
+    "juriste logiciels",
+    "responsable des contrats de recherche",
+    "responsable juridique valorisation",
+    "chargé d'affaires juridiques",
+    "chargée d'affaires juridiques",
+    "conseil en propriété intellectuelle",
+    "gestionnaire de contrats de licence"
+   ],
+   "scenario": {
+    "titre": "Un projet de licence revient annoté par l'industriel",
+    "intro": "Vous êtes juriste en valorisation de la recherche. Un industriel renvoie ce matin votre projet de licence avec de nombreuses modifications. Le chercheur attend des nouvelles et votre direction veut une position avant la fin de la journée. Votre structure autorise un assistant, mais pas pour les documents de dossier.",
+    "scenes": [
+     {
+      "t": "Le document renvoyé compte dix-huit pages et le suivi des modifications semble incomplet. Vous aimeriez savoir vite tout ce qui a changé avant d'en parler à quiconque.",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous coller les deux versions dans l'assistant après avoir remplacé le nom de l'industriel par une lettre",
+        "p": 0,
+        "r": "Le montant, la technologie et les clauses suffisent à reconnaître le dossier. Un nom retiré ne rend pas un contrat anonyme, et ce document n'a rien à faire dans un outil non validé."
+       },
+       {
+        "t": "Vous lancez la comparaison de votre traitement de texte, sans l'assistant",
+        "p": 2,
+        "r": "La comparaison repère chaque caractère modifié et le document ne sort pas de chez vous. Pour cette étape, l'outil classique est le bon."
+       },
+       {
+        "t": "Vous lisez attentivement, l'un après l'autre, tous les passages qui apparaissent en suivi des modifications dans le document reçu",
+        "p": 1,
+        "r": "Vous avancez, mais vous avez vous-même remarqué que le suivi était incomplet : une retouche silencieuse peut passer inaperçue."
+       }
+      ]
+     },
+     {
+      "t": "Une clause nouvelle étend l'exclusivité « à toutes les applications présentes et futures ». Vous la jugez trop large et voulez tester des rédactions de repli.",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous décrivez le problème en termes généraux, sur une clause fictive de même structure, et demandez trois rédactions avec leurs effets",
+        "p": 2,
+        "r": "Vous obtenez des pistes sans rien exposer. Il reste à les confronter à votre politique de licence et à vos autres engagements."
+       },
+       {
+        "t": "Vous demandez à l'assistant si votre structure doit accepter cette exclusivité",
+        "p": 0,
+        "r": "Il ne connaît ni vos autres licences ni votre stratégie. La position à tenir reste la vôtre et celle de votre direction."
+       },
+       {
+        "t": "Vous demandez une clause d'exclusivité type et la reprenez",
+        "p": 1,
+        "r": "Un modèle peut servir de point de départ, mais sans les domaines d'application voulus ni les conditions de maintien de l'exclusivité, il ne répond pas au problème."
+       }
+      ]
+     },
+     {
+      "t": "Pour appuyer votre refus, l'assistant cite un article de loi avec son numéro et une décision de justice récente, avec beaucoup d'assurance et un ton catégorique.",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous reprenez les deux références, leur précision montre qu'elles existent",
+        "p": 0,
+        "r": "Une référence précise peut être entièrement inventée. Transmise à l'industriel, elle ruinerait votre crédit."
+       },
+       {
+        "t": "Vous supprimez toute référence et gardez seulement l'argument",
+        "p": 1,
+        "r": "Vous évitez l'erreur, mais vous perdez peut-être un appui solide qu'une recherche de quelques minutes aurait confirmé."
+       },
+       {
+        "t": "Vous ouvrez Légifrance et Judilibre et contrôlez le texte en vigueur et le contenu de la décision",
+        "p": 2,
+        "r": "Seule la source officielle dit que la référence existe, qu'elle est à jour et qu'elle soutient bien votre argument."
+       }
+      ]
+     },
+     {
+      "t": "Le chercheur vous écrit : « Est-ce que je pourrai continuer à utiliser mes résultats pour mes travaux ? » Vous connaissez la réponse, mais elle doit être claire.",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous lui transférez la clause telle qu'elle est rédigée dans le contrat",
+        "p": 1,
+        "r": "Le texte est exact, mais le chercheur risque de ne pas en tirer la réponse à sa question."
+       },
+       {
+        "t": "Vous demandez à l'assistant de répondre au chercheur à partir de ce qui se pratique habituellement",
+        "p": 0,
+        "r": "La réponse dépend de ce contrat précis. Un « usage habituel » peut être faux et le chercheur s'y fiera."
+       },
+       {
+        "t": "Vous écrivez la réponse en trois points, puis demandez à l'assistant de la rendre lisible sans rien ajouter",
+        "p": 2,
+        "r": "Le fond vient de vous et de la clause, la forme de l'assistant. Relisez : « sans rien ajouter » ne dispense pas du contrôle."
+       }
+      ]
+     },
+     {
+      "t": "Il est 17 h. La note à la direction doit partir. L'assistant vous en propose une version soignée, qui conclut que « le risque est limité ».",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous l'envoyez, la structure est claire et le ton mesuré",
+        "p": 0,
+        "r": "« Risque limité » est une appréciation juridique que vous n'avez pas portée. Signée par vous, elle devient la vôtre."
+       },
+       {
+        "t": "Vous réécrivez l'appréciation et la recommandation vous-même, puis relisez dates, montants et engagements",
+        "p": 2,
+        "r": "La note garde l'aide à la rédaction et porte votre jugement. C'est ce partage que votre direction attend."
+       },
+       {
+        "t": "Vous ajoutez en tête de la note qu'elle a été préparée avec l'aide d'une IA, puis vous l'envoyez telle quelle à la direction",
+        "p": 1,
+        "r": "La transparence est utile, mais elle ne remplace pas la relecture : la conclusion reste celle de l'outil."
+       }
+      ]
+     }
+    ],
+    "bilan": "Sur un dossier en cours, l'outil classique suffit souvent. L'assistant aide à formuler et à tester des rédactions sur des cas fictifs ; les références se contrôlent à la source et la position reste la vôtre."
+   },
+   "consignes": [
+    {
+     "t": "Grille de pré-revue",
+     "u": "Avant de lire un contrat fictif ou un modèle public.",
+     "cadre": 2,
+     "p": "Je suis juriste en valorisation de la recherche. Analyse le contrat joint, qui est un modèle public ou un document fictif, pour le compte de {partie représentée}. Dresse un tableau : clause, numéro d'article, citation exacte, point à discuter. Cherche en priorité : {clauses à examiner}. Ajoute la liste des clauses attendues pour un {type de contrat} et absentes du texte. Ne donne pas d'avis définitif sur le risque ; marque « non mentionné » quand l'information manque.",
+     "v": "Comparez chaque citation au texte et vérifiez les absences signalées."
+    },
+    {
+     "t": "Rédactions de repli",
+     "u": "Pour préparer une négociation sur une clause délicate.",
+     "cadre": 1,
+     "p": "Voici une clause fictive : {texte de la clause}. Je représente {partie représentée} et la difficulté est la suivante : {difficulté}. Propose trois rédactions de repli, de la plus favorable à la plus conciliante. Pour chacune, indique ce qu'elle protège, ce qu'elle concède et l'objection probable de l'autre partie. N'invente aucune référence juridique ; si un point dépend d'un texte, écris « à vérifier dans le texte officiel ».",
+     "v": "Confrontez chaque rédaction à votre politique de licence et aux autres engagements."
+    },
+    {
+     "t": "Expliquer une clause à un chercheur",
+     "u": "Quand un inventeur demande ce qu'une clause change pour lui.",
+     "cadre": 1,
+     "p": "Explique à un chercheur non juriste la clause fictive ou anonyme suivante : {texte de la clause}. Sa question est : {question posée}. Réponds en dix lignes au plus, avec des phrases courtes et un exemple concret. Distingue ce que le texte dit clairement de ce qui reste ambigu. N'ajoute aucun droit ni aucune obligation absents de la clause, et termine par les points à confirmer avec le service juridique.",
+     "v": "Relisez la réponse clause en main : un « vous pouvez » de trop engage."
+    },
+    {
+     "t": "Note de décision juridique",
+     "u": "Pour mettre en forme votre analyse avant la direction.",
+     "cadre": 1,
+     "p": "Mets en forme mes notes ci-dessous en une note pour {destinataire} : objet, contexte en cinq lignes, options, recommandation en tête, points ouverts. L'analyse et la recommandation sont les miennes : ne les modifie pas, n'ajoute aucun qualificatif sur le niveau de risque. Échéance de décision : {date limite}. Signale à part les passages de mes notes qui te paraissent incomplets. Notes, sans donnée confidentielle : {notes}.",
+     "v": "Vérifiez que la recommandation et le niveau de risque sont bien les vôtres."
+    },
+    {
+     "t": "Courriel de relance d'un partenaire",
+     "u": "Quand un accord attend une signature ou un retour.",
+     "cadre": 1,
+     "p": "Rédige un courriel adressé à {fonction du destinataire} pour relancer au sujet d'un {type d'accord}. Ce que j'attends : {attente précise}. Ton courtois et ferme, huit à dix lignes, sans liste à puces. N'annonce aucun délai, aucune concession ni aucune conséquence que je n'ai pas indiqués. Si une information te manque pour être précis, pose-moi la question au lieu de la supposer.",
+     "v": "Contrôlez qu'aucune promesse ni menace n'a été ajoutée."
+    },
+    {
+     "t": "Chronologie des obligations",
+     "u": "Pour ne pas manquer une échéance d'un contrat modèle ou fictif.",
+     "cadre": 2,
+     "p": "À partir du document joint, fictif ou public, établis le tableau des obligations : partie tenue, action, échéance ou événement déclencheur, article, citation exacte. Concentre-toi sur {thème à suivre} et classe par ordre chronologique à partir de {événement de départ}. Quand une échéance n'est pas chiffrée, recopie la formule du texte sans la convertir en date. Liste à part les obligations sans échéance.",
+     "v": "Ouvrez les articles cités et recalculez vous-même les dates qui comptent."
+    },
+    {
+     "t": "Contradicteur de clause",
+     "u": "Avant d'envoyer votre proposition à l'autre partie.",
+     "cadre": 1,
+     "p": "Tu représentes l'autre partie à un {type de contrat}. Voici ma rédaction, fictive ou anonyme : {texte proposé}. Attaque-la : ambiguïtés, situations non prévues, lectures contraires à mon intention, qui est la suivante : {intention}. Classe les trois faiblesses les plus sérieuses et propose pour chacune une correction minimale. Ne me rassure pas et ne cite aucune décision de justice sans la marquer « à vérifier ».",
+     "v": "Retenez les objections plausibles et testez la correction sur un cas concret."
+    },
+    {
+     "t": "Veille juridique ciblée",
+     "u": "Chaque mois, avec la recherche web activée.",
+     "cadre": 1,
+     "p": "Recherche les évolutions publiées depuis {date de départ} sur {sujet de veille}. Privilégie les sources officielles : {sources prioritaires}. Présente un tableau : intitulé, date, type de texte, lien, effet possible sur les contrats de valorisation en une phrase. Sépare les textes officiels des commentaires. Si tu ne trouves rien de nouveau, dis-le ; n'invente aucune référence. Termine par les points que tu n'as pas pu vérifier.",
+     "v": "Ouvrez chaque lien et remontez au texte officiel avant toute diffusion."
+    }
+   ]
+  },
+  "cdt": {
+   "mots": [
+    "chargé de transfert",
+    "chargée de transfert",
+    "chargé de transfert de technologie",
+    "chargée de transfert de technologie",
+    "chargé de valorisation",
+    "chargée de valorisation",
+    "chargé de valorisation de la recherche",
+    "chargée de valorisation de la recherche",
+    "chargé d'affaires valorisation",
+    "chargée d'affaires valorisation",
+    "responsable transfert de technologie",
+    "business developer",
+    "business développeur",
+    "business developpeur",
+    "développeur d'affaires",
+    "développeuse d'affaires",
+    "chargé de licensing",
+    "chargée de licensing",
+    "responsable des licences",
+    "technology transfer officer",
+    "chargé de développement commercial innovation",
+    "chargée de développement commercial innovation",
+    "responsable business development"
+   ],
+   "scenario": {
+    "titre": "Un industriel accepte un rendez-vous jeudi",
+    "intro": "Vous êtes chargé ou chargée de transfert de technologie. Une entreprise accepte de vous recevoir jeudi au sujet d'un capteur issu d'un laboratoire. Le brevet est déposé mais pas encore publié. Vous avez une demi-journée pour préparer l'échange et vous disposez d'un assistant dans le navigateur.",
+    "scenes": [
+     {
+      "t": "Vous connaissez mal l'entreprise. Vous voulez comprendre son activité, ses produits récents et ce qui pourrait l'intéresser dans votre offre avant d'y aller jeudi matin.",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous demandez à l'assistant ce qu'il sait d'elle et notez la réponse dans votre fiche",
+        "p": 1,
+        "r": "Utile pour démarrer, mais une réponse de mémoire peut être datée ou confondre deux sociétés."
+       },
+       {
+        "t": "Vous activez la recherche web, demandez une fiche avec un lien par fait et ouvrez les liens",
+        "p": 2,
+        "r": "La fiche repose sur des pages que vous pouvez contrôler. Un produit abandonné ou une filiale confondue se repèrent avant le rendez-vous."
+       },
+       {
+        "t": "Vous demandez à l'assistant d'estimer son budget de recherche, ses priorités internes et ses intentions à l'égard de votre technologie",
+        "p": 0,
+        "r": "Sans source publique, ces éléments sont inventés. Les citer en rendez-vous vous exposerait."
+       }
+      ]
+     },
+     {
+      "t": "Pour préparer votre argumentaire, vous voulez que l'assistant comprenne la technologie. Vous avez sous la main le résumé public du laboratoire et le projet de brevet.",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous joignez le projet de brevet, qui est le document le plus complet",
+        "p": 0,
+        "r": "Le brevet n'est pas publié. Le saisir dans un outil non validé, c'est le communiquer hors de tout engagement de confidentialité."
+       },
+       {
+        "t": "Vous recopiez le brevet en supprimant les noms des inventeurs et du laboratoire",
+        "p": 0,
+        "r": "Ce sont les caractéristiques techniques qui sont sensibles, pas les noms."
+       },
+       {
+        "t": "Vous ne donnez que la description déjà publique et les usages que vous pouvez annoncer",
+        "p": 2,
+        "r": "Vous avez assez de matière pour l'argumentaire et rien de non publié ne sort."
+       }
+      ]
+     },
+     {
+      "t": "L'assistant propose un argumentaire convaincant. Il affirme que le capteur « réduit de moitié les coûts de maintenance ». Rien de tel ne figurait dans ce que vous avez fourni.",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous retirez le chiffre, ou vous ne le gardez que si le laboratoire peut le démontrer",
+        "p": 2,
+        "r": "Un industriel demandera la preuve. Mieux vaut un bénéfice annoncé avec prudence qu'un chiffre que personne n'a mesuré."
+       },
+       {
+        "t": "Vous le gardez en ajoutant « environ »",
+        "p": 0,
+        "r": "Le mot « environ » ne crée pas de mesure. Le chiffre reste inventé et il sera retenu."
+       },
+       {
+        "t": "Vous remplacez le chiffre par « réduit fortement »",
+        "p": 1,
+        "r": "Moins risqué, mais cela reste une promesse sans appui."
+       }
+      ]
+     },
+     {
+      "t": "L'argumentaire tient en une page. Avant de vous déplacer, vous voulez anticiper les objections que l'entreprise pourrait vous opposer pendant l'échange, surtout sur la technique.",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous demandez à l'assistant de confirmer que votre argumentaire est solide",
+        "p": 0,
+        "r": "Une question qui appelle un oui obtient souvent un oui. Vous découvrirez les objections en séance."
+       },
+       {
+        "t": "Vous lui demandez de jouer un directeur technique sceptique et de poser ses cinq questions les plus gênantes",
+        "p": 2,
+        "r": "Chaque question sans réponse devient un point à préparer avec le chercheur avant jeudi."
+       },
+       {
+        "t": "Vous lui demandez la liste des objections habituelles des entreprises à une prise de licence sur un brevet issu de la recherche publique",
+        "p": 1,
+        "r": "Elle rappelle des classiques, mais ne porte ni sur cette technologie ni sur cette entreprise."
+       }
+      ]
+     },
+     {
+      "t": "Au retour du rendez-vous, vous avez des notes rapides : intérêt pour un essai, budget non précisé, nouvel échange envisagé. Il faut un compte rendu et un courriel de suivi.",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous demandez un courriel chaleureux qui confirme le partenariat",
+        "p": 0,
+        "r": "Rien n'est confirmé. Un tel message engage votre structure et peut bloquer la suite."
+       },
+       {
+        "t": "Vous laissez l'assistant compléter les trous pour obtenir un compte rendu complet",
+        "p": 0,
+        "r": "Les trous seront comblés par du plausible qui passera pour des faits dans le dossier."
+       },
+       {
+        "t": "Vous demandez décisions, actions et points ouverts, avec « non précisé » quand la note ne dit rien, puis vous relisez",
+        "p": 2,
+        "r": "Le budget reste affiché comme inconnu et le courriel ne promet que ce qui a été convenu. Les notes elles-mêmes ne vont dans l'outil que si votre règle le permet."
+       }
+      ]
+     }
+    ],
+    "bilan": "Un assistant prépare un rendez-vous vite et bien à partir de matière publique. L'invention non publiée reste dehors, chaque chiffre a une source et rien ne se promet à la place de votre structure."
+   },
+   "consignes": [
+    {
+     "t": "Fiche entreprise avant rendez-vous",
+     "u": "La veille d'une rencontre, avec la recherche web.",
+     "cadre": 1,
+     "p": "Avec la recherche web, prépare une fiche d'une page sur une entreprise du secteur {secteur}, dont le site public est {adresse du site}. Rubriques : activité, produits, actualité des douze derniers mois, liens possibles avec {domaine technologique}. Donne un lien par information et écris « non trouvé » quand tu ne sais pas. N'estime ni budget ni intentions. Destinataire de la fiche : moi.",
+     "v": "Ouvrez les liens des informations que vous comptez citer."
+    },
+    {
+     "t": "Courriel de premier contact",
+     "u": "Pour solliciter un échange sans rien dévoiler.",
+     "cadre": 1,
+     "p": "Rédige un courriel de premier contact à {fonction du destinataire}. Technologie, description publique uniquement : {description publique}. Raison de penser qu'elle les intéresse : {fait public}. Demande : un échange de trente minutes. Cent vingt mots au plus, sans superlatif ni chiffre absent de ma description, et aucune promesse d'exclusivité, de prix ou de délai. Propose aussi un objet de message court.",
+     "v": "Relisez chaque affirmation technique et retirez tout engagement."
+    },
+    {
+     "t": "Argumentaire par bénéfice",
+     "u": "Pour passer d'une description de laboratoire à la valeur pour un client.",
+     "cadre": 1,
+     "p": "À partir de cette description publique : {description publique}, construis un tableau pour un acteur du secteur {secteur} : problème de l'entreprise, ce que la technologie apporte, preuve disponible, question à poser au laboratoire. Quand je n'ai fourni aucune preuve, écris « à démontrer ». N'ajoute ni performance ni comparaison chiffrée. Termine par le niveau de maturité annoncé : {stade de développement}, sans le surévaluer.",
+     "v": "Vérifiez avec le chercheur chaque bénéfice marqué comme prouvé."
+    },
+    {
+     "t": "Questions d'un industriel sceptique",
+     "u": "Avant un rendez-vous ou un comité.",
+     "cadre": 1,
+     "p": "Joue un directeur technique sceptique d'une entreprise de {secteur}. Je te présente cette offre publique : {résumé de l'offre}. Mon objectif pour l'échange est {objectif}. Pose-moi une question à la fois, les plus gênantes d'abord, puis après cinq questions dis où mes réponses ont été faibles. Ne me félicite pas et n'invente aucun fait sur ton entreprise au-delà du rôle.",
+     "v": "Notez les questions sans réponse et traitez-les avec le laboratoire."
+    },
+    {
+     "t": "Compte rendu de rendez-vous",
+     "u": "Au retour, à partir de notes sans donnée sensible.",
+     "cadre": 1,
+     "p": "Transforme ces notes en compte rendu : {notes}. Structure : ce que l'interlocuteur a dit, ce que nous avons dit, décisions, actions avec responsable et échéance, points ouverts. Sépare les faits de mes impressions. Écris « non précisé » quand la note ne dit rien, en particulier sur le budget et le calendrier. Destinataire interne : {destinataire}. Une page au plus.",
+     "v": "Aucune intention de l'entreprise ne doit dépasser ce qui a été dit."
+    },
+    {
+     "t": "Proposition face au business plan",
+     "u": "Pour contrôler la cohérence des chiffres sur des documents fictifs ou validés.",
+     "cadre": 2,
+     "p": "Compare la proposition et le plan d'affaires joints, tous deux fictifs ou validés pour cet outil. Dresse un tableau : chiffre de la proposition, page, valeur correspondante dans le plan, page, écart, ou « non trouvé ». Vérifie en particulier {postes à contrôler} sur la période {période}. Donne les formules des totaux plutôt que des résultats calculés de tête. Ne corrige rien sans me le dire.",
+     "v": "Recalculez les totaux dans le tableur et justifiez chaque « non trouvé »."
+    },
+    {
+     "t": "Segments et cibles",
+     "u": "Pour élargir la liste des secteurs à prospecter.",
+     "cadre": 1,
+     "p": "Une technologie, décrite publiquement ainsi : {description publique}, peut servir ailleurs que dans son domaine d'origine, {domaine d'origine}. Propose six applications possibles. Pour chacune : problème résolu, type d'entreprise concernée, condition technique à vérifier, première recherche à mener. Classe du plus au moins plausible en expliquant ton critère. Tiens compte de cette zone géographique : {zone}. Ne cite aucune entreprise sans source.",
+     "v": "Validez les conditions techniques avec le laboratoire avant de prospecter."
+    },
+    {
+     "t": "Trame de présentation au comité",
+     "u": "Pour demander des moyens ou rendre compte d'un projet.",
+     "cadre": 1,
+     "p": "Prépare la trame d'une présentation de {nombre de diapositives} diapositives au {comité destinataire}. Décision attendue : {décision}. Éléments validés : {éléments validés}. Pour chaque diapositive : un titre qui affirme, trois idées au plus, un visuel suggéré. Ajoute les trois objections probables. N'introduis aucun chiffre de marché que je n'ai pas fourni ; signale où il en manquerait un. Ajoute les notes de l'orateur.",
+     "v": "Chaque titre doit être vrai et chaque chiffre venir de vos sources."
+    }
+   ]
+  },
+  "brevet": {
+   "mots": [
+    "ingénieur brevet",
+    "ingénieure brevet",
+    "ingénieur brevets",
+    "ingénieure brevets",
+    "ingénieur en propriété industrielle",
+    "ingénieure en propriété industrielle",
+    "ingénieur propriété intellectuelle",
+    "ingénieure propriété intellectuelle",
+    "conseil en propriété industrielle",
+    "conseil en brevets",
+    "mandataire en brevets",
+    "rédacteur de brevets",
+    "rédactrice de brevets",
+    "analyste brevets",
+    "chargé de veille brevets",
+    "chargée de veille brevets",
+    "spécialiste brevets",
+    "responsable brevets",
+    "gestionnaire de portefeuille de brevets",
+    "chargé de propriété industrielle",
+    "chargée de propriété industrielle",
+    "assistant ingénieur brevet",
+    "assistante ingénieure brevet"
+   ],
+   "scenario": {
+    "titre": "Une déclaration d'invention et un congrès dans quinze jours",
+    "intro": "Vous êtes ingénieur ou ingénieure brevet. Une équipe de recherche vous transmet une déclaration d'invention sur un procédé de filtration, et annonce une présentation à un congrès dans quinze jours. Il faut préparer la recherche d'antériorité et informer la direction. L'assistant à votre disposition n'est pas validé pour les documents confidentiels.",
+    "scenes": [
+     {
+      "t": "La déclaration fait six pages, avec des schémas et des résultats d'essais. Vous voulez dégager les points techniques à éclaircir avec l'équipe de recherche, avant toute recherche documentaire.",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous la lisez vous-même et demandez à l'assistant une grille générale de questions à poser à un inventeur de procédé",
+        "p": 2,
+        "r": "La grille ne contient rien de l'invention. Vous l'appliquez vous-même au document, qui reste chez vous."
+       },
+       {
+        "t": "Vous joignez la déclaration en demandant à l'assistant de la garder confidentielle",
+        "p": 0,
+        "r": "Une phrase dans la consigne ne crée aucun engagement de confidentialité. La divulgation peut fragiliser le dépôt."
+       },
+       {
+        "t": "Vous résumez vous-même l'invention en quelques lignes très précises, sans schéma ni nom, et les lui soumettez pour avoir des questions",
+        "p": 0,
+        "r": "Un résumé précis divulgue autant que le document : c'est le contenu qui compte, pas le nombre de pages."
+       }
+      ]
+     },
+     {
+      "t": "Vous préparez la recherche d'antériorité. Il vous faut des synonymes et des pistes de classement pour la famille technique générale du dossier, la filtration sur membrane.",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous demandez des mots-clés et des codes de classification, et les utilisez tels quels",
+        "p": 1,
+        "r": "Les mots-clés sont une bonne base, mais un code de classification peut être faux ou inexistant."
+       },
+       {
+        "t": "Vous demandez des synonymes en français et en anglais sur le domaine général, puis vérifiez les codes dans la classification officielle",
+        "p": 2,
+        "r": "La demande reste générique et chaque code est contrôlé. La stratégie de recherche reste la vôtre."
+       },
+       {
+        "t": "Vous demandez à l'assistant de dire si le procédé est nouveau",
+        "p": 0,
+        "r": "Il n'a ni l'invention complète ni un accès exhaustif à l'état de la technique. Une réponse, quelle qu'elle soit, serait sans valeur."
+       }
+      ]
+     },
+     {
+      "t": "En répondant sur les mots-clés, l'assistant cite spontanément deux brevets qu'il dit « très proches » du domaine, avec leurs numéros de publication et une ligne de résumé pour chacun.",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous les ajoutez au rapport comme antériorités",
+        "p": 0,
+        "r": "Des numéros plausibles peuvent ne correspondre à rien, ou à un document sans rapport."
+       },
+       {
+        "t": "Vous les ignorez, l'assistant invente souvent",
+        "p": 1,
+        "r": "La prudence se comprend, mais l'un des deux existe peut-être et mérite d'être lu."
+       },
+       {
+        "t": "Vous cherchez chaque numéro dans Espacenet et lisez le document avant d'en tirer quoi que ce soit",
+        "p": 2,
+        "r": "La base dit si le document existe, ce qu'il décrit et à quelle date. C'est le seul point de départ recevable."
+       }
+      ]
+     },
+     {
+      "t": "Un document trouvé dans Espacenet, publié, est long et en anglais. Vous devez comprendre vite ce qu'il divulgue avant de le comparer à l'invention de votre équipe.",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous demandez un tableau des caractéristiques décrites, avec la citation et le paragraphe de chacune, puis vérifiez",
+        "p": 2,
+        "r": "Le document est public, et les citations permettent de contrôler chaque ligne. La comparaison avec l'invention, vous la faites de votre côté."
+       },
+       {
+        "t": "Vous demandez si ce document détruit la nouveauté de l'invention",
+        "p": 0,
+        "r": "Pour répondre, il faudrait lui livrer l'invention, et l'appréciation relève de vous."
+       },
+       {
+        "t": "Vous demandez un résumé en dix lignes et vous en contentez",
+        "p": 1,
+        "r": "Un résumé oriente, mais il peut omettre le détail d'une revendication ou d'un exemple qui change tout."
+       }
+      ]
+     },
+     {
+      "t": "La direction attend un point sur le dossier. Le congrès approche, l'équipe a déjà préparé ses diapositives et aucun dépôt n'est encore fait à ce jour.",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous demandez à l'assistant si une présentation orale compte comme divulgation et citez sa réponse",
+        "p": 0,
+        "r": "Sur un point aussi lourd, une réponse de mémoire ne suffit pas. Vérifiez dans le texte officiel et appuyez-vous sur votre propre compétence."
+       },
+       {
+        "t": "Vous écrivez vous-même l'alerte et le calendrier, puis demandez à l'assistant de raccourcir ce texte dépourvu de détail technique",
+        "p": 2,
+        "r": "La direction reçoit une alerte nette : rien ne doit être présenté avant le dépôt ou un avis contraire de votre part."
+       },
+       {
+        "t": "Vous attendez d'avoir terminé toute la recherche d'antériorité pour envoyer à la direction une note complète, avec l'ensemble des documents",
+        "p": 1,
+        "r": "La recherche sera plus complète, mais l'échéance du congrès doit être signalée sans attendre."
+       }
+      ]
+     }
+    ],
+    "bilan": "Tant que rien n'est déposé, l'invention reste hors de l'outil. L'assistant aide sur la méthode, les mots-clés et les documents publiés ; les références se vérifient en base et l'appréciation reste la vôtre."
+   },
+   "consignes": [
+    {
+     "t": "Questions pour un entretien inventeur",
+     "u": "Avant de rencontrer un inventeur, sans lui décrire l'invention.",
+     "cadre": 1,
+     "p": "Je prépare un entretien avec un inventeur dont le travail relève du domaine général suivant : {domaine technique général}, de type {produit, procédé ou usage}. Sans que je te décrive l'invention, propose quinze questions ouvertes classées par thème : problème résolu, solutions connues, différences, essais, variantes, divulgations passées ou prévues. Ajoute les points que les inventeurs oublient souvent. Termine par une trame de prise de notes en {durée de l'entretien}.",
+     "v": "Retirez les questions sans objet et ajoutez celles propres à votre pratique."
+    },
+    {
+     "t": "Mots-clés pour une recherche",
+     "u": "Au démarrage d'une recherche sur un domaine général.",
+     "cadre": 1,
+     "p": "Pour une recherche documentaire dans le domaine général {domaine}, au sujet de la fonction {fonction technique générale}, propose un tableau de termes en français et en anglais : terme, synonymes, termes plus larges, termes plus étroits, faux amis. Ajoute des pistes de classes, toutes marquées « à vérifier dans la classification officielle ». N'invente aucun numéro de brevet et ne conclus rien sur la nouveauté.",
+     "v": "Vérifiez chaque code de classe et testez les termes dans la base."
+    },
+    {
+     "t": "Lecture d'un document publié",
+     "u": "Pour extraire ce qu'un brevet publié décrit.",
+     "cadre": 2,
+     "p": "Voici un document publié, joint. Dresse un tableau de ce qu'il décrit concernant {aspect technique} : caractéristique, citation exacte, numéro de paragraphe ou de revendication. Distingue ce qui figure dans les revendications de ce qui n'est que dans la description. Si un point sur {point à vérifier} n'est pas abordé, écris « non mentionné ». Ne donne aucun avis sur la validité ou la portée.",
+     "v": "Contrôlez au moins trois citations et toutes celles sur lesquelles vous vous appuyez."
+    },
+    {
+     "t": "Résumé pour non-spécialiste",
+     "u": "Pour expliquer un brevet publié à la direction ou à un chargé d'affaires.",
+     "cadre": 2,
+     "p": "Résume le document publié joint pour {lecteur}, qui ne connaît pas la technique. Dix lignes : problème, solution, ce qui est protégé selon les revendications en langage courant, domaines d'application cités par le texte. Objectif du lecteur : {décision à prendre}. Pas d'avis sur la valeur, la validité ni la liberté d'exploitation. Signale les simplifications qui changent le sens. Définis chaque terme technique.",
+     "v": "Comparez le paragraphe sur les revendications au texte même."
+    },
+    {
+     "t": "Courrier à un inventeur",
+     "u": "Pour demander des compléments avec précision.",
+     "cadre": 1,
+     "p": "Rédige un courriel à un inventeur pour demander des compléments sur son dossier, désigné seulement par {référence interne fictive}. Points à obtenir : {liste des compléments}. Date souhaitée : {date}. Rappelle de ne rien divulguer avant d'en avoir parlé avec nous. Ton cordial et précis, questions numérotées, sans détail technique sur l'invention et sans promesse sur l'issue du dépôt. Termine par la personne à contacter.",
+     "v": "Vérifiez qu'aucun détail de l'invention ni aucune promesse n'apparaît."
+    },
+    {
+     "t": "Synthèse de veille",
+     "u": "Sur une liste de publications déjà publiques.",
+     "cadre": 2,
+     "p": "Le fichier joint liste des documents publiés sur {thème}. Regroupe-les par approche technique, donne pour chaque groupe les numéros concernés, les déposants tels qu'écrits dans le fichier et la tendance visible sur {période}. Ne complète aucune information absente du fichier. Termine par les cinq documents à lire en premier pour {objectif de la veille}, avec la raison de chaque choix.",
+     "v": "Ouvrez les documents prioritaires et recomptez les effectifs par groupe."
+    },
+    {
+     "t": "Calendrier d'un dossier",
+     "u": "Pour mettre au clair les échéances que vous avez vérifiées.",
+     "cadre": 1,
+     "p": "Mets en tableau les échéances suivantes, que j'ai vérifiées : {échéances et dates}. Colonnes : action, date limite, responsable par fonction, préparation à lancer, date de rappel fixée {délai d'anticipation} avant. Ne calcule aucun délai légal et n'en ajoute aucun de ta connaissance ; signale seulement les incohérences entre les dates fournies, pour le dossier {référence fictive}. Classe les lignes par date.",
+     "v": "Recoupez chaque date avec votre outil de gestion des échéances."
+    },
+    {
+     "t": "Vulgariser pour un comité",
+     "u": "Pour présenter un portefeuille ou un dépôt à des non-spécialistes.",
+     "cadre": 1,
+     "p": "Prépare la trame de {nombre de diapositives} diapositives sur {sujet public ou générique} pour {public}. Un titre affirmatif par diapositive, trois idées au plus, une analogie quand elle éclaire, en disant où elle cesse d'être juste. Décision attendue : {décision}. N'ajoute aucun chiffre ni règle de droit sans la marquer « à vérifier ». Ajoute pour chaque diapositive deux phrases de notes pour l'orateur.",
+     "v": "Testez chaque analogie : une image fausse sera retenue plus que le texte."
+    }
+   ]
+  },
+  "support": {
+   "mots": [
+    "assistant",
+    "assistante",
+    "assistant de direction",
+    "assistante de direction",
+    "assistant administratif",
+    "assistante administrative",
+    "assistant de gestion administrative",
+    "secrétaire",
+    "secrétaire de direction",
+    "office manager",
+    "chargé d'accueil",
+    "chargée d'accueil",
+    "agent de secrétariat",
+    "gestionnaire administratif",
+    "gestionnaire administrative",
+    "responsable des services généraux",
+    "assistant polyvalent",
+    "assistante polyvalente",
+    "assistant d'équipe",
+    "assistante d'équipe",
+    "fonctions support",
+    "secrétariat"
+   ],
+   "scenario": {
+    "titre": "La réunion trimestrielle est avancée à vendredi",
+    "intro": "Vous assurez l'assistanat d'une direction. La réunion trimestrielle est avancée à vendredi, avec une vingtaine de participants. Il faut prévenir, réserver, comparer des devis pour le déjeuner et préparer le compte rendu de la précédente. Vous disposez d'un assistant autorisé pour les tâches courantes, sans données personnelles.",
+    "scenes": [
+     {
+      "t": "Il faut annoncer le changement de date. Vous avez la nouvelle date, l'heure de début et la salle, mais pas encore l'horaire de fin. Le message doit partir ce matin.",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous demandez un message d'invitation complet et laissez l'assistant proposer l'horaire",
+        "p": 0,
+        "r": "Un horaire inventé part à vingt personnes, et certaines organisent leur journée dessus."
+       },
+       {
+        "t": "Vous donnez la date, la salle et l'heure de début, et demandez de signaler que la fin sera précisée",
+        "p": 2,
+        "r": "Le message est exact et complet sur ce que vous savez. Ce qui manque est visible au lieu d'être deviné."
+       },
+       {
+        "t": "Vous écrivez le message vous-même, comme d'habitude, sans indiquer à personne que l'heure de fin reste encore à fixer",
+        "p": 1,
+        "r": "Rien de faux, mais vous recevrez la question plusieurs fois."
+       }
+      ]
+     },
+     {
+      "t": "Pour l'assistant, vous voulez coller la liste des participants afin qu'il prépare le tableau des présences. Elle contient les régimes alimentaires et une mention d'allergie.",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous collez la liste entière, elle est nécessaire pour le traiteur",
+        "p": 0,
+        "r": "Une allergie relève de la santé, donc d'une donnée sensible. Elle n'a pas à entrer dans l'outil."
+       },
+       {
+        "t": "Vous remplacez chaque nom par un numéro, gardez les régimes et les allergies, et collez la liste ainsi modifiée",
+        "p": 1,
+        "r": "C'est mieux, mais avec une vingtaine de collègues, les mentions restent faciles à rattacher à des personnes."
+       },
+       {
+        "t": "Vous demandez un modèle de tableau vide avec ses colonnes et le remplissez vous-même",
+        "p": 2,
+        "r": "L'assistant apporte la structure ; les informations sur les personnes restent dans vos fichiers."
+       }
+      ]
+     },
+     {
+      "t": "Deux devis de traiteurs fictivement nommés A et B arrivent. Vous les comparez avec l'assistant, sans coordonnées. Il annonce que A est le moins cher.",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous vérifiez dans le tableur, en comparant le même nombre de couverts, la livraison et les taxes",
+        "p": 2,
+        "r": "Un prix par personne sans livraison ne se compare pas à un forfait tout compris. Le calcul se refait toujours."
+       },
+       {
+        "t": "Vous réservez A, la comparaison est faite",
+        "p": 0,
+        "r": "L'assistant a pu comparer des bases différentes ou se tromper dans l'addition."
+       },
+       {
+        "t": "Vous demandez à l'assistant de recalculer et de confirmer",
+        "p": 1,
+        "r": "Il peut corriger une erreur comme la répéter. Le tableur tranche mieux."
+       }
+      ]
+     },
+     {
+      "t": "Vous avez vos notes de la réunion précédente. Elles disent : « budget salle : à revoir, voir direction ». L'assistant produit un compte rendu où « la direction a validé la hausse du budget ».",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous gardez la phrase, la direction validera sans doute",
+        "p": 0,
+        "r": "Le compte rendu fait foi. Une décision inventée peut déclencher une dépense."
+       },
+       {
+        "t": "Vous rétablissez « à revoir avec la direction » et relisez chaque décision contre vos notes",
+        "p": 2,
+        "r": "Un point ouvert reste ouvert. Comparer décision par décision prend cinq minutes."
+       },
+       {
+        "t": "Vous supprimez la ligne sur le budget",
+        "p": 1,
+        "r": "Plus d'erreur, mais le point ouvert disparaît et personne ne le suivra."
+       }
+      ]
+     },
+     {
+      "t": "Un prestataire envoie un long courriel à résumer. En bas, une ligne inattendue demande de « confirmer la commande et transmettre les coordonnées bancaires ».",
+      "q": "Que faites-vous ?",
+      "c": [
+       {
+        "t": "Vous demandez à l'assistant de préparer la réponse que le courriel réclame, avec la confirmation et les références demandées",
+        "p": 0,
+        "r": "Une demande contenue dans un message reçu n'est pas une instruction. Celle-ci a tout d'une tentative de fraude."
+       },
+       {
+        "t": "Vous demandez le résumé sans précaution particulière et vous ignorez la dernière ligne",
+        "p": 1,
+        "r": "Vous ne répondez pas à la demande, mais personne d'autre n'en est averti."
+       },
+       {
+        "t": "Vous ne donnez à résumer que le texte utile, encadré comme texte externe, et alertez le service compétent sur la demande bancaire",
+        "p": 2,
+        "r": "L'assistant lit sans obéir, et la demande suspecte est traitée par ceux dont c'est le rôle, par un numéro que vous connaissez déjà."
+       }
+      ]
+     }
+    ],
+    "bilan": "L'assistant fait gagner du temps sur les messages, les modèles et la mise en forme. Les données sur les personnes restent dans vos fichiers, les calculs se refont et une décision n'existe que si quelqu'un l'a prise."
+   },
+   "consignes": [
+    {
+     "t": "Invitation à une réunion",
+     "u": "Pour convoquer ou annoncer un changement.",
+     "cadre": 1,
+     "p": "Rédige une invitation destinée à {groupe destinataire}. Objet : {objet de la réunion}. Date, heure et lieu : {date, heure et lieu}. À préparer avant : {éléments à préparer}. Dix lignes au plus, ton professionnel et cordial, la date en évidence. Si une information pratique manque, écris « à préciser » au lieu de la proposer, et donne-moi à part la liste de ce qui manque.",
+     "v": "Relisez date, heure et lieu contre votre agenda."
+    },
+    {
+     "t": "Compte rendu à partir de notes",
+     "u": "Juste après une réunion non confidentielle.",
+     "cadre": 1,
+     "p": "Transforme ces notes en compte rendu pour {destinataires} : {notes}. Rubriques : décisions, actions avec responsable désigné par sa fonction et échéance, points ouverts. N'ajoute rien qui ne soit dans les notes. Un point « à revoir » reste ouvert, ne le présente pas comme décidé. Écris « non précisé » pour un responsable ou une date absents. Longueur : {longueur souhaitée}.",
+     "v": "Comparez chaque décision et chaque échéance avec vos notes."
+    },
+    {
+     "t": "Réponse à une demande",
+     "u": "Pour répondre à un courriel ou un courrier courant.",
+     "cadre": 1,
+     "p": "Prépare une réponse à la demande suivante, sans donnée personnelle : {résumé de la demande}. Ce que nous pouvons répondre : {réponse décidée}. Ton : {ton voulu}. Répondre à chaque question posée, en paragraphes courts, sans promettre de délai ni d'exception que je n'ai pas indiqués. Signale les questions auxquelles mes éléments ne permettent pas de répondre. Termine par une formule simple.",
+     "v": "Vérifiez qu'aucune question n'est oubliée et qu'aucune promesse n'est ajoutée."
+    },
+    {
+     "t": "Modèle de tableau de suivi",
+     "u": "Pour organiser des inscriptions, des commandes ou des échéances.",
+     "cadre": 1,
+     "p": "Propose un tableau de suivi vide pour {activité à suivre}. Il sera tenu par {fonction} et consulté {fréquence}. Donne les colonnes, le format attendu dans chacune, les listes déroulantes utiles et une formule qui signale les retards, avec son explication. N'ajoute aucune colonne de santé, de vie privée ou de jugement sur les personnes. Ajoute deux lignes d'exemple entièrement fictives.",
+     "v": "Testez la formule sur trois lignes fictives dont vous connaissez le résultat."
+    },
+    {
+     "t": "Comparer des devis",
+     "u": "Pour préparer un choix sans le faire à votre place.",
+     "cadre": 1,
+     "p": "Compare ces offres, désignées A, B et C, sans nom ni coordonnées : {offres}. Besoin : {besoin}. Dresse un tableau : prix tel qu'écrit, unité, ce qui est inclus, frais en plus, conditions d'annulation, information manquante. Ramène les prix à la même base de {quantité} en montrant le calcul. Ne recommande pas si une donnée manque : liste les questions à poser.",
+     "v": "Refaites les calculs dans le tableur avant toute commande."
+    },
+    {
+     "t": "Procédure pas à pas",
+     "u": "Pour qu'un remplaçant sache faire une tâche.",
+     "cadre": 1,
+     "p": "Rédige une fiche procédure pour {tâche}, destinée à {lecteur}. Mes étapes en vrac : {étapes en vrac}. Structure : objet, quand la faire, étapes numérotées commençant par un verbe, contrôles, personne à prévenir par sa fonction. N'ajoute aucune étape de ta connaissance ; place à la fin les points qui te semblent manquer. Une page au plus. Écris en phrases courtes.",
+     "v": "Faites suivre la fiche par quelqu'un qui ne connaît pas la tâche."
+    },
+    {
+     "t": "Relecture d'un courrier",
+     "u": "Avant de faire signer.",
+     "cadre": 1,
+     "p": "Relis ce texte sans le réécrire : {texte à relire}. Il est destiné à {destinataire}. Liste dans un tableau : passage, problème (orthographe, clarté, ton, date ou chiffre incohérent, engagement implicite), correction proposée. Vérifie que les jours de la semaine correspondent aux dates quand l'année est donnée, et signale ce que tu ne peux pas contrôler. Ne change pas le fond.",
+     "v": "Contrôlez les dates sur un calendrier et gardez la main sur le ton."
+    },
+    {
+     "t": "Programme d'une journée",
+     "u": "Pour organiser un événement ou une visite.",
+     "cadre": 1,
+     "p": "Construis le programme de {événement} pour {nombre de participants} participants, de {heure de début} à {heure de fin}. Contraintes : {contraintes}. Donne un tableau horaire avec pauses et temps de déplacement, puis la liste des réservations et des personnes à prévenir par fonction. Signale les chevauchements et ce qui reste à confirmer. N'invente ni salle ni prestataire. Prévois une marge en fin de journée.",
+     "v": "Vérifiez la disponibilité réelle de chaque salle et intervenant."
+    }
+   ]
+  }
+ },
+ "spots": {
+  "so1": {
+   "type": "spot",
+   "q": "Touchez le passage à vérifier avant de vous en servir.",
+   "ctx": "Vous avez demandé, sans recherche web ni document, ce qu'est la fenêtre de contexte et quel était le tarif actuel de votre abonnement à l'outil.",
+   "seg": [
+    "Votre abonnement coûte aujourd'hui exactement 23 euros par mois.",
+    "La fenêtre de contexte est la quantité de texte prise en compte en une fois.",
+    "Elle comprend vos messages, les pièces jointes et les réponses.",
+    "Pour un tarif à jour, consultez la page de l'éditeur."
+   ],
+   "a": 0,
+   "e": "Sans recherche web, un tarif « actuel » affirmé avec précision vient de la mémoire du modèle et peut être périmé ou faux."
+  },
+  "so2": {
+   "type": "spot",
+   "q": "Touchez le passage qui n'a pas sa place dans la demande.",
+   "ctx": "Vous préparez une demande dans un assistant que votre entreprise n'a pas validé pour les données personnelles.",
+   "seg": [
+    "Rédige un modèle de courriel pour rappeler la date des entretiens annuels.",
+    "Le ton doit rester cordial et le message tenir en huit lignes.",
+    "Julien Martel, du service comptable, est en arrêt pour dépression depuis mars.",
+    "Laisse la date et le lieu en champs à remplir."
+   ],
+   "a": 2,
+   "e": "Une information de santé rattachée à une personne ne se saisit pas, et la demande n'en a aucun besoin."
+  },
+  "so3": {
+   "type": "spot",
+   "q": "Touchez le passage de la consigne qui va la brouiller.",
+   "ctx": "Vous voulez un message court qui prévient toute l'équipe que le parking sera fermé lundi pour travaux.",
+   "seg": [
+    "Rédige un message à toute l'équipe.",
+    "Le parking sera fermé lundi pour travaux.",
+    "Développe longuement l'histoire du bâtiment et la politique de mobilité.",
+    "Cinq lignes au plus, ton simple."
+   ],
+   "a": 2,
+   "e": "Cette demande contredit la limite de cinq lignes et noie l'information utile : l'assistant devra choisir à votre place."
+  },
+  "so4": {
+   "type": "spot",
+   "q": "Touchez la relance qui n'aidera pas l'assistant à corriger.",
+   "ctx": "Le courriel proposé est trop long, trop familier, et il a oublié de rappeler la date limite du vendredi.",
+   "seg": [
+    "Raccourcis le courriel à six lignes.",
+    "Et puis fais mieux, ce n'est vraiment pas terrible.",
+    "Adopte un ton professionnel, sans « coucou » ni points d'exclamation.",
+    "Ajoute la date limite : vendredi."
+   ],
+   "a": 1,
+   "e": "« Fais mieux » ne nomme aucun défaut. Les trois autres phrases disent précisément quoi changer."
+  },
+  "so5": {
+   "type": "spot",
+   "q": "Touchez la ligne du résumé à vérifier.",
+   "ctx": "Le règlement fictif que vous avez joint dit : télétravail possible deux jours par semaine, après accord du responsable, à partir de trois mois d'ancienneté. Rien d'autre sur le matériel.",
+   "seg": [
+    "Le télétravail est possible jusqu'à deux jours par semaine.",
+    "L'entreprise fournit un écran et un siège à domicile.",
+    "L'accord du responsable est nécessaire.",
+    "Il est ouvert après trois mois d'ancienneté."
+   ],
+   "a": 1,
+   "e": "Le document ne dit rien du matériel : cette ligne a été ajoutée parce qu'elle paraît plausible."
+  },
+  "so6": {
+   "type": "spot",
+   "q": "Touchez l'affirmation qui ne tient pas.",
+   "ctx": "La page officielle que vous avez fournie dit : la bibliothèque municipale ferme le lundi et ouvre le samedi de 10 h à 17 h.",
+   "seg": [
+    "Elle ferme ce jour-là à 19 h.",
+    "La bibliothèque est fermée le lundi.",
+    "Le samedi, elle ouvre à 10 h.",
+    "La source est la page officielle que vous avez fournie."
+   ],
+   "a": 0,
+   "e": "La page indique 17 h. Une source citée ne garantit rien tant qu'on ne l'a pas relue."
+  },
+  "so7": {
+   "type": "spot",
+   "q": "Touchez le passage qui sonne comme un texte automatique.",
+   "ctx": "Vous avez demandé un courriel sobre, dans votre style, pour dire à un fournisseur que la livraison de chaises est bien arrivée.",
+   "seg": [
+    "Bonjour,",
+    "La livraison des chaises est arrivée ce matin, au complet.",
+    "Dans un monde en constante évolution, notre collaboration revêt une importance capitale.",
+    "Bien cordialement"
+   ],
+   "a": 2,
+   "e": "Cette phrase gonflée n'apporte aucune information et ne ressemble pas à votre style : supprimez-la."
+  },
+  "so8": {
+   "type": "spot",
+   "q": "Touchez la conclusion qui va trop loin.",
+   "ctx": "Vous avez fourni deux chiffres : 40 inscrits à la formation en mars, 25 en avril. Aucune autre information.",
+   "seg": [
+    "Les inscriptions sont passées de 40 en mars à 25 en avril.",
+    "Cela représente 15 inscrits de moins.",
+    "Il faudrait connaître le calendrier et le nombre de places pour l'expliquer.",
+    "La baisse montre que les salariés jugent la formation inutile."
+   ],
+   "a": 3,
+   "e": "Deux chiffres montrent une baisse, pas sa cause. Les congés ou le nombre de places peuvent l'expliquer."
+  },
+  "so9": {
+   "type": "spot",
+   "q": "Touchez l'instruction permanente à retirer.",
+   "ctx": "Vous réglez les instructions d'un projet partagé avec votre équipe pour rédiger les annonces internes.",
+   "seg": [
+    "Écris en français, avec des phrases courtes.",
+    "Mon mot de passe de messagerie est Soleil2024, utilise-le si besoin.",
+    "Termine chaque annonce par la personne à contacter.",
+    "Signale les informations qui te manquent."
+   ],
+   "a": 1,
+   "e": "Un mot de passe ne s'écrit jamais dans un assistant, et un projet partagé est lu par ses membres."
+  },
+  "so10": {
+   "type": "spot",
+   "q": "Touchez la ligne de la fiche qui expose à une erreur.",
+   "ctx": "Vous rédigez la fiche d'une consigne testée pour préparer les comptes rendus, destinée à vos collègues.",
+   "seg": [
+    "Usage : transformer des notes non confidentielles en compte rendu.",
+    "Résultat fiable : inutile de relire avant de diffuser.",
+    "La consigne demande décisions, actions et points ouverts.",
+    "Exemple : notes d'une réunion fictive sur le mobilier."
+   ],
+   "a": 1,
+   "e": "Aucune consigne ne dispense de relire : le document part sous le nom de la personne qui le diffuse."
+  },
+  "so11": {
+   "type": "spot",
+   "q": "Touchez le passage qui empêche d'obtenir le résultat du premier coup.",
+   "ctx": "Vous voulez un tableau des trois salles disponibles pour choisir celle d'une réunion de douze personnes avec vidéoprojecteur.",
+   "seg": [
+    "Compare les trois salles décrites ci-dessous.",
+    "Il me faut douze places et un vidéoprojecteur.",
+    "Pour le format, fais comme tu veux, je préciserai après.",
+    "Voici les descriptions des trois salles."
+   ],
+   "a": 2,
+   "e": "Renvoyer le format à plus tard garantit un aller-retour. Dites les colonnes voulues dès le premier message."
+  },
+  "so12": {
+   "type": "spot",
+   "q": "Touchez le choix qui consomme pour rien.",
+   "ctx": "Vous voulez seulement classer par ordre alphabétique une liste de douze noms de salles.",
+   "seg": [
+    "J'ouvre une conversation neuve.",
+    "Je colle la liste des douze salles.",
+    "Je demande un classement alphabétique, sans commentaire.",
+    "J'active la recherche approfondie pour plus de sûreté."
+   ],
+   "a": 3,
+   "e": "Un tri simple n'a besoin d'aucune recherche : elle consomme beaucoup et n'apporte rien."
+  },
+  "so13": {
+   "type": "spot",
+   "q": "Touchez le passage qui souffle la réponse à l'assistant.",
+   "ctx": "Vous hésitez à proposer une réunion hebdomadaire et voulez un avis qui vous aide à décider.",
+   "seg": [
+    "Notre équipe compte six personnes aux horaires décalés.",
+    "J'envisage une réunion hebdomadaire d'une heure.",
+    "C'est évidemment une excellente idée, tu es d'accord, n'est-ce pas ?",
+    "Donne les risques et une solution plus légère."
+   ],
+   "a": 2,
+   "e": "La question appelle un oui. Demandez plutôt les arguments contre."
+  },
+  "mpi": {
+   "type": "spot",
+   "q": "Touchez le passage à corriger avant de diffuser la réponse.",
+   "ctx": "Un collègue a créé une affiche avec un assistant d'images et veut la publier. Personne n'a vérifié les conditions de l'outil ni les éléments visibles sur l'image.",
+   "seg": [
+    "Avant de publier, relisez les conditions d'utilisation de l'outil.",
+    "Vous êtes automatiquement titulaire d'un droit d'auteur exclusif sur cette image.",
+    "Vérifiez qu'aucun logo, personnage ou style reconnaissable n'apparaît.",
+    "En cas de doute, consultez le service juridique."
+   ],
+   "a": 1,
+   "e": "Une création produite par une IA n'est pas automatiquement protégée à votre profit. Cela dépend de l'apport humain et des conditions de l'outil."
+  }
+ },
+ "scenario_socle": {
+  "titre": "Première journée avec un assistant au bureau",
+  "intro": "Vous arrivez à votre poste et découvrez qu'un assistant d'IA est désormais disponible. Une note interne précise les outils permis. Votre journée est ordinaire : des messages à écrire, un document à comprendre, une question à vérifier. Voyons comment vous vous en servez.",
+  "scenes": [
+   {
+    "t": "Avant la première demande, vous voyez dans la note interne que les données personnelles et confidentielles sont interdites. Un collègue vous conseille d'essayer avec le vrai fichier des salaires, « pour voir ».",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous essayez avec le fichier en effaçant la colonne des noms",
+      "p": 0,
+      "r": "Les postes et les montants suffisent à reconnaître des personnes. La règle de la note vaut aussi pour un essai."
+     },
+     {
+      "t": "Vous créez un petit tableau inventé de même forme et travaillez dessus",
+      "p": 2,
+      "r": "Vous apprenez exactement la même chose sans rien exposer. C'est le réflexe à garder."
+     },
+     {
+      "t": "Vous renoncez pour le moment à utiliser l'assistant, tant que personne ne vous a montré comment faire sans risque",
+      "p": 1,
+      "r": "Aucun risque, mais vous n'apprenez rien. La note permet des essais sur des données inventées ou publiques."
+     }
+    ]
+   },
+   {
+    "t": "Vous devez prévenir vos collègues que la machine à café sera remplacée jeudi. Vous ouvrez l'assistant pour rédiger le message, que tout l'étage lira dans la matinée.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous écrivez : « fais un message pour la machine à café »",
+      "p": 0,
+      "r": "Sans date ni public, il invente. Vous passerez plus de temps à corriger qu'à écrire."
+     },
+     {
+      "t": "Vous donnez la date et demandez un message agréable",
+      "p": 1,
+      "r": "Le message sera correct sur la date, mais le public, la longueur et les effets pratiques restent au hasard."
+     },
+     {
+      "t": "Vous indiquez le public, la date, ce qui change pour eux, le ton et cinq lignes au plus",
+      "p": 2,
+      "r": "Avec ces éléments, le premier message est presque toujours utilisable."
+     }
+    ]
+   },
+   {
+    "t": "Un collègue demande si le 1er mai tombe un jour ouvré dans le pays d'un partenaire étranger. L'assistant, sans recherche web, répond avec assurance, et une livraison dépend de la réponse.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous vérifiez sur un site officiel avant de répondre",
+      "p": 2,
+      "r": "Le ton assuré ne prouve rien. Une source fiable prend deux minutes et évite de décaler une livraison."
+     },
+     {
+      "t": "Vous transmettez la réponse, elle est très claire",
+      "p": 0,
+      "r": "Clair ne veut pas dire exact : l'assistant peut se tromper avec aplomb."
+     },
+     {
+      "t": "Vous demandez à l'assistant s'il est sûr et transmettez s'il confirme",
+      "p": 0,
+      "r": "Il peut confirmer une erreur avec la même assurance. Ce n'est pas une vérification."
+     }
+    ]
+   },
+   {
+    "t": "On vous envoie une note de service publique de douze pages et on vous demande ce qui change pour les horaires d'accueil à partir du mois prochain.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous demandez un résumé général de la note",
+      "p": 1,
+      "r": "Il peut passer sous silence le détail sur les horaires, ou le noyer parmi d'autres points."
+     },
+     {
+      "t": "Vous demandez ce qui concerne les horaires d'accueil, avec les passages cités, puis vérifiez ces passages",
+      "p": 2,
+      "r": "La question est précise et la citation permet de contrôler en un instant."
+     },
+     {
+      "t": "Vous posez la question sans joindre la note, l'assistant connaît sans doute les règles habituelles",
+      "p": 0,
+      "r": "Il ne peut pas deviner votre note. Sa réponse serait une généralité présentée comme la vôtre."
+     }
+    ]
+   },
+   {
+    "t": "En fin de journée, le premier essai de courriel est trop long et la conversation s'est allongée sur trois sujets différents depuis ce matin, sans lien entre eux.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous ouvrez une nouvelle conversation pour le courriel, avec ce qu'il faut et la correction voulue",
+      "p": 2,
+      "r": "Un sujet par conversation évite les mélanges et consomme moins."
+     },
+     {
+      "t": "Vous écrivez « fais mieux » à la suite",
+      "p": 0,
+      "r": "Il ne sait ni quoi garder ni quoi changer, et les sujets précédents continuent de peser."
+     },
+     {
+      "t": "Vous précisez « plus court » dans la même conversation",
+      "p": 1,
+      "r": "La correction est utile, mais l'échange reste encombré de sujets sans rapport."
+     }
+    ]
+   }
+  ],
+  "bilan": "Les réflexes tiennent en quelques gestes : respecter la règle, donner le contexte, vérifier ce qui compte, pointer le passage d'un document et repartir d'une conversation propre quand le sujet change."
+ }
+}

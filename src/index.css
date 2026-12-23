@@ -335,3 +335,31 @@
     hanging-punctuation: first;
   }
 }
+
+/* Impression de l'attestation : la page seule, en noir sur blanc quel que soit le thème. */
+@media print {
+  .app-shell,
+  [data-sonner-toaster] {
+    display: none !important;
+  }
+  [role="dialog"] {
+    position: static !important;
+    overflow: visible !important;
+    background: #fff !important;
+  }
+  .attestation {
+    border: 0 !important;
+    padding: 0 !important;
+    color: #1c2226 !important;
+    background: #fff;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .attestation tr {
+    break-inside: avoid;
+  }
+  @page {
+    size: A4;
+    margin: 18mm;
+  }
+}

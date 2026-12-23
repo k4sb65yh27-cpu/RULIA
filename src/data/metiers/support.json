@@ -1,0 +1,1066 @@
+{
+ "steps": [
+  {
+   "id": "ms1",
+   "cote": "M1",
+   "titre": "Courriers, comptes rendus et notes",
+   "duree": "40 min",
+   "comp": [
+    "produire",
+    "formuler"
+   ],
+   "cadre": 1,
+   "obj": [
+    "Faire rédiger courriers et courriels au bon ton",
+    "Transformer des notes en compte rendu",
+    "Faire produire une note orientée décision"
+   ],
+   "notions": [
+    [
+     "Le contexte d'abord",
+     "L'assistant ne connaît ni votre structure, ni votre interlocuteur, ni votre objectif. Donnez-les en tête de demande : le destinataire, l'objectif, les points à faire passer et ce qui ne doit pas être dit. Une demande nue produit un texte générique qu'il faudra tout réécrire."
+    ],
+    [
+     "Le ton se règle",
+     "Précisez le registre et la longueur : administrateur à informer, partenaire institutionnel à remercier, prestataire à relancer. Un ancien courrier fictif comme modèle de ton guide mieux qu'un adjectif."
+    ],
+    [
+     "Compte rendu",
+     "À partir de notes brutes (jamais l'enregistrement d'une réunion confidentielle dans un outil non validé), demandez : décisions, actions avec responsable et échéance, points ouverts. Le reste est secondaire."
+    ],
+    [
+     "Note de direction",
+     "Une note se construit autour de la décision attendue : objet, contexte, options, recommandation. Demandez ce plan explicitement ; sinon l'assistant raconte au lieu de conclure."
+    ],
+    [
+     "Relire comme l'auteur",
+     "Le document part sous votre nom. Relisez les chiffres, les dates, les noms et chaque engagement : l'assistant ajoute volontiers une promesse, un délai ou un chiffre que personne n'a décidé."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Cours AI Fluency : décrire la tâche, le ton et le format, puis évaluer la réponse."
+    ],
+    [
+     "msgenfr",
+     "Microsoft, cours d'IA générative en français : rédaction et synthèse."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "À partir de cinq lignes de notes fictives d'une réunion, faites produire un compte rendu : décisions, actions, points ouverts.",
+     "c": "Chaque action a un responsable et une échéance ; rien n'a été inventé."
+    },
+    {
+     "t": "Faites rédiger un courrier de remerciement à un partenaire institutionnel fictif, en deux tons.",
+     "c": "Vous savez quelle consigne a changé le ton."
+    },
+    {
+     "t": "Facultatif : faites rédiger une note de direction fictive (choix entre deux prestataires) avec recommandation en tête.",
+     "c": "La recommandation tient en trois lignes.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que doit contenir la demande pour un compte rendu ?",
+     "o": [
+      "Les notes brutes et la structure attendue",
+      "L'enregistrement audio complet de la réunion, pour ne rien perdre",
+      "La liste des présents uniquement",
+      "Une formule de politesse"
+     ],
+     "a": 0,
+     "e": "Notes et structure suffisent ; l'enregistrement d'une réunion confidentielle reste hors de l'outil."
+    },
+    {
+     "q": "L'assistant ajoute « la direction vous recevra sous huit jours ». Que faire ?",
+     "o": [
+      "Le laisser, c'est une formule usuelle",
+      "Le retirer sauf si c'est décidé",
+      "Le remplacer par quinze jours",
+      "Demander à l'assistant de le justifier"
+     ],
+     "a": 1,
+     "e": "Tout engagement envoyé au nom de la direction doit avoir été décidé."
+    },
+    {
+     "q": "Quel plan demander pour une note de direction ?",
+     "o": [
+      "La chronologie complète des échanges, dans l'ordre",
+      "Objet, contexte, options, recommandation",
+      "Les questions puis les réponses",
+      "Un paragraphe unique, sans titres"
+     ],
+     "a": 1,
+     "e": "La note sert une décision : elle doit conclure."
+    },
+    {
+     "q": "Comment obtenir le ton de la maison sans le décrire longuement ?",
+     "o": [
+      "Fournir un ancien courrier fictif comme modèle",
+      "Demander un ton « professionnel et adapté au destinataire »",
+      "Écrire la consigne en majuscules",
+      "Changer d'assistant"
+     ],
+     "a": 0,
+     "e": "Un exemple guide mieux qu'un adjectif."
+    },
+    {
+     "q": "Avant l'envoi, la vérification prioritaire porte sur :",
+     "o": [
+      "Le nombre de paragraphes",
+      "La présence d'une formule de politesse",
+      "Dates, noms, montants et engagements",
+      "La longueur des phrases"
+     ],
+     "a": 2,
+     "e": "Ce sont les éléments qui engagent."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un courrier rédigé par l'assistant peut partir sans relecture s'il est bien écrit.",
+     "a": false,
+     "e": "Il part en votre nom : dates, noms, montants et promesses se relisent."
+    },
+    {
+     "type": "cloze",
+     "q": "Dans un compte rendu, chaque action a un responsable et une ___.",
+     "o": [
+      "échéance",
+      "couleur",
+      "signature"
+     ],
+     "a": 0,
+     "e": "Sinon l'action ne sera pas suivie."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la rédaction d'une note de direction.",
+     "items": [
+      "Fixer la décision attendue",
+      "Faire produire le plan",
+      "Faire rédiger",
+      "Relire chaque engagement"
+     ],
+     "e": "La décision attendue structure le reste."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque destinataire au ton adapté.",
+     "pairs": [
+      [
+       "Administrateur",
+       "Bref et orienté décision"
+      ],
+      [
+       "Partenaire institutionnel",
+       "Protocolaire"
+      ],
+      [
+       "Prestataire en retard",
+       "Ferme et courtois"
+      ]
+     ],
+     "e": "Le ton se règle dans la consigne."
+    },
+    {
+     "type": "tf",
+     "q": "Préciser ce qui ne doit pas être dit fait partie d'une bonne consigne.",
+     "a": true,
+     "e": "Les limites évitent les formulations maladroites."
+    }
+   ],
+   "bloc": "Métier : assistanat et support",
+   "voie": "metier",
+   "profil": "support"
+  },
+  {
+   "id": "ms2",
+   "cote": "M2",
+   "titre": "Tableaux et chiffres avec l'IA",
+   "duree": "50 min",
+   "comp": [
+    "produire",
+    "verifier"
+   ],
+   "cadre": 2,
+   "obj": [
+    "Faire écrire et expliquer une formule de tableur",
+    "Faire analyser un tableau fictif",
+    "Vérifier chaque chiffre produit"
+   ],
+   "notions": [
+    [
+     "Formules de tableur",
+     "Décrivez le tableau (colonnes, ligne d'en-tête, ce que vous voulez calculer) et demandez la formule avec son explication. Testez-la sur trois lignes dont vous connaissez le résultat."
+    ],
+    [
+     "Analyser un tableau",
+     "Sur un tableau fictif ou public, demandez les écarts, les tendances et les anomalies, avec la ligne concernée. L'assistant peut mal lire une colonne : vérifiez chaque constat sur le tableau."
+    ],
+    [
+     "Les chiffres se recalculent",
+     "L'assistant met en forme et compare ; il calcule mal de tête. Demandez-lui la formule plutôt que le résultat, et recalculez chaque total dans le tableur."
+    ],
+    [
+     "Commenter des chiffres",
+     "Demandez un commentaire de trois phrases : le fait principal, l'écart notable, la question à poser. Le commentaire se vérifie chiffre par chiffre."
+    ],
+    [
+     "Données fictives ou publiques",
+     "Dans un outil non validé par l'entreprise, on travaille sur des documents publics ou sur des versions fictives de même structure. Une donnée de paie, un budget nominatif ou un relevé bancaire ne va pas dans l'assistant, même sans les noms."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Cours AI Fluency : décrire la tâche, le ton et le format, puis évaluer la réponse."
+    ],
+    [
+     "insee",
+     "INSEE : tableaux publics pour s'exercer."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Créez un tableau fictif de dix lignes (dépenses par mois et par poste). Demandez la formule du total par poste et celle de l'évolution en pourcentage.",
+     "c": "Les deux formules donnent le bon résultat sur trois lignes contrôlées."
+    },
+    {
+     "t": "Collez le tableau et demandez trois constats avec la ligne concernée.",
+     "c": "Chaque constat a été vérifié sur le tableau."
+    },
+    {
+     "t": "Demandez un commentaire de trois phrases pour un comité de direction.",
+     "c": "Chaque chiffre du commentaire figure dans le tableau."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Comment fiabiliser une formule proposée par l'assistant ?",
+     "o": [
+      "La copier dans tout le classeur",
+      "La tester sur des lignes au résultat connu",
+      "Lui demander si elle est juste avant de la copier partout",
+      "Choisir la plus longue"
+     ],
+     "a": 1,
+     "e": "Un test sur des cas connus révèle l'erreur."
+    },
+    {
+     "q": "L'assistant annonce une hausse de 12 % calculée de tête. Que faire ?",
+     "o": [
+      "La reprendre telle quelle",
+      "Recalculer dans le tableur",
+      "Arrondir à 10 %",
+      "Demander une seconde estimation"
+     ],
+     "a": 1,
+     "e": "Un calcul de tête peut être faux."
+    },
+    {
+     "q": "Quelles données utiliser pour s'exercer ?",
+     "o": [
+      "La paie du mois dernier",
+      "Un tableau fictif ou des données publiques",
+      "Le budget nominatif d'un projet",
+      "Les relevés bancaires de la société, sans les noms des tiers"
+     ],
+     "a": 1,
+     "e": "Les données personnelles et financières internes restent hors de l'outil."
+    },
+    {
+     "q": "Un bon commentaire de tableau donne :",
+     "o": [
+      "Tous les chiffres du tableau",
+      "Le fait principal, l'écart notable, la question à poser",
+      "Une conclusion générale, sans aucun chiffre pour ne pas alourdir",
+      "Une prévision pour l'année suivante"
+     ],
+     "a": 1,
+     "e": "Trois phrases, chacune vérifiable."
+    },
+    {
+     "q": "L'assistant signale une anomalie en ligne 7. Que faire ?",
+     "o": [
+      "La corriger directement, sans regarder le tableau",
+      "Vérifier la ligne 7 dans le tableau",
+      "Supprimer la ligne",
+      "Ignorer le signalement"
+     ],
+     "a": 1,
+     "e": "L'assistant peut mal lire une colonne."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un pourcentage calculé de tête par l'assistant est fiable s'il est présenté avec assurance.",
+     "a": false,
+     "e": "Recalculez dans le tableur."
+    },
+    {
+     "type": "cloze",
+     "q": "Une formule se teste sur des lignes dont on connaît le ___.",
+     "o": [
+      "résultat",
+      "titre",
+      "format"
+     ],
+     "a": 0,
+     "e": "Le cas connu révèle l'erreur."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre l'analyse d'un tableau.",
+     "items": [
+      "Décrire les colonnes",
+      "Demander les constats avec la ligne",
+      "Vérifier chaque constat",
+      "Rédiger le commentaire"
+     ],
+     "e": "La vérification précède le commentaire."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque donnée à la règle.",
+     "pairs": [
+      [
+       "Paie",
+       "Jamais dans l'outil"
+      ],
+      [
+       "Tableau fictif",
+       "Utilisable"
+      ],
+      [
+       "Données publiques",
+       "Utilisables"
+      ]
+     ],
+     "e": "La nature de la donnée décide."
+    },
+    {
+     "type": "tf",
+     "q": "Demander la formule plutôt que le résultat rend le calcul vérifiable.",
+     "a": true,
+     "e": "Le tableur calcule ; vous contrôlez."
+    }
+   ],
+   "bloc": "Métier : assistanat et support",
+   "voie": "metier",
+   "profil": "support"
+  },
+  {
+   "id": "ms3",
+   "cote": "M3",
+   "titre": "Procédures et documents de référence",
+   "duree": "45 min",
+   "comp": [
+    "verifier",
+    "dialoguer"
+   ],
+   "cadre": 2,
+   "obj": [
+    "Faire structurer une procédure à partir de notes",
+    "Faire comparer deux versions d'un document",
+    "Faire repérer les manques avant une diffusion"
+   ],
+   "notions": [
+    [
+     "Le plan avant le texte",
+     "Demandez d'abord un plan, corrigez-le, puis faites rédiger partie par partie. Corriger un plan de dix lignes prend une minute ; corriger un texte de deux pages construit sur un mauvais plan prend une heure."
+    ],
+    [
+     "Structurer une procédure",
+     "Donnez les étapes en vrac, les acteurs et les documents utilisés. Demandez une procédure avec objet, responsabilités et étapes numérotées. Vous validez chaque étape avec les personnes qui la pratiquent."
+    ],
+    [
+     "Comparer deux versions",
+     "Demandez un tableau des différences paragraphe par paragraphe, avec citation des deux rédactions. Recoupez avec la comparaison de votre traitement de texte, qui voit chaque caractère modifié."
+    ],
+    [
+     "Demander ce qui manque",
+     "Demandez aussi ce qui n'y est pas : l'information absente, la rubrique oubliée, la question laissée sans réponse. Une absence ne se voit pas à la lecture rapide."
+    ],
+    [
+     "Questions d'un relecteur",
+     "Demandez à l'assistant les questions qu'un relecteur exigeant poserait sur le document. Celles auxquelles vous n'avez pas de réponse révèlent les manques."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Cours AI Fluency : décrire la tâche, le ton et le format, puis évaluer la réponse."
+    ],
+    [
+     "msgenfr",
+     "Microsoft, cours d'IA générative en français : rédaction et synthèse."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Décrivez en vrac une procédure fictive (réception et enregistrement d'une demande de congés). Faites-la structurer.",
+     "c": "Chaque étape a un acteur ; rien n'a été inventé."
+    },
+    {
+     "t": "Demandez les questions qu'un relecteur exigeant poserait sur cette procédure.",
+     "c": "Au moins une question révèle un manque réel."
+    },
+    {
+     "t": "Modifiez trois points d'une copie et demandez la comparaison des deux versions.",
+     "c": "Les trois modifications ont été trouvées, ou vous savez laquelle manque."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que fournir pour faire structurer une procédure ?",
+     "o": [
+      "Le titre seul",
+      "Étapes, acteurs et documents utilisés",
+      "L'organigramme complet de l'entreprise",
+      "Une procédure d'une autre entreprise"
+     ],
+     "a": 1,
+     "e": "L'assistant structure ce que vous lui donnez."
+    },
+    {
+     "q": "Comment fiabiliser une comparaison de versions ?",
+     "o": [
+      "La refaire deux fois",
+      "La recouper avec l'outil de comparaison du traitement de texte",
+      "Demander plus de détails",
+      "La comparer à la version que l'assistant a gardée en mémoire hier"
+     ],
+     "a": 1,
+     "e": "L'outil de comparaison voit chaque modification."
+    },
+    {
+     "q": "Quelle question fait apparaître les manques d'un document ?",
+     "o": [
+      "Résume ce document",
+      "Quelles questions poserait un relecteur exigeant ?",
+      "Ce document est-il bon et prêt à être diffusé à tous ?",
+      "Traduis ce document"
+     ],
+     "a": 1,
+     "e": "Les questions sans réponse révèlent les manques."
+    },
+    {
+     "q": "Qui valide les étapes d'une procédure rédigée avec l'assistant ?",
+     "o": [
+      "L'assistant lui-même",
+      "Les personnes qui pratiquent la procédure",
+      "Le premier lecteur venu, du moment qu'il relit tout",
+      "Personne, elle est cohérente"
+     ],
+     "a": 1,
+     "e": "La procédure décrit une pratique réelle."
+    },
+    {
+     "q": "Par quoi commencer un document de plusieurs pages ?",
+     "o": [
+      "Faire rédiger tout le document d'un coup",
+      "Faire produire puis corriger un plan",
+      "Choisir la police et les couleurs",
+      "Écrire la conclusion"
+     ],
+     "a": 1,
+     "e": "Un plan se corrige vite ; un long texte, non."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Une procédure bien structurée par l'assistant peut être diffusée sans validation par ceux qui la pratiquent.",
+     "a": false,
+     "e": "Elle décrit une pratique réelle : ceux qui la font la valident."
+    },
+    {
+     "type": "cloze",
+     "q": "Avant un long document, faites produire puis corriger un ___.",
+     "o": [
+      "plan",
+      "résumé",
+      "titre"
+     ],
+     "a": 0,
+     "e": "Le plan se corrige en une minute."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la rédaction d'une procédure.",
+     "items": [
+      "Lister les étapes en vrac",
+      "Faire structurer",
+      "Faire poser les questions d'un relecteur",
+      "Valider avec les acteurs"
+     ],
+     "e": "La validation humaine clôt la rédaction."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque besoin à la consigne.",
+     "pairs": [
+      [
+       "Procédure",
+       "Objet, responsabilités, étapes"
+      ],
+      [
+       "Comparaison",
+       "Tableau avec citations"
+      ],
+      [
+       "Relecture",
+       "Questions d'un relecteur"
+      ]
+     ],
+     "e": "Chaque besoin a sa consigne type."
+    },
+    {
+     "type": "tf",
+     "q": "L'outil de comparaison du traitement de texte complète utilement la comparaison faite par l'assistant.",
+     "a": true,
+     "e": "Il voit chaque caractère modifié."
+    }
+   ],
+   "bloc": "Métier : assistanat et support",
+   "voie": "metier",
+   "profil": "support"
+  },
+  {
+   "id": "ms4",
+   "cote": "M4",
+   "titre": "Présentations et supports de conseil d'administration",
+   "duree": "45 min",
+   "comp": [
+    "produire",
+    "organiser"
+   ],
+   "cadre": 1,
+   "obj": [
+    "Faire produire une trame de présentation",
+    "Obtenir des titres qui portent le message",
+    "N'utiliser que des chiffres validés"
+   ],
+   "notions": [
+    [
+     "Le contexte d'abord",
+     "L'assistant ne connaît ni votre structure, ni votre interlocuteur, ni votre objectif. Donnez-les en tête de demande : le public (conseil d'administration, comité, équipe), la décision attendue, la durée et les chiffres validés. Une demande nue produit un texte générique qu'il faudra tout réécrire."
+    ],
+    [
+     "Trame de présentation",
+     "Demandez un plan diapositive par diapositive : un titre qui affirme le message, trois idées au plus, le visuel suggéré, puis les notes de l'orateur. La mise en forme se fait ensuite dans l'outil de présentation de l'entreprise."
+    ],
+    [
+     "Titres affirmatifs",
+     "Un titre comme « Marché » ne dit rien ; « Le marché visé croît de façon régulière » porte le message. Demandez explicitement des titres en forme de phrase, puis vérifiez que chacun est vrai."
+    ],
+    [
+     "Les chiffres se recalculent",
+     "L'assistant met en forme et compare ; il calcule mal de tête. Demandez-lui la formule plutôt que le résultat, et recalculez chaque total dans le tableur."
+    ],
+    [
+     "Contradicteur",
+     "Avant de présenter, demandez à l'assistant les trois objections les plus solides contre votre message. Il est plus utile de les découvrir à votre bureau qu'en séance."
+    ]
+   ],
+   "res": [
+    [
+     "msgenfr",
+     "Microsoft, cours d'IA générative en français : rédaction et synthèse."
+    ],
+    [
+     "sk101",
+     "Claude 101 : usages quotidiens, projets et instructions."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Faites produire la trame d'un support de huit diapositives sur un sujet fictif, avec titres affirmatifs et notes de l'orateur.",
+     "c": "Chaque titre est une phrase vraie ; aucun chiffre n'a été inventé."
+    },
+    {
+     "t": "Demandez les trois questions les plus probables d'un administrateur.",
+     "c": "Chaque question a une réponse dans le carnet."
+    },
+    {
+     "t": "Facultatif : faites rédiger un projet de relevé de décisions à partir de notes fictives.",
+     "c": "Chaque décision correspond à une ligne des notes.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que donner à l'assistant avant de demander une trame ?",
+     "o": [
+      "Le titre seulement",
+      "Public, décision attendue, durée et chiffres validés",
+      "Les comptes complets de l'entreprise, pour que rien ne manque",
+      "Le support de l'an dernier en entier"
+     ],
+     "a": 1,
+     "e": "Le public et la décision attendue structurent tout le reste."
+    },
+    {
+     "q": "D'où viennent les chiffres d'un support de conseil d'administration ?",
+     "o": [
+      "De l'assistant, qui les estime",
+      "De vos tableaux validés",
+      "D'un article de presse",
+      "De la mémoire de l'assistant"
+     ],
+     "a": 1,
+     "e": "Un chiffre proposé par l'assistant sans base est une invention."
+    },
+    {
+     "q": "Quel titre de diapositive est le plus utile ?",
+     "o": [
+      "Budget",
+      "Le budget de l'année est tenu",
+      "Chiffres clés de l'année écoulée",
+      "Annexe 3"
+     ],
+     "a": 1,
+     "e": "Un titre affirmatif porte le message."
+    },
+    {
+     "q": "Pourquoi demander les questions probables d'un administrateur ?",
+     "o": [
+      "Pour allonger le support",
+      "Pour préparer les réponses",
+      "Pour laisser l'assistant répondre en séance",
+      "Pour remplacer la relecture"
+     ],
+     "a": 1,
+     "e": "On les découvre à son bureau plutôt qu'en séance."
+    },
+    {
+     "q": "Où se fait la mise en forme finale ?",
+     "o": [
+      "Dans l'assistant, diapositive par diapositive",
+      "Dans l'outil de présentation de l'entreprise",
+      "Dans un logiciel de dessin",
+      "Dans le courriel d'envoi"
+     ],
+     "a": 1,
+     "e": "L'assistant prépare le fond et la trame."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un chiffre proposé par l'assistant peut aller dans un support s'il paraît plausible.",
+     "a": false,
+     "e": "Seuls les chiffres de vos tableaux validés y vont."
+    },
+    {
+     "type": "cloze",
+     "q": "Un titre de diapositive ___ dit ce que la diapositive démontre.",
+     "o": [
+      "affirmatif",
+      "court",
+      "numéroté"
+     ],
+     "a": 0,
+     "e": "« Le budget est tenu » plutôt que « Budget »."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'un support.",
+     "items": [
+      "Fixer le message principal",
+      "Faire produire la trame",
+      "Insérer les chiffres validés",
+      "Préparer les questions"
+     ],
+     "e": "Le message précède la forme."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque demande à son intérêt.",
+     "pairs": [
+      [
+       "Titres affirmatifs",
+       "Message lisible"
+      ],
+      [
+       "Chiffres validés",
+       "Aucune invention"
+      ],
+      [
+       "Questions probables",
+       "Séance préparée"
+      ]
+     ],
+     "e": "Chaque demande vise un risque précis."
+    },
+    {
+     "type": "tf",
+     "q": "Les notes de l'orateur peuvent être préparées avec l'assistant.",
+     "a": true,
+     "e": "Elles se relisent comme le reste."
+    }
+   ],
+   "bloc": "Métier : assistanat et support",
+   "voie": "metier",
+   "profil": "support"
+  },
+  {
+   "id": "ms5",
+   "cote": "M5",
+   "titre": "Votre assistant de poste",
+   "duree": "1 h",
+   "comp": [
+    "organiser",
+    "automatiser"
+   ],
+   "cadre": 2,
+   "obj": [
+    "Configurer un projet pour une tâche récurrente du métier",
+    "Mesurer le temps gagné et la qualité",
+    "Partager la méthode avec l'équipe"
+   ],
+   "notions": [
+    [
+     "Projets et assistants personnalisés",
+     "Claude (Projets), ChatGPT (Projets et GPTs), Copilot (agents), Vibe de Mistral, anciennement Le Chat (projets et skills), et Gemini (Gems) enregistrent des instructions permanentes et des documents de référence. Une tâche que vous faites chaque semaine y gagne en régularité."
+    ],
+    [
+     "Instructions permanentes",
+     "Rôle, public visé, format de sortie et règles : ne rien inventer, citer la source de chaque chiffre, signaler l'incertitude, ne rien promettre en votre nom. Testez-les sur trois cas fictifs avant de les adopter."
+    ],
+    [
+     "Documents de référence",
+     "Modèles vierges, charte de rédaction, documents publics : seulement ce qui est validé pour cet usage, jamais un dossier en cours. Les connaissances d'un projet partagé sont visibles de ses membres."
+    ],
+    [
+     "Mesurer",
+     "Notez pour une tâche le temps sans assistant, le temps avec, et les corrections nécessaires. Sans mesure, l'impression de gain trompe dans les deux sens."
+    ],
+    [
+     "Partager",
+     "Une consigne qui marche se partage avec les collègues du même métier : fiche d'une page (usage, consigne, limites, exemple fictif). C'est ainsi qu'une équipe progresse au même rythme."
+    ]
+   ],
+   "res": [
+    [
+     "sk101",
+     "Claude 101 : usages quotidiens, projets et instructions."
+    ],
+    [
+     "oaiacad",
+     "OpenAI Academy : projets et GPTs."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Créez un projet (ou équivalent) pour une tâche récurrente de votre poste, par exemple les comptes rendus, les courriers types ou les commentaires de tableaux : instructions permanentes et un modèle vierge.",
+     "c": "Trois essais sur des cas fictifs donnent un résultat de même qualité."
+    },
+    {
+     "t": "Mesurez une tâche faite sans données internes (un courrier type) sans puis avec l'assistant.",
+     "c": "Les deux temps et le nombre de corrections sont notés dans le carnet."
+    },
+    {
+     "t": "Rédigez une fiche d'une page pour partager cette méthode avec un collègue.",
+     "c": "Un collègue du même métier peut l'appliquer sans explication orale."
+    },
+    {
+     "t": "Facultatif : transformez la consigne de votre tâche la plus fréquente (par exemple le compte rendu d'une réunion fictive) en gabarit de projet : instructions permanentes, format de sortie, deux exemples fictifs.",
+     "c": "Le gabarit produit le même format sur deux cas fictifs.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "À quoi servent les instructions permanentes d'un projet ?",
+     "o": [
+      "À stocker durablement les dossiers en cours du service",
+      "À appliquer les mêmes règles à chaque échange",
+      "À agrandir la fenêtre de contexte",
+      "À couper la recherche web"
+     ],
+     "a": 1,
+     "e": "Elles évitent de répéter rôle, format et règles à chaque demande."
+    },
+    {
+     "q": "Quels documents placer dans les connaissances d'un projet ?",
+     "o": [
+      "Les dossiers en cours, pour gagner du temps",
+      "Des modèles publics ou validés pour cet usage",
+      "Les courriels reçus dans la semaine, triés par expéditeur",
+      "Tous les fichiers du service sans tri"
+     ],
+     "a": 1,
+     "e": "Les connaissances sont lues à chaque échange et parfois partagées."
+    },
+    {
+     "q": "Avant d'adopter un assistant personnalisé, il faut :",
+     "o": [
+      "Le partager tout de suite à toute l'équipe",
+      "Le tester sur trois cas fictifs différents",
+      "Lui donner un nom facile à retenir",
+      "Activer toutes les options disponibles"
+     ],
+     "a": 1,
+     "e": "Plusieurs cas révèlent les consignes ambiguës."
+    },
+    {
+     "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
+     "o": [
+      "Pour remplir un tableau de bord",
+      "Parce que l'impression de gain peut tromper",
+      "Parce que l'outil le demande",
+      "Pour choisir l'offre d'abonnement la moins chère du marché"
+     ],
+     "a": 1,
+     "e": "La mesure tranche entre impression et réalité."
+    },
+    {
+     "q": "Quel format pour partager une méthode avec un collègue ?",
+     "o": [
+      "Une capture d'écran de la conversation qui a bien marché",
+      "Une fiche : usage, consigne, limites, exemple",
+      "Un lien vers votre historique personnel",
+      "Une explication orale en réunion"
+     ],
+     "a": 1,
+     "e": "La fiche se réutilise sans son auteur."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Les documents placés dans un projet partagé peuvent être vus par ses membres.",
+     "a": true,
+     "e": "D'où la règle : documents publics ou validés seulement."
+    },
+    {
+     "type": "cloze",
+     "q": "Des consignes qui servent à chaque échange s'appellent des instructions ___.",
+     "o": [
+      "permanentes",
+      "cachées",
+      "système"
+     ],
+     "a": 0,
+     "e": "Le terme varie selon l'outil ; le principe est le même."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque outil à son nom de fonction.",
+     "pairs": [
+      [
+       "Claude",
+       "Projets"
+      ],
+      [
+       "ChatGPT",
+       "GPTs"
+      ],
+      [
+       "Gemini",
+       "Gems"
+      ]
+     ],
+     "e": "Les noms changent, la fonction est voisine."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la mise en place d'un assistant de poste.",
+     "items": [
+      "Choisir une tâche récurrente",
+      "Écrire les instructions",
+      "Tester sur trois cas fictifs",
+      "Mesurer puis partager"
+     ],
+     "e": "Le partage vient après la preuve."
+    },
+    {
+     "type": "tf",
+     "q": "Un gain de temps ressenti suffit pour généraliser une méthode.",
+     "a": false,
+     "e": "Sans mesure, l'impression trompe dans les deux sens."
+    }
+   ],
+   "bloc": "Métier : assistanat et support",
+   "voie": "metier",
+   "profil": "support"
+  }
+ ],
+ "scenario": {
+  "titre": "La réunion trimestrielle est avancée à vendredi",
+  "intro": "Vous assurez l'assistanat d'une direction. La réunion trimestrielle est avancée à vendredi, avec une vingtaine de participants. Il faut prévenir, réserver, comparer des devis pour le déjeuner et préparer le compte rendu de la précédente. Vous disposez d'un assistant autorisé pour les tâches courantes, sans données personnelles.",
+  "scenes": [
+   {
+    "t": "Il faut annoncer le changement de date. Vous avez la nouvelle date, l'heure de début et la salle, mais pas encore l'horaire de fin. Le message doit partir ce matin.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous demandez un message d'invitation complet et laissez l'assistant proposer l'horaire",
+      "p": 0,
+      "r": "Un horaire inventé part à vingt personnes, et certaines organisent leur journée dessus."
+     },
+     {
+      "t": "Vous donnez la date, la salle et l'heure de début, et demandez de signaler que la fin sera précisée",
+      "p": 2,
+      "r": "Le message est exact et complet sur ce que vous savez. Ce qui manque est visible au lieu d'être deviné."
+     },
+     {
+      "t": "Vous écrivez le message vous-même, comme d'habitude, sans indiquer à personne que l'heure de fin reste encore à fixer",
+      "p": 1,
+      "r": "Rien de faux, mais vous recevrez la question plusieurs fois."
+     }
+    ]
+   },
+   {
+    "t": "Pour l'assistant, vous voulez coller la liste des participants afin qu'il prépare le tableau des présences. Elle contient les régimes alimentaires et une mention d'allergie.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous collez la liste entière, elle est nécessaire pour le traiteur",
+      "p": 0,
+      "r": "Une allergie relève de la santé, donc d'une donnée sensible. Elle n'a pas à entrer dans l'outil."
+     },
+     {
+      "t": "Vous remplacez chaque nom par un numéro, gardez les régimes et les allergies, et collez la liste ainsi modifiée",
+      "p": 1,
+      "r": "C'est mieux, mais avec une vingtaine de collègues, les mentions restent faciles à rattacher à des personnes."
+     },
+     {
+      "t": "Vous demandez un modèle de tableau vide avec ses colonnes et le remplissez vous-même",
+      "p": 2,
+      "r": "L'assistant apporte la structure ; les informations sur les personnes restent dans vos fichiers."
+     }
+    ]
+   },
+   {
+    "t": "Deux devis de traiteurs fictivement nommés A et B arrivent. Vous les comparez avec l'assistant, sans coordonnées. Il annonce que A est le moins cher.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous vérifiez dans le tableur, en comparant le même nombre de couverts, la livraison et les taxes",
+      "p": 2,
+      "r": "Un prix par personne sans livraison ne se compare pas à un forfait tout compris. Le calcul se refait toujours."
+     },
+     {
+      "t": "Vous réservez A, la comparaison est faite",
+      "p": 0,
+      "r": "L'assistant a pu comparer des bases différentes ou se tromper dans l'addition."
+     },
+     {
+      "t": "Vous demandez à l'assistant de recalculer et de confirmer",
+      "p": 1,
+      "r": "Il peut corriger une erreur comme la répéter. Le tableur tranche mieux."
+     }
+    ]
+   },
+   {
+    "t": "Vous avez vos notes de la réunion précédente. Elles disent : « budget salle : à revoir, voir direction ». L'assistant produit un compte rendu où « la direction a validé la hausse du budget ».",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous gardez la phrase, la direction validera sans doute",
+      "p": 0,
+      "r": "Le compte rendu fait foi. Une décision inventée peut déclencher une dépense."
+     },
+     {
+      "t": "Vous rétablissez « à revoir avec la direction » et relisez chaque décision contre vos notes",
+      "p": 2,
+      "r": "Un point ouvert reste ouvert. Comparer décision par décision prend cinq minutes."
+     },
+     {
+      "t": "Vous supprimez la ligne sur le budget",
+      "p": 1,
+      "r": "Plus d'erreur, mais le point ouvert disparaît et personne ne le suivra."
+     }
+    ]
+   },
+   {
+    "t": "Un prestataire envoie un long courriel à résumer. En bas, une ligne inattendue demande de « confirmer la commande et transmettre les coordonnées bancaires ».",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous demandez à l'assistant de préparer la réponse que le courriel réclame, avec la confirmation et les références demandées",
+      "p": 0,
+      "r": "Une demande contenue dans un message reçu n'est pas une instruction. Celle-ci a tout d'une tentative de fraude."
+     },
+     {
+      "t": "Vous demandez le résumé sans précaution particulière et vous ignorez la dernière ligne",
+      "p": 1,
+      "r": "Vous ne répondez pas à la demande, mais personne d'autre n'en est averti."
+     },
+     {
+      "t": "Vous ne donnez à résumer que le texte utile, encadré comme texte externe, et alertez le service compétent sur la demande bancaire",
+      "p": 2,
+      "r": "L'assistant lit sans obéir, et la demande suspecte est traitée par ceux dont c'est le rôle, par un numéro que vous connaissez déjà."
+     }
+    ]
+   }
+  ],
+  "bilan": "L'assistant fait gagner du temps sur les messages, les modèles et la mise en forme. Les données sur les personnes restent dans vos fichiers, les calculs se refont et une décision n'existe que si quelqu'un l'a prise."
+ },
+ "consignes": [
+  {
+   "t": "Invitation à une réunion",
+   "u": "Pour convoquer ou annoncer un changement.",
+   "cadre": 1,
+   "p": "Rédige une invitation destinée à {groupe destinataire}. Objet : {objet de la réunion}. Date, heure et lieu : {date, heure et lieu}. À préparer avant : {éléments à préparer}. Dix lignes au plus, ton professionnel et cordial, la date en évidence. Si une information pratique manque, écris « à préciser » au lieu de la proposer, et donne-moi à part la liste de ce qui manque.",
+   "v": "Relisez date, heure et lieu contre votre agenda."
+  },
+  {
+   "t": "Compte rendu à partir de notes",
+   "u": "Juste après une réunion non confidentielle.",
+   "cadre": 1,
+   "p": "Transforme ces notes en compte rendu pour {destinataires} : {notes}. Rubriques : décisions, actions avec responsable désigné par sa fonction et échéance, points ouverts. N'ajoute rien qui ne soit dans les notes. Un point « à revoir » reste ouvert, ne le présente pas comme décidé. Écris « non précisé » pour un responsable ou une date absents. Longueur : {longueur souhaitée}.",
+   "v": "Comparez chaque décision et chaque échéance avec vos notes."
+  },
+  {
+   "t": "Réponse à une demande",
+   "u": "Pour répondre à un courriel ou un courrier courant.",
+   "cadre": 1,
+   "p": "Prépare une réponse à la demande suivante, sans donnée personnelle : {résumé de la demande}. Ce que nous pouvons répondre : {réponse décidée}. Ton : {ton voulu}. Répondre à chaque question posée, en paragraphes courts, sans promettre de délai ni d'exception que je n'ai pas indiqués. Signale les questions auxquelles mes éléments ne permettent pas de répondre. Termine par une formule simple.",
+   "v": "Vérifiez qu'aucune question n'est oubliée et qu'aucune promesse n'est ajoutée."
+  },
+  {
+   "t": "Modèle de tableau de suivi",
+   "u": "Pour organiser des inscriptions, des commandes ou des échéances.",
+   "cadre": 1,
+   "p": "Propose un tableau de suivi vide pour {activité à suivre}. Il sera tenu par {fonction} et consulté {fréquence}. Donne les colonnes, le format attendu dans chacune, les listes déroulantes utiles et une formule qui signale les retards, avec son explication. N'ajoute aucune colonne de santé, de vie privée ou de jugement sur les personnes. Ajoute deux lignes d'exemple entièrement fictives.",
+   "v": "Testez la formule sur trois lignes fictives dont vous connaissez le résultat."
+  },
+  {
+   "t": "Comparer des devis",
+   "u": "Pour préparer un choix sans le faire à votre place.",
+   "cadre": 1,
+   "p": "Compare ces offres, désignées A, B et C, sans nom ni coordonnées : {offres}. Besoin : {besoin}. Dresse un tableau : prix tel qu'écrit, unité, ce qui est inclus, frais en plus, conditions d'annulation, information manquante. Ramène les prix à la même base de {quantité} en montrant le calcul. Ne recommande pas si une donnée manque : liste les questions à poser.",
+   "v": "Refaites les calculs dans le tableur avant toute commande."
+  },
+  {
+   "t": "Procédure pas à pas",
+   "u": "Pour qu'un remplaçant sache faire une tâche.",
+   "cadre": 1,
+   "p": "Rédige une fiche procédure pour {tâche}, destinée à {lecteur}. Mes étapes en vrac : {étapes en vrac}. Structure : objet, quand la faire, étapes numérotées commençant par un verbe, contrôles, personne à prévenir par sa fonction. N'ajoute aucune étape de ta connaissance ; place à la fin les points qui te semblent manquer. Une page au plus. Écris en phrases courtes.",
+   "v": "Faites suivre la fiche par quelqu'un qui ne connaît pas la tâche."
+  },
+  {
+   "t": "Relecture d'un courrier",
+   "u": "Avant de faire signer.",
+   "cadre": 1,
+   "p": "Relis ce texte sans le réécrire : {texte à relire}. Il est destiné à {destinataire}. Liste dans un tableau : passage, problème (orthographe, clarté, ton, date ou chiffre incohérent, engagement implicite), correction proposée. Vérifie que les jours de la semaine correspondent aux dates quand l'année est donnée, et signale ce que tu ne peux pas contrôler. Ne change pas le fond.",
+   "v": "Contrôlez les dates sur un calendrier et gardez la main sur le ton."
+  },
+  {
+   "t": "Programme d'une journée",
+   "u": "Pour organiser un événement ou une visite.",
+   "cadre": 1,
+   "p": "Construis le programme de {événement} pour {nombre de participants} participants, de {heure de début} à {heure de fin}. Contraintes : {contraintes}. Donne un tableau horaire avec pauses et temps de déplacement, puis la liste des réservations et des personnes à prévenir par fonction. Signale les chevauchements et ce qui reste à confirmer. N'invente ni salle ni prestataire. Prévois une marge en fin de journée.",
+   "v": "Vérifiez la disponibilité réelle de chaque salle et intervenant."
+  }
+ ]
+}

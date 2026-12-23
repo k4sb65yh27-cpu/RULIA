@@ -16,7 +16,7 @@ export default defineConfig({
         id: "./",
         name: "RULIA",
         short_name: "RULIA",
-        description: "Auto-formation à l'usage des assistants d'IA : leçons courtes, révision espacée, défis du jour.",
+        description: "Auto-formation à l'usage des assistants d'IA : 26 métiers, leçons courtes, mises en situation, révision espacée.",
         lang: "fr",
         start_url: "./",
         scope: "./",
@@ -38,5 +38,17 @@ export default defineConfig({
       },
     }),
   ],
+  build: {
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          groups: [
+            { name: "contenu", test: /src\/data\/content\.json/ },
+            { name: "vendor", test: /node_modules/ },
+          ],
+        },
+      },
+    },
+  },
   resolve: { alias: { "@": path.resolve(__dirname, "./src") } },
 })

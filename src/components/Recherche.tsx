@@ -1,0 +1,58 @@
+import { useMemo, useState } from "react"
+import { Overlay } from "@/components/Overlay"
+import { DEFAUT, GLOSS, PROFIL, VIS, consignesOf, type Step } from "@/lib/content"
+import { norm } from "@/lib/atelier"
+
+export type Cible = { t: "etape"; step: Step } | { t: "gloss"; q: string } | { t: "consigne"; q: string }
+type R = { cle: string; genre: string; titre: string; extrait: string; score: number; cible: Cible }
+
+function extrait(txt: string, m: string) {
+  const i = norm(txt).indexOf(m)
+  if (i < 60) return txt.slice(0, 130) + (txt.length > 130 ? "…" : "")
+  return "…" + txt.slice(Math.max(0, i - 50), i + 80) + "…"
+}
+
+/** Recherche dans les étapes, les notions, le glossaire et les consignes du métier. Tous les mots saisis doivent être présents. */
+export function Recherche({ onPick, onClose }: { onPick: (c: Cible) => void; onClose: () => void }) {
+  const [q, setQ] = useState("")
+  const base = useMemo(() => {
+    const l: (Omit<R, "score" | "extrait"> & { corps: string })[] = []
+    for (const s of VIS) {
+      l.push({ cle: s.id, genre: `Étape ${s.cote}`, titre: s.titre, corps: s.obj.join(". "), cible: { t: "etape", step: s } })
+      for (const [t, d] of s.notions) l.push({ cle: `${s.id}:${t}`, genre: `Notion · ${s.cote}`, titre: t, corps: d.replace(/<\/?pre>/g, ""), cible: { t: "etape", step: s } })
+    }
+    for (const g of GLOSS) l.push({ cle: `g:${g.t}`, genre: "Glossaire", titre: g.t, corps: g.d, cible: { t: "gloss", q: g.t } })
+    for (const c of consignesOf(PROFIL || DEFAUT)) l.push({ cle: `c:${c.t}`, genre: "Consigne prête", titre: c.t, corps: `${c.u} ${c.p}`, cible: { t: "consigne", q: c.t } })
+    return l.map((x) => ({ ...x, nt: norm(x.titre), nc: norm(x.corps) }))
+  }, [])
+  const mots = norm(q.trim()).split(/\s+/).filter((m) => m.length > 1)
+  const res: R[] = !mots.length
+    ? []
+    : base
+        .filter((x) => mots.every((m) => x.nt.includes(m) || x.nc.includes(m)))
+        .map((x) => ({ ...x, extrait: extrait(x.corps, mots.find((m) => x.nc.includes(m)) ?? mots[0]), score: mots.reduce((a, m) => a + (x.nt.startsWith(m) ? 4 : x.nt.includes(m) ? 3 : 1), 0) }))
+        .sort((a, b) => b.score - a.score)
+        .slice(0, 40)
+  return (
+    <Overlay titre="Rechercher" onBack={onClose}>
+      <label className="grid gap-1 text-sm font-extrabold">
+        Un mot, une notion, une tâche
+        <input type="search" autoFocus value={q} onChange={(e) => setQ(e.target.value)} placeholder="tableau, hallucination, compte rendu…" className="min-h-13 rounded-xl border-2 border-line bg-card px-3 text-base font-semibold" />
+      </label>
+      <p className="mt-3 text-sm text-muted-foreground" aria-live="polite">{mots.length ? (res.length ? `${res.length}${res.length === 40 ? " premiers" : ""} résultat${res.length > 1 ? "s" : ""}` : "Aucun résultat. Essayez un seul mot, au singulier.") : "La recherche couvre les étapes, le glossaire et les consignes de votre métier."}</p>
+      <ul className="mt-2 grid gap-2">
+        {res.map((r) => (
+          <li key={r.cle}>
+            <button type="button" className="tile items-start" onClick={() => onPick(r.cible)}>
+              <span className="min-w-0">
+                <span className="block text-xs font-bold text-muted-foreground">{r.genre}</span>
+                <span className="block font-black">{r.titre}</span>
+                <span className="mt-0.5 block text-sm font-semibold opacity-80">{r.extrait}</span>
+              </span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </Overlay>
+  )
+}

@@ -19,6 +19,8 @@ import {
   today,
   useStore,
 } from "@/lib/store"
+import { useFocusEcran } from "@/components/Overlay"
+import { Ecouter } from "@/components/Ecouter"
 import { sfx } from "@/lib/sound"
 import { SessionEnd, type Summary } from "./SessionEnd"
 
@@ -27,10 +29,11 @@ type UI =
   | { t: "tf"; sel: boolean | null }
   | { t: "choice"; order: number[]; sel: number | null }
   | { t: "order"; pool: number[]; picked: number[] }
+  | { t: "spot"; sel: number | null }
   | { t: "match"; right: number[]; pairs: Record<number, number>; selL: number | null }
 
 const range = (n: number) => Array.from({ length: n }, (_, i) => i)
-function prepare(it: Item): UI {
+export function prepare(it: Item): UI {
   if (it.type === "mcq" || it.type === "cloze") return { t: "choice", order: shuffle(range(it.o.length)), sel: null }
   if (it.type === "tf") return { t: "tf", sel: null }
   if (it.type === "order") {
@@ -39,40 +42,52 @@ function prepare(it: Item): UI {
     return { t: "order", pool: p, picked: [] }
   }
   if (it.type === "match") return { t: "match", right: shuffle(range(it.pairs.length)), pairs: {}, selL: null }
+  if (it.type === "spot") return { t: "spot", sel: null }
   return { t: "tf", sel: null }
 }
-function ready(it: Item, u: UI) {
+export function ready(it: Item, u: UI) {
   if (u.t === "order" && it.type === "order") return u.picked.length === it.items.length
   if (u.t === "match" && it.type === "match") return Object.keys(u.pairs).length === it.pairs.length
-  if (u.t === "tf" || u.t === "choice") return u.sel !== null
+  if (u.t === "tf" || u.t === "choice" || u.t === "spot") return u.sel !== null
   return false
 }
-function isCorrect(it: Item, u: UI) {
+export function isCorrect(it: Item, u: UI) {
   if (it.type === "order" && u.t === "order") return u.picked.every((v, i) => it.items[v] === it.items[i])
   if (it.type === "match" && u.t === "match") return it.pairs.every((p, l) => it.pairs[u.pairs[l]][1] === p[1])
   if (it.type === "tf" && u.t === "tf") return u.sel === it.a
   if ((it.type === "mcq" || it.type === "cloze") && u.t === "choice") return u.sel === it.a
+  if (it.type === "spot" && u.t === "spot") return u.sel === it.a
   return false
+}
+/* Texte lu à voix haute : la question puis les propositions dans l'ordre affiché. */
+function lecture(it: Item, u: UI) {
+  if (it.type === "spot") return [it.ctx, it.q, ...it.seg].join(". ")
+  if ((it.type === "mcq" || it.type === "cloze") && u.t === "choice") return [it.q, ...u.order.map((o) => it.o[o])].join(". ")
+  if (it.type === "order" && u.t === "order") return [it.q, ...u.pool.map((o) => it.items[o])].join(". ")
+  if (it.type === "match" && u.t === "match") return [it.q, ...it.pairs.map((p) => p[0]), ...u.right.map((r) => it.pairs[r][1])].join(". ")
+  return it.q
 }
 function rightText(it: Item) {
   if (it.type === "tf") return it.a ? "Vrai" : "Faux"
   if (it.type === "order") return it.items.join(" → ")
-  if (it.type === "match") return it.pairs.map((p) => `${p[0]} : ${p[1]}`).join(" ; ")
+  if (it.type === "match") return it.pairs.map((p) => `${p[0]} : ${p[1]}`).join(" ; ")
+  if (it.type === "spot") return `« ${it.seg[it.a]} »`
   return it.o[it.a]
 }
 const KIND: Record<Item["type"], string> = {
-  tf: "Vrai ou faux ?",
+  tf: "Vrai ou faux ?",
   cloze: "Complétez la phrase",
   mcq: "Choisissez la bonne réponse",
   order: "Remettez dans l'ordre",
   match: "Associez les paires",
+  spot: "Repérez le passage à corriger",
 }
-const PRAISE = ["Bien vu !", "Exact !", "Parfait !", "Très juste !", "C'est ça !"]
+const PRAISE = ["Bien vu !", "Exact !", "Parfait !", "Très juste !", "C'est ça !"]
 const AGAIN = ["On la reverra un peu plus tard.", "Pas grave, elle reviendra.", "Notez la réponse, elle reviendra."]
 const LEAVE: Record<Mode, { titre: string; texte: string; rester: string }> = {
-  lesson: { titre: "Quitter la leçon ?", texte: "La leçon ne sera pas comptée et reprendra depuis le début. Les XP déjà gagnés restent acquis.", rester: "Continuer la leçon" },
-  exam: { titre: "Quitter l'examen ?", texte: "L'examen ne sera pas noté. Vous pourrez le repasser quand vous voulez.", rester: "Continuer l'examen" },
-  review: { titre: "Quitter la révision ?", texte: "Les réponses déjà données restent enregistrées ; les autres questions attendront.", rester: "Continuer la révision" },
+  lesson: { titre: "Quitter la leçon ?", texte: "La leçon ne sera pas comptée et reprendra depuis le début. Les XP déjà gagnés restent acquis.", rester: "Continuer la leçon" },
+  exam: { titre: "Quitter l'examen ?", texte: "L'examen ne sera pas noté. Vous pourrez le repasser quand vous voulez.", rester: "Continuer l'examen" },
+  review: { titre: "Quitter la révision ?", texte: "Les réponses déjà données restent enregistrées ; les autres questions attendront.", rester: "Continuer la révision" },
 }
 
 /**
@@ -95,6 +110,8 @@ export function Session({
   onClose: () => void
 }) {
   const root = useStore()
+  const ecran = useRef<HTMLDivElement>(null)
+  useFocusEcran(ecran)
   const reduce = useReducedMotion()
   const [queue, setQueue] = useState<string[]>(() => ids.slice(1))
   const [cur, setCur] = useState<Item>(() => ITEMS[ids[0]])
@@ -270,17 +287,17 @@ export function Session({
   const say = checked
     ? ok
       ? combo >= 3
-        ? `${combo} de suite, continuez !`
+        ? `${combo} de suite, continuez !`
         : praise
       : mode === "exam"
         ? "On passe à la suivante."
         : AGAIN[nonce % AGAIN.length]
-    : [mode === "exam" ? "Examen." : "", /[?!.]$/.test(KIND[cur.type]) ? KIND[cur.type] : `${KIND[cur.type]}.`, tries.current[cur.id] ? "Nouvel essai." : "", lastLife ? "Dernière vie : prenez votre temps." : ""]
+    : [mode === "exam" ? "Examen." : "", /[?!.]$/.test(KIND[cur.type]) ? KIND[cur.type] : `${KIND[cur.type]}.`, tries.current[cur.id] ? "Nouvel essai." : "", lastLife ? "Dernière vie : prenez votre temps." : ""]
         .filter(Boolean)
         .join(" ")
 
   return (
-    <div className="fixed inset-0 z-40 flex flex-col bg-background safe-t">
+    <div ref={ecran} role="dialog" aria-modal="true" aria-label={label} tabIndex={-1} className="fixed inset-0 z-40 flex flex-col bg-background outline-none safe-t">
       <header className="mx-auto flex w-full max-w-2xl items-center gap-3 px-4 pt-4 pb-2">
         <button
           type="button"
@@ -341,6 +358,7 @@ export function Session({
           <p className="bubble mb-2 flex-1 text-[0.95rem] font-extrabold leading-snug" aria-live="polite">
             {say}
           </p>
+          <Ecouter compact cle={`${cur.id}:${nonce}`} texte={lecture(cur, ui)} />
         </div>
         <AnimatePresence mode="wait" initial={false}>
           <motion.div
@@ -392,7 +410,7 @@ export function Session({
                 <div className={`mt-2 text-[0.95rem] leading-snug ${ok ? "text-teal-deep dark:text-[#bfece4]" : "text-ko-deep dark:text-[#f9c8bd]"}`}>
                   {!ok && (
                     <p className="font-extrabold">
-                      Réponse attendue : <span className="font-bold">{rightText(cur)}</span>
+                      Réponse attendue : <span className="font-bold">{rightText(cur)}</span>
                     </p>
                   )}
                   {cur.e && <p className="mt-1 font-semibold">{cur.e}</p>}
@@ -441,7 +459,7 @@ export function Session({
   )
 }
 
-function Question({ it, ui, checked }: { it: Item; ui: UI; checked: boolean }) {
+export function Question({ it, ui, checked }: { it: Item; ui: UI; checked: boolean }) {
   if (it.type === "cloze" && ui.t === "choice") {
     const parts = it.q.split(/_{2,}/)
     const filled = ui.sel !== null
@@ -463,7 +481,7 @@ function Question({ it, ui, checked }: { it: Item; ui: UI; checked: boolean }) {
   return <h2 className={`mt-3 font-serif text-[1.4rem] leading-[1.35] font-semibold text-balance ${hang(it.q) ?? ""}`}>{it.q}</h2>
 }
 
-function Answers({ it, ui, setUi, checked }: { it: Item; ui: UI; setUi: (u: UI) => void; checked: boolean }) {
+export function Answers({ it, ui, setUi, checked }: { it: Item; ui: UI; setUi: (u: UI) => void; checked: boolean }) {
   const state = (sel: boolean, right: boolean) => (checked ? (right ? "good" : sel ? "bad" : undefined) : sel ? "sel" : undefined)
   const pick = (u: UI) => {
     sfx.tap()
@@ -508,6 +526,22 @@ function Answers({ it, ui, setUi, checked }: { it: Item; ui: UI; setUi: (u: UI) 
             <span className={hang(it.o[oi])}>{it.o[oi]}</span>
           </button>
         ))}
+      </div>
+    )
+
+  if (it.type === "spot" && ui.t === "spot")
+    return (
+      <div className="mt-4">
+        <p className="rounded-xl bg-secondary p-3 text-[0.95rem]">
+          <span className="font-extrabold">Vous savez que :</span> {it.ctx}
+        </p>
+        <div className="mt-4 grid gap-2" role="group" aria-label="Passages de la réponse">
+          {it.seg.map((x, k) => (
+            <button key={k} type="button" data-key={k + 1} disabled={checked} aria-pressed={ui.sel === k} data-state={state(ui.sel === k, it.a === k)} onClick={() => pick({ ...ui, sel: k })} className="tile min-h-12 font-serif text-[1.05rem] font-semibold">
+              {x}
+            </button>
+          ))}
+        </div>
       </div>
     )
 

@@ -1,11 +1,11 @@
 // Parcours complet à 375 px : captures et contrôles (débordement horizontal, erreurs console).
 const { chromium } = require('playwright');
+const choisirMetier = require('./metier.cjs');
 const out = process.argv[2], url = process.argv[3], scheme = process.argv[4] || 'light', profil = process.argv[5] || 'support';
 // Premier lancement : choix du métier puis de l'assistant (profil en dernier argument, « support » par défaut).
 async function onboarding(p, profil) {
-  const noms = { juriste: 'Juriste', cdt: 'Chargé de transfert', brevet: 'Ingénieur brevet', support: 'Fonctions support et direction' };
   if (!(await p.getByRole('radiogroup', { name: 'Votre métier' }).count())) return;
-  await p.getByRole('radio', { name: new RegExp(noms[profil]) }).click();
+  await choisirMetier(p, profil);
   await p.getByRole('button', { name: 'Continuer', exact: true }).click();
   await p.waitForTimeout(400);
   await p.getByRole('radio', { name: 'Claude', exact: true }).click();
@@ -70,10 +70,10 @@ async function onboarding(p, profil) {
   await p.getByRole('button', { name: 'Continuer', exact: true }).click();
   await p.waitForTimeout(600);
   await snap('08_home_progress');
-  for (const [t, n] of [['Réviser', '09_review'], ['Glossaire', '10_gloss'], ['Profil', '11_profile']]) {
+  for (const [t, n] of [["S'exercer", '09_review'], ['Ressources', '10_gloss'], ['Profil', '11_profile']]) {
     await p.getByRole('navigation').getByRole('button', { name: t }).click(); await snap(n);
   }
-  await p.getByRole('navigation').getByRole('button', { name: 'Glossaire' }).click();
+  await p.getByRole('navigation').getByRole('button', { name: 'Ressources' }).click(); await p.getByRole('button', { name: 'Glossaire', exact: true }).click();
   await p.locator('[aria-pressed]').first().click(); await snap('12_gloss_flip');
   await p.getByRole('navigation').getByRole('button', { name: 'Parcours' }).click();
   await p.waitForTimeout(500);
@@ -86,7 +86,7 @@ async function onboarding(p, profil) {
   await p.getByRole('button', { name: /Étape E2 / }).first().click(); await snap('17_guide_e2');
   await p.evaluate(() => document.querySelector('.z-30').scrollTo(0, 99999)); await snap('18_guide_tuteur');
   await p.getByRole('button', { name: 'Revenir au parcours' }).click(); await p.waitForTimeout(400);
-  await p.getByRole('navigation').getByRole('button', { name: 'Réviser' }).click();
+  await p.getByRole('navigation').getByRole('button', { name: "S'exercer" }).click();
   await p.screenshot({ path: `${out}/${scheme}_19_review_full.png`, fullPage: true });
   await p.getByRole('navigation').getByRole('button', { name: 'Profil' }).click();
   await p.waitForTimeout(400);

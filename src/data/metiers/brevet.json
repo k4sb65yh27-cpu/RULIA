@@ -1,0 +1,1062 @@
+{
+ "steps": [
+  {
+   "id": "mb1",
+   "cote": "M1",
+   "titre": "Expliquer un document publié avec l'IA",
+   "duree": "40 min",
+   "comp": [
+    "produire",
+    "formuler"
+   ],
+   "cadre": 2,
+   "obj": [
+    "Faire résumer un document publié pour un lecteur précis",
+    "Faire reformuler un passage technique sans en changer le sens",
+    "Garder pour soi toute appréciation de fond"
+   ],
+   "notions": [
+    [
+     "Le contexte d'abord",
+     "L'assistant ne connaît ni votre structure, ni votre interlocuteur, ni votre objectif. Donnez-les en tête de demande : le lecteur (chargé de transfert, chercheur, direction), ce qu'il doit comprendre, la longueur et ce qui doit absolument figurer. Une demande nue produit un texte générique qu'il faudra tout réécrire."
+    ],
+    [
+     "Résumer pour quelqu'un",
+     "Un même document donne des résumés très différents selon le lecteur. Demandez-en deux, pour deux lecteurs, et comparez : vous verrez ce que la consigne change."
+    ],
+    [
+     "Ce que l'assistant ne tranche pas",
+     "Ajoutez à la consigne « sans avis sur la portée ni sur la validité » : l'assistant ajoute volontiers une appréciation. Ces appréciations restent celles de l'ingénieur brevet."
+    ],
+    [
+     "Exiger les citations",
+     "Pour toute extraction ou comparaison, demandez un tableau avec le passage exact pour chaque ligne. Vous vérifiez alors en quelques secondes, ligne par ligne, au lieu de relire tout le document."
+    ],
+    [
+     "Données fictives ou publiques",
+     "Dans un outil non validé par l'entreprise, on travaille sur des documents publics ou sur des versions fictives de même structure. Un projet de demande, une description reçue d'un inventeur ou un document non publié ne va pas dans l'assistant, même sans les noms."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Cours AI Fluency : décrire la tâche, le ton et le format, puis évaluer la réponse."
+    ],
+    [
+     "espacenet",
+     "Espacenet : documents publiés pour s'exercer."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Choisissez un brevet publié dans un domaine que vous connaissez. Faites-en produire deux résumés de dix lignes : pour un chargé de transfert, puis pour la direction.",
+     "c": "Vous savez ce que la consigne de lecteur a changé ; les deux résumés ont été comparés au texte."
+    },
+    {
+     "t": "Faites reformuler un passage technique en langage courant, avec la citation de chaque phrase d'origine.",
+     "c": "Chaque reformulation a été vérifiée contre sa citation."
+    },
+    {
+     "t": "Facultatif : faites rédiger un courriel fictif de demande de compléments à un inventeur imaginaire.",
+     "c": "Chaque question du courriel appelle une réponse précise.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Sur quel document s'exercer à résumer avec l'assistant ?",
+     "o": [
+      "Un projet de demande avant dépôt",
+      "Un document publié, copié depuis une base officielle",
+      "La description reçue d'un inventeur, sans le nom des inventeurs",
+      "Un rapport interne non publié"
+     ],
+     "a": 1,
+     "e": "Un document publié est public."
+    },
+    {
+     "q": "Qu'est-ce qui change le plus un résumé produit par l'assistant ?",
+     "o": [
+      "La police du document source",
+      "Le lecteur indiqué dans la consigne",
+      "La longueur et la langue du document source",
+      "L'heure de la demande"
+     ],
+     "a": 1,
+     "e": "Le lecteur décide de ce qui est retenu."
+    },
+    {
+     "q": "L'assistant ajoute « ce brevet semble solide ». Que faire ?",
+     "o": [
+      "Le garder, c'est rassurant pour le lecteur non spécialiste",
+      "Le retirer et préciser la limite dans la consigne",
+      "Le remplacer par « très solide »",
+      "Lui demander un pourcentage"
+     ],
+     "a": 1,
+     "e": "L'appréciation de fond reste la vôtre."
+    },
+    {
+     "q": "Pourquoi demander la citation de chaque phrase reformulée ?",
+     "o": [
+      "Pour allonger le texte",
+      "Pour vérifier que le sens n'a pas changé",
+      "Pour respecter la mise en page du document d'origine",
+      "Pour traduire plus vite"
+     ],
+     "a": 1,
+     "e": "La citation rend la vérification rapide."
+    },
+    {
+     "q": "Avant d'envoyer un résumé à la direction, la vérification prioritaire porte sur :",
+     "o": [
+      "La présence d'une formule de politesse adaptée à la direction",
+      "La fidélité au document et l'absence d'avis ajouté",
+      "La longueur des phrases",
+      "Le nombre de paragraphes"
+     ],
+     "a": 1,
+     "e": "C'est là que l'assistant peut dériver."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Une description d'invention reçue d'un inventeur peut aller dans un outil grand public si elle est courte.",
+     "a": false,
+     "e": "Ce qui n'est pas publié reste hors de l'outil."
+    },
+    {
+     "type": "cloze",
+     "q": "Pour vérifier une reformulation, exigez la ___ de chaque phrase d'origine.",
+     "o": [
+      "citation",
+      "traduction",
+      "date"
+     ],
+     "a": 0,
+     "e": "La comparaison se fait alors en quelques secondes."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque lecteur à la consigne adaptée.",
+     "pairs": [
+      [
+       "Chargé de transfert",
+       "Problème, solution, applications"
+      ],
+      [
+       "Direction",
+       "Enjeu en trois lignes"
+      ],
+      [
+       "Chercheur",
+       "Lien avec ses travaux"
+      ]
+     ],
+     "e": "Le lecteur décide du contenu."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'un résumé fiable.",
+     "items": [
+      "Copier le document publié",
+      "Indiquer lecteur et limites",
+      "Faire résumer avec citations",
+      "Vérifier contre le texte"
+     ],
+     "e": "La vérification clôt l'exercice."
+    },
+    {
+     "type": "tf",
+     "q": "Préciser « sans avis sur la validité » évite que l'assistant n'ajoute une appréciation.",
+     "a": true,
+     "e": "Il en ajoute volontiers sans consigne contraire."
+    }
+   ],
+   "bloc": "Métier : ingénieur brevet",
+   "voie": "metier",
+   "profil": "brevet"
+  },
+  {
+   "id": "mb2",
+   "cote": "M2",
+   "titre": "Extraire et comparer avec citations",
+   "duree": "50 min",
+   "comp": [
+    "produire",
+    "verifier"
+   ],
+   "cadre": 2,
+   "obj": [
+    "Faire extraire des informations d'un document publié dans un tableau",
+    "Faire comparer deux documents publiés",
+    "Contrôler vite ce que l'assistant a produit"
+   ],
+   "notions": [
+    [
+     "Exiger les citations",
+     "Pour toute extraction ou comparaison, demandez un tableau avec le passage exact pour chaque ligne. Vous vérifiez alors en quelques secondes, ligne par ligne, au lieu de relire tout le document."
+    ],
+    [
+     "La valeur « non mentionné »",
+     "Demandez des champs précis et la valeur « non mentionné » quand l'information manque. Sans cette consigne, l'assistant risque de combler le vide avec une valeur plausible."
+    ],
+    [
+     "Demander ce qui manque",
+     "Demandez aussi ce qui n'y est pas : l'information absente, la rubrique oubliée, la question laissée sans réponse. Une absence ne se voit pas à la lecture rapide."
+    ],
+    [
+     "Recouper au hasard",
+     "Contrôlez au moins trois lignes du tableau sur le texte, choisies au hasard. Un mot remplacé par un synonyme peut changer le sens d'une phrase technique."
+    ],
+    [
+     "Données fictives ou publiques",
+     "Dans un outil non validé par l'entreprise, on travaille sur des documents publics ou sur des versions fictives de même structure. Un document non publié ou un projet en cours ne va pas dans l'assistant, même sans les noms."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Cours AI Fluency : décrire la tâche, le ton et le format, puis évaluer la réponse."
+    ],
+    [
+     "espacenet",
+     "Espacenet : documents publiés pour s'exercer."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Sur un document publié, faites extraire dans un tableau des champs de votre choix, avec citation et « non mentionné » si absent.",
+     "c": "Trois lignes ont été vérifiées sur le texte ; les écarts sont notés."
+    },
+    {
+     "t": "Faites comparer deux documents publiés du même domaine, ligne par ligne, avec citations.",
+     "c": "Au moins une différence relevée a été confirmée par votre lecture."
+    },
+    {
+     "t": "Demandez ce qui figure dans l'un et pas dans l'autre.",
+     "c": "Au moins une absence est confirmée par votre lecture."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Pourquoi exiger la citation exacte dans un tableau d'extraction ?",
+     "o": [
+      "Pour allonger le tableau",
+      "Pour vérifier chaque ligne sur le texte",
+      "Parce que l'assistant ne sait pas résumer",
+      "Pour respecter la mise en page"
+     ],
+     "a": 1,
+     "e": "La citation rend le contrôle rapide."
+    },
+    {
+     "q": "Le document ne contient pas un des champs demandés. Que prévoir dans la consigne ?",
+     "o": [
+      "Rien, l'assistant le verra",
+      "La valeur « non mentionné » si absent",
+      "De le déduire du reste du texte, sans le signaler",
+      "De retirer ce champ du tableau"
+     ],
+     "a": 1,
+     "e": "Sinon l'assistant risque de deviner."
+    },
+    {
+     "q": "Quelle question fait apparaître ce que la lecture rapide manque ?",
+     "o": [
+      "Résume ces deux documents",
+      "Qu'est-ce qui figure dans l'un et pas dans l'autre ?",
+      "Ces deux documents se ressemblent-ils sur l'essentiel ?",
+      "Traduis le premier document"
+     ],
+     "a": 1,
+     "e": "Une absence ne se voit pas ; il faut la demander."
+    },
+    {
+     "q": "Comment contrôler un tableau de vingt lignes produit par l'assistant ?",
+     "o": [
+      "Lui demander s'il est sûr de chaque ligne, une par une",
+      "Vérifier au moins trois lignes au hasard sur le texte",
+      "Le relire sans ouvrir le document",
+      "Le faire refaire par un second assistant"
+     ],
+     "a": 1,
+     "e": "Le sondage révèle les erreurs systématiques."
+    },
+    {
+     "q": "Qui tire les conclusions d'une comparaison ?",
+     "o": [
+      "L'assistant, qui a lu les deux documents en entier",
+      "Vous, à partir du tableau vérifié",
+      "Un second modèle chargé de juger",
+      "Le destinataire du tableau"
+     ],
+     "a": 1,
+     "e": "L'assistant aligne ; vous concluez."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un tableau produit par l'assistant peut fonder seul une conclusion technique.",
+     "a": false,
+     "e": "Il se vérifie, puis vous concluez."
+    },
+    {
+     "type": "cloze",
+     "q": "Quand une information manque, exigez la valeur « non ___ ».",
+     "o": [
+      "mentionné",
+      "confidentiel",
+      "traduit"
+     ],
+     "a": 0,
+     "e": "Sinon l'assistant comble le vide."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre une comparaison fiable.",
+     "items": [
+      "Choisir les champs",
+      "Faire le tableau avec citations",
+      "Demander les absences",
+      "Vérifier trois lignes au hasard"
+     ],
+     "e": "La vérification par sondage clôt la comparaison."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque consigne à son intérêt.",
+     "pairs": [
+      [
+       "Citation exacte",
+       "Contrôle ligne par ligne"
+      ],
+      [
+       "Non mentionné",
+       "Pas de valeur devinée"
+      ],
+      [
+       "Ce qui manque",
+       "Absences visibles"
+      ]
+     ],
+     "e": "Chaque consigne vise un risque précis."
+    },
+    {
+     "type": "tf",
+     "q": "Remplacer un mot par un synonyme peut changer le sens d'une phrase technique.",
+     "a": true,
+     "e": "D'où la vérification sur le texte."
+    }
+   ],
+   "bloc": "Métier : ingénieur brevet",
+   "voie": "metier",
+   "profil": "brevet"
+  },
+  {
+   "id": "mb3",
+   "cote": "M3",
+   "titre": "Préparer une recherche avec l'IA",
+   "duree": "45 min",
+   "comp": [
+    "verifier",
+    "dialoguer"
+   ],
+   "cadre": 1,
+   "obj": [
+    "Faire proposer mots-clés, synonymes et traductions",
+    "Garder la base officielle comme seule source",
+    "Repérer les références inventées"
+   ],
+   "notions": [
+    [
+     "L'assistant prépare, la base répond",
+     "L'assistant est utile en amont : mots-clés, synonymes, traductions, formulations de requête. La recherche elle-même se fait dans la base officielle (Espacenet, base de l'INPI, Lens, Google Patents)."
+    ],
+    [
+     "Numéros à vérifier",
+     "Sans recherche web, les assistants inventent volontiers des références plausibles : numéros, titres, auteurs. Toute référence se retrouve dans la base ; un numéro introuvable est une hallucination."
+    ],
+    [
+     "Remonter à la source",
+     "Ouvrez chaque lien fourni : la page peut ne pas dire ce que l'assistant lui attribue. Un chiffre se cite depuis sa source d'origine, jamais depuis la réponse de l'assistant."
+    ],
+    [
+     "Dialoguer pour affiner",
+     "Les premiers mots-clés sont larges. Relancez : « plus technique », « termes utilisés dans les années 2000 », « équivalents allemands ». Chaque relance ajoute des pistes que vous testez dans la base."
+    ],
+    [
+     "Données fictives ou publiques",
+     "Dans un outil non validé par l'entreprise, on travaille sur des documents publics ou sur des versions fictives de même structure. Une invention non déposée ne va pas dans l'assistant, même sans les noms."
+    ]
+   ],
+   "res": [
+    [
+     "espacenet",
+     "Espacenet : recherche par mots-clés et par classification."
+    ],
+    [
+     "hal",
+     "HAL : archive ouverte des publications scientifiques."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Pour un objet technique banal (un ouvre-bouteille à levier), faites proposer des mots-clés, synonymes et traductions, puis lancez la recherche dans Espacenet.",
+     "c": "Vous savez quels mots-clés ont donné des résultats pertinents."
+    },
+    {
+     "t": "Sans recherche web, demandez trois références sur cet objet avec leur numéro. Cherchez chaque numéro dans la base.",
+     "c": "Vous savez combien de références existent et correspondent au sujet."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "L'assistant donne trois références avec leur numéro. Que faire ?",
+     "o": [
+      "Les citer, les numéros sont précis",
+      "Les retrouver une par une dans la base",
+      "Lui demander s'il est certain des trois numéros donnés",
+      "Les garder pour un usage interne"
+     ],
+     "a": 1,
+     "e": "Un numéro plausible peut être inventé."
+    },
+    {
+     "q": "Où l'assistant est-il le plus utile dans une recherche ?",
+     "o": [
+      "Pour conclure sur ce qui existe déjà dans le domaine",
+      "Pour préparer mots-clés, synonymes et traductions",
+      "Pour remplacer la base de données",
+      "Pour décider de la suite à donner"
+     ],
+     "a": 1,
+     "e": "La recherche elle-même se fait dans la base."
+    },
+    {
+     "q": "Comment élargir une liste de mots-clés trop pauvre ?",
+     "o": [
+      "Recommencer la même demande",
+      "Relancer avec un angle précis à chaque fois",
+      "Demander une liste dix fois plus longue d'un seul coup",
+      "Changer d'assistant"
+     ],
+     "a": 1,
+     "e": "Chaque relance ciblée ajoute des pistes."
+    },
+    {
+     "q": "Sur quoi s'exercer à préparer une recherche ?",
+     "o": [
+      "L'invention qu'un laboratoire vient de déclarer",
+      "Un objet banal ou un document déjà publié",
+      "Un projet de demande à déposer bientôt",
+      "Une description obtenue en réunion"
+     ],
+     "a": 1,
+     "e": "Une invention non déposée reste hors de l'outil."
+    },
+    {
+     "q": "Un numéro donné par l'assistant est introuvable dans la base. C'est :",
+     "o": [
+      "Une erreur passagère de la base de données",
+      "Probablement une référence inventée",
+      "Un document confidentiel",
+      "Une traduction ratée"
+     ],
+     "a": 1,
+     "e": "Un numéro introuvable est à traiter comme une hallucination."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un numéro donné de mémoire par l'assistant est fiable s'il a le bon format.",
+     "a": false,
+     "e": "Le format ne prouve rien ; seule la base fait foi."
+    },
+    {
+     "type": "cloze",
+     "q": "La recherche elle-même se fait dans la ___ officielle.",
+     "o": [
+      "base",
+      "messagerie",
+      "conversation"
+     ],
+     "a": 0,
+     "e": "L'assistant prépare, la base répond."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre une recherche préparée avec l'IA.",
+     "items": [
+      "Faire proposer les mots-clés",
+      "Affiner par relances",
+      "Lancer la recherche dans la base",
+      "Vérifier chaque référence"
+     ],
+     "e": "La base reste la source."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque tâche à qui la fait.",
+     "pairs": [
+      [
+       "Proposer des synonymes",
+       "L'assistant"
+      ],
+      [
+       "Trouver les documents",
+       "La base officielle"
+      ],
+      [
+       "Juger la pertinence",
+       "L'ingénieur brevet"
+      ]
+     ],
+     "e": "Chacun son rôle."
+    },
+    {
+     "type": "tf",
+     "q": "Décrire une invention non déposée dans un outil grand public expose l'invention.",
+     "a": true,
+     "e": "On s'exerce sur un objet banal ou un document publié."
+    }
+   ],
+   "bloc": "Métier : ingénieur brevet",
+   "voie": "metier",
+   "profil": "brevet"
+  },
+  {
+   "id": "mb4",
+   "cote": "M4",
+   "titre": "Présentations et notes pour non-spécialistes",
+   "duree": "45 min",
+   "comp": [
+    "produire",
+    "organiser"
+   ],
+   "cadre": 1,
+   "obj": [
+    "Faire produire une trame de présentation sur un sujet technique",
+    "Rendre un sujet technique lisible pour la direction ou un comité",
+    "Vérifier que la simplification n'a rien faussé"
+   ],
+   "notions": [
+    [
+     "Le contexte d'abord",
+     "L'assistant ne connaît ni votre structure, ni votre interlocuteur, ni votre objectif. Donnez-les en tête de demande : le public, ce qu'il doit retenir ou décider, la durée et les informations publiques ou validées à utiliser. Une demande nue produit un texte générique qu'il faudra tout réécrire."
+    ],
+    [
+     "Trame de présentation",
+     "Demandez un plan diapositive par diapositive : un titre qui affirme le message, trois idées au plus, le visuel suggéré, puis les notes de l'orateur. La mise en forme se fait ensuite dans l'outil de présentation de l'entreprise."
+    ],
+    [
+     "Titres affirmatifs",
+     "Un titre comme « Marché » ne dit rien ; « Le marché visé croît de façon régulière » porte le message. Demandez explicitement des titres en forme de phrase, puis vérifiez que chacun est vrai."
+    ],
+    [
+     "Simplifier sans fausser",
+     "Demandez une analogie ou un exemple concret, puis vérifiez qu'il ne dit rien de faux. Une image parlante mais inexacte se retient mieux que la réalité."
+    ],
+    [
+     "Contradicteur",
+     "Avant de présenter, demandez à l'assistant les trois objections les plus solides contre votre message. Il est plus utile de les découvrir à votre bureau qu'en séance."
+    ]
+   ],
+   "res": [
+    [
+     "msgenfr",
+     "Microsoft, cours d'IA générative en français : rédaction et synthèse."
+    ],
+    [
+     "sk101",
+     "Claude 101 : usages quotidiens, projets et instructions."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Faites produire la trame d'une présentation de six diapositives expliquant un sujet technique public à la direction.",
+     "c": "Chaque titre est une phrase vraie ; chaque simplification a été vérifiée."
+    },
+    {
+     "t": "Demandez deux analogies pour une notion technique et choisissez celle qui ne fausse rien.",
+     "c": "Vous savez dire pourquoi l'autre analogie était trompeuse."
+    },
+    {
+     "t": "Facultatif : demandez les trois questions qu'un administrateur poserait.",
+     "c": "Chaque question a une réponse dans le carnet.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que donner à l'assistant avant de demander une trame ?",
+     "o": [
+      "Le titre de la présentation seulement",
+      "Public, message à retenir, durée et informations validées",
+      "Le dossier technique complet, pour que rien ne manque au récit",
+      "Une présentation d'un autre service"
+     ],
+     "a": 1,
+     "e": "Le public et le message structurent tout le reste."
+    },
+    {
+     "q": "L'assistant propose une analogie parlante. Que vérifier ?",
+     "o": [
+      "Qu'elle est courte",
+      "Qu'elle ne dit rien de faux",
+      "Qu'elle fait sourire le public",
+      "Qu'elle est originale"
+     ],
+     "a": 1,
+     "e": "Une image inexacte se retient mieux que la réalité."
+    },
+    {
+     "q": "Quel titre de diapositive est le plus utile ?",
+     "o": [
+      "Contexte technique et état de l'art du domaine",
+      "Le procédé réduit la consommation d'énergie",
+      "Résultats",
+      "Annexe 1"
+     ],
+     "a": 1,
+     "e": "Un titre affirmatif porte le message."
+    },
+    {
+     "q": "Pourquoi faire jouer le contradicteur à l'assistant ?",
+     "o": [
+      "Pour allonger la présentation",
+      "Pour préparer les réponses aux questions",
+      "Pour remplacer la relecture par un collègue",
+      "Pour choisir les couleurs"
+     ],
+     "a": 1,
+     "e": "Les objections se préparent à l'avance."
+    },
+    {
+     "q": "Où se fait la mise en forme finale ?",
+     "o": [
+      "Dans l'assistant, diapositive par diapositive",
+      "Dans l'outil de présentation de l'entreprise",
+      "Dans un logiciel de dessin",
+      "Dans le courriel d'envoi"
+     ],
+     "a": 1,
+     "e": "L'assistant prépare le fond et la trame."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Une analogie claire est forcément juste.",
+     "a": false,
+     "e": "Clarté et exactitude se vérifient séparément."
+    },
+    {
+     "type": "cloze",
+     "q": "Un titre de diapositive ___ dit ce que la diapositive démontre.",
+     "o": [
+      "affirmatif",
+      "court",
+      "numéroté"
+     ],
+     "a": 0,
+     "e": "« Le procédé réduit la consommation » plutôt que « Résultats »."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'une présentation technique.",
+     "items": [
+      "Fixer le public et le message",
+      "Faire produire la trame",
+      "Vérifier chaque simplification",
+      "Préparer les questions"
+     ],
+     "e": "Le message précède la forme."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque demande à son intérêt.",
+     "pairs": [
+      [
+       "Titres affirmatifs",
+       "Message lisible"
+      ],
+      [
+       "Analogie vérifiée",
+       "Compréhension sans erreur"
+      ],
+      [
+       "Contradicteur",
+       "Questions anticipées"
+      ]
+     ],
+     "e": "Chaque demande vise un besoin précis."
+    },
+    {
+     "type": "tf",
+     "q": "Les notes de l'orateur peuvent être préparées avec l'assistant.",
+     "a": true,
+     "e": "Elles se relisent comme le reste."
+    }
+   ],
+   "bloc": "Métier : ingénieur brevet",
+   "voie": "metier",
+   "profil": "brevet"
+  },
+  {
+   "id": "mb5",
+   "cote": "M5",
+   "titre": "Votre assistant d'ingénieur brevet",
+   "duree": "1 h",
+   "comp": [
+    "organiser",
+    "automatiser"
+   ],
+   "cadre": 2,
+   "obj": [
+    "Configurer un projet pour une tâche récurrente du métier",
+    "Mesurer le temps gagné et la qualité",
+    "Partager la méthode avec l'équipe"
+   ],
+   "notions": [
+    [
+     "Projets et assistants personnalisés",
+     "Claude (Projets), ChatGPT (Projets et GPTs), Copilot (agents), Vibe de Mistral, anciennement Le Chat (projets et skills), et Gemini (Gems) enregistrent des instructions permanentes et des documents de référence. Une tâche que vous faites chaque semaine y gagne en régularité."
+    ],
+    [
+     "Instructions permanentes",
+     "Rôle, public visé, format de sortie et règles : ne rien inventer, citer la source de chaque chiffre, signaler l'incertitude, ne rien promettre en votre nom. Testez-les sur trois cas fictifs avant de les adopter."
+    ],
+    [
+     "Documents de référence",
+     "Modèles vierges, charte de rédaction, documents publics : seulement ce qui est validé pour cet usage, jamais un dossier en cours. Les connaissances d'un projet partagé sont visibles de ses membres."
+    ],
+    [
+     "Mesurer",
+     "Notez pour une tâche le temps sans assistant, le temps avec, et les corrections nécessaires. Sans mesure, l'impression de gain trompe dans les deux sens."
+    ],
+    [
+     "Partager",
+     "Une consigne qui marche se partage avec les collègues du même métier : fiche d'une page (usage, consigne, limites, exemple fictif). C'est ainsi qu'une équipe progresse au même rythme."
+    ]
+   ],
+   "res": [
+    [
+     "sk101",
+     "Claude 101 : usages quotidiens, projets et instructions."
+    ],
+    [
+     "oaiacad",
+     "OpenAI Academy : projets et GPTs."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Créez un projet (ou équivalent) pour une tâche récurrente de votre poste, par exemple les résumés de documents publiés ou les préparations de recherche : instructions permanentes et un modèle vierge.",
+     "c": "Trois essais sur des cas fictifs donnent un résultat de même qualité."
+    },
+    {
+     "t": "Mesurez le résumé d'un document publié sans puis avec l'assistant.",
+     "c": "Les deux temps et le nombre de corrections sont notés dans le carnet."
+    },
+    {
+     "t": "Rédigez une fiche d'une page pour partager cette méthode avec les autres ingénieurs brevet.",
+     "c": "Un collègue du même métier peut l'appliquer sans explication orale."
+    },
+    {
+     "t": "Facultatif : transformez la consigne de votre tâche la plus fréquente (par exemple la note de synthèse d'un document publié) en gabarit de projet : instructions permanentes, format de sortie, deux exemples fictifs.",
+     "c": "Le gabarit produit le même format sur deux cas fictifs.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "À quoi servent les instructions permanentes d'un projet ?",
+     "o": [
+      "À stocker durablement les dossiers en cours du service",
+      "À appliquer les mêmes règles à chaque échange",
+      "À agrandir la fenêtre de contexte",
+      "À couper la recherche web"
+     ],
+     "a": 1,
+     "e": "Elles évitent de répéter rôle, format et règles à chaque demande."
+    },
+    {
+     "q": "Quels documents placer dans les connaissances d'un projet ?",
+     "o": [
+      "Les dossiers en cours, pour gagner du temps",
+      "Des modèles publics ou validés pour cet usage",
+      "Les courriels reçus dans la semaine, triés par expéditeur",
+      "Tous les fichiers du service sans tri"
+     ],
+     "a": 1,
+     "e": "Les connaissances sont lues à chaque échange et parfois partagées."
+    },
+    {
+     "q": "Avant d'adopter un assistant personnalisé, il faut :",
+     "o": [
+      "Le partager tout de suite à toute l'équipe",
+      "Le tester sur trois cas fictifs différents",
+      "Lui donner un nom facile à retenir",
+      "Activer toutes les options disponibles"
+     ],
+     "a": 1,
+     "e": "Plusieurs cas révèlent les consignes ambiguës."
+    },
+    {
+     "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
+     "o": [
+      "Pour remplir un tableau de bord",
+      "Parce que l'impression de gain peut tromper",
+      "Parce que l'outil le demande",
+      "Pour choisir l'offre d'abonnement la moins chère du marché"
+     ],
+     "a": 1,
+     "e": "La mesure tranche entre impression et réalité."
+    },
+    {
+     "q": "Quel format pour partager une méthode avec un collègue ?",
+     "o": [
+      "Une capture d'écran de la conversation qui a bien marché",
+      "Une fiche : usage, consigne, limites, exemple",
+      "Un lien vers votre historique personnel",
+      "Une explication orale en réunion"
+     ],
+     "a": 1,
+     "e": "La fiche se réutilise sans son auteur."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Les documents placés dans un projet partagé peuvent être vus par ses membres.",
+     "a": true,
+     "e": "D'où la règle : documents publics ou validés seulement."
+    },
+    {
+     "type": "cloze",
+     "q": "Des consignes qui servent à chaque échange s'appellent des instructions ___.",
+     "o": [
+      "permanentes",
+      "cachées",
+      "système"
+     ],
+     "a": 0,
+     "e": "Le terme varie selon l'outil ; le principe est le même."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque outil à son nom de fonction.",
+     "pairs": [
+      [
+       "Claude",
+       "Projets"
+      ],
+      [
+       "ChatGPT",
+       "GPTs"
+      ],
+      [
+       "Gemini",
+       "Gems"
+      ]
+     ],
+     "e": "Les noms changent, la fonction est voisine."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la mise en place d'un assistant de poste.",
+     "items": [
+      "Choisir une tâche récurrente",
+      "Écrire les instructions",
+      "Tester sur trois cas fictifs",
+      "Mesurer puis partager"
+     ],
+     "e": "Le partage vient après la preuve."
+    },
+    {
+     "type": "tf",
+     "q": "Un gain de temps ressenti suffit pour généraliser une méthode.",
+     "a": false,
+     "e": "Sans mesure, l'impression trompe dans les deux sens."
+    }
+   ],
+   "bloc": "Métier : ingénieur brevet",
+   "voie": "metier",
+   "profil": "brevet"
+  }
+ ],
+ "scenario": {
+  "titre": "Une déclaration d'invention et un congrès dans quinze jours",
+  "intro": "Vous êtes ingénieur ou ingénieure brevet. Une équipe de recherche vous transmet une déclaration d'invention sur un procédé de filtration, et annonce une présentation à un congrès dans quinze jours. Il faut préparer la recherche d'antériorité et informer la direction. L'assistant à votre disposition n'est pas validé pour les documents confidentiels.",
+  "scenes": [
+   {
+    "t": "La déclaration fait six pages, avec des schémas et des résultats d'essais. Vous voulez dégager les points techniques à éclaircir avec l'équipe de recherche, avant toute recherche documentaire.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous la lisez vous-même et demandez à l'assistant une grille générale de questions à poser à un inventeur de procédé",
+      "p": 2,
+      "r": "La grille ne contient rien de l'invention. Vous l'appliquez vous-même au document, qui reste chez vous."
+     },
+     {
+      "t": "Vous joignez la déclaration en demandant à l'assistant de la garder confidentielle",
+      "p": 0,
+      "r": "Une phrase dans la consigne ne crée aucun engagement de confidentialité. La divulgation peut fragiliser le dépôt."
+     },
+     {
+      "t": "Vous résumez vous-même l'invention en quelques lignes très précises, sans schéma ni nom, et les lui soumettez pour avoir des questions",
+      "p": 0,
+      "r": "Un résumé précis divulgue autant que le document : c'est le contenu qui compte, pas le nombre de pages."
+     }
+    ]
+   },
+   {
+    "t": "Vous préparez la recherche d'antériorité. Il vous faut des synonymes et des pistes de classement pour la famille technique générale du dossier, la filtration sur membrane.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous demandez des mots-clés et des codes de classification, et les utilisez tels quels",
+      "p": 1,
+      "r": "Les mots-clés sont une bonne base, mais un code de classification peut être faux ou inexistant."
+     },
+     {
+      "t": "Vous demandez des synonymes en français et en anglais sur le domaine général, puis vérifiez les codes dans la classification officielle",
+      "p": 2,
+      "r": "La demande reste générique et chaque code est contrôlé. La stratégie de recherche reste la vôtre."
+     },
+     {
+      "t": "Vous demandez à l'assistant de dire si le procédé est nouveau",
+      "p": 0,
+      "r": "Il n'a ni l'invention complète ni un accès exhaustif à l'état de la technique. Une réponse, quelle qu'elle soit, serait sans valeur."
+     }
+    ]
+   },
+   {
+    "t": "En répondant sur les mots-clés, l'assistant cite spontanément deux brevets qu'il dit « très proches » du domaine, avec leurs numéros de publication et une ligne de résumé pour chacun.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous les ajoutez au rapport comme antériorités",
+      "p": 0,
+      "r": "Des numéros plausibles peuvent ne correspondre à rien, ou à un document sans rapport."
+     },
+     {
+      "t": "Vous les ignorez, l'assistant invente souvent",
+      "p": 1,
+      "r": "La prudence se comprend, mais l'un des deux existe peut-être et mérite d'être lu."
+     },
+     {
+      "t": "Vous cherchez chaque numéro dans Espacenet et lisez le document avant d'en tirer quoi que ce soit",
+      "p": 2,
+      "r": "La base dit si le document existe, ce qu'il décrit et à quelle date. C'est le seul point de départ recevable."
+     }
+    ]
+   },
+   {
+    "t": "Un document trouvé dans Espacenet, publié, est long et en anglais. Vous devez comprendre vite ce qu'il divulgue avant de le comparer à l'invention de votre équipe.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous demandez un tableau des caractéristiques décrites, avec la citation et le paragraphe de chacune, puis vérifiez",
+      "p": 2,
+      "r": "Le document est public, et les citations permettent de contrôler chaque ligne. La comparaison avec l'invention, vous la faites de votre côté."
+     },
+     {
+      "t": "Vous demandez si ce document détruit la nouveauté de l'invention",
+      "p": 0,
+      "r": "Pour répondre, il faudrait lui livrer l'invention, et l'appréciation relève de vous."
+     },
+     {
+      "t": "Vous demandez un résumé en dix lignes et vous en contentez",
+      "p": 1,
+      "r": "Un résumé oriente, mais il peut omettre le détail d'une revendication ou d'un exemple qui change tout."
+     }
+    ]
+   },
+   {
+    "t": "La direction attend un point sur le dossier. Le congrès approche, l'équipe a déjà préparé ses diapositives et aucun dépôt n'est encore fait à ce jour.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous demandez à l'assistant si une présentation orale compte comme divulgation et citez sa réponse",
+      "p": 0,
+      "r": "Sur un point aussi lourd, une réponse de mémoire ne suffit pas. Vérifiez dans le texte officiel et appuyez-vous sur votre propre compétence."
+     },
+     {
+      "t": "Vous écrivez vous-même l'alerte et le calendrier, puis demandez à l'assistant de raccourcir ce texte dépourvu de détail technique",
+      "p": 2,
+      "r": "La direction reçoit une alerte nette : rien ne doit être présenté avant le dépôt ou un avis contraire de votre part."
+     },
+     {
+      "t": "Vous attendez d'avoir terminé toute la recherche d'antériorité pour envoyer à la direction une note complète, avec l'ensemble des documents",
+      "p": 1,
+      "r": "La recherche sera plus complète, mais l'échéance du congrès doit être signalée sans attendre."
+     }
+    ]
+   }
+  ],
+  "bilan": "Tant que rien n'est déposé, l'invention reste hors de l'outil. L'assistant aide sur la méthode, les mots-clés et les documents publiés ; les références se vérifient en base et l'appréciation reste la vôtre."
+ },
+ "consignes": [
+  {
+   "t": "Questions pour un entretien inventeur",
+   "u": "Avant de rencontrer un inventeur, sans lui décrire l'invention.",
+   "cadre": 1,
+   "p": "Je prépare un entretien avec un inventeur dont le travail relève du domaine général suivant : {domaine technique général}, de type {produit, procédé ou usage}. Sans que je te décrive l'invention, propose quinze questions ouvertes classées par thème : problème résolu, solutions connues, différences, essais, variantes, divulgations passées ou prévues. Ajoute les points que les inventeurs oublient souvent. Termine par une trame de prise de notes en {durée de l'entretien}.",
+   "v": "Retirez les questions sans objet et ajoutez celles propres à votre pratique."
+  },
+  {
+   "t": "Mots-clés pour une recherche",
+   "u": "Au démarrage d'une recherche sur un domaine général.",
+   "cadre": 1,
+   "p": "Pour une recherche documentaire dans le domaine général {domaine}, au sujet de la fonction {fonction technique générale}, propose un tableau de termes en français et en anglais : terme, synonymes, termes plus larges, termes plus étroits, faux amis. Ajoute des pistes de classes, toutes marquées « à vérifier dans la classification officielle ». N'invente aucun numéro de brevet et ne conclus rien sur la nouveauté.",
+   "v": "Vérifiez chaque code de classe et testez les termes dans la base."
+  },
+  {
+   "t": "Lecture d'un document publié",
+   "u": "Pour extraire ce qu'un brevet publié décrit.",
+   "cadre": 2,
+   "p": "Voici un document publié, joint. Dresse un tableau de ce qu'il décrit concernant {aspect technique} : caractéristique, citation exacte, numéro de paragraphe ou de revendication. Distingue ce qui figure dans les revendications de ce qui n'est que dans la description. Si un point sur {point à vérifier} n'est pas abordé, écris « non mentionné ». Ne donne aucun avis sur la validité ou la portée.",
+   "v": "Contrôlez au moins trois citations et toutes celles sur lesquelles vous vous appuyez."
+  },
+  {
+   "t": "Résumé pour non-spécialiste",
+   "u": "Pour expliquer un brevet publié à la direction ou à un chargé d'affaires.",
+   "cadre": 2,
+   "p": "Résume le document publié joint pour {lecteur}, qui ne connaît pas la technique. Dix lignes : problème, solution, ce qui est protégé selon les revendications en langage courant, domaines d'application cités par le texte. Objectif du lecteur : {décision à prendre}. Pas d'avis sur la valeur, la validité ni la liberté d'exploitation. Signale les simplifications qui changent le sens. Définis chaque terme technique.",
+   "v": "Comparez le paragraphe sur les revendications au texte même."
+  },
+  {
+   "t": "Courrier à un inventeur",
+   "u": "Pour demander des compléments avec précision.",
+   "cadre": 1,
+   "p": "Rédige un courriel à un inventeur pour demander des compléments sur son dossier, désigné seulement par {référence interne fictive}. Points à obtenir : {liste des compléments}. Date souhaitée : {date}. Rappelle de ne rien divulguer avant d'en avoir parlé avec nous. Ton cordial et précis, questions numérotées, sans détail technique sur l'invention et sans promesse sur l'issue du dépôt. Termine par la personne à contacter.",
+   "v": "Vérifiez qu'aucun détail de l'invention ni aucune promesse n'apparaît."
+  },
+  {
+   "t": "Synthèse de veille",
+   "u": "Sur une liste de publications déjà publiques.",
+   "cadre": 2,
+   "p": "Le fichier joint liste des documents publiés sur {thème}. Regroupe-les par approche technique, donne pour chaque groupe les numéros concernés, les déposants tels qu'écrits dans le fichier et la tendance visible sur {période}. Ne complète aucune information absente du fichier. Termine par les cinq documents à lire en premier pour {objectif de la veille}, avec la raison de chaque choix.",
+   "v": "Ouvrez les documents prioritaires et recomptez les effectifs par groupe."
+  },
+  {
+   "t": "Calendrier d'un dossier",
+   "u": "Pour mettre au clair les échéances que vous avez vérifiées.",
+   "cadre": 1,
+   "p": "Mets en tableau les échéances suivantes, que j'ai vérifiées : {échéances et dates}. Colonnes : action, date limite, responsable par fonction, préparation à lancer, date de rappel fixée {délai d'anticipation} avant. Ne calcule aucun délai légal et n'en ajoute aucun de ta connaissance ; signale seulement les incohérences entre les dates fournies, pour le dossier {référence fictive}. Classe les lignes par date.",
+   "v": "Recoupez chaque date avec votre outil de gestion des échéances."
+  },
+  {
+   "t": "Vulgariser pour un comité",
+   "u": "Pour présenter un portefeuille ou un dépôt à des non-spécialistes.",
+   "cadre": 1,
+   "p": "Prépare la trame de {nombre de diapositives} diapositives sur {sujet public ou générique} pour {public}. Un titre affirmatif par diapositive, trois idées au plus, une analogie quand elle éclaire, en disant où elle cesse d'être juste. Décision attendue : {décision}. N'ajoute aucun chiffre ni règle de droit sans la marquer « à vérifier ». Ajoute pour chaque diapositive deux phrases de notes pour l'orateur.",
+   "v": "Testez chaque analogie : une image fausse sera retenue plus que le texte."
+  }
+ ]
+}
