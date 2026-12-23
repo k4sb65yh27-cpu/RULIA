@@ -57,9 +57,9 @@ def apply(steps, src, profils, comps):
     for s in lot: s.update(bloc=bloc, voie="metier", profil=pid)
     steps[i:i] = lot
     i += len(lot)
-    extra[pid] = {"scenario": d["scenario"], "consignes": d["consignes"]}
+    extra[pid] = {"scenario": d["scenario"], "consignes": d["consignes"], "socle": d.get("socle", {})}
   for pid, v in plus["metiers"].items():
-    extra[pid] = {"scenario": v["scenario"], "consignes": v["consignes"]}
+    extra[pid] = {"scenario": v["scenario"], "consignes": v["consignes"], "socle": v.get("socle", {})}
     next(p for p in profils if p["id"] == pid)["mots"] = v["mots"]
   for p in profils:
     r = RATTACHE.get(p["id"])
@@ -71,6 +71,19 @@ def apply(steps, src, profils, comps):
   by = {s["id"]: s for s in steps}
   # Exercice « repérer le passage à corriger », ajouté en fin de liste : aucun identifiant existant ne bouge.
   for sid, sp in plus["spots"].items(): by[sid]["drills"].append(sp)
+  # Reprises ponctuelles du texte d'origine : {étape: {chemin: valeur}}, chemin pointé comme les variantes (pv.juriste.quiz.0 garde sa clé « quiz.0 »).
+  for sid, lot in lire("reprises.json").items():
+    for chemin, v in lot.items():
+      o = by[sid]
+      if chemin.startswith("pv."):
+        _, p, cle = chemin.split(".", 2)
+        assert cle in o["pv"][p], (sid, chemin)
+        o["pv"][p][cle] = v
+        continue
+      ks = [int(k) if k.isdigit() else k for k in chemin.split(".")]
+      for k in ks[:-1]: o = o[k]
+      if isinstance(o, list) and ks[-1] == len(o): o.append(v)
+      else: o[ks[-1]] = v
   by["mpi"]["profils"] = by["mpi"]["profils"] + PACK_PLUS
   assert {p["id"] for p in profils} == set(ORDRE), {p["id"] for p in profils} ^ set(ORDRE)
   profils.sort(key=lambda p: ORDRE.index(p["id"]))

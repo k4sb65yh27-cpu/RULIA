@@ -119,17 +119,19 @@ assert {x['step'] for x in GLOSS if x['step']} <= {s['id'] for s in steps}
 used = {k for s in steps for k, _ in s['res']}
 missing = used - SRC.keys()
 assert not missing, missing
-# Biais de longueur sur le contenu neuf
+# Longueur des réponses : la bonne ne doit se deviner ni parce qu'elle est la plus longue, ni par son rang.
 def quizzes(s):
   yield from s['quiz']
   for p, m in s.get('pv', {}).items():
     for path, v in m.items():
       if path.startswith('quiz.'): yield v
-NEUF = lambda s: s['voie'] in ('socle','metier') or s['id']=='xc'
-bias = [(s['id'], q['q'][:50]) for s in steps if NEUF(s) for q in quizzes(s)
-        if all(len(q['o'][q['a']]) > len(o) for j, o in enumerate(q['o']) if j != q['a'])]
-biasx = [(s['id'], q['q'][:50]) for s in steps if not NEUF(s) for q in quizzes(s)
-        if all(len(q['o'][q['a']]) > len(o) for j, o in enumerate(q['o']) if j != q['a'])]
+  for p, x in ATELIER.items():
+    for path, v in x['socle'].get(s['id'], {}).items():
+      if path.startswith('quiz.'): yield v
+rangs = {}
+for s in steps:
+  lot = rangs.setdefault('métier' if s.get('profil') else 'tronc', [0] * 4)
+  for q in quizzes(s): lot[sum(len(o) > len(q['o'][q['a']]) for o in q['o'])] += 1
 # Espaces insécables devant ; : ! ? » et après «, sur les textes affichés seulement (ni clés, ni adresses).
 import re
 def insec(x):
@@ -150,6 +152,7 @@ out = {"SRC": SRC, "STEPS": tronc, "INDEX": index, "GLOSS": GLOSS, "GLOSS_THEMES
        "CADRES": CADRES, "CADRE_NOTE": CADRE_NOTE, "DEFIS": DEFIS, "NEWS": NEWS, "PROFILS": PROFILS, "FAMILLES": metiers.FAMILLES, "REPERE": reperes.REPERE,
        "SCENARIO": SCENARIO_SOCLE}
 json.dump(insec(out), open(P, 'w'), ensure_ascii=False, indent=1)
-print(len(steps), 'étapes ; biais longueur (contenu neuf, variantes comprises) :', len(bias), 'sur', sum(1 for s in steps if NEUF(s) for _ in quizzes(s)))
-for b in bias: print(' ', b)
-print('biais longueur (Expert et bonus, variantes comprises) :', len(biasx), 'sur', sum(1 for s in steps if not NEUF(s) for _ in quizzes(s)))
+print(len(steps), 'étapes')
+for k, v in rangs.items():
+  part = [round(100 * n / sum(v)) for n in v]
+  print(f'longueur de la bonne réponse, {k} : la plus longue {part[0]} %, 2e {part[1]} %, 3e {part[2]} %, la plus courte {part[3]} %', '' if max(part) <= 35 else '(DÉSÉQUILIBRE)')

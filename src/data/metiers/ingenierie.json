@@ -1123,5 +1123,6 @@
    "p": "Voici des comptes rendus d'intervention anonymisés : {comptes rendus}. Période : {période}. Destinataire : {fonction du destinataire}. Rédige une synthèse d'une page : ce qui revient le plus, durées d'arrêt si elles sont notées, actions réalisées, points ouverts, décisions attendues. Pour chaque total, montre le détail du calcul. Ne regroupe deux pannes que si les comptes rendus le justifient et dis quelles données manquent.",
    "v": "Recalculez les totaux au tableur et vérifiez les regroupements de pannes."
   }
- ]
+ ],
+ "socle": {}
 }

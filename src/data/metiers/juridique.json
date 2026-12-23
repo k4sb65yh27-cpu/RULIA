@@ -1131,5 +1131,6 @@
    "p": "Crée {nombre} situations à choix sur {sujet} pour {public}. Appuie-toi uniquement sur ces règles : {règles applicables}. Pour chaque situation : un contexte crédible et fictif en cinquante mots, trois réponses dont une bonne, et un corrigé qui cite la règle utilisée. Les mauvaises réponses doivent correspondre à des erreurs courantes. Si une situation ne peut pas être tranchée avec les règles fournies, dis-le au lieu de compléter.",
    "v": "Faites relire chaque corrigé au regard de la règle citée."
   }
- ]
+ ],
+ "socle": {}
 }

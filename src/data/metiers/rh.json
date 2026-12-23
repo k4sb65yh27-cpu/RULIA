@@ -1131,5 +1131,6 @@
    "p": "Rédige un livret d'accueil pour {public} à partir des seules règles suivantes : {règles validées}. Organise-le par moment : premier jour, première semaine, premier mois. Phrases courtes, sigles expliqués. Conserve exactement les obligations, les interdictions, les délais et les contacts. N'ajoute aucune règle ni aucun avantage. Termine par la liste des rubriques manquantes et par un tableau reliant chaque règle du livret au passage fourni.",
    "v": "Contrôlez les obligations, les délais et les contacts contre vos textes."
   }
- ]
+ ],
+ "socle": {}
 }

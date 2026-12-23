@@ -1115,5 +1115,6 @@
    "p": "Voici comment nous faisons la tâche {nom de la tâche}, dictée dans l'ordre : {gestes dictés}. Transforme-la en fiche d'une page pour {profil de la personne formée} : une action par ligne, verbes à l'infinitif, mots simples, points de vigilance à part. N'ajoute aucune étape, durée ou règle d'hygiène. À la fin, pose les questions sur ce qui te paraît manquer et propose trois questions pour vérifier la compréhension.",
    "v": "Qu'aucune étape ni règle n'a été ajoutée."
   }
- ]
+ ],
+ "socle": {}
 }

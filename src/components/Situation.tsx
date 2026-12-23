@@ -95,7 +95,7 @@ export function Situation({ id, onClose }: { id: string; onClose: () => void }) 
               })}
             </div>
             {choix !== null && (
-              <button type="button" className="btn3d mt-6 w-full" onClick={avancer}>
+              <button type="button" autoFocus className="btn3d mt-6 w-full" onClick={avancer}>
                 {i === n - 1 ? "Voir le bilan" : "Suite"}
               </button>
             )}

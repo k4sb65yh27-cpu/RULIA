@@ -1123,5 +1123,6 @@
    "p": "Voici les retours d'un client, sans noms : {retours}. Périmètre prévu au devis : {périmètre}. Classe chaque retour : correction comprise, demande nouvelle, avis contradictoire, point à clarifier. Explique le classement en une ligne. Puis rédige une réponse courtoise qui confirme ce qui sera fait et pose les questions ouvertes. Ne promets aucune gratuité, aucun délai ni aucun prix que je n'ai pas indiqué.",
    "v": "Vérifiez le classement et décidez seul de ce que vous offrez."
   }
- ]
+ ],
+ "socle": {}
 }

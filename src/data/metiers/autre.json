@@ -1116,5 +1116,6 @@
    "p": "Voici comment je fais la tâche {nom de la tâche}, dans l'ordre : {étapes dictées}. Rédige une fiche d'une page pour {lecteur visé} : une action par ligne, mots courants, ce qu'il faut faire en cas de problème et la fonction à contacter. N'ajoute aucune étape ni consigne de sécurité, n'inscris aucun code d'accès. Termine par les questions sur ce qui te paraît manquer.",
    "v": "Qu'un débutant peut la suivre et qu'aucune étape n'a été ajoutée."
   }
- ]
+ ],
+ "socle": {}
 }

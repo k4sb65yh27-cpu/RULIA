@@ -8,13 +8,7 @@ import { ArrowLeft } from "lucide-react"
 export function Overlay({ titre, sur, onBack, children, z = "z-30" }: { titre: string; sur?: string; onBack: () => void; children: React.ReactNode; z?: string }) {
   const ref = useRef<HTMLDivElement>(null)
   useFocusEcran(ref)
-  useEffect(() => {
-    const on = (e: KeyboardEvent) => {
-      if (e.key === "Escape" && !e.defaultPrevented) onBack()
-    }
-    window.addEventListener("keydown", on)
-    return () => window.removeEventListener("keydown", on)
-  }, [onBack])
+  useEchap(onBack)
   return (
     <div ref={ref} role="dialog" aria-modal="true" aria-label={titre} tabIndex={-1} className={`fixed inset-0 ${z} flex flex-col overflow-y-auto bg-background outline-none safe-t`}>
       <header className="sticky top-0 z-10 border-b-2 border-line bg-background/95 backdrop-blur-sm print:hidden">
@@ -33,13 +27,19 @@ export function Overlay({ titre, sur, onBack, children, z = "z-30" }: { titre: s
   )
 }
 
+export function useEchap(onBack: () => void) {
+  useEffect(() => {
+    const on = (e: KeyboardEvent) => {
+      if (e.key === "Escape" && !e.defaultPrevented) onBack()
+    }
+    window.addEventListener("keydown", on)
+    return () => window.removeEventListener("keydown", on)
+  }, [onBack])
+}
+
+/* Le retour du focus à l'élément d'origine est géré par App, qui survit au passage d'un écran à l'autre. */
 export function useFocusEcran(ref: React.RefObject<HTMLElement | null>) {
   useEffect(() => {
-    const avant = document.activeElement as HTMLElement | null
     if (!ref.current?.contains(document.activeElement)) ref.current?.focus({ preventScroll: true })
-    return () => {
-      /* L'application redevient active au rendu suivant : on attend avant de rendre le focus. */
-      setTimeout(() => avant?.isConnected && avant.focus({ preventScroll: true }), 30)
-    }
   }, [ref])
 }

@@ -1058,5 +1058,6 @@
    "p": "Recherche les évolutions publiées depuis {date de départ} sur {sujet de veille}. Privilégie les sources officielles : {sources prioritaires}. Présente un tableau : intitulé, date, type de texte, lien, effet possible sur les contrats de valorisation en une phrase. Sépare les textes officiels des commentaires. Si tu ne trouves rien de nouveau, dis-le ; n'invente aucune référence. Termine par les points que tu n'as pas pu vérifier.",
    "v": "Ouvrez chaque lien et remontez au texte officiel avant toute diffusion."
   }
- ]
+ ],
+ "socle": {}
 }

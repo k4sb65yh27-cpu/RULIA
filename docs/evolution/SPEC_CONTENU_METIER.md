@@ -11,10 +11,10 @@ RULIA enseigne l'usage des assistants d'IA (Claude, ChatGPT, Copilot, Vibe de Mi
 - L'assistant ne décide jamais à la place du professionnel : recrutement, soin, notation, sécurité, comptabilité, droit.
 
 ## Questions
-- `mcq` : 4 propositions, `a` = indice (0 à 3) de la bonne. La bonne réponse ne doit JAMAIS être strictement la plus longue. Varier la position de `a` : sur 5 questions, au moins 3 positions différentes. Les leurres sont des erreurs que les gens commettent vraiment, pas des absurdités. Une seule réponse défendable.
+- `mcq` : 4 propositions, `a` = indice (0 à 3) de la bonne. La longueur ne doit donner aucun indice : sur les 20 questions du métier, la bonne réponse est la plus longue, la 2e, la 3e et la plus courte à peu près aussi souvent (3 à 7 fois chacune). On l'obtient en réécrivant naturellement les propositions, sans gonfler un leurre par des mots vides. Varier la position de `a` : sur 5 questions, au moins 3 positions différentes. Les leurres sont des erreurs que les gens commettent vraiment, pas des absurdités. Une seule réponse défendable.
 - `e` : explication d'une phrase ou deux qui apprend quelque chose, y compris à celui qui a eu juste.
 - `drills`, dans cet ordre, 6 par étape : un `tf`, un `cloze` (q contient `___`, 3 propositions `o`), un `order` (4 `items` dans le bon ordre, ordre sans ambiguïté), un `match` (3 ou 4 `pairs`, moitiés droites toutes différentes), un second `tf` (sur l'étape, un vrai et un faux), un `spot`.
-- `spot` (repérer le passage à corriger) : l'apprenant lit une réponse d'assistant ou une consigne découpée en 4 à 5 segments et touche le segment qui pose problème. {"type":"spot","q":"Touchez le passage à vérifier avant l'envoi.","ctx":"Ce que vous aviez donné à l'assistant, en une ou deux phrases (faits de référence)","seg":["…","…","…","…"],"a":2,"e":"…"}. Le problème doit être décelable avec `ctx` seul : chiffre différent, engagement inventé, donnée personnelle, conclusion non fondée. Un seul segment fautif. Les segments, lus à la suite, forment un texte naturel.
+- `spot` (repérer le passage à corriger) : l'apprenant lit une réponse d'assistant ou une consigne découpée en 4 à 5 segments et touche le segment qui pose problème. {"type":"spot","q":"Touchez le passage à vérifier avant l'envoi.","ctx":"Ce que vous aviez donné à l'assistant, en une ou deux phrases (faits de référence)","seg":["…","…","…","…"],"a":2,"e":"…"}. Le problème doit être décelable avec `ctx` seul : chiffre différent, engagement inventé, donnée personnelle, conclusion non fondée. Un seul segment fautif : tout autre segment doit être vrai d'après `ctx`, sans ajout. Placer le passage fautif à des positions variées, la première comprise. Les segments, lus à la suite, forment un texte naturel.
 
 ## Forme du fichier (JSON strict, UTF-8)
 {
@@ -61,6 +61,20 @@ RULIA enseigne l'usage des assistants d'IA (Claude, ChatGPT, Copilot, Vibe de Mi
  ]
  // variables : 2 à 5 par consigne, noms en français lisibles, minuscules, espaces admis, ex. {date de la réunion}. Jamais de variable qui appelle un nom de personne réelle ou une donnée confidentielle ; préférer {prénom fictif} ou {fonction}.
 }
+
+## Variantes du Socle : clé "socle"
+Les trois premières étapes (so1 comprendre, so2 règles, so3 formuler) sont communes. Chaque métier y remplace ces champs par un exemple de son quotidien, même forme et même leçon que l'original (lire la version de base dans src/data/content.json) :
+"socle": {
+ "so1": {"quiz.2": mcq (l'assistant affirme avec précision une référence, un chiffre ou un fait du métier : aller le vérifier à la source), "drills.5": spot (affirmation invérifiable de mémoire), "ex.0": {"t","c"} (question factuelle du métier, vérifiable sur un site officiel)},
+ "so2": {"notions.0": ["Ce qui ne sort pas", "les données sensibles concrètes de ce métier, à ne pas saisir dans un outil non validé"], "notions.3": ["titre court", "le cas le plus délicat du métier"], "quiz.0": mcq (faire traiter un document réel du métier : version fictive de même structure), "quiz.3": mcq (sur le cas de notions.3), "drills.2": match de 3 paires situation/règle, "ex.1": {"t","c"} (cinq documents fictifs ou publics du métier)},
+ "so3": {"notions.2": ["Rôle", "…exemple du métier"], "notions.3": ["Exemple", "Faible : « … » Solide : « … »"], "quiz.0": mcq (demande la plus exploitable), "drills.0": match Contexte/Tâche/Format/Limite tiré de l'exemple de notions.3, "drills.1": tf (la demande faible de notions.3 suffit : faux)}
+}
+
+## Règle sur les données, à respecter partout
+Un outil que l'employeur n'a pas validé ne reçoit que des contenus publics ou fictifs. Dès qu'un exemple ou une consigne fait coller des chiffres, des lignes ou des documents internes, dire la condition : « dans un outil validé pour ces données ; sinon, avec des valeurs modifiées ». Une consigne prête à l'emploi doit servir sur un cas réel : écrire « Facture {repère de la facture} » et non « facture fictive » ; la mise en garde va dans `u`.
+
+## Variété
+Un seul exercice par métier du type « l'assistant a ajouté une promesse, je la retire ». Varier : condition perdue, mauvais destinataire, unité fausse, réserve effacée, date incohérente, total faux, confusion entre deux dossiers, source périmée.
 
 ## Contrôle
 `python3 scripts/content/check_metier.py scripts/content/metiers/<id>.json` doit afficher OK. Corriger jusqu'à OK. Puis relire comme quelqu'un qui exerce ce métier depuis dix ans : que trouverait-il faux, naïf ou inutile ? Corriger.

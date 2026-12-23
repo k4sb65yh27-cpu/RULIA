@@ -9,7 +9,7 @@ import { XP, beyondCadre, exDone, markNotions, peek, setNote, toggleEx, useStore
 import { sfx } from "@/lib/sound"
 import { copyText, tutorPrompt } from "@/lib/tutor"
 import { Ecouter } from "@/components/Ecouter"
-import { useFocusEcran } from "@/components/Overlay"
+import { useEchap, useFocusEcran } from "@/components/Overlay"
 import { CadreNote } from "@/components/CadreNote"
 
 function Rich({ text }: { text: string }) {
@@ -25,7 +25,7 @@ function Rich({ text }: { text: string }) {
     <p className="leading-relaxed">
       {parts.map((p, i) =>
         /^\[(Non vérifié|Inférence|Spéculation)\]$/.test(p) ? (
-          <span key={i} className="mx-0.5 inline-block rounded-md bg-sun-soft px-1.5 align-[1px] text-xs font-extrabold text-sun-deep">
+          <span key={i} className="mx-0.5 inline-block rounded-md bg-sun-soft px-1.5 align-[1px] text-xs font-extrabold text-sun-text">
             {p.slice(1, -1)}
           </span>
         ) : (
@@ -45,6 +45,7 @@ export function StepGuide({ step, tab = "objectifs", onBack }: { step: Step; tab
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined)
   const req = step.ex.filter((e) => !e.opt).length
   const doneReq = step.ex.filter((e, i) => !e.opt && x.ex[i]).length
+  useEchap(onBack)
 
   return (
     <div ref={ecran} role="dialog" aria-modal="true" aria-label={`Guide de l'étape ${step.cote}`} tabIndex={-1} className="fixed inset-0 z-30 flex flex-col overflow-y-auto bg-background outline-none safe-t">
@@ -60,13 +61,13 @@ export function StepGuide({ step, tab = "objectifs", onBack }: { step: Step; tab
             <h1 className="truncate text-lg font-black">{step.titre}</h1>
           </div>
           {validated(step) && (
-            <span className="ml-auto shrink-0 rounded-full bg-sun-soft px-3 py-1 text-xs font-black text-sun-deep uppercase">{x.passed ? "Validée" : "Acquise"}</span>
+            <span className="ml-auto shrink-0 rounded-full bg-sun-soft px-3 py-1 text-xs font-black text-sun-text uppercase">{x.passed ? "Validée" : "Acquise"}</span>
           )}
         </div>
       </header>
 
       <Tabs defaultValue={tab} className="mx-auto w-full max-w-2xl px-4 pt-4 pb-10">
-        <TabsList className="grid h-auto w-full grid-cols-4 rounded-xl bg-secondary p-1">
+        <TabsList className="grid !h-auto w-full grid-cols-4 rounded-xl bg-secondary p-1">
           {[
             ["objectifs", "Objectifs"],
             ["ressources", "Sources"],
@@ -175,7 +176,7 @@ export function StepGuide({ step, tab = "objectifs", onBack }: { step: Step; tab
                       className="mt-0.5 grid size-7 shrink-0 place-items-center rounded-lg border-2"
                       style={{ background: on ? "var(--teal)" : "transparent", borderColor: on ? "var(--teal)" : "var(--line-deep)" }}
                     >
-                      {on && <Check className="size-4 text-white" strokeWidth={4} />}
+                      {on && <Check className="size-4 text-on-teal" strokeWidth={4} />}
                     </span>
                     <span>
                       <span className="block">
@@ -189,7 +190,7 @@ export function StepGuide({ step, tab = "objectifs", onBack }: { step: Step; tab
               )
             })}
           </ul>
-          {exDone(step) && !x.passed && <p className="mt-4 text-sm font-bold text-teal">Exercices faits. Il reste l'examen pour valider l'étape.</p>}
+          {exDone(step) && !x.passed && <p className="mt-4 text-sm font-bold text-teal">Exercices faits. L'examen valide l'étape.</p>}
         </TabsContent>
 
         <TabsContent value="carnet" className="mt-5">

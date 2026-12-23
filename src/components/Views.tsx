@@ -77,7 +77,7 @@ export function ReviewView({ onStart, onSituation, onAtelier }: { onStart: (ids:
       <div className={COLS}>
       <Panel className="bg-teal-soft/50">
         <div className="flex items-center gap-4">
-          <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-teal text-white" style={{ borderBottom: "4px solid var(--teal-deep)" }}>
+          <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-teal text-on-teal" style={{ borderBottom: "4px solid var(--teal-deep)" }}>
             <Dumbbell className="size-7" />
           </span>
           <div>
@@ -324,7 +324,7 @@ function GlossView({ q0, onOpen }: { q0: string; onOpen?: (s: Step) => void }) {
                 sfx.tap()
                 setTh(x)
               }}
-              className={`min-h-11 rounded-xl border-2 border-b-4 px-3 text-sm font-extrabold whitespace-nowrap ${th === x ? "border-teal bg-teal text-white" : "border-line bg-card"}`}
+              className={`min-h-11 rounded-xl border-2 border-b-4 px-3 text-sm font-extrabold whitespace-nowrap ${th === x ? "border-teal bg-teal text-on-teal" : "border-line bg-card"}`}
             >
               {x || "Tous"}
             </button>
@@ -452,7 +452,7 @@ export function BoardView() {
               sfx.tap()
               setP(x.id)
             }}
-            className={`min-h-11 rounded-xl border-2 border-b-4 px-2 text-sm font-extrabold ${p === x.id ? "border-teal bg-teal text-white" : "border-line bg-card"}`}
+            className={`min-h-11 rounded-xl border-2 border-b-4 px-2 text-sm font-extrabold ${p === x.id ? "border-teal bg-teal text-on-teal" : "border-line bg-card"}`}
           >
             {x.label}
           </button>
@@ -538,6 +538,7 @@ export function ProfileView({ onAttestation, onTest }: { onAttestation: () => vo
   const next = RANKS[r + 1]
   const fileRef = useRef<HTMLInputElement>(null)
   const [confirmReset, setConfirmReset] = useState(false)
+  const [chg, setChg] = useState(false)
 
   /* Réponses par jour sur 14 jours */
   const t = today()
@@ -707,20 +708,28 @@ export function ProfileView({ onAttestation, onTest }: { onAttestation: () => vo
       <Panel className="mt-4">
         <h2 className="mb-1 font-black">Votre métier</h2>
         <p className="mb-3 text-sm text-muted-foreground">Il choisit la voie Métier et les exemples des exercices. Les étapes déjà validées restent acquises.</p>
+        {!chg ? (
+          <button type="button" className="tile" onClick={() => setChg(true)}>
+            <span className="min-w-0 flex-1 font-black">{profilOf(PROFIL)?.nom ?? "Non précisé"}</span>
+            <span className="font-extrabold text-teal">Changer</span>
+          </button>
+        ) : (
         <ProfilPicker
           value={PROFIL}
           onPick={(id) => {
             if (id === PROFIL) return
             setProfil(id)
+            setChg(false)
             toast(`Voie Métier : ${profilOf(id)?.court}.`)
           }}
         />
+        )}
       </Panel>
 
       <Panel className="mt-4">
         <h2 className="mb-3 font-black">Réglages</h2>
         <p className="mb-2 text-sm font-extrabold">Objectif quotidien</p>
-        <div className="grid grid-cols-4 gap-2" role="radiogroup" aria-label="Objectif quotidien en XP">
+        <div className="grid grid-cols-[repeat(auto-fit,minmax(5rem,1fr))] gap-2" role="radiogroup" aria-label="Objectif quotidien en XP">
           {GOALS.map((g) => (
             <button
               key={g}
@@ -824,7 +833,7 @@ function Choix<T extends string | number>({ titre, valeur, options, onChange }: 
   return (
     <>
       <p className="mt-5 mb-2 text-sm font-extrabold">{titre}</p>
-      <div className="grid grid-cols-3 gap-2" role="radiogroup" aria-label={titre}>
+      <div className="grid grid-cols-[repeat(auto-fit,minmax(5.5rem,1fr))] gap-2" role="radiogroup" aria-label={titre}>
         {options.map(([v, l]) => (
           <button key={v} type="button" role="radio" aria-checked={valeur === v} data-state={valeur === v ? "sel" : undefined} className="tile justify-center px-1 text-center" onClick={() => { sfx.tap(); onChange(v) }}>
             {l}
@@ -839,12 +848,14 @@ function Choix<T extends string | number>({ titre, valeur, options, onChange }: 
 function Rappel({ ouvres }: { ouvres: boolean }) {
   const [h, setH] = useState("12:30")
   const creer = () => {
-    const d = today().replaceAll("-", "")
+    /* En mode ouvré, la première occurrence tombe un jour ouvré : elle doit respecter BYDAY. */
+    let j = today()
+    while (ouvres && [0, 6].includes(new Date(j + "T12:00").getDay())) j = addDays(j, 1)
+    const d = j.replaceAll("-", "")
     const [a, b] = h.split(":").map(Number)
-    const fin = new Date(2000, 0, 1, a, b + 10)
     const p = (n: number) => String(n).padStart(2, "0")
     const url = location.href.split(/[?#]/)[0]
-    const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//RULIA//Rappel//FR", "BEGIN:VEVENT", `UID:rulia-rappel-${Date.now()}@rulia`, `DTSTAMP:${new Date().toISOString().replace(/[-:]|\.\d+/g, "")}`, `DTSTART:${d}T${p(a)}${p(b)}00`, `DTEND:${d}T${p(fin.getHours())}${p(fin.getMinutes())}00`, `RRULE:FREQ=${ouvres ? "WEEKLY;BYDAY=MO,TU,WE,TH,FR" : "DAILY"};COUNT=${ouvres ? 65 : 90}`, "SUMMARY:RULIA\\, dix minutes d'entraînement", `URL:${url}`, "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:RULIA", "TRIGGER:PT0M", "END:VALARM", "END:VEVENT", "END:VCALENDAR", ""].join("\r\n")
+    const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//RULIA//Rappel//FR", "BEGIN:VEVENT", `UID:rulia-rappel-${Date.now()}@rulia`, `DTSTAMP:${new Date().toISOString().replace(/[-:]|\.\d+/g, "")}`, `DTSTART:${d}T${p(a)}${p(b)}00`, "DURATION:PT10M", `RRULE:FREQ=${ouvres ? "WEEKLY;BYDAY=MO,TU,WE,TH,FR" : "DAILY"};COUNT=${ouvres ? 65 : 90}`, "SUMMARY:RULIA\\, dix minutes d'entraînement", `URL:${url}`, "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:RULIA", "TRIGGER:PT0M", "END:VALARM", "END:VEVENT", "END:VCALENDAR", ""].join("\r\n")
     const l = document.createElement("a")
     l.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }))
     l.download = "rulia-rappel.ics"
@@ -856,9 +867,9 @@ function Rappel({ ouvres }: { ouvres: boolean }) {
     <>
       <label htmlFor="rappel" className="mt-5 mb-1 block text-sm font-extrabold">Rappel dans votre agenda</label>
       <p className="mb-2 text-sm text-muted-foreground">{ouvres ? "Du lundi au vendredi" : "Chaque jour"} pendant trois mois, à supprimer dans l'agenda quand vous voulez.</p>
-      <div className="grid grid-cols-[auto_1fr] gap-2">
+      <div className="flex flex-wrap gap-2">
         <input id="rappel" type="time" value={h} onChange={(e) => e.target.value && setH(e.target.value)} className="min-h-12 rounded-xl border-2 border-line bg-card px-3 text-base font-extrabold" />
-        <button type="button" className="tile justify-center" onClick={creer}><BellRing className="size-5" /> Créer le rappel</button>
+        <button type="button" className="tile !w-auto min-w-0 flex-1 basis-40 justify-center" onClick={creer}><BellRing className="size-5" /> Créer le rappel</button>
       </div>
     </>
   )
@@ -879,7 +890,7 @@ function BadgesPanel() {
         <ul className="mt-3 flex flex-wrap gap-2">
           {eus.map((b) => (
             <li key={b.id} title={b.desc} className="flex items-center gap-1.5 rounded-xl bg-sun-soft px-3 py-2 text-sm font-extrabold">
-              <Check className="size-4 text-sun-deep" strokeWidth={3.5} aria-hidden="true" /> {b.nom}
+              <Check className="size-4 text-sun-text" strokeWidth={3.5} aria-hidden="true" /> {b.nom}
             </li>
           ))}
         </ul>

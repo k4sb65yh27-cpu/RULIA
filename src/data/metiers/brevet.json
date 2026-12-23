@@ -1058,5 +1058,6 @@
    "p": "Prépare la trame de {nombre de diapositives} diapositives sur {sujet public ou générique} pour {public}. Un titre affirmatif par diapositive, trois idées au plus, une analogie quand elle éclaire, en disant où elle cesse d'être juste. Décision attendue : {décision}. N'ajoute aucun chiffre ni règle de droit sans la marquer « à vérifier ». Ajoute pour chaque diapositive deux phrases de notes pour l'orateur.",
    "v": "Testez chaque analogie : une image fausse sera retenue plus que le texte."
   }
- ]
+ ],
+ "socle": {}
 }

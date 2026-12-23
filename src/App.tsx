@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { AnimatePresence, motion } from "motion/react"
 import { Dumbbell, Flame, LibraryBig, Map as MapIcon, Medal, Search, Star, UserRound } from "lucide-react"
 import { Toaster } from "@/components/ui/sonner"
@@ -15,7 +15,7 @@ import { Placement } from "@/components/Placement"
 import { Recherche, type Cible } from "@/components/Recherche"
 import { Situation } from "@/components/Situation"
 import { useSync } from "@/lib/sync"
-import { VIS, type Step } from "@/lib/content"
+import { BYID, VIS, type Step } from "@/lib/content"
 import { NAME_NODE, currentNode, dailyIds, dailyXp, dueIds, examIds, lessonIds, streakNow, today, useStore, validated } from "@/lib/store"
 
 type Tab = "path" | "review" | "gloss" | "board" | "profile"
@@ -84,6 +84,7 @@ export default function App() {
     /* D'un écran posé à l'autre (recherche puis étape), une seule entrée d'historique. */
     if (!history.state?.ov) history.pushState({ ov: true }, "")
     const on = () => {
+      ferme.current = false
       /* Séance commencée : le retour du téléphone demande confirmation au lieu de fermer. */
       if (exitGuard.ask?.()) {
         history.pushState({ ov: true }, "")
@@ -94,10 +95,28 @@ export default function App() {
     window.addEventListener("popstate", on)
     return () => window.removeEventListener("popstate", on)
   }, [ov?.t])
+  /* Un double appui sur « Revenir » ne doit pas reculer deux fois et quitter l'application. */
+  const ferme = useRef(false)
   const close = () => {
-    if (history.state?.ov) history.back()
-    else setOv(null)
+    if (ferme.current) return
+    if (!history.state?.ov) return setOv(null)
+    ferme.current = true
+    history.back()
   }
+  /* Le focus revient à l'élément qui a ouvert le premier écran, même après un passage par la recherche. */
+  const origine = useRef<HTMLElement | null>(null)
+  useEffect(() => {
+    if (ov) return
+    const t = setTimeout(() => origine.current?.isConnected && document.activeElement === document.body && origine.current.focus({ preventScroll: true }), 40)
+    const on = (e: FocusEvent) => {
+      origine.current = e.target as HTMLElement
+    }
+    document.addEventListener("focusin", on)
+    return () => {
+      clearTimeout(t)
+      document.removeEventListener("focusin", on)
+    }
+  }, [!ov])
 
   const start = (mode: Mode, ids: string[], label: string, stepId?: string) => {
     if (!ids.length) return
@@ -117,7 +136,7 @@ export default function App() {
   useEffect(() => {
     const on = (e: KeyboardEvent) => {
       const champ = (e.target as HTMLElement).closest?.("input, textarea, select")
-      if (ov || accueil || (!((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") && !(e.key === "/" && !champ))) return
+      if (ov || accueil || document.querySelector('[role="dialog"]') || (!((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") && !(e.key === "/" && !champ))) return
       e.preventDefault()
       setOv({ t: "recherche" })
     }
@@ -128,11 +147,12 @@ export default function App() {
   const trouver = (c: Cible) => {
     if (c.t === "etape") return setOv({ t: "guide", step: c.step })
     setCible({ vue: c.t === "gloss" ? "glossaire" : "consignes", q: c.q, key: Date.now() })
-    pickTab("gloss")
+    pickTab("gloss", true)
     close()
   }
 
-  const pickTab = (t: Tab) => {
+  const pickTab = (t: Tab, garde = false) => {
+    if (!garde && cible.q) setCible({ vue: "consignes", q: "", key: 0 })
     setTab(t)
     window.scrollTo(0, 0)
   }
@@ -180,13 +200,13 @@ export default function App() {
 
       {ov?.t === "guide" && <StepGuide key={ov.step.id} step={ov.step} tab={ov.tab} onBack={close} />}
       {ov?.t === "notions" && <NotionsReader step={ov.step} onClose={close} />}
-      {ov?.t === "session" && <Session key={ov.key} mode={ov.mode} stepId={ov.stepId} ids={ov.ids} label={ov.label} onClose={close} />}
+      {ov?.t === "session" && <Session key={ov.key} mode={ov.mode} stepId={ov.stepId} ids={ov.ids} label={ov.label} onClose={close} onErreurs={(ids) => start("review", ids, "Mes erreurs")} onRelancer={() => go({ kind: ov.mode === "exam" ? "exam" : "lecon", step: BYID[ov.stepId!] })} onExercices={() => setOv({ t: "guide", step: BYID[ov.stepId!], tab: "exercices" })} />}
       {ov?.t === "situation" && <Situation id={ov.id} onClose={close} />}
       {ov?.t === "atelier" && <Atelier onglet={ov.onglet} onClose={close} />}
       {ov?.t === "test" && <Placement onClose={close} />}
       {ov?.t === "attestation" && <Attestation onClose={close} />}
       {ov?.t === "recherche" && <Recherche onPick={trouver} onClose={close} />}
-      {accueil && <Onboarding />}
+      {accueil && <Onboarding onTest={() => setOv({ t: "test" })} />}
       <Toaster position="bottom-center" offset={desk ? 24 : 96} mobileOffset={{ bottom: 96 }} duration={2200} toastOptions={{ className: "!rounded-2xl !border-2 !font-extrabold" }} />
     </>
   )
@@ -288,7 +308,7 @@ function SideNav({ tab, setTab, onSearch }: { tab: Tab; setTab: (t: Tab) => void
                   <Icon className="size-6 shrink-0" strokeWidth={on ? 2.6 : 2.2} />
                   <span className="flex-1">{label}</span>
                   {id === "review" && due > 0 && (
-                    <span className="grid min-w-6 place-items-center rounded-full bg-ko px-1.5 text-xs font-black text-white" aria-label={`${due} à revoir`}>
+                    <span className="grid min-w-6 place-items-center rounded-full bg-ko px-1.5 text-xs font-black text-on-ko" aria-label={`${due} à revoir`}>
                       {due > 99 ? "99+" : due}
                     </span>
                   )}
@@ -327,9 +347,11 @@ function RightRail({ onGo, onReview, onTab }: { onGo: Go; onReview: () => void; 
             <span className="text-sm text-muted-foreground">{dx >= s.daily.goal ? "Objectif du jour atteint." : "Objectif du jour"}</span>
           </p>
         </div>
-        <button type="button" className="btn3d mt-4 w-full" onClick={onReview}>
-          {due ? `Réviser (${due})` : "Entraînement du jour"}
-        </button>
+        {(due > 0 || done > 0) && (
+          <button type="button" className={due ? "btn3d mt-4 w-full" : "tile mt-4 justify-center"} onClick={onReview}>
+            {due ? `Réviser (${due})` : "Entraînement libre"}
+          </button>
+        )}
       </section>
 
       {cur && (
@@ -337,7 +359,7 @@ function RightRail({ onGo, onReview, onTab }: { onGo: Go; onReview: () => void; 
           <h2 className="font-black">Étape en cours</h2>
           <p className="mt-1 text-sm font-bold text-muted-foreground">Étape {cur.step.cote}</p>
           <p className="font-extrabold">{cur.step.titre}</p>
-          <button type="button" className="tile mt-3 justify-center" onClick={() => onGo({ kind: cur.kind, step: cur.step })}>
+          <button type="button" className={due ? "tile mt-3 justify-center" : "btn3d mt-3 w-full"} onClick={() => onGo({ kind: cur.kind, step: cur.step })}>
             {NAME_NODE[cur.kind]}
           </button>
         </section>
@@ -392,7 +414,7 @@ function BottomNav({ tab, setTab }: { tab: Tab; setTab: (t: Tab) => void }) {
                 >
                   <Icon className="size-5" strokeWidth={on ? 2.6 : 2.2} />
                   {id === "review" && due > 0 && (
-                    <span className="absolute -top-1.5 -right-1.5 grid min-w-5 place-items-center rounded-full bg-ko px-1 text-xs font-black text-white" aria-label={`${due} à revoir`}>
+                    <span className="absolute -top-1.5 -right-1.5 grid min-w-5 place-items-center rounded-full bg-ko px-1 text-xs font-black text-on-ko" aria-label={`${due} à revoir`}>
                       {due > 9 ? "9+" : due}
                     </span>
                   )}

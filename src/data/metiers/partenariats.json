@@ -1123,5 +1123,6 @@
    "p": "Voici le prévu et le réalisé d'un projet : {suivi autorisé}. Période couverte : {période}. Modèle imposé : {rubriques du modèle}. Rédige le rapport en suivant ces rubriques, avec un tableau prévu et réalisé. Pour chaque écart : cause, effet, mesure prise ; écris « à préciser » si je ne l'ai pas donnée. Ne transforme pas « en cours » en « terminé » et n'ajoute aucun résultat.",
    "v": "Comparez chaque statut et chaque date avec votre suivi."
   }
- ]
+ ],
+ "socle": {}
 }

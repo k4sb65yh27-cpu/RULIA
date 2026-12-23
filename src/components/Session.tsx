@@ -102,12 +102,18 @@ export function Session({
   ids,
   label,
   onClose,
+  onErreurs,
+  onRelancer,
+  onExercices,
 }: {
   mode: Mode
   stepId?: string
   ids: string[]
   label: string
   onClose: () => void
+  onErreurs: (ids: string[]) => void
+  onRelancer: () => void
+  onExercices: () => void
 }) {
   const root = useStore()
   const ecran = useRef<HTMLDivElement>(null)
@@ -277,7 +283,7 @@ export function Session({
     return () => window.removeEventListener("keydown", on)
   }, [checked, check, next, requestClose, summary])
 
-  if (summary) return <SessionEnd sm={summary} onClose={onClose} />
+  if (summary) return <SessionEnd sm={summary} onClose={onClose} erreurs={Object.keys(first.current).filter((id) => !first.current[id])} onErreurs={onErreurs} onRelancer={onRelancer} onExercices={onExercices} />
 
   const progress = Math.round((100 * done) / total)
   const sound = root.state.settings.sound
@@ -392,7 +398,7 @@ export function Session({
             >
               <div className="mx-auto w-full max-w-2xl px-4 pt-4 pb-5">
                 <div className={`flex items-center gap-2.5 text-xl font-black ${ok ? "text-teal-deep dark:text-accent-foreground" : "text-ko-deep dark:text-[#f7b5a6]"}`}>
-                  <span className={`grid size-8 place-items-center rounded-full text-white ${ok ? "bg-teal" : "bg-ko"}`}>
+                  <span className={`grid size-8 place-items-center rounded-full ${ok ? "bg-teal text-on-teal" : "bg-ko text-on-ko"}`}>
                     {ok ? <Check className="size-5" strokeWidth={3.5} /> : <X className="size-5" strokeWidth={3.5} />}
                   </span>
                   {ok ? praise : "Pas tout à fait"}
@@ -409,9 +415,18 @@ export function Session({
                 </div>
                 <div className={`mt-2 text-[0.95rem] leading-snug ${ok ? "text-teal-deep dark:text-[#bfece4]" : "text-ko-deep dark:text-[#f9c8bd]"}`}>
                   {!ok && (
+                    cur.type === "match" && ui.t === "match" ? (
+                      <div className="font-bold">
+                        <p className="font-extrabold">À corriger :</p>
+                        <ul className="mt-1 grid gap-1">
+                          {cur.pairs.filter((p, l) => cur.pairs[ui.pairs[l]][1] !== p[1]).map((p) => <li key={p[0]}>{p[0]} → {p[1]}</li>)}
+                        </ul>
+                      </div>
+                    ) : (
                     <p className="font-extrabold">
                       Réponse attendue : <span className="font-bold">{rightText(cur)}</span>
                     </p>
+                    )
                   )}
                   {cur.e && <p className="mt-1 font-semibold">{cur.e}</p>}
                 </div>
@@ -420,7 +435,7 @@ export function Session({
                   autoFocus
                   onClick={next}
                   className="btn3d mt-4 w-full"
-                  style={ok ? undefined : ({ "--c": "var(--ko)", "--cd": "var(--ko-deep)" } as React.CSSProperties)}
+                  style={ok ? undefined : ({ "--c": "var(--ko)", "--cd": "var(--ko-deep)", "--fg": "var(--on-ko)" } as React.CSSProperties)}
                 >
                   Continuer
                 </button>
@@ -470,7 +485,7 @@ export function Question({ it, ui, checked }: { it: Item; ui: UI; checked: boole
           className={`ml-1 inline-block font-sans ${filled ? "" : "min-w-24"} font-black border-b-[3px] px-2 text-center align-baseline ${
             filled ? (checked ? "border-transparent" : "border-u2") : "border-line-deep"
           }`}
-          style={{ borderColor: filled && !checked ? "var(--u2)" : undefined, color: filled ? "var(--u2-d)" : undefined }}
+          style={{ borderColor: filled && !checked ? "var(--u2)" : undefined, color: filled ? "var(--choix)" : undefined }}
         >
           {filled ? it.o[ui.sel!] : " "}
         </span>

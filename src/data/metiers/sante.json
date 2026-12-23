@@ -1115,5 +1115,6 @@
    "p": "Rédigez un courrier type adressé à {type de partenaire} pour {objet du courrier}. Expéditeur : {fonction}. Ton professionnel et courtois, {nombre de mots} mots au plus. Ne mentionnez aucune personne accompagnée. N'affirmez aucune capacité d'accueil, aucun délai ni aucun droit que je n'ai pas fourni : mettez un crochet à compléter à la place. Terminez par la liste des informations à vérifier avant l'envoi.",
    "v": "Aucune situation personnelle ni engagement non décidé ne figure dans le courrier."
   }
- ]
+ ],
+ "socle": {}
 }

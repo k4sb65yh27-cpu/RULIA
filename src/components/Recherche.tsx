@@ -20,6 +20,7 @@ export function Recherche({ onPick, onClose }: { onPick: (c: Cible) => void; onC
     for (const s of VIS) {
       l.push({ cle: s.id, genre: `Étape ${s.cote}`, titre: s.titre, corps: s.obj.join(". "), cible: { t: "etape", step: s } })
       for (const [t, d] of s.notions) l.push({ cle: `${s.id}:${t}`, genre: `Notion · ${s.cote}`, titre: t, corps: d.replace(/<\/?pre>/g, ""), cible: { t: "etape", step: s } })
+      s.ex.forEach((e, i) => l.push({ cle: `${s.id}:ex${i}`, genre: `Exercice · ${s.cote}`, titre: e.t.length > 70 ? e.t.slice(0, 68) + "…" : e.t, corps: `${e.t} ${e.c}`, cible: { t: "etape", step: s } }))
     }
     for (const g of GLOSS) l.push({ cle: `g:${g.t}`, genre: "Glossaire", titre: g.t, corps: g.d, cible: { t: "gloss", q: g.t } })
     for (const c of consignesOf(PROFIL || DEFAUT)) l.push({ cle: `c:${c.t}`, genre: "Consigne prête", titre: c.t, corps: `${c.u} ${c.p}`, cible: { t: "consigne", q: c.t } })
@@ -30,7 +31,7 @@ export function Recherche({ onPick, onClose }: { onPick: (c: Cible) => void; onC
     ? []
     : base
         .filter((x) => mots.every((m) => x.nt.includes(m) || x.nc.includes(m)))
-        .map((x) => ({ ...x, extrait: extrait(x.corps, mots.find((m) => x.nc.includes(m)) ?? mots[0]), score: mots.reduce((a, m) => a + (x.nt.startsWith(m) ? 4 : x.nt.includes(m) ? 3 : 1), 0) }))
+        .map((x) => ({ ...x, extrait: extrait(x.corps, mots.find((m) => x.nc.includes(m)) ?? mots[0]), score: (x.cible.t === "etape" && x.cible.step.voie === "metier" ? 1.5 : x.cible.t === "consigne" ? 1 : 0) + mots.reduce((a, m) => a + (x.nt.startsWith(m) ? 4 : x.nt.includes(m) ? 3 : 1), 0) }))
         .sort((a, b) => b.score - a.score)
         .slice(0, 40)
   return (
@@ -40,6 +41,13 @@ export function Recherche({ onPick, onClose }: { onPick: (c: Cible) => void; onC
         <input type="search" autoFocus value={q} onChange={(e) => setQ(e.target.value)} placeholder="tableau, hallucination, compte rendu…" className="min-h-13 rounded-xl border-2 border-line bg-card px-3 text-base font-semibold" />
       </label>
       <p className="mt-3 text-sm text-muted-foreground" aria-live="polite">{mots.length ? (res.length ? `${res.length}${res.length === 40 ? " premiers" : ""} résultat${res.length > 1 ? "s" : ""}` : "Aucun résultat. Essayez un seul mot, au singulier.") : "La recherche couvre les étapes, le glossaire et les consignes de votre métier."}</p>
+      {!res.length && (
+        <div className="mt-2 flex flex-wrap gap-2" role="group" aria-label="Exemples de recherche">
+          {["confidentialité", "tableau", "courriel", "vérifier", "résumé", "image"].map((m) => (
+            <button key={m} type="button" className="min-h-11 rounded-xl border-2 border-line px-3 text-sm font-extrabold" onClick={() => setQ(m)}>{m}</button>
+          ))}
+        </div>
+      )}
       <ul className="mt-2 grid gap-2">
         {res.map((r) => (
           <li key={r.cle}>

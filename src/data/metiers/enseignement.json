@@ -1115,5 +1115,6 @@
    "p": "Rédigez {nombre de questions} questions pour vérifier l'objectif suivant : {objectif}, au niveau {niveau}, à partir des seules notions listées : {notions travaillées}. Variez les formats. Pour chaque question, donnez la réponse attendue, la démarche et l'erreur qu'elle permet de repérer. Signalez toute question qui admet plusieurs réponses. Ne proposez aucun barème sans me demander sa pondération. Présentez le corrigé à part.",
    "v": "Refaites chaque exercice et contrôlez qu'il n'y a qu'une réponse juste."
   }
- ]
+ ],
+ "socle": {}
 }

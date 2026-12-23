@@ -1119,5 +1119,6 @@
    "p": "Tu joues un membre de la direction exigeant, attentif à la trésorerie et aux écarts. Voici ma synthèse fictive : {synthèse}. La réunion porte sur {objet de la réunion}. Pose les cinq questions les plus gênantes, une par une, et attends ma réponse avant la suivante. Après chaque réponse, dis en deux phrases ce qui reste faible et quel document la renforcerait. N'invente pas de chiffre pour m'aider ; si ma réponse n'est pas prouvée, dis-le.",
    "v": "Vérifiez dans vos documents les réponses que vous comptez donner en séance."
   }
- ]
+ ],
+ "socle": {}
 }

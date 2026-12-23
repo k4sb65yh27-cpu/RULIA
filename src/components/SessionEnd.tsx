@@ -26,7 +26,7 @@ export type Summary = {
 
 const pct = (a: number, b: number) => (b ? Math.round((100 * a) / b) : 0)
 
-export function SessionEnd({ sm, onClose }: { sm: Summary; onClose: () => void }) {
+export function SessionEnd({ sm, onClose, erreurs, onErreurs, onRelancer, onExercices }: { sm: Summary; onClose: () => void; erreurs: string[]; onErreurs: (ids: string[]) => void; onRelancer: () => void; onExercices: () => void }) {
   const reduce = useReducedMotion()
   const conf = useRef<ConfettiRef>(null)
   const step = sm.stepId ? BYID[sm.stepId] : undefined
@@ -49,15 +49,15 @@ export function SessionEnd({ sm, onClose }: { sm: Summary; onClose: () => void }
   let sub = step ? `Étape ${step.cote} · ${step.titre}` : sm.label
   if (sm.out) {
     title = "Plus de vies"
-    sub = "Les XP gagnés restent acquis et les questions ratées reviendront dans l'entraînement du jour. Relisez les notions, puis relancez la leçon."
+    sub = "Les XP gagnés restent acquis. Revoyez vos erreurs maintenant, sans limite de vies, ou relancez la leçon."
   } else if (sm.mode === "exam") {
     title = failedExam ? "Examen à repasser" : "Examen réussi"
     sub = failedExam
       ? "Le seuil est de 80 %. Revoyez les notions puis repassez l'examen."
       : sm.validated
-        ? "L'étape est validée. La suivante est ouverte."
+        ? "La suivante est ouverte. Les exercices pratiques de celle-ci restent à faire dans votre assistant."
         : step && !exDone(step)
-          ? "Il reste des exercices pratiques à cocher pour valider l'étape."
+          ? "Le seuil de 80 % est atteint. Il reste des exercices pratiques à faire dans votre assistant."
           : "Le seuil de 80 % est atteint."
   } else if (sm.mode === "review") title = "Entraînement terminé"
 
@@ -78,7 +78,7 @@ export function SessionEnd({ sm, onClose }: { sm: Summary; onClose: () => void }
           initial={reduce ? false : { opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.15, duration: 0.3 }}
-          className={`mt-5 text-3xl font-black ${tone === "ko" ? "text-ko" : "text-sun-deep"}`}
+          className={`mt-5 text-3xl font-black ${tone === "ko" ? "text-ko" : "text-sun-text"}`}
         >
           {sm.validated ? "Étape validée" : title}
         </motion.h1>
@@ -95,7 +95,7 @@ export function SessionEnd({ sm, onClose }: { sm: Summary; onClose: () => void }
             <NumberTicker value={sm.xp} delay={0.45} className="text-teal tracking-normal dark:text-teal" />
           </Row>
           <Row label={sm.mode === "exam" ? "Score" : "Précision"}>
-            <span style={{ color: (sm.mode === "exam" ? pct(sm.good, sm.total) : precision) < 50 ? "var(--ko)" : (sm.mode === "exam" ? pct(sm.good, sm.total) : precision) < 80 ? "var(--sun-deep)" : "var(--teal)" }}>{sm.mode === "exam" ? pct(sm.good, sm.total) : precision} %</span>
+            <span style={{ color: (sm.mode === "exam" ? pct(sm.good, sm.total) : precision) < 50 ? "var(--ko)" : (sm.mode === "exam" ? pct(sm.good, sm.total) : precision) < 80 ? "var(--sun-text)" : "var(--teal)" }}>{sm.mode === "exam" ? pct(sm.good, sm.total) : precision} %</span>
           </Row>
           <Row label="Temps">
             <span className="text-teal tabular-nums">
@@ -114,12 +114,12 @@ export function SessionEnd({ sm, onClose }: { sm: Summary; onClose: () => void }
             <motion.span
               animate={reduce ? undefined : { rotate: [0, -8, 8, -4, 0], scale: [1, 1.15, 1] }}
               transition={{ delay: 0.9, duration: 0.6 }}
-              className="grid size-12 shrink-0 place-items-center rounded-full bg-sun text-white"
+              className="grid size-12 shrink-0 place-items-center rounded-full bg-sun text-[var(--on-sun)]"
             >
               <Flame className="size-7 fill-current" strokeWidth={1.5} />
             </motion.span>
             <span>
-              <span className="block text-lg font-black text-sun-deep">
+              <span className="block text-lg font-black text-sun-text">
                 {sm.streak} jour{sm.streak > 1 ? "s" : ""} de suite
               </span>
               <span className="text-sm text-muted-foreground">Revenez demain pour prolonger la série.</span>
@@ -128,9 +128,32 @@ export function SessionEnd({ sm, onClose }: { sm: Summary; onClose: () => void }
         )}
       </main>
       <footer className="safe-b relative z-10 mx-auto w-full max-w-md px-5 pt-3 pb-6">
-        <button type="button" autoFocus onClick={onClose} className="btn3d w-full">
-          Continuer
-        </button>
+        {(sm.out || failedExam) && erreurs.length > 0 ? (
+          <>
+            <button type="button" autoFocus onClick={() => onErreurs(erreurs)} className="btn3d w-full">
+              Revoir mes erreurs ({erreurs.length})
+            </button>
+            <div className="mt-1 grid grid-cols-2 gap-2">
+              <button type="button" onClick={onRelancer} className="min-h-11 font-extrabold text-teal">
+                {sm.mode === "exam" ? "Repasser l'examen" : "Relancer la leçon"}
+              </button>
+              <button type="button" onClick={onClose} className="min-h-11 font-extrabold text-muted-foreground">
+                Continuer
+              </button>
+            </div>
+          </>
+        ) : (
+          <>
+            <button type="button" autoFocus onClick={onClose} className="btn3d w-full">
+              Continuer
+            </button>
+            {sm.mode === "exam" && step && !exDone(step) && (
+              <button type="button" onClick={onExercices} className="mt-1 min-h-11 w-full font-extrabold text-teal">
+                Faire les exercices pratiques
+              </button>
+            )}
+          </>
+        )}
       </footer>
     </div>
   )

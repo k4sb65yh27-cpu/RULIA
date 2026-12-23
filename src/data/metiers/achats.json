@@ -1115,5 +1115,6 @@
    "p": "Voici un plan de tournée fictif issu de notre outil : {plan de tournée}. Contraintes : {créneaux et contraintes}. Résume-le pour le conducteur, arrêt par arrêt, avec heure prévue, créneau du client et point d'attention. Puis signale chaque incompatibilité entre le plan et les contraintes, en citant les deux valeurs. Ne recalcule pas l'itinéraire, n'estime aucun temps de trajet et ne modifie aucun arrêt ; propose seulement les questions à poser à l'exploitant.",
    "v": "Contrôlez chaque créneau et les temps de conduite avec votre outil et votre responsable d'exploitation."
   }
- ]
+ ],
+ "socle": {}
 }

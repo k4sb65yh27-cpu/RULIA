@@ -15,16 +15,22 @@ export function Attestation({ onClose }: { onClose: () => void }) {
   const defis = getRoot().state.defis
   return (
     <Overlay titre="Attestation de suivi" sur="Profil" onBack={onClose}>
-      <div className="print:hidden">
+      {!faites.length && (
+        <>
+          <p className="text-[1.05rem]">L'attestation est disponible dès la première étape validée : une leçon et un examen de cinq questions suffisent.</p>
+          <button type="button" className="btn3d mt-5 w-full" onClick={onClose}>Revenir au profil</button>
+        </>
+      )}
+      <div className="print:hidden" hidden={!faites.length}>
         <label className="grid gap-1 font-extrabold">
           Nom à faire figurer
           <input value={nom} maxLength={80} autoComplete="name" onChange={(e) => setNom(e.target.value)} className="min-h-12 rounded-xl border-2 border-line bg-card px-3 text-base font-semibold" />
         </label>
         <p className="mt-2 text-sm text-muted-foreground">Le nom n'est ni enregistré ni transmis. Dans la fenêtre d'impression, choisissez « Enregistrer au format PDF » pour obtenir un fichier.</p>
         <button type="button" className="btn3d mt-3 mb-6 w-full" disabled={!faites.length} onClick={() => window.print()}>Imprimer ou enregistrer en PDF</button>
-        {!faites.length && <p className="mb-6 text-sm font-bold">L'attestation est disponible dès la première étape validée.</p>}
+
       </div>
-      <article className="attestation rounded-2xl border-2 border-line p-6">
+      {faites.length > 0 && <article className="attestation rounded-2xl border-2 border-line p-6">
         <header className="flex items-center justify-between gap-4 border-b-2 border-line pb-4">
           <div>
             <p className="font-black">RULIA</p>
@@ -60,7 +66,7 @@ export function Attestation({ onClose }: { onClose: () => void }) {
         <p className="mt-6 border-t-2 border-line pt-3 text-xs">
           Éditée le {jma(today())}. Document produit par l'application à partir de la progression enregistrée sur l'appareil, sans surveillance des examens ni contrôle d'identité ; les exercices pratiques sont déclarés par la personne. Il ne s'agit ni d'un diplôme ni d'une certification professionnelle.
         </p>
-      </article>
+      </article>}
     </Overlay>
   )
 }

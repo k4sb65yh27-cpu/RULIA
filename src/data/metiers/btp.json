@@ -1123,5 +1123,6 @@
    "p": "Aide-moi à rédiger la note sur mon organisation pour {objet des travaux}. Critères du client : {critères de jugement}. Mes informations réelles : {effectif, matériel et méthodes}. Propose d'abord un plan qui suit les critères, attends mon accord, puis rédige en deux pages au plus. N'attribue à mon entreprise aucune qualification, référence, garantie ou délai absent de mes informations : mets [à compléter].",
    "v": "Surlignez chaque affirmation et vérifiez que vous pouvez la prouver."
   }
- ]
+ ],
+ "socle": {}
 }

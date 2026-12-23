@@ -1123,5 +1123,6 @@
    "p": "Prépare un support de visite de {durée} pour {public}, sur ce parcours : {parcours et points d'arrêt}. Consignes de sécurité du site : {consignes de sécurité}. Pour chaque arrêt : un message, une anecdote à compléter par moi et une question à poser au groupe. Une page, langage simple. N'ajoute aucun chiffre, label ou bénéfice que je n'ai pas fourni.",
    "v": "Vérifiez la sécurité du parcours et que chaque affirmation est exacte."
   }
- ]
+ ],
+ "socle": {}
 }

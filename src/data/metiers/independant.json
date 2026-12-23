@@ -1123,5 +1123,6 @@
    "p": "Mon objectif : {objectif mesurable} d'ici {échéance}. Je dispose de {temps par semaine} et d'un budget de {budget}. Propose six actions au plus, dans l'ordre, avec le temps, le coût, le résultat à observer et la date du point. Le total doit tenir dans mes limites. Donne ensuite les trois raisons les plus sérieuses d'échec et un test peu coûteux pour chacune. Ne promets aucun résultat.",
    "v": "Que le total des heures et des coûts tient dans vos limites."
   }
- ]
+ ],
+ "socle": {}
 }

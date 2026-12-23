@@ -1,10 +1,11 @@
-import { useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { Check, Minus } from "lucide-react"
 import { Overlay } from "@/components/Overlay"
 import { Answers, Question, isCorrect, prepare, ready } from "@/components/Session"
 import { BYID, ITEMS } from "@/lib/content"
 import { TEST_STEPS, appliquerTest, testIds, validated } from "@/lib/store"
 import { sfx } from "@/lib/sound"
+import { toast } from "sonner"
 
 /**
  * Test de positionnement : deux questions par étape du Socle, dans l'ordre. Deux réponses justes : étape acquise.
@@ -46,6 +47,23 @@ export function Placement({ onClose }: { onClose: () => void }) {
       setFin(true)
     } else ouvrir(k + 1)
   }
+  /* Quitter en cours de route garde les étapes déjà réussies. */
+  const enCours = useRef<Record<string, boolean>>({})
+  enCours.current = fin ? {} : res
+  useEffect(
+    () => () => {
+      const l = Object.keys(enCours.current).filter((id) => enCours.current[id])
+      if (l.length) {
+        appliquerTest(l)
+        toast(`Test interrompu : ${l.length} étape${l.length > 1 ? "s" : ""} acquise${l.length > 1 ? "s" : ""}, conservée${l.length > 1 ? "s" : ""}.`)
+      }
+    },
+    [],
+  )
+  const zone = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    if (k >= 0) zone.current?.focus({ preventScroll: true })
+  }, [k, j, fin])
   const it = ITEMS[ids[j]]
   const acquis = Object.values(res).filter(Boolean).length
 
@@ -64,23 +82,23 @@ export function Placement({ onClose }: { onClose: () => void }) {
           <button type="button" className="btn3d mt-6 w-full" onClick={() => { sfx.tap(); ouvrir(0) }}>Commencer le test</button>
         </>
       ) : fin ? (
-        <>
+        <div ref={zone} tabIndex={-1} className="outline-none">
           <h2 className="text-2xl font-black">{acquis ? `${acquis} étape${acquis > 1 ? "s" : ""} acquise${acquis > 1 ? "s" : ""}` : "On commence par le début"}</h2>
           <p className="mt-1">{acquis ? "Elles sont marquées comme acquises par test. Vous pouvez les rouvrir à tout moment." : "C'est la meilleure façon d'avancer : chaque étape prend moins d'une heure, en plusieurs fois."}</p>
           <ul className="mt-5 grid gap-2">
             {Object.keys(res).map((id) => (
               <li key={id} className="flex items-center gap-3 rounded-2xl border-2 border-line p-3">
-                <span className={`grid size-7 shrink-0 place-items-center rounded-full ${res[id] ? "bg-teal text-white" : "bg-secondary"}`}>{res[id] ? <Check className="size-4" strokeWidth={3.5} /> : <Minus className="size-4" strokeWidth={3.5} />}</span>
+                <span className={`grid size-7 shrink-0 place-items-center rounded-full ${res[id] ? "bg-teal text-on-teal" : "bg-secondary"}`}>{res[id] ? <Check className="size-4" strokeWidth={3.5} /> : <Minus className="size-4" strokeWidth={3.5} />}</span>
                 <span className="flex-1 font-extrabold">{BYID[id].cote} · {BYID[id].titre}</span>
                 <span className="text-sm font-bold text-muted-foreground">{res[id] ? "Acquise" : "À travailler"}</span>
               </li>
             ))}
           </ul>
           <button type="button" className="btn3d mt-6 w-full" onClick={onClose}>Voir mon parcours</button>
-        </>
+        </div>
       ) : (
         ui && it && (
-          <div key={it.id}>
+          <div key={it.id} ref={zone} tabIndex={-1} className="outline-none">
             <Question it={it} ui={ui} checked={false} />
             <Answers it={it} ui={ui} setUi={setUi} checked={false} />
             <button type="button" className="btn3d mt-6 w-full" disabled={!ready(it, ui)} onClick={() => suivant(isCorrect(it, ui))}>Valider</button>

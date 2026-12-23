@@ -1062,5 +1062,6 @@
    "p": "Prépare la trame d'une présentation de {nombre de diapositives} diapositives au {comité destinataire}. Décision attendue : {décision}. Éléments validés : {éléments validés}. Pour chaque diapositive : un titre qui affirme, trois idées au plus, un visuel suggéré. Ajoute les trois objections probables. N'introduis aucun chiffre de marché que je n'ai pas fourni ; signale où il en manquerait un. Ajoute les notes de l'orateur.",
    "v": "Chaque titre doit être vrai et chaque chiffre venir de vos sources."
   }
- ]
+ ],
+ "socle": {}
 }

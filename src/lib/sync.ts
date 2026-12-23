@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from "react"
-import { getRoot, onCommit, replaceRoot, safeParse, type Root } from "./store"
+import { addDays, getRoot, normAnswers, normState, onCommit, replaceRoot, safeParse, type Root } from "./store"
 
 /**
  * Synchronisation par compte, active seulement si le serveur publie config.json avec { "syncUrl": "..." }.
@@ -68,13 +68,28 @@ export function merge(a: Root, b: Root): Root {
   const defis: Record<string, string> = { ...B.defis }
   for (const k in A.defis) defis[k] = !defis[k] || A.defis[k] < defis[k] ? A.defis[k] : defis[k]
   const day = A.daily.day === B.daily.day ? { ...newer.state.daily, xp: Math.max(A.daily.xp, B.daily.xp) } : A.daily.day > B.daily.day ? A.daily : B.daily
-  const streak = A.streak.lastDay === B.streak.lastDay ? (A.streak.count >= B.streak.count ? A.streak : B.streak) : A.streak.lastDay > B.streak.lastDay ? A.streak : B.streak
+  /* Un appareil resté sans synchronisation a relancé une série courte : elle prolonge celle de l'autre si les jours se suivent. */
+  const [vieux, neuf] = A.streak.lastDay <= B.streak.lastDay ? [A.streak, B.streak] : [B.streak, A.streak]
+  const debutNeuf = neuf.lastDay ? addDays(neuf.lastDay, -(Math.max(1, neuf.count) - 1)) : ""
+  const relie = !!vieux.lastDay && vieux.lastDay < neuf.lastDay && vieux.count > 0 && addDays(vieux.lastDay, 1 + vieux.gels) >= debutNeuf
+  const union = vieux.lastDay >= debutNeuf ? vieux.count + Math.round((+new Date(neuf.lastDay + "T12:00") - +new Date(vieux.lastDay + "T12:00")) / 864e5) : vieux.count + neuf.count
+  const streak = relie ? { ...neuf, count: Math.max(neuf.count, union) } : A.streak.lastDay === B.streak.lastDay ? (A.streak.count >= B.streak.count ? A.streak : B.streak) : A.streak.lastDay > B.streak.lastDay ? A.streak : B.streak
   const answers: Record<string, any> = { ...obj(b.answers) }
   for (const d in obj(a.answers)) {
     const seen = new Set((answers[d]?.items || []).map((i: any) => `${i.t}|${i.item}`))
     answers[d] = { items: [...(answers[d]?.items || []), ...(a.answers[d]?.items || []).filter((i: any) => !seen.has(`${i.t}|${i.item}`))] }
   }
   const notes: Record<string, any> = { ...obj(newer === a ? b.notes : a.notes), ...obj(newer.notes) }
+  /* Favoris et consignes personnelles : réunion des deux listes. Les retraits sont marqués dans « consignes:suppr ». */
+  const liste = (n: any, k: string): any[] => { try { const v = safeParse(String(n?.[k] || "[]")); return Array.isArray(v) ? v : [] } catch { return [] } }
+  const [n1, n2] = newer === a ? [a.notes, b.notes] : [b.notes, a.notes]
+  const suppr = new Set([...liste(n1, "consignes:suppr"), ...liste(n2, "consignes:suppr")])
+  const perso = [...liste(n1, "consignes:perso"), ...liste(n2, "consignes:perso")].filter((x, i, l) => x?.id && !suppr.has(x.id) && l.findIndex((y) => y?.id === x.id) === i)
+  if (perso.length) notes["consignes:perso"] = JSON.stringify(perso.slice(0, 100))
+  else delete notes["consignes:perso"]
+  const fav = [...new Set([...liste(n1, "consignes:fav"), ...liste(n2, "consignes:fav")])].filter((x) => !suppr.has(x) || liste(n1, "consignes:fav").includes(x))
+  if (fav.length) notes["consignes:fav"] = JSON.stringify(fav)
+  if (suppr.size) notes["consignes:suppr"] = JSON.stringify([...suppr].slice(-300))
   return {
     ...newer,
     notes,
@@ -94,7 +109,10 @@ export function syncNow(): Promise<void> {
     try {
       const remote = await api("pull")
       const local = getRoot()
-      const merged = remote.data?.state ? merge(local, remote.data as Root) : local
+      const distant = remote.data?.state ? ({ ...remote.data, state: normState(remote.data.state), notes: obj(remote.data.notes), answers: normAnswers(remote.data.answers) } as Root) : null
+      const merged = distant ? merge(local, distant) : local
+      /* Première synchronisation de cet appareil : les réglages du compte l'emportent sur ceux du premier lancement. */
+      if (distant && !sess.last && distant.state.settings.profil) merged.state.settings = distant.state.settings
       if (merged !== local) replaceRoot(merged)
       await api("push", "PUT", { data: merged, updatedAt: merged.state.updatedAt })
       sess.last = Date.now()

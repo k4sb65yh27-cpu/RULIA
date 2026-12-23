@@ -1123,5 +1123,6 @@
    "p": "Tu relis un dossier de recherche comme un évaluateur exigeant mais juste. Texte : {texte fictif ou validé}. Grille d'évaluation : {critères}. Pour chaque critère, donne ce qui répond, ce qui est faible et ce qui manque, avec le passage concerné. Ne réécris pas le texte et ne donne pas de note globale. Termine par les trois questions les plus difficiles que poserait l'évaluateur.",
    "v": "Vérifiez que chaque remarque correspond à un passage réel du texte."
   }
- ]
+ ],
+ "socle": {}
 }

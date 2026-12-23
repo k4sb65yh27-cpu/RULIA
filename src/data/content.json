@@ -8443,7 +8443,10 @@
     "animatrice sécurité",
     "responsable hse",
     "régleur",
-    "régleuse"
+    "régleuse",
+    "cariste",
+    "préparateur de commandes",
+    "chauffeur livreur"
    ]
   },
   {
@@ -8552,7 +8555,11 @@
     "gérant de restaurant",
     "fleuriste",
     "coiffeur",
-    "coiffeuse"
+    "coiffeuse",
+    "caissière",
+    "caissier",
+    "agent immobilier",
+    "agente immobilière"
    ]
   },
   {
@@ -8622,7 +8629,11 @@
     "ergothérapeute",
     "psychologue",
     "coordinateur de soins",
-    "coordinatrice de soins"
+    "coordinatrice de soins",
+    "ash",
+    "agent de service hospitalier",
+    "assistante maternelle",
+    "assistant maternel"
    ]
   },
   {
@@ -8657,7 +8668,10 @@
     "directeur d'école",
     "directrice d'école",
     "psyen",
-    "accompagnant d'élèves"
+    "accompagnant d'élèves",
+    "aesh",
+    "accompagnant",
+    "atsem"
    ]
   },
   {

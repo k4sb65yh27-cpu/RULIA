@@ -32,7 +32,7 @@ export function Consignes({ recherche = "", onAtelier }: { recherche?: string; o
     <div>
       <div className="mb-3 grid grid-cols-3 gap-2" role="group" aria-label="Consignes affichées">
         {([["toutes", "Métier"], ["fav", `Favoris (${fav.length})`], ["perso", `Les miennes (${mes.length})`]] as const).map(([k, l]) => (
-          <button key={k} type="button" aria-pressed={filtre === k} onClick={() => { sfx.tap(); setFiltre(k); if (k === "fav") manquants.forEach((p) => void chargerContenu(p)) }} className={`min-h-11 rounded-xl border-2 border-b-4 px-1 text-sm font-extrabold ${filtre === k ? "border-teal bg-teal text-white" : "border-line bg-card"}`}>
+          <button key={k} type="button" aria-pressed={filtre === k} onClick={() => { sfx.tap(); setFiltre(k); if (k === "fav") manquants.forEach((p) => void chargerContenu(p)) }} className={`min-h-11 rounded-xl border-2 border-b-4 px-1 text-sm font-extrabold ${filtre === k ? "border-teal bg-teal text-on-teal" : "border-line bg-card"}`}>
             {l}
           </button>
         ))}
@@ -96,7 +96,7 @@ function Carte({ cle, c, de, fav, ouvert }: { cle: string; c: Consigne; de?: str
           <span className="mt-1 block empty:hidden"><CadreNote cadre={c.cadre} compact /></span>
         </button>
         <button type="button" aria-pressed={fav} aria-label={fav ? "Retirer des favoris" : "Ajouter aux favoris"} onClick={() => { sfx.tap(); basculerFavori(cle) }} className="grid size-11 shrink-0 place-items-center rounded-full hover:bg-secondary">
-          <Star className={`size-6 ${fav ? "text-sun-deep" : "text-muted-foreground"}`} fill={fav ? "var(--sun)" : "none"} strokeWidth={2.2} />
+          <Star className={`size-6 ${fav ? "text-sun-text" : "text-muted-foreground"}`} fill={fav ? "var(--sun)" : "none"} strokeWidth={2.2} />
         </button>
       </div>
       {o && (

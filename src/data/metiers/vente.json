@@ -1115,5 +1115,6 @@
    "p": "Mon offre : {description de l'offre}. Preuves disponibles : {preuves disponibles}. Profil du client : {profil du client}. Objections entendues : {objections}. Construis un tableau : objection ou besoin, argument, preuve exacte tirée de mes éléments, limite à reconnaître. Marque « sans preuve » quand c'est le cas. Pas de comparaison avec un concurrent sans source fournie, pas de « toujours » ni de « garanti ». Termine par les trois arguments les plus solides et ce qu'il faudrait obtenir pour renforcer les autres.",
    "v": "Chaque preuve existe et dit bien ce que l'argument lui fait dire."
   }
- ]
+ ],
+ "socle": {}
 }

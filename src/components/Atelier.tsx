@@ -18,7 +18,7 @@ export function Atelier({ onglet = "missions", onClose }: { onglet?: OngletAteli
     <Overlay titre="Atelier de consignes" sur="S'exercer" onBack={onClose}>
       <div className="mb-5 grid grid-cols-2 gap-2" role="group" aria-label="Outil">
         {([["missions", "Écrire une consigne"], ["nettoyer", "Vérifier un texte"]] as const).map(([k, l]) => (
-          <button key={k} type="button" aria-pressed={t === k} onClick={() => { sfx.tap(); setT(k) }} className={`min-h-12 rounded-xl border-2 border-b-4 px-2 text-sm font-extrabold ${t === k ? "border-teal bg-teal text-white" : "border-line bg-card"}`}>
+          <button key={k} type="button" aria-pressed={t === k} onClick={() => { sfx.tap(); setT(k) }} className={`min-h-12 rounded-xl border-2 border-b-4 px-2 text-sm font-extrabold ${t === k ? "border-teal bg-teal text-on-teal" : "border-line bg-card"}`}>
             {l}
           </button>
         ))}
@@ -28,24 +28,32 @@ export function Atelier({ onglet = "missions", onClose }: { onglet?: OngletAteli
   )
 }
 
+/* Brouillon de chaque mission, gardé en mémoire tant que l'application reste ouverte. Rien n'est écrit sur l'appareil. */
+const BROUILLONS: Record<string, string> = {}
+
 function Missions() {
   useStore()
   const pid = PROFIL || DEFAUT
   const liste = consignesOf(pid)
   const premiere = Math.max(0, liste.findIndex((_, k) => !fait(`at:${pid}:${k}`)))
   const [i, setI] = useState(premiere)
-  const [txt, setTxt] = useState("")
+  const [txt, setT] = useState(() => BROUILLONS[`${pid}:${premiere}`] ?? "")
+  const setTxt = (v: string) => {
+    BROUILLONS[`${pid}:${i}`] = v
+    setT(v)
+  }
   const [vu, setVu] = useState(false)
   const [modele, setModele] = useState(false)
   const m = liste[i]
   const a = useMemo(() => analyser(txt), [txt])
   if (!m) return <p className="text-muted-foreground">Les missions de votre métier se chargent. Si rien n'apparaît, vérifiez la connexion puis rouvrez l'atelier.</p>
   const cle = `at:${pid}:${i}`
-  const reussi = a.n === 5 && !a.alertes.length
+  const reussi = a.n === 5 && a.redige && !a.alertes.length
   const changer = (k: number) => {
     sfx.tap()
-    setI((k + liste.length) % liste.length)
-    setTxt("")
+    const j = (k + liste.length) % liste.length
+    setI(j)
+    setT(BROUILLONS[`${pid}:${j}`] ?? "")
     setVu(false)
     setModele(false)
   }
@@ -81,11 +89,8 @@ function Missions() {
         disabled={a.mots < 3}
         onClick={() => {
           setVu(true)
-          if (reussi) {
-            sfx.ok()
-            const g = marquer(cle, XP.atelier)
-            if (g) toast(`+${g} XP · mission réussie`)
-          } else sfx.tap()
+          reussi ? sfx.ok() : sfx.tap()
+          setModele(reussi)
         }}
       >
         Contrôler ma consigne
@@ -93,11 +98,12 @@ function Missions() {
       {vu && (
         <section className="mt-5" aria-live="polite">
           <h3 className="text-lg font-black">{reussi ? "Les cinq éléments y sont" : `${a.n} élément${a.n > 1 ? "s" : ""} sur 5`}</h3>
+          {a.n === 5 && !a.redige && <p className="mt-2 font-semibold">Les mots attendus y sont, mais pas encore une consigne : écrivez deux phrases complètes au moins, sans répétition.</p>}
           <Alertes texte={txt} />
           <ul className="mt-3 grid gap-2.5">
             {a.res.map((c) => (
               <li key={c.id} className="flex gap-3 rounded-2xl border-2 border-line p-3">
-                <span className={`grid size-7 shrink-0 place-items-center rounded-full text-white ${c.ok ? "bg-teal" : "bg-ko"}`}>
+                <span className={`grid size-7 shrink-0 place-items-center rounded-full ${c.ok ? "bg-teal text-on-teal" : "bg-ko text-on-ko"}`}>
                   {c.ok ? <Check className="size-4" strokeWidth={3.5} /> : <X className="size-4" strokeWidth={3.5} />}
                   <span className="sr-only">{c.ok ? "Présent" : "À ajouter"}</span>
                 </span>
@@ -105,7 +111,7 @@ function Missions() {
                   <span className="block font-extrabold">{c.nom}</span>
                   <span className="block text-sm">{c.aide}</span>
                   {!c.ok && (
-                    <button type="button" className="mt-1 flex min-h-11 items-center gap-1.5 text-left text-sm font-extrabold text-teal" onClick={() => { sfx.tap(); setTxt((t) => (c.id === "tache" ? c.ajout + t.charAt(0).toLowerCase() + t.slice(1) : t.trimEnd() + c.ajout)); setVu(false); document.getElementById("consigne")?.focus() }}>
+                    <button type="button" className="mt-1 flex min-h-11 items-center gap-1.5 text-left text-sm font-extrabold text-teal" onClick={() => { sfx.tap(); setTxt(c.id === "tache" ? c.ajout + txt.charAt(0).toLowerCase() + txt.slice(1) : txt.trimEnd() + c.ajout); setVu(false); document.getElementById("consigne")?.focus() }}>
                       <Plus className="size-4 shrink-0" strokeWidth={3} aria-hidden="true" /> Insérer une amorce à compléter
                     </button>
                   )}
@@ -131,6 +137,12 @@ function Missions() {
             <div className="rounded-2xl bg-secondary p-4">
               <p className="whitespace-pre-wrap">{m.p}</p>
               <p className="mt-3 text-sm"><span className="font-extrabold">À vérifier dans la réponse :</span> {m.v}</p>
+              {reussi && !fait(cle) && (
+                <button type="button" className="btn3d mt-4 w-full" onClick={() => { sfx.done(); marquer(cle, XP.atelier) }}>
+                  J'ai comparé (+{XP.atelier} XP)
+                </button>
+              )}
+              {fait(cle) && <p className="mt-3 font-extrabold text-teal" role="status">Mission réussie.</p>}
             </div>
           )}
         </section>
@@ -161,30 +173,39 @@ function Alertes({ texte }: { texte: string }) {
 
 function Nettoyer() {
   const [txt, setTxt] = useState("")
+  const [relu, setRelu] = useState(false)
   const l = useMemo(() => detecter(txt), [txt])
   const propre = useMemo(() => masquer(txt), [txt])
   return (
     <>
       <p>
-        Collez un texte avant de le donner à un assistant : l'application repère les données identifiantes les plus courantes et propose une version masquée. Rien ne quitte votre appareil et rien n'est enregistré.
+        Collez un texte avant de le donner à un assistant : l'application repère des données identifiantes courantes et propose une version masquée. Rien ne quitte votre appareil et rien n'est enregistré.
       </p>
       <label htmlFor="texte" className="mt-4 mb-2 block font-black">Texte à vérifier</label>
-      <Textarea id="texte" rows={8} value={txt} maxLength={20000} onChange={(e) => setTxt(e.target.value)} className="min-h-44 rounded-2xl border-2 text-base font-semibold" />
+      <Textarea id="texte" rows={8} value={txt} maxLength={20000} onChange={(e) => { setTxt(e.target.value); setRelu(false) }} className="min-h-44 rounded-2xl border-2 text-base font-semibold" />
       <div aria-live="polite">
         <Alertes texte={txt} />
-        {txt.trim() && !l.length && <p className="mt-3 rounded-2xl bg-secondary p-4 font-extrabold">Aucun motif connu repéré. Relisez quand même : un nom sans civilité ou un détail de dossier échappent à ce contrôle.</p>}
+        {txt.trim() && (
+          <p className="mt-3 rounded-2xl bg-secondary p-4 font-semibold">
+            <span className="font-extrabold">{l.length ? "Ce repérage est incomplet." : "Aucun motif connu repéré, ce qui ne prouve rien."}</span> Un prénom seul, un nom en minuscules, un lieu, une fonction rare ou un détail d'histoire lui échappent. Relisez ligne par ligne.
+          </p>
+        )}
       </div>
       {l.length > 0 && (
         <>
-          <h2 className="mt-5 mb-2 font-black">Version masquée</h2>
+          <h2 className="mt-5 mb-2 font-black">Version masquée, à relire</h2>
           <p className="rounded-2xl border-2 border-line p-4 whitespace-pre-wrap break-words">{propre}</p>
-          <button type="button" className="btn3d mt-3 w-full" onClick={() => copyText(propre, "Version masquée copiée. Relisez-la avant de la coller.")}>
+          <label className="mt-3 flex min-h-12 items-center gap-3 font-extrabold">
+            <input type="checkbox" checked={relu} onChange={(e) => setRelu(e.target.checked)} className="size-6 shrink-0 accent-[var(--teal)]" />
+            J'ai relu : plus rien ne désigne une personne ou un dossier
+          </label>
+          <button type="button" className="btn3d mt-3 w-full" disabled={!relu} onClick={() => copyText(propre, "Version masquée copiée.")}>
             Copier la version masquée
           </button>
         </>
       )}
       <p className="mt-4 text-sm text-muted-foreground">
-        Masquer ne rend pas un texte anonyme : une personne ou un dossier peuvent se reconnaître au contexte. Dans un outil que votre structure n'a pas validé, travaillez sur une version fictive (étape S2).
+        Masquer ne rend pas un texte anonyme : une personne ou un dossier se reconnaissent au contexte. Dans un outil non validé pour ces données, travaillez sur une version fictive (étape S2).
       </p>
     </>
   )

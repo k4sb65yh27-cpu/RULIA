@@ -1123,5 +1123,6 @@
    "p": "Voici la structure des tables, sans aucune donnée réelle : {structure des tables}. Question posée : {question}. Propose la requête en {langage de requête}, explique chaque jointure et chaque filtre, puis donne trois contrôles à exécuter : comptage avant et après jointure, doublons, valeurs manquantes. Signale les interprétations possibles de la question et laquelle tu as retenue. N'annonce aucun résultat.",
    "v": "Exécutez les contrôles et recoupez le total avec une autre source interne."
   }
- ]
+ ],
+ "socle": {}
 }

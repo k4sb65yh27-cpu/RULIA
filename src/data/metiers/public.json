@@ -1115,5 +1115,6 @@
    "p": "Créez une trame vide de compte rendu pour une réunion de type {type de réunion} dans {type de structure}. Rubriques : présents par fonction, ordre du jour, points abordés, décisions, actions avec responsable désigné par sa fonction et échéance, points à soumettre à {instance}. Ajoutez une consigne de rédaction neutre et factuelle sous chaque rubrique. La trame tient sur deux pages au plus.",
    "v": "La trame suit les usages de votre collectivité et ne contient aucune donnée."
   }
- ]
+ ],
+ "socle": {}
 }

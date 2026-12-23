@@ -1123,5 +1123,6 @@
    "p": "Un changement va être annoncé : {description du changement}. Publics concernés : {publics}. Liste pour chacun les questions les plus probables, y compris les plus gênantes. Classe-les en trois groupes : réponse fournie dans ma description, réponse à décider, réponse à vérifier auprès d'un service. Ne rédige de réponse que pour le premier groupe, en deux phrases au plus. N'ajoute aucune garantie sur l'emploi, les horaires, la rémunération ou le calendrier.",
    "v": "Faites valider les réponses qui touchent à l'emploi ou aux conditions de travail."
   }
- ]
+ ],
+ "socle": {}
 }

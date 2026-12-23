@@ -43,7 +43,7 @@ export type Item = Drill & { id: string; step: string; kind: "quiz" | "drill" | 
 export type Scenario = { titre: string; intro: string; scenes: { t: string; q: string; c: { t: string; p: number; r: string }[] }[]; bilan: string }
 /** Consigne prête à l'emploi : p contient des variables entre accolades. */
 export type Consigne = { t: string; u: string; cadre: number; p: string; v: string }
-type Metier = { steps: Step[]; scenario: Scenario; consignes: Consigne[] }
+type Metier = { steps: Step[]; socle?: Record<string, Record<string, unknown>>; scenario: Scenario; consignes: Consigne[] }
 
 const data = raw as unknown as {
   SRC: Record<string, { n: string; u: string }>
@@ -169,6 +169,11 @@ export async function chargerMetiers(ids: string[]): Promise<boolean> {
   for (const [id, m] of lots) {
     if (LOADED[id]) continue
     LOADED[id] = m
+    /* Variantes du Socle propres au métier, ajoutées à celles du tronc commun. */
+    for (const [sid, v] of Object.entries(m.socle ?? {})) {
+      const b = BASE[sid]
+      b.pv = { ...b.pv, [id]: { ...b.pv?.[id], ...v } }
+    }
     neuf = true
     /* Les étapes Métier se placent avant l'étape commune au pack et la voie Expert. */
     const at = STEPS.findIndex((s) => s.voie !== "socle" && !s.profil)

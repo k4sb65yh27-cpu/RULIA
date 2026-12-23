@@ -81,6 +81,14 @@ function blankState(): State {
     defis: {},
   }
 }
+/* Un tableau (objet à clés 0, 1, 2 repassé par PHP) redevient un objet. */
+const dict = (o: unknown): Record<string, any> => (o && typeof o === "object" ? { ...(o as object) } : {})
+const jour = (d: unknown) => (typeof d === "string" && /^\d{4}-\d{2}-\d{2}/.test(d) ? d.slice(0, 10) : "")
+export const normAnswers = (o: unknown): Root["answers"] => {
+  const out: Root["answers"] = {}
+  for (const [d, v] of Object.entries(dict(o))) if (jour(d) && isObj(v) && Array.isArray(v.items)) out[d] = { items: v.items.filter(isObj) as any }
+  return out
+}
 export function normState(o: unknown): State {
   const b = blankState()
   if (!isObj(o)) return b
@@ -98,12 +106,12 @@ export function normState(o: unknown): State {
       const x = o.steps[k]
       if (!isObj(x)) continue
       b.steps[k] = {
-        ex: isObj(x.ex) ? x.ex : {},
+        ex: dict(x.ex),
         best: +x.best || 0,
         passed: !!x.passed,
-        date: x.date || "",
+        date: jour(x.date),
         lessons: +x.lessons || 0,
-        xpEx: isObj(x.xpEx) ? x.xpEx : {},
+        xpEx: dict(x.xpEx),
         perfect: !!x.perfect,
         val: !!x.val,
         notions: !!x.notions,
@@ -154,7 +162,7 @@ function load() {
     R = {
       state: normState(o.state),
       notes: isObj(o.notes) ? o.notes : {},
-      answers: isObj(o.answers) ? o.answers : {},
+      answers: normAnswers(o.answers),
       plan: isObj(o.plan) ? o.plan : null,
       journal: o.journal ?? null,
       tutor: o.tutor ?? null,
@@ -167,12 +175,21 @@ load()
 applyProfil(R.state.settings.profil)
 registerCoach()
 
+/** Vrai quand le fichier du métier n'a pas pu être chargé (hors connexion, avant la mise en cache). */
+export let contenuManque = false
+if (typeof window !== "undefined") window.addEventListener("online", () => contenuManque && void chargerContenu())
 /** Charge le contenu des métiers utiles, puis rafraîchit les écrans. L'échec (hors connexion avant la mise en cache) laisse le Socle utilisable. */
 export async function chargerContenu(profil = R.state.settings.profil) {
   try {
-    if (await chargerMetiers(metiersUtiles(profil, R.state.srs))) emit()
+    const neuf = await chargerMetiers(metiersUtiles(profil, R.state.srs))
+    if (neuf || contenuManque) {
+      contenuManque = false
+      emit()
+    }
     return true
   } catch {
+    contenuManque = true
+    emit()
     return false
   }
 }
@@ -237,11 +254,12 @@ export function st(id: string): StepState {
 export const peek = (id: string): StepState =>
   S().steps[id] || { ex: {}, best: 0, passed: false, date: "", lessons: 0, xpEx: {}, perfect: false, val: false, notions: false }
 export const exDone = (s: Step) => s.ex.every((e, i) => e.opt || peek(s.id).ex[i])
-export const validated = (s: Step) => !!peek(s.id).acquis || (!!peek(s.id).passed && exDone(s))
+/** L'examen réussi (ou le test de positionnement) valide l'étape. Les exercices pratiques, déclaratifs, rapportent des XP sans bloquer la suite. */
+export const validated = (s: Step) => !!peek(s.id).acquis || !!peek(s.id).passed
 /* Seuils d'ouverture des voies. L'ancienne étape 05 validée ouvre aussi la voie Expert : les acquis de la V2 restent. */
 const GATE: Record<string, () => boolean> = {
   socle: () => true,
-  metier: () => !!BYID.so4 && validated(BYID.so4),
+  metier: () => !!BYID.so4 && validated(BYID.so4) && validated(BYID.so2),
   expert: () => (!!BYID.so6 && validated(BYID.so6)) || !!S().steps.s5?.passed,
   bonus: () => true,
 }
@@ -334,7 +352,7 @@ export function nodeDone(s: Step, k: NodeKind) {
 export function currentNode(): { step: Step; kind: NodeKind } | null {
   const s = currentStep()
   if (!s) return null
-  return { step: s, kind: NODE_KINDS.find((k) => !nodeDone(s, k)) || "exam" }
+  return { step: s, kind: NODE_KINDS.find((k) => k !== "ex" && !nodeDone(s, k)) || "exam" }
 }
 
 /* ---------- Écriture ---------- */
@@ -351,7 +369,9 @@ export function award(n: number): boolean {
   s.xp += n
   s.daily.xp += n
   let bumped = false
-  if (s.streak.lastDay !== t) {
+  /* Date enregistrée dans le futur (changement de fuseau) ou week-end d'une série du lundi au vendredi : la série ne bouge pas. */
+  const j = new Date(t + "T12:00").getDay()
+  if (s.streak.lastDay < t && !(s.settings.ouvres && (j === 0 || j === 6))) {
     const m = manques()
     const tenue = m <= s.streak.gels
     if (tenue) s.streak.gels -= m
@@ -440,7 +460,7 @@ export const nbDefis = () => DEFIS.filter((d) => S().defis[d.id]).length
 export const TEST_STEPS = MAIN.filter((s) => s.voie === "socle" && s.id !== "so2").map((s) => s.id)
 export const testIds = (id: string) => shuffle(BYID[id].quiz.map((_, i) => `q:${id}:${i}`)).slice(0, 2)
 export function appliquerTest(ids: string[]) {
-  for (const id of ids) if (!validated(BYID[id])) Object.assign(st(id), { acquis: true, date: today() })
+  for (const id of ids) if (!validated(BYID[id])) Object.assign(st(id), { acquis: true, val: true, date: today() })
   S().defis["test:socle"] = today()
   commit()
 }
@@ -459,12 +479,21 @@ export const favoris = (): string[] => lireListe("consignes:fav").filter((x) => 
 export const persos = (): Perso[] => lireListe("consignes:perso").filter((x) => isObj(x) && typeof x.t === "string" && typeof x.p === "string")
 export function basculerFavori(cle: string) {
   const l = favoris()
+  marquerRetrait(cle, l.includes(cle))
   setNoteSync("consignes:fav", JSON.stringify(l.includes(cle) ? l.filter((x) => x !== cle) : [...l, cle]))
 }
 export function enregistrerPerso(t: string, p: string) {
   setNoteSync("consignes:perso", JSON.stringify([{ id: Date.now().toString(36), t: t.slice(0, 80), p: p.slice(0, 6000) }, ...persos()].slice(0, 100)))
 }
-export const supprimerPerso = (id: string) => setNoteSync("consignes:perso", JSON.stringify(persos().filter((x) => x.id !== id)))
+/* Les retraits laissent une marque, pour que la fusion entre deux appareils ne les fasse pas réapparaître. */
+const marquerRetrait = (id: string, retire: boolean) => {
+  const l = lireListe("consignes:suppr").filter((x) => x !== id)
+  R.notes["consignes:suppr"] = JSON.stringify(retire ? [...l, id].slice(-300) : l)
+}
+export function supprimerPerso(id: string) {
+  marquerRetrait(id, true)
+  setNoteSync("consignes:perso", JSON.stringify(persos().filter((x) => x.id !== id)))
+}
 
 /* ---------- Badges : calculés depuis la progression, rien à stocker ---------- */
 export function badges(): { id: string; nom: string; desc: string; n: number; sur: number }[] {
@@ -543,7 +572,9 @@ export function dueIds() {
   const t = today()
   /* Questions du coach et de la dernière actualité : dues dès leur arrivée. Les semaines plus anciennes ne reviennent que si elles ont été commencées. */
   const fresh = (id: string) => id.startsWith("c:") || id.startsWith("n:")
-  const semaine = `n:${NEWS[0]?.week}:`
+  /* L'actualité n'entre en révision qu'après la première étape validée : rien n'est « à revoir » le premier jour. */
+  const semaine = VIS.some(validated) ? `n:${NEWS[0]?.week}:` : "n:aucune"
+
   const out = Object.keys(ITEMS).filter((id) => fresh(id) && (S().srs[id] ? S().srs[id].due <= t : id.startsWith("c:") || id.startsWith(semaine)))
   const rest = Object.keys(S().srs)
     .filter((id) => ITEMS[id] && !fresh(id) && S().srs[id].due <= t)
@@ -620,7 +651,7 @@ export function importJson(text: string): string | null {
   R.state = normState(o.state)
   applyProfil(R.state.settings.profil)
   if (isObj(o.notes)) R.notes = o.notes
-  if (isObj(o.answers)) R.answers = o.answers
+  if (isObj(o.answers)) R.answers = normAnswers(o.answers)
   if (isObj(o.plan)) R.plan = o.plan
   if (o.journal) R.journal = o.journal
   if (o.tutor) R.tutor = o.tutor

@@ -1123,5 +1123,6 @@
    "p": "Construis un calendrier éditorial de {nombre de semaines} semaines pour {objectif de communication}. Canaux utilisés : {canaux}. Temps de préparation disponible par semaine : {heures disponibles}. Présente un tableau : semaine, canal, sujet, format, temps estimé, fonction responsable, date limite de validation. Respecte le temps disponible et propose des réutilisations d'un même contenu. Marque « à confirmer » toute date d'événement que je ne t'ai pas donnée.",
    "v": "Additionnez le temps par semaine et contrôlez chaque date ajoutée."
   }
- ]
+ ],
+ "socle": {}
 }

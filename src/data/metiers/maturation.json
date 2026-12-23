@@ -1119,5 +1119,6 @@
    "p": "Joue successivement un membre financier, un expert technique et un industriel d'un comité d'investissement. Voici le résumé autorisé du projet : {résumé}. La demande : {décision attendue}. Pour chacun, pose trois objections précises, une à la fois, attends ma réponse, puis dis ce qui reste sans preuve. Ne donne ni note ni pronostic sur la décision. Présente la réponse de façon courte et facile à contrôler.",
    "v": "Vos réponses s'appuient sur des pièces existantes."
   }
- ]
+ ],
+ "socle": {}
 }

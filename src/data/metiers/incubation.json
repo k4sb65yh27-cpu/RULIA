@@ -1115,5 +1115,6 @@
    "p": "Tu joues un jury composé de {profils des jurés} devant un porteur. Résumé autorisé du projet : {résumé du projet}. Demande présentée : {demande}. Pose une seule question à la fois, relance sur les réponses vagues ou non chiffrées, sans compliment. Après {nombre de questions} questions, liste les réponses solides, les réponses fragiles et les preuves à réunir. Ne prédis pas la décision.",
    "v": "Les points fragiles relevés correspondent à ce que vous avez observé."
   }
- ]
+ ],
+ "socle": {}
 }

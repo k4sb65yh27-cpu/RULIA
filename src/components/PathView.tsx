@@ -1,11 +1,12 @@
 import { Mascot } from "@/components/Mascot"
 import { useEffect, useRef, useState } from "react"
+import { WifiOff } from "lucide-react"
 import { motion, useReducedMotion } from "motion/react"
 import { BookOpen, Check, ChevronRight, ClipboardCheck, Compass, Lock, MessagesSquare, Star, Trophy } from "lucide-react"
 import { Drawer, DrawerContent, DrawerDescription, DrawerHeader, DrawerTitle } from "@/components/ui/drawer"
 import { BYID, DEFAUT, PROFIL, UNITS, VOIES, profilOf, scenarioOf, type Step, type Unit } from "@/lib/content"
 import { CadreNote } from "@/components/CadreNote"
-import { NAME_NODE, NODE_KINDS, XP, beyondCadre, fait, currentNode, nodeDone, peek, unlocked, useStore, validated, voieOpen, type NodeKind } from "@/lib/store"
+import { NAME_NODE, NODE_KINDS, XP, chargerContenu, contenuManque, beyondCadre, fait, currentNode, nodeDone, peek, unlocked, useStore, validated, voieOpen, type NodeKind } from "@/lib/store"
 import { sfx } from "@/lib/sound"
 
 const ICON: Record<NodeKind, typeof Star> = { notions: BookOpen, lecon: Star, ex: ClipboardCheck, exam: Trophy }
@@ -22,7 +23,8 @@ export function PathView({ onGo, onSituation, onTest }: { onGo: Go; onSituation:
   const curRef = useRef<HTMLButtonElement>(null)
 
   useEffect(() => {
-    curRef.current?.scrollIntoView({ block: "center", behavior: "auto" })
+    /* Au tout début, le haut de la page reste visible : le test de positionnement y est proposé. */
+    if (root.state.xp > 0) curRef.current?.scrollIntoView({ block: "center", behavior: "auto" })
   }, [])
 
   let n = 0
@@ -45,6 +47,13 @@ export function PathView({ onGo, onSituation, onTest }: { onGo: Go; onSituation:
           </span>
           <ChevronRight className="size-5 shrink-0" aria-hidden="true" />
         </button>
+      )}
+      {contenuManque && (
+        <section role="status" className="mx-4 mt-4 rounded-2xl border-2 border-line p-4">
+          <p className="flex items-center gap-2 font-black"><WifiOff className="size-5 shrink-0" aria-hidden="true" /> La voie de votre métier n'a pas pu être chargée</p>
+          <p className="mt-1 text-sm">Le Socle reste utilisable. La voie Métier arrivera dès le retour du réseau.</p>
+          <button type="button" className="tile mt-3 justify-center" onClick={() => void chargerContenu()}>Réessayer</button>
+        </section>
       )}
       {UNITS.map((u, ui) => (
         <section key={u.name} aria-label={`Bloc ${u.name}`} className="mb-8">
@@ -144,16 +153,16 @@ function VoieIntro({ voie }: { voie: string }) {
 
 function UnitBanner({ u }: { u: Unit }) {
   const total = u.steps.length
-  const [voie, title] = u.name.includes(" : ") ? u.name.split(" : ") : ["", u.name]
+  const [voie, title] = /\s: /.test(u.name) ? u.name.split(/\s: /) : ["", u.name]
   const done = u.steps.filter(validated).length
   return (
     <div className="sticky top-[60px] z-10 bg-background/95 px-4 pt-3 pb-1 backdrop-blur-sm xl:top-0 xl:pt-5">
       <div
-        className="flex items-center justify-between gap-3 rounded-2xl px-4 py-3 text-white"
-        style={{ background: u.color.base, borderBottom: `4px solid ${u.color.deep}` }}
+        className="flex items-center justify-between gap-3 rounded-2xl px-4 py-3"
+        style={{ color: "var(--on-unite)", background: u.color.base, borderBottom: `4px solid ${u.color.deep}` }}
       >
         <div className="min-w-0">
-          <p className="text-xs font-black tracking-widest uppercase opacity-85">
+          <p className="text-xs font-black tracking-widest uppercase">
             {voie ? `${voie} · ` : ""}
             {total > 1 ? `Étapes ${u.steps[0].cote} à ${u.steps[total - 1].cote}` : `Étape ${u.steps[0].cote}`}
           </p>
@@ -216,13 +225,13 @@ function PathNode({ u, kind, off, done, locked, current, big, onClick, ref }: No
         type="button"
         onClick={onClick}
         aria-label={label}
-        className="relative grid place-items-center rounded-full text-white transition-[transform,border-bottom-width] duration-75 active:translate-y-[4px] active:[border-bottom-width:2px]"
+        className="relative grid place-items-center rounded-full transition-[transform,border-bottom-width] duration-75 active:translate-y-[4px] active:[border-bottom-width:2px]"
         style={{
           width: size,
           height: size - 6,
           background: bg,
           borderBottom: `7px solid ${deep}`,
-          color: locked ? "var(--muted-foreground)" : "#fff",
+          color: locked ? "var(--muted-foreground)" : done ? "var(--on-sun)" : "var(--on-unite)",
         }}
       >
         <Icon className={big ? "size-9" : "size-8"} strokeWidth={done ? 3.5 : 2.5} fill={kind === "lecon" && !done && !locked ? "currentColor" : "none"} />
@@ -236,6 +245,7 @@ function PathNode({ u, kind, off, done, locked, current, big, onClick, ref }: No
 
 function NodeSheet({ step, kind, onGo }: { step: Step; kind: NodeKind; onGo: Go }) {
   const open = unlocked(step)
+  const cur = currentNode()
   const x = peek(step.id)
   const done = nodeDone(step, kind)
   const nq = Math.min(10, step.quiz.length + step.drills.length)
@@ -257,7 +267,7 @@ function NodeSheet({ step, kind, onGo }: { step: Step; kind: NodeKind; onGo: Go 
   const desc: Record<NodeKind, string> = {
     notions: `${step.notions.length} fiches à lire, une à la fois. +${XP.notions} XP la première fois.`,
     lecon: `${nq} questions, 5 vies. +${XP.lesson} XP par bonne réponse au premier essai.${x.lessons ? ` Leçons terminées : ${x.lessons}.` : ""}`,
-    ex: `${req} exercice${req > 1 ? "s" : ""} obligatoire${req > 1 ? "s" : ""} à faire hors de l'application, puis à cocher. +${XP.ex} XP chacun.`,
+    ex: `${req} exercice${req > 1 ? "s" : ""} à faire dans votre assistant, puis à cocher. C'est là que la méthode s'ancre ; ils ne bloquent pas la suite. +${XP.ex} XP chacun.`,
     exam: `${step.quiz.length} questions, réussite à 80 %. +${XP.exam} XP, +${XP.perfect} XP sans faute.${x.best ? ` Meilleur score : ${Math.round(x.best * 100)} %.` : ""}`,
   }
   const cta: Record<NodeKind, string> = {
@@ -283,9 +293,17 @@ function NodeSheet({ step, kind, onGo }: { step: Step; kind: NodeKind; onGo: Go 
         </div>
       )}
       <div className="grid gap-3">
-        <button type="button" disabled={!open} onClick={() => onGo({ kind, step })} className="btn3d w-full">
-          {open ? cta[kind] : "Verrouillé"}
-        </button>
+        {open ? (
+          <button type="button" onClick={() => onGo({ kind, step })} className="btn3d w-full">
+            {cta[kind]}
+          </button>
+        ) : (
+          cur && (
+            <button type="button" onClick={() => onGo({ kind: cur.kind, step: cur.step })} className="btn3d w-full">
+              Continuer {cur.step.cote}
+            </button>
+          )
+        )}
         <button type="button" onClick={() => onGo({ kind: "guide", step })} className="btn3d w-full" style={{ "--c": "var(--card)", "--cd": "var(--line)", "--fg": "var(--teal)", border: "2px solid var(--line)", borderBottomWidth: 4 } as React.CSSProperties}>
           Guide de l'étape
         </button>

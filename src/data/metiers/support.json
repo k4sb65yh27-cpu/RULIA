@@ -1062,5 +1062,6 @@
    "p": "Construis le programme de {événement} pour {nombre de participants} participants, de {heure de début} à {heure de fin}. Contraintes : {contraintes}. Donne un tableau horaire avec pauses et temps de déplacement, puis la liste des réservations et des personnes à prévenir par fonction. Signale les chevauchements et ce qui reste à confirmer. N'invente ni salle ni prestataire. Prévois une marge en fin de journée.",
    "v": "Vérifiez la disponibilité réelle de chaque salle et intervenant."
   }
- ]
+ ],
+ "socle": {}
 }

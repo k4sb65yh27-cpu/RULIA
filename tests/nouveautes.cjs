@@ -31,7 +31,7 @@ const etat = (s = {}) => ({ state: { xp: 0, steps: {}, srs: {}, defis: {}, ...s,
   // 1. Ouverture : recherche du poste
   let p = await page();
   await snap(p, '01_ouverture');
-  for (const [q, nom] of [['infirmière', 'Santé'], ['comptable', 'comptabilité'], ['chef de chantier', 'Bâtiment'], ['développeuse', 'Informatique'], ['serveuse', 'restauration'], ['professeure', 'Enseignement'], ['secrétaire de mairie', 'Services publics'], ['agent de sécurité', "n'est pas listé"], ['boulanger', 'Commerce|Bâtiment'], ['chauffeur', 'logistique|listé'], ['ostéopathe', 'Santé|listé']]) {
+  for (const [q, nom] of [['infirmière', 'Santé'], ['comptable', 'comptabilité'], ['chef de chantier', 'Bâtiment'], ['développeuse', 'Informatique'], ['serveuse', 'restauration'], ['aide-soignante', 'Santé'], ['caissière', 'Commerce'], ['cariste', 'logistique|Industrie|Production'], ['assistante maternelle', 'Santé'], ['agent immobilier', 'Commerce'], ['AESH', 'Enseignement'], ['professeure', 'Enseignement'], ['secrétaire de mairie', 'Services publics'], ['agent de sécurité', "n'est pas listé"], ['boulanger', 'Commerce|Bâtiment'], ['chauffeur', 'logistique|listé'], ['ostéopathe', 'Santé|listé']]) {
     await p.getByLabel('Votre poste').fill(q); await p.waitForTimeout(80);
     const l = await p.getByRole('radio').allInnerTexts();
     ok(l.length <= 6 && new RegExp(nom).test(l[0] || ''), `poste « ${q} » : ${l.length > 6 ? 'aucun résultat' : (l[0] || '').split('\n')[0]}`);
@@ -41,7 +41,9 @@ const etat = (s = {}) => ({ state: { xp: 0, steps: {}, srs: {}, defis: {}, ...s,
   await p.getByRole('button', { name: 'Continuer', exact: true }).click(); await p.waitForTimeout(350);
   await p.getByRole('radio', { name: 'Claude', exact: true }).click();
   await p.getByRole('button', { name: 'Continuer', exact: true }).click(); await p.waitForTimeout(350);
+  await p.getByRole('radio', { name: /Mon employeur a des règles/ }).click(); await snap(p, '02b_cadre');
   await p.getByRole('button', { name: 'Commencer', exact: true }).click(); await p.waitForTimeout(700);
+  ok(!(await p.getByLabel(/à revoir/).count()), 'des questions « à revoir » au premier jour');
   ok(/Santé/.test(await p.getByRole('heading', { name: /^Voie Métier/ }).innerText()), 'voie Métier santé absente');
   await p.evaluate(() => scrollTo(0, 0)); await snap(p, '03_parcours');
 
@@ -87,7 +89,15 @@ const etat = (s = {}) => ({ state: { xp: 0, steps: {}, srs: {}, defis: {}, ...s,
   ok(await p.getByText('2 données à retirer').count(), 'atelier : deux données attendues');
   await p.getByLabel('Votre consigne').fill("Rédige un courriel de rappel. Contexte : je suis secrétaire médicale, je m'adresse à des patients adultes. Voici les faits : la consultation est déplacée au mardi matin. Format : cent mots au plus, ton simple. N'invente rien et signale ce qui manque.");
   await p.getByRole('button', { name: 'Contrôler ma consigne' }).click();
-  ok(await p.getByText('Les cinq éléments y sont').count(), 'atelier : 5 sur 5 attendu'); await snap(p, '12_atelier_ok');
+  ok(await p.getByText('Les cinq éléments y sont').count(), 'atelier : 5 sur 5 attendu');
+  ok(!(await lire(p)).state.defis['at:sante:0'], 'atelier : XP avant la comparaison');
+  await p.getByRole('button', { name: /J'ai comparé/ }).click();
+  ok((await lire(p)).state.defis['at:sante:0'], 'atelier : mission non enregistrée');
+  await p.keyboard.press('Escape'); await p.waitForTimeout(500);
+  await p.getByRole('button', { name: /Écrire une consigne et la faire/ }).click(); await p.waitForTimeout(300);
+  await p.getByRole('button', { name: 'Mission précédente' }).click();
+  ok((await p.getByLabel('Votre consigne').inputValue()).startsWith('Rédige un courriel de rappel'), 'atelier : brouillon perdu');
+  await p.getByRole('button', { name: 'Contrôler ma consigne' }).click(); await snap(p, '12_atelier_ok');
   await p.getByRole('button', { name: 'Garder' }).click();
   await p.getByRole('button', { name: 'Vérifier un texte' }).click();
   await p.getByLabel('Texte à vérifier').fill('Monsieur Paul Martin, né le 12/03/1980, 12 rue des Lilas, paul.martin@exemple.fr, IBAN FR76 3000 6000 0112 3456 7890 189, carte 4539 1488 0343 6467. Réunion le 14 mars 2027 à 14 h, budget 12 500 euros.');
@@ -118,6 +128,7 @@ const etat = (s = {}) => ({ state: { xp: 0, steps: {}, srs: {}, defis: {}, ...s,
   // 7. Profil : badges, attestation, réglages, rappel
   await nav(p, 'Profil'); await p.waitForTimeout(400);
   ok(await p.getByText(/^\d+ sur 12$/).count(), 'badges absents');
+  ok(await p.getByRole('button', { name: /Changer/ }).count(), 'métier non replié');
   await p.getByRole('button', { name: 'Mon attestation' }).click(); await p.getByLabel('Nom à faire figurer').fill('Camille Exemple'); await snap(p, '17_attestation');
   if (w < 700 && scheme === 'light') await p.pdf({ path: `${out}/attestation.pdf`, preferCSSPageSize: true }).catch(() => {});
   ok(!JSON.stringify(await lire(p)).includes('Camille'), 'nom enregistré');
@@ -128,7 +139,7 @@ const etat = (s = {}) => ({ state: { xp: 0, steps: {}, srs: {}, defis: {}, ...s,
   await nav(p, 'Profil'); await p.waitForTimeout(300);
   const [dl] = await Promise.all([p.waitForEvent('download'), p.getByRole('button', { name: 'Créer le rappel' }).click()]);
   const ics = require('fs').readFileSync(await dl.path(), 'utf8');
-  ok(/BEGIN:VEVENT\r\n/.test(ics) && /RRULE:FREQ=DAILY;COUNT=90\r\n/.test(ics) && /DTSTAMP:\d{8}T\d{6}Z\r\n/.test(ics) && /SUMMARY:RULIA\\, dix/.test(ics), 'rappel ics : ' + ics);
+  ok(/BEGIN:VEVENT\r\n/.test(ics) && /RRULE:FREQ=DAILY;COUNT=90\r\n/.test(ics) && /DTSTAMP:\d{8}T\d{6}Z\r\n/.test(ics) && /DURATION:PT10M\r\n/.test(ics) && /SUMMARY:RULIA\\, dix/.test(ics), 'rappel ics : ' + ics);
   await p.context().close();
 
   // 8. Tous les métiers : chargement et leçon M1
@@ -143,10 +154,22 @@ const etat = (s = {}) => ({ state: { xp: 0, steps: {}, srs: {}, defis: {}, ...s,
     await p.context().close();
   }
 
+  // 8 bis. Double appui sur « Revenir », examen qui ouvre l'étape suivante, 320 px en très grands caractères
+  p = await page(etat({ steps: { so1: { ex: [], best: 1, passed: true, date: jour(-1), lessons: 1, xpEx: {}, perfect: true, val: true, notions: true } } }));
+  ok(await p.getByRole('button', { name: /Notions, à faire maintenant/ }).count() === 1, 'S2 non ouverte après l’examen de S1');
+  await nav(p, "S'exercer"); await p.waitForTimeout(300);
+  await p.getByRole('button', { name: /Écrire une consigne et la faire/ }).click(); await p.waitForTimeout(300);
+  await p.getByRole('button', { name: 'Revenir' }).dblclick(); await p.waitForTimeout(500);
+  ok(p.url().startsWith(url), 'double appui : application quittée');
+  await p.context().close();
+  p = await page(etat({ settings: { texte: 2 } })); await p.setViewportSize({ width: 320, height: 640 });
+  for (const t of ['Parcours', "S'exercer", 'Ressources', 'Profil']) { await nav(p, t); await p.waitForTimeout(350); const d = await p.evaluate(() => document.documentElement.scrollWidth); ok(d <= 320, `320 px, très grands caractères, ${t} : ${d}`); await p.screenshot({ path: `${out}/n_320_${t.replace(/\W/g, '')}.png` }); }
+  await p.context().close();
+
   // 9. Série : protection consommée, week-end, série perdue ; question d'un autre métier en révision
   p = await page(etat({ streak: { count: 5, lastDay: jour(-2), gels: 1 }, srs: { 'q:btp1:0': { box: 1, due: jour(-1), seen: 1, ok: 0, ko: 1 } } }));
   await nav(p, "S'exercer"); await p.waitForTimeout(300);
-  ok(await p.getByText(`${C.NEWS[0].drills.length + 1} questions à revoir`).count(), 'question d’un autre métier non chargée');
+  ok(await p.getByText('1 question à revoir').count(), 'question d’un autre métier non chargée');
   await p.getByRole('button', { name: /Reprendre mes erreurs/ }).click(); await p.waitForTimeout(400);
   const q0 = C.STEPS.find((x) => x.id === 'btp1').quiz[0];
   await p.getByRole('group', { name: 'Choix' }).getByRole('button', { name: q0.o[q0.a] }).click();
