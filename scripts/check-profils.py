@@ -11,7 +11,7 @@ def setp(o, path, v):
 for p in [x['id'] for x in c['PROFILS']]:
   tot = 0; det = []
   for s in c['STEPS']:
-    if s['voie'] == 'metier' and s.get('profil') != p: continue
+    if s['voie'] == 'metier' and s.get('profil') != p and p not in s.get('profils', []): continue
     s2 = copy.deepcopy(s)
     for path, v in s.get('pv', {}).get(p, {}).items(): setp(s2, path, v)
     txt = json.dumps({k: s2[k] for k in ('titre', 'obj', 'notions', 'ex', 'quiz', 'drills')}, ensure_ascii=False)
