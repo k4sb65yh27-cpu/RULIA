@@ -168,7 +168,7 @@ function UnitBanner({ u }: { u: Unit }) {
           </p>
           <h2 className="truncate text-lg font-black first-letter:uppercase">{title}</h2>
         </div>
-        <span className="shrink-0 rounded-full px-2.5 py-1 text-sm font-black tabular-nums" style={{ background: `color-mix(in srgb, ${u.color.deep} 55%, transparent)` }} aria-label={`${done} étape${done > 1 ? "s" : ""} validée${done > 1 ? "s" : ""} sur ${total}`}>
+        <span className="shrink-0 rounded-full px-2.5 py-1 text-sm font-black tabular-nums" style={{ background: `color-mix(in srgb, ${u.color.deep} var(--pastille), transparent)` }} aria-label={`${done} étape${done > 1 ? "s" : ""} validée${done > 1 ? "s" : ""} sur ${total}`}>
           {done}/{total}
         </span>
       </div>

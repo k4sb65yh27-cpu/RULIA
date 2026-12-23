@@ -67,8 +67,8 @@
      "o": [
       "« Écris un mail à mon chef, sois professionnel »",
       "« Fais un beau courrier avec de belles formules »",
-      "« À mon chef : échanger vendredi avec un collègue, six lignes »",
-      "« Écris ce que tu veux pour que mon chef dise oui à tous les coups »"
+      "« À mon chef : échanger vendredi avec un collègue d'accord, six lignes »",
+      "« Écris ce qu'il faut pour que mon chef dise oui »"
      ],
      "a": 2,
      "e": "Destinataire, but et longueur suffisent pour un premier jet juste."
@@ -109,9 +109,9 @@
     {
      "q": "Que relire en priorité avant l'envoi ?",
      "o": [
-      "La formule de politesse de la fin",
+      "La formule de politesse placée à la fin du message",
       "La mise en page et les sauts de ligne",
-      "Dates, noms, chiffres et engagements",
+      "Dates, noms, engagements",
       "Le nombre de mots de chaque phrase"
      ],
      "a": 2,
@@ -177,12 +177,12 @@
      "q": "Touchez la phrase à retirer avant envoi.",
      "ctx": "Message à votre responsable : la porte arrière ferme mal depuis lundi. Vous demandez une réparation. Rien d'autre à signaler.",
      "seg": [
-      "Bonjour, la porte arrière ferme mal depuis lundi.",
-      "Deux intrusions ont déjà eu lieu à cause de ce défaut.",
+      "Bonjour, deux intrusions ont déjà eu lieu par la porte arrière.",
+      "Elle ferme mal depuis lundi.",
       "Pouvez-vous demander une réparation ?",
       "Merci de me dire quand elle est prévue."
      ],
-     "a": 1,
+     "a": 0,
      "e": "Les intrusions ont été inventées : elles changeraient toute l'affaire."
     }
    ],
@@ -220,7 +220,7 @@
     ],
     [
      "Un tableau se lit avec ses colonnes",
-     "Expliquez ce que veulent dire les colonnes et les abréviations, puis posez une question précise : quelle ligne dépasse, quel total, quel écart. Demandez le détail du calcul et refaites-en un à la main ou dans le tableur."
+     "Utilisez un tableau interne seulement dans un outil validé pour ces données ; sinon, modifiez les valeurs. Expliquez les colonnes et les abréviations, puis posez une question précise : quelle ligne dépasse, quel total, quel écart. Demandez le détail du calcul et refaites-en un à la main ou dans le tableur."
     ],
     [
      "Ce que le document ne dit pas",
@@ -257,8 +257,8 @@
      "q": "Vous recevez une note de quatre pages. Quelle demande est la plus utile ?",
      "o": [
       "« Résume ce document de la manière la plus complète possible »",
-      "« Qu'est-ce qui change pour mon poste, avec les phrases citées ? »",
-      "« Dis-moi si cette note est bonne ou mauvaise »",
+      "« Qu'est-ce qui change pour moi ? Cite la note »",
+      "« Dis-moi si cette note est bonne ou mauvaise pour le service »",
       "« Récris la note en entier, paragraphe après paragraphe, avec d'autres mots »"
      ],
      "a": 1,
@@ -289,9 +289,9 @@
     {
      "q": "Que faire avant de joindre un document de travail ?",
      "o": [
-      "Vérifier que l'outil et le document sont autorisés",
-      "Le renommer pour que personne ne le reconnaisse",
-      "Le photographier, les images ne sont pas conservées",
+      "Vérifier que l'outil est autorisé pour ce document",
+      "Renommer le fichier pour le rendre anonyme",
+      "Le photographier, une image se conserve moins",
       "Effacer seulement le logo de l'entreprise"
      ],
      "a": 0,
@@ -300,10 +300,10 @@
     {
      "q": "Comment s'assurer que tout le document a été lu ?",
      "o": [
-      "Regarder la longueur de la réponse donnée",
+      "Regarder la longueur de la réponse",
       "Faire citer un passage de la dernière page",
       "Se fier à la mention « document analysé »",
-      "Lui demander poliment de tout lire avec attention avant de répondre"
+      "Lui demander de tout lire avec attention"
      ],
      "a": 1,
      "e": "Un long fichier ou une photo peuvent être lus en partie seulement."
@@ -473,10 +473,10 @@
     {
      "q": "Quelle question a le plus de chances d'obtenir une réponse juste ?",
      "o": [
-      "« C'est quoi les règles des congés ? »",
+      "« C'est quoi exactement les règles des congés dans les entreprises ? »",
       "« Réponds sans hésiter : j'ai le droit ou pas ? »",
-      "« Explique-moi absolument tout ce qu'il faut savoir sur le droit du travail »",
-      "« En France, secteur et contrat : règle et lien officiel »"
+      "« Explique-moi tout ce qu'il faut savoir sur le droit du travail »",
+      "« En France, avec tel contrat dans tel secteur : quelle règle, avec le lien officiel ? »"
      ],
      "a": 3,
      "e": "Pays, secteur et type de contrat changent la réponse."
@@ -484,8 +484,8 @@
     {
      "q": "La page citée date de plusieurs années et parle d'un autre pays.",
      "o": [
-      "Je l'écarte et je cherche une source adaptée",
       "Je la retiens, le principe reste le même partout",
+      "Je l'écarte",
       "Je la retiens en retirant la mention du pays",
       "Je demande à l'assistant de la mettre à jour"
      ],
@@ -495,10 +495,10 @@
     {
      "q": "Deux réponses d'assistants différents concordent.",
      "o": [
-      "L'information est donc vérifiée",
-      "C'est suffisant pour un point sans source",
-      "Cela ne remplace pas la source d'origine",
-      "Il suffit d'en consulter un troisième"
+      "L'information peut alors être tenue pour vérifiée",
+      "C'est suffisant pour un point sans source citée",
+      "Cela ne remplace pas la source",
+      "Il suffit d'en consulter un troisième pour trancher"
      ],
      "a": 2,
      "e": "Ils peuvent avoir appris la même erreur."
@@ -665,9 +665,9 @@
      "q": "Vous avez dix remarques pour la réunion d'équipe. Que demandez-vous ?",
      "o": [
       "De les rédiger toutes en détail, sans en retirer",
-      "De choisir à votre place les idées que vous devriez défendre",
+      "De choisir à votre place les idées à défendre",
       "De les rendre plus critiques pour être entendu",
-      "De les grouper en trois points avec une proposition"
+      "De les grouper en trois points, avec une proposition chacun"
      ],
      "a": 3,
      "e": "Le classement aide, le choix final reste le vôtre."
@@ -846,7 +846,7 @@
      "q": "Quels documents placer dans les connaissances d'un projet ?",
      "o": [
       "Les dossiers en cours, pour gagner du temps",
-      "Des modèles publics ou validés pour cet usage",
+      "Des modèles publics ou validés",
       "Les courriels reçus dans la semaine, triés par expéditeur",
       "Tous les fichiers du service sans tri"
      ],
@@ -868,7 +868,7 @@
      "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
      "o": [
       "Pour remplir un tableau de bord",
-      "Parce que l'impression de gain peut tromper",
+      "Parce que l'impression de gain peut tromper, dans un sens comme dans l'autre",
       "Parce que l'outil le demande",
       "Pour choisir l'offre d'abonnement la moins chère du marché"
      ],
@@ -879,12 +879,12 @@
      "q": "Quel format pour partager une méthode avec un collègue ?",
      "o": [
       "Une capture d'écran de la conversation qui a bien marché",
-      "Une fiche : usage, consigne, limites, exemple",
+      "Une fiche d'une page",
       "Un lien vers votre historique personnel",
       "Une explication orale en réunion"
      ],
      "a": 1,
-     "e": "La fiche se réutilise sans son auteur."
+     "e": "Usage, consigne, limites, exemple : la fiche se réutilise sans son auteur."
     }
    ],
    "drills": [
@@ -1076,7 +1076,7 @@
   },
   {
    "t": "Reformuler simplement",
-   "u": "Un courrier ou un texte difficile à comprendre.",
+   "u": "Un courrier ou un texte difficile à comprendre. Un courrier interne ne va que dans un outil validé.",
    "cadre": 1,
    "p": "Explique-moi ce texte en français simple : {texte collé sans données personnelles}. Je suis {situation en quelques mots}. Donne : de quoi il s'agit en deux phrases, ce que je dois faire, avant quand, et les mots difficiles expliqués. Pour chaque point, cite la phrase du texte. Si le texte ne dit pas quelque chose, écris « non précisé » au lieu de supposer.",
    "v": "Les dates et les obligations relues dans le texte d'origine."
@@ -1104,18 +1104,154 @@
   },
   {
    "t": "Points pour une réunion",
-   "u": "Mettre de l'ordre dans ses idées avant de parler.",
+   "u": "Mettre de l'ordre dans ses idées avant de parler. Outil non validé : ni nom ni détail interne.",
    "cadre": 1,
    "p": "La réunion porte sur {sujet} et j'y participe comme {fonction}. Mes remarques en vrac : {remarques}. Classe-les en trois points au plus, chacun avec l'exemple que j'ai donné et une proposition. Ajoute pour chacun une objection probable. Texte court, avec mes mots, sans ajouter de faits ni de chiffres. Indique les remarques mises de côté pour que je puisse les réintégrer.",
    "v": "Que les points disent bien ce que vous pensez."
   },
   {
    "t": "Fiche pratique",
-   "u": "Transmettre une tâche à un remplaçant ou à un nouveau.",
+   "u": "Transmettre une tâche à un remplaçant ou à un nouveau. Outil non validé : procédure décrite sans détail interne.",
    "cadre": 1,
    "p": "Voici comment je fais la tâche {nom de la tâche}, dans l'ordre : {étapes dictées}. Rédige une fiche d'une page pour {lecteur visé} : une action par ligne, mots courants, ce qu'il faut faire en cas de problème et la fonction à contacter. N'ajoute aucune étape ni consigne de sécurité, n'inscris aucun code d'accès. Termine par les questions sur ce qui te paraît manquer.",
    "v": "Qu'un débutant peut la suivre et qu'aucune étape n'a été ajoutée."
   }
  ],
- "socle": {}
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant vous indique le délai précis pour contester une décision qui vous concerne. Que faites-vous avant de vous y fier ?",
+    "o": [
+     "Vous notez le délai, il est donné avec précision",
+     "Vous lui demandez s'il est sûr",
+     "Vous gardez une marge de quelques jours sur ce délai",
+     "Vous le lisez à la source"
+    ],
+    "a": 3,
+    "e": "Un délai faux peut vous faire perdre un droit : il se lit à la source."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, comment rédiger un objet de courriel clair et quels sont les horaires de la mairie de votre commune.",
+    "seg": [
+     "Un bon objet dit en quelques mots de quoi parle le message.",
+     "Une date ou une action attendue peut y figurer.",
+     "La mairie de votre commune ouvre le samedi de 9 h à 12 h.",
+     "Vérifiez les horaires sur le site de la commune ou par téléphone."
+    ],
+    "a": 2,
+    "e": "L'assistant ne sait pas quelle est votre commune : ces horaires sont inventés."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, posez à votre assistant une question pratique dont la réponse se vérifie : une démarche, un délai ou un droit. Vérifiez sur un site officiel.",
+    "c": "Vous avez noté ce qui est confirmé, ce qui est faux et ce que vous n'avez pas retrouvé, avec la page consultée."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Noms, coordonnées et situations de collègues, de clients ou de visiteurs, plannings nominatifs, informations de santé, codes d'accès, mots de passe, documents internes : rien de cela ne se saisit dans un outil d'IA que votre employeur n'a pas validé."
+   ],
+   "notions.3": [
+    "Parler d'un collègue",
+    "Un désaccord ou l'absence d'un collègue est un cas délicat. Ne donnez ni son nom, ni sa santé, ni ce qu'on raconte sur lui. Retirer le nom ne suffit pas si le poste le désigne. Décrivez la difficulté sur un cas inventé, et gardez les faits réels pour la personne compétente."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez faire simplifier un compte rendu de réunion interne dans un outil non validé. Quelle pratique est correcte ?",
+    "o": [
+     "Le coller après avoir effacé les noms",
+     "Écrire un compte rendu inventé qui a la même forme",
+     "Le coller en demandant de l'oublier ensuite",
+     "L'envoyer d'abord sur votre adresse personnelle"
+    ],
+    "a": 1,
+    "e": "La forme se travaille sur un texte inventé ; le contenu interne reste chez l'employeur."
+   },
+   "quiz.3": {
+    "q": "Un collègue est souvent absent pour raison de santé et le planning s'en ressent. Que donnez-vous à un assistant non validé ?",
+    "o": [
+     "Son prénom et la durée de ses arrêts",
+     "Sa fonction et la nature de sa maladie",
+     "Un planning inventé avec une absence sans motif",
+     "Le planning complet du service, après avoir retiré tous les noms"
+    ],
+    "a": 2,
+    "e": "La santé est une donnée sensible, et le planning réel permet de reconnaître la personne."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Code d'accès d'un local",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Page d'un site officiel",
+      "Utilisable librement"
+     ],
+     [
+      "Courriel reçu au travail",
+      "Version inventée pour s'exercer"
+     ]
+    ],
+    "e": "Ce qui est public peut servir ; les accès et les échanges internes restent protégés."
+   },
+   "ex.1": {
+    "t": "Constituez un dossier d'entraînement : une page d'un site officiel, un courriel inventé, une note fictive d'une page, un tableau d'heures imaginaire et une fiche de tâche sans code ni nom.",
+    "c": "Cinq documents prêts, aucun issu de votre travail réel."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme un collègue expérimenté qui explique la tâche à un nouveau ») oriente le vocabulaire, l'angle et le niveau de détail. Le rôle ne remplace pas le contexte : la tâche, le lecteur et vos contraintes restent à donner."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Écris un mail pour la réunion. » Solide : « Je suis employé dans un service d'accueil. Rédige un courriel à mon équipe à partir des notes fictives ci-dessous : date, lieu et point à préparer, en cinq lignes au plus, sans ajouter de consigne. »"
+   ],
+   "quiz.0": {
+    "q": "Laquelle de ces demandes est la plus exploitable ?",
+    "o": [
+     "« Aide-moi avec mon travail »",
+     "« Tu es le meilleur rédacteur du monde : fais-moi un message parfait pour mon service »",
+     "« Fais quelque chose de bien avec ces notes, tu as carte blanche »",
+     "« Range ces notes en liste de tâches pour demain, une action par ligne »"
+    ],
+    "a": 3,
+    "e": "La matière, le résultat voulu et la forme sont dits."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je suis employé dans un service d'accueil"
+     ],
+     [
+      "Tâche",
+      "Rédige un courriel à mon équipe"
+     ],
+     [
+      "Format",
+      "Cinq lignes au plus"
+     ],
+     [
+      "Limite",
+      "Sans ajouter de consigne"
+     ]
+    ],
+    "e": "Contexte, tâche, matière, format et limites font une demande solide."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Écris un mail pour la réunion » suffit pour obtenir un courriel prêt à partir.",
+    "a": false,
+    "e": "Il manque les destinataires, la date, le lieu et ce qu'on attend d'eux."
+   }
+  }
+ }
 }

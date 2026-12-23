@@ -21,7 +21,7 @@
     ],
     [
      "Expliquer un devis",
-     "Collez les lignes du devis sans le nom ni l'adresse du client et demandez une explication en mots simples : « Explique chaque poste en une phrase à un particulier, sans changer les quantités ni les prix, et signale les mots qu'il risque de ne pas comprendre. » Le devis, lui, reste celui de votre logiciel."
+     "Collez les lignes du devis sans le nom ni l'adresse du client, dans un outil que vous avez vérifié pour ces données ; sinon, avec des prix et des quantités modifiés. Demandez : « Explique chaque poste en une phrase à un particulier, sans changer les quantités ni les prix, et signale les mots qu'il risque de ne pas comprendre. »"
     ],
     [
      "Aucun engagement de plus",
@@ -49,7 +49,7 @@
    "ex": [
     {
      "t": "Dictez une demande de report de rendez-vous fictive en quatre temps et faites rédiger le message.",
-     "c": "Le message tient en cinq lignes, la date est juste et aucune promesse n'a été ajoutée."
+     "c": "Le message tient en cinq lignes, et le jour comme le créneau sont ceux que vous avez dictés."
     },
     {
      "t": "Collez cinq lignes d'un devis fictif de salle de bains et demandez l'explication pour un particulier.",
@@ -57,7 +57,7 @@
     },
     {
      "t": "Facultatif : faites rédiger la réponse à un client fictif qui juge la facture trop élevée.",
-     "c": "La réponse explique sans concéder une remise que vous n'avez pas décidée.",
+     "c": "La réponse explique le montant sans reconnaître un tort qui n'est pas établi.",
      "opt": true
     }
    ],
@@ -87,21 +87,21 @@
     {
      "q": "Comment faire expliquer un devis sans risque ?",
      "o": [
-      "Demander à l'assistant de refaire le devis en entier",
-      "Coller les lignes, chiffres à ne pas toucher",
-      "Lui demander les prix du marché à la place des vôtres",
-      "Coller tout le dossier client avec les photos"
+      "Faire réécrire le devis entier, prix compris, pour qu'il soit plus clair",
+      "Coller les lignes sans le client, prix modifiés si besoin",
+      "Lui demander les prix du marché et les mettre à la place des vôtres",
+      "Coller tout le dossier client, photos comprises, pour qu'il comprenne"
      ],
      "a": 1,
-     "e": "On lui demande d'expliquer, pas de chiffrer."
+     "e": "On lui demande d'expliquer, pas de chiffrer. Vos vrais montants ne vont que dans un outil que vous avez vérifié pour ces données."
     },
     {
      "q": "Que retirer avant de coller un échange avec un client ?",
      "o": [
-      "Les prix des fournitures que vous avez posées",
-      "La date du rendez-vous",
-      "La description des travaux à réaliser",
-      "Son nom, son adresse et le code d'entrée"
+      "Les prix des fournitures déjà posées",
+      "La date du rendez-vous prévu",
+      "La description des travaux à faire",
+      "Son nom, son adresse, son téléphone et le code d'entrée"
      ],
      "a": 3,
      "e": "L'assistant n'a pas besoin de savoir qui c'est pour bien écrire."
@@ -178,12 +178,12 @@
      "ctx": "Vous aviez dicté : carrelage non livré, pose décalée de mardi à jeudi matin, demander si cela convient.",
      "seg": [
       "Bonjour, le carrelage ne nous a pas été livré.",
-      "Je vous propose de décaler la pose à jeudi matin.",
-      "Pour ce désagrément, une remise de 10 % sera appliquée.",
-      "Ce créneau vous convient-il ?"
+      "La pose prévue mardi passe à jeudi après-midi.",
+      "Ce créneau vous convient-il ?",
+      "Merci de me répondre dès que possible."
      ],
-     "a": 2,
-     "e": "Vous n'avez décidé aucune remise : la phrase vous engagerait."
+     "a": 1,
+     "e": "Vous aviez dit jeudi matin. Le client risque de vous attendre au mauvais moment."
     }
    ],
    "bloc": "Métier : bâtiment et artisanat",
@@ -256,9 +256,9 @@
     {
      "q": "Deux devis de carrelage : l'un au mètre carré, l'autre à la boîte. Que demander ?",
      "o": [
-      "Lequel est le moins cher, sans plus",
-      "Ramener à la même quantité, livraison comprise",
-      "La moyenne des deux prix affichés sur les devis",
+      "Lequel des deux est le moins cher",
+      "La même surface des deux côtés, livraison comprise",
+      "La moyenne des deux prix affichés",
       "Le prix habituel de ce carrelage"
      ],
      "a": 1,
@@ -267,10 +267,10 @@
     {
      "q": "Comment obtenir d'un cahier des charges ce qui vous concerne ?",
      "o": [
-      "Demander un résumé général du document",
-      "Lui demander ce que demande d'habitude ce genre de cahier",
-      "Demander votre lot, avec page et phrase exacte",
-      "Lui donner seulement le titre du chantier"
+      "Un résumé général du document en une page",
+      "Ce que demande d'habitude ce genre de cahier",
+      "Les points de votre lot, avec la page et la phrase exacte",
+      "Un avis sur la difficulté du chantier"
      ],
      "a": 2,
      "e": "Le passage cité permet de vérifier en une minute sur le téléphone."
@@ -289,10 +289,10 @@
     {
      "q": "Que vérifier après la lecture d'une photo de plan ?",
      "o": [
-      "Que le résultat est bien présenté",
-      "Chaque cote et unité sur le plan d'origine",
-      "Que l'assistant a répondu vite et sans hésiter",
-      "La couleur du plan"
+      "La présentation du tableau des cotes",
+      "Chaque cote et chaque unité sur le plan d'origine",
+      "Que la surface totale paraît plausible",
+      "Que l'assistant dit avoir bien lu"
      ],
      "a": 1,
      "e": "Une cote mal lue fait couper ou commander faux."
@@ -479,8 +479,8 @@
      "o": [
       "« Quelle section de câble je mets ? »",
       "« Confirme que mon montage est conforme »",
-      "« Quels documents consulter et quoi vérifier ? »",
-      "« Donne la règle de mémoire, je te fais confiance »"
+      "« Quels documents consulter et quels points vérifier ? »",
+      "« Donne la valeur de mémoire, ça ira »"
      ],
      "a": 2,
      "e": "L'assistant oriente ; la valeur et la conformité viennent des textes et des gens compétents."
@@ -667,7 +667,7 @@
       "Un modèle de lettre très enthousiaste"
      ],
      "a": 2,
-     "e": "Une offre incomplète ou tardive n'est pas examinée, si bien écrite soit-elle."
+     "e": "Une offre tardive est écartée ; une offre incomplète risque de l'être, et rien n'oblige l'acheteur à vous laisser la compléter."
     },
     {
      "q": "La note proposée mentionne une qualification que vous n'avez pas. Que faire ?",
@@ -694,9 +694,9 @@
     {
      "q": "Comment garder le plan de la note collé aux attentes ?",
      "o": [
-      "Suivre les critères de jugement du règlement",
-      "Reprendre la note d'un ancien chantier",
-      "Laisser l'assistant choisir les rubriques",
+      "Suivre les critères du règlement",
+      "Reprendre le plan de la note d'un ancien chantier",
+      "Laisser l'assistant trier",
       "Commencer par l'histoire détaillée de l'entreprise"
      ],
      "a": 0,
@@ -760,14 +760,14 @@
     {
      "type": "spot",
      "q": "Touchez le passage à vérifier avant d'envoyer le compte rendu.",
-     "ctx": "Notes : réunion sur place ; le plombier pose les arrivées d'eau lundi ; le choix du receveur de douche est discuté mais pas tranché.",
+     "ctx": "Notes : réunion sur place ; le plombier pose les arrivées d'eau lundi ; le choix d'un receveur de douche extra-plat est discuté mais pas tranché ; date de la prochaine réunion non fixée.",
      "seg": [
-      "Réunion tenue sur place.",
-      "Le plombier pose les arrivées d'eau lundi.",
-      "Le client a retenu le receveur extra-plat.",
-      "Prochain point à fixer."
+      "Douche : le client retient le receveur extra-plat.",
+      "Arrivées d'eau : pose par le plombier lundi.",
+      "La réunion s'est tenue sur place.",
+      "Prochaine réunion : date à fixer."
      ],
-     "a": 2,
+     "a": 0,
      "e": "Le choix n'était pas tranché. L'écrire comme acquis peut déclencher une mauvaise commande."
     }
    ],
@@ -853,7 +853,7 @@
      "q": "Quels documents placer dans les connaissances d'un projet ?",
      "o": [
       "Les dossiers en cours, pour gagner du temps",
-      "Des modèles publics ou validés pour cet usage",
+      "Des modèles publics ou validés",
       "Les courriels reçus dans la semaine, triés par expéditeur",
       "Tous les fichiers du service sans tri"
      ],
@@ -875,7 +875,7 @@
      "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
      "o": [
       "Pour remplir un tableau de bord",
-      "Parce que l'impression de gain peut tromper",
+      "Parce que l'impression de gain peut tromper, dans un sens comme dans l'autre",
       "Parce que l'outil le demande",
       "Pour choisir l'offre d'abonnement la moins chère du marché"
      ],
@@ -886,12 +886,12 @@
      "q": "Quel format pour partager une méthode avec un collègue ?",
      "o": [
       "Une capture d'écran de la conversation qui a bien marché",
-      "Une fiche : usage, consigne, limites, exemple",
+      "Une fiche d'une page",
       "Un lien vers votre historique personnel",
       "Une explication orale en réunion"
      ],
      "a": 1,
-     "e": "La fiche se réutilise sans son auteur."
+     "e": "Usage, consigne, limites, exemple : la fiche se réutilise sans son auteur."
     }
    ],
    "drills": [
@@ -1076,14 +1076,14 @@
   },
   {
    "t": "Expliquer un devis",
-   "u": "Quand un particulier ne comprend pas les lignes.",
+   "u": "Quand un particulier ne comprend pas les lignes. Outil non vérifié pour ces données : prix et quantités modifiés, à rétablir sur votre devis.",
    "cadre": 1,
    "p": "Voici les lignes d'un devis de {métier}, sans les coordonnées du client : {lignes du devis}. Explique chaque ligne à un particulier en une ou deux phrases : à quoi elle sert et pourquoi elle est nécessaire d'après ce que j'indique ici : {contraintes du chantier}. Ne change aucun prix, quantité ou total, n'ajoute aucune prestation. Signale les lignes que tu ne comprends pas.",
    "v": "Contrôlez que les chiffres sont identiques et que chaque explication est vraie pour ce chantier."
   },
   {
    "t": "Comparer deux devis fournisseurs",
-   "u": "Avant de commander du matériel.",
+   "u": "Avant de commander du matériel. Outil non vérifié pour ces données : prix modifiés et coordonnées masquées.",
    "cadre": 2,
    "p": "Compare les deux devis joints pour {fourniture} et une quantité de {quantité nécessaire}. Tableau : désignation, référence, unité, quantité, prix hors taxes, livraison, délai, validité, total pour la même quantité avec le détail du calcul. Ramène à la même unité. Écris « non précisé » quand un devis est muet et liste les questions à poser à chaque fournisseur. Ne recommande pas, présente les écarts.",
    "v": "Refaites les totaux à la calculatrice et vérifiez les références."
@@ -1124,5 +1124,141 @@
    "v": "Surlignez chaque affirmation et vérifiez que vous pouvez la prouver."
   }
  ],
- "socle": {}
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant affirme qu'un taux réduit de TVA s'applique à votre chantier et cite le texte. Que faire ?",
+    "o": [
+     "L'inscrire sur le devis, puisque le texte est cité",
+     "Lui demander s'il est certain de ce qu'il avance",
+     "Le vérifier sur un site officiel ou avec votre comptable",
+     "L'appliquer et corriger plus tard si le client proteste"
+    ],
+    "a": 2,
+    "e": "Une référence précise peut être inventée ou périmée. Seule la source dit ce qui s'applique à vos travaux."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni fiche jointe, à quoi sert un mortier-colle et combien coûte aujourd'hui un sac chez votre négoce.",
+    "seg": [
+     "Un mortier-colle sert à fixer le carrelage sur son support.",
+     "Chez votre négoce, le sac est aujourd'hui à 18,40 euros.",
+     "Le bon produit dépend du support et de la pièce.",
+     "Pour le prix du jour, demandez un devis au négoce."
+    ],
+    "a": 1,
+    "e": "Sans recherche web ni tarif fourni, l'assistant ne peut pas connaître le prix du jour de votre négoce."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à l'assistant quels taux de TVA s'appliquent à des travaux dans un logement ancien et à quelles conditions, puis comparez avec un site officiel.",
+    "c": "Vous avez noté au moins un écart ou une condition oubliée, ou vérifié que la réponse était exacte."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Noms, adresses, téléphones et codes d'entrée de vos clients, photos de l'intérieur d'un logement, devis signés, prix d'achat, marges, coordonnées bancaires et dossiers de vos compagnons : rien de cela ne se saisit dans un outil d'IA dont vous n'avez pas vérifié les conditions pour ces données."
+   ],
+   "notions.3": [
+    "La photo chez le client",
+    "Pour décrire une fissure ou une fuite, la photo montre souvent autre chose : un courrier sur la table, des cadres de famille, une plaque, un enfant. Même sans nom, on reconnaît le foyer. Décrivez le défaut par écrit, ou gardez la photo pour le dossier sur votre propre appareil."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez vous entraîner à faire expliquer un devis accepté par un client. Que faites-vous ?",
+    "o": [
+     "Coller le devis après avoir barré le nom",
+     "Monter un devis fictif avec les mêmes rubriques",
+     "L'envoyer d'abord sur votre messagerie personnelle",
+     "Le coller en demandant de ne rien retenir"
+    ],
+    "a": 1,
+    "e": "Un devis fictif de même structure permet d'apprendre sans exposer le client ni vos prix."
+   },
+   "quiz.3": {
+    "q": "Une tache d'humidité chez une cliente : la photo montre aussi le salon et son courrier. Comment demander de l'aide à l'assistant ?",
+    "o": [
+     "Envoyer la photo, puisque le nom n'est pas demandé",
+     "Demander à la cliente son nom pour le retirer ensuite",
+     "Envoyer la photo en demandant d'ignorer le salon",
+     "Décrire la tache par écrit, sans envoyer la photo"
+    ],
+    "a": 3,
+    "e": "Demander d'ignorer une partie de l'image ne l'empêche pas d'être transmise."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Fiche technique publiée d'un produit",
+      "Peut être jointe"
+     ],
+     [
+      "Devis signé d'un client",
+      "Version fictive pour s'exercer"
+     ],
+     [
+      "Code d'entrée d'un immeuble",
+      "Reste hors de l'assistant"
+     ]
+    ],
+    "e": "La règle dépend de ce que le document dit des personnes et de votre activité."
+   },
+   "ex.1": {
+    "t": "Préparez cinq documents d'entraînement fictifs ou publics : un devis inventé, un message client fictif, une notice de fabricant publiée, un compte rendu imaginé, un règlement de consultation fictif.",
+    "c": "Cinq documents prêts, sans aucun nom, adresse ou prix venant d'un vrai chantier."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle oriente la réponse : « Agis comme un plombier qui explique à un particulier pourquoi remplacer son groupe de sécurité » donne des mots simples et un ton de terrain. Le rôle ne dit rien de votre chantier : ajoutez toujours les faits."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Fais un message au client. » Solide : « Je suis plombier. Le chauffe-eau commandé n'est pas arrivé, je ne viendrai pas mercredi. Écris au client pour lui demander ses disponibilités la semaine suivante, en cinq lignes, ton cordial, sans promettre de date ni de remise. »"
+   ],
+   "quiz.0": {
+    "q": "Quelle demande donnera le message le plus utilisable ?",
+    "o": [
+     "« Écris à mon client, fais ça bien »",
+     "« Message au client à propos du chantier »",
+     "« Annonce au client que mercredi est annulé, chauffe-eau non livré, cinq lignes »",
+     "« Tu es le meilleur plombier du monde, rassure mon client »"
+    ],
+    "a": 2,
+    "e": "Le fait, la raison et la longueur sont donnés : l'assistant n'a rien à inventer."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je suis plombier, le chauffe-eau n'est pas arrivé"
+     ],
+     [
+      "Tâche",
+      "Écris au client pour convenir d'un autre jour"
+     ],
+     [
+      "Format",
+      "Cinq lignes, ton cordial"
+     ],
+     [
+      "Limite",
+      "Sans promettre de date ni de remise"
+     ]
+    ],
+    "e": "Chaque élément retire une supposition à l'assistant."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Fais un message au client » suffit pour obtenir un texte prêt à envoyer.",
+    "a": false,
+    "e": "Il manque les faits, le but, le ton et les limites : l'assistant remplirait les vides à votre place."
+   }
+  }
+ }
 }

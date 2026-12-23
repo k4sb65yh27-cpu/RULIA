@@ -92,10 +92,10 @@
     {
      "q": "Que préciser en priorité pour obtenir une publication utilisable ?",
      "o": [
-      "Le nombre de mots-dièse et la couleur du visuel",
-      "Le canal, le public visé, l'objectif et les faits",
-      "Le nom de l'agence qui travaillait pour vous avant",
-      "La mention « fais un texte qui marche bien »"
+      "Le nombre de mots-dièse voulu et la couleur dominante du visuel",
+      "Le canal, le public, l'objectif, les faits",
+      "Le nom de l'agence qui rédigeait vos publications auparavant",
+      "La consigne d'écrire un texte qui attire vraiment l'attention"
      ],
      "a": 1,
      "e": "Sans public ni objectif, l'assistant écrit un texte passe-partout."
@@ -103,24 +103,24 @@
     {
      "q": "Comment faire respecter le ton de la marque ?",
      "o": [
-      "Demander un ton « moderne, proche et impactant »",
-      "Écrire la consigne en majuscules pour insister dessus",
-      "Laisser l'assistant proposer, puis garder la première version",
-      "Coller deux publications représentatives et les interdits"
+      "Demander un ton moderne, proche et impactant",
+      "Écrire en majuscules les mots qui décrivent le ton",
+      "Laisser l'assistant proposer un ton, puis le conserver",
+      "Coller deux publications représentatives et la liste des interdits"
      ],
      "a": 3,
      "e": "Un exemple et une liste d'interdits guident mieux que trois adjectifs."
     },
     {
-     "q": "L'assistant ajoute « plébiscité par nos clients » à votre annonce. Que faire ?",
+     "q": "La version courte de votre annonce a perdu la mention « sur inscription ». Que faites-vous ?",
      "o": [
-      "Retirer la formule tant que rien ne l'appuie",
-      "Garder, la formule est courante en publicité",
-      "Ajouter un pourcentage pour la rendre crédible",
-      "Mettre la phrase entre guillemets"
+      "Vous rétablissez la condition et comparez les autres versions à la note",
+      "Vous la publiez telle quelle, le format court impose des coupes",
+      "Vous comptez sur la version longue pour informer les lecteurs",
+      "Vous supprimez la condition partout pour harmoniser les supports"
      ],
      "a": 0,
-     "e": "Une affirmation publicitaire doit pouvoir être justifiée par l'annonceur."
+     "e": "Une condition perdue change l'offre : chaque version doit la porter, même la plus courte."
     },
     {
      "q": "Vous déclinez une annonce sur trois canaux. Quelle méthode garde les versions cohérentes ?",
@@ -136,10 +136,10 @@
     {
      "q": "Vous voulez citer un client satisfait et vous n'avez pas encore son témoignage. Que demandez-vous ?",
      "o": [
-      "Un témoignage réaliste, à attribuer à un prénom courant",
-      "Les questions à lui poser pour recueillir ses propos",
-      "Une citation anonyme qui résume ce que les clients pensent",
-      "Un avis inspiré de ceux des concurrents"
+      "Un témoignage réaliste, attribué à un prénom courant",
+      "Les questions à lui poser",
+      "Une citation anonyme résumant ce que pensent les clients",
+      "Un avis inspiré de ceux que reçoivent les concurrents"
      ],
      "a": 1,
      "e": "Un témoignage inventé trompe le lecteur ; l'assistant peut préparer l'entretien, pas la parole du client."
@@ -206,11 +206,11 @@
      "seg": [
       "Jeudi à 18 h, la boutique vous ouvre son atelier découverte.",
       "La séance est gratuite et se fait sur inscription.",
-      "Douze places sont disponibles en boutique.",
-      "Chaque participant repart avec un coffret offert."
+      "Elle a lieu en boutique.",
+      "Venez nombreux : vingt places vous attendent."
      ],
      "a": 3,
-     "e": "La note ne prévoit aucun coffret : l'assistant a créé un engagement que la boutique devrait tenir."
+     "e": "La note annonce douze places : avec vingt, la boutique refuserait du monde à la porte."
     }
    ]
   },
@@ -226,7 +226,7 @@
    "notions": [
     [
      "Nettoyer avant de joindre",
-     "Un export d'avis ou d'envois contient souvent noms, adresses électroniques et numéros de commande. Supprimez ces colonnes avant de joindre le fichier, et relisez les commentaires libres, où un client écrit parfois son nom ou son téléphone. L'analyse des thèmes n'a besoin que du texte et de la date."
+     "Un export d'avis ou d'envois contient souvent noms, adresses électroniques et numéros de commande. Supprimez ces colonnes et relisez les commentaires libres, où un client écrit parfois son nom ou son téléphone. Joignez ensuite le fichier dans un outil validé pour ces données ; sinon, travaillez sur des avis inventés ou publics."
     ],
     [
      "Classer avec des preuves",
@@ -318,10 +318,10 @@
     {
      "q": "Pourquoi demander les avis inclassables à part ?",
      "o": [
-      "Pour les supprimer définitivement du fichier",
-      "Pour que le total des pourcentages dépasse cent",
-      "Pour voir ce que les thèmes prévus laissent échapper",
-      "Pour éviter à l'assistant d'avoir à lire tout le fichier"
+      "Pour les supprimer du fichier avant le bilan",
+      "Pour que la somme des parts dépasse cent",
+      "Pour voir ce que les thèmes prévus laissent échapper dans les avis",
+      "Pour éviter à l'assistant de lire tout le fichier"
      ],
      "a": 2,
      "e": "Un problème nouveau se cache souvent parmi ce qui ne rentre dans aucune case."
@@ -464,9 +464,9 @@
     {
      "q": "Quelle demande de veille donne un résultat contrôlable ?",
      "o": [
-      "« Des faits récents, chacun avec lien et date, sinon non trouvé »",
       "« Quelles sont les grandes tendances du moment dans mon secteur d'activité ? »",
-      "« Résume tout ce que tu sais sur mes concurrents principaux »",
+      "« Des faits récents, avec lien et date »",
+      "« Résume tout ce que tu sais sur mes principaux concurrents »",
       "« Donne-moi des chiffres marquants pour ma présentation »"
      ],
      "a": 0,
@@ -475,10 +475,10 @@
     {
      "q": "Un chiffre séduisant n'apparaît que sur des blogs qui se citent entre eux. Que faites-vous ?",
      "o": [
-      "Vous le publiez avec la mention « selon les experts »",
+      "Vous le publiez en précisant qu'il vient des experts du secteur",
       "Vous le publiez avec le lien du blog le mieux présenté",
-      "Vous l'écartez faute de retrouver la mesure d'origine",
-      "Vous demandez à l'assistant de confirmer le chiffre"
+      "Vous l'écartez",
+      "Vous demandez à l'assistant de confirmer que le chiffre est exact"
      ],
      "a": 2,
      "e": "La répétition n'est pas une preuve."
@@ -486,10 +486,10 @@
     {
      "q": "Une photo d'équipe prise au dernier séminaire servirait bien la campagne de recrutement. Que vérifiez-vous ?",
      "o": [
-      "Que la photo a une résolution suffisante pour l'affiche",
-      "Que l'assistant juge la photo adaptée au public",
-      "Que personne n'a protesté quand elle a été prise",
-      "Que les personnes ont donné leur accord pour cet usage"
+      "La résolution de l'image pour l'affiche",
+      "L'avis de l'assistant sur le public",
+      "L'absence de protestation le jour même",
+      "L'accord des personnes pour cet usage publicitaire"
      ],
      "a": 3,
      "e": "L'accord pour être photographié ne vaut pas accord pour figurer dans une publicité."
@@ -497,9 +497,9 @@
     {
      "q": "Comment utiliser l'assistant sur les allégations d'une brochure ?",
      "o": [
-      "Lui faire certifier que la brochure est conforme au droit",
+      "Lui faire certifier la conformité au droit",
       "Lui faire lister les allégations et les preuves à réunir",
-      "Lui faire ajouter des superlatifs plus prudents partout",
+      "Lui faire adoucir partout les superlatifs",
       "Lui faire rédiger les preuves manquantes"
      ],
      "a": 1,
@@ -576,12 +576,12 @@
      "q": "Touchez l'affirmation à vérifier avant publication.",
      "ctx": "Fiche fournie : gourde en acier, bouchon en plastique recyclé, fabriquée en atelier partenaire, garantie deux ans. Aucun essai de conservation de température n'a été réalisé.",
      "seg": [
-      "Notre gourde en acier accompagne vos journées.",
+      "Avec notre gourde, vos boissons restent chaudes pendant douze heures.",
+      "Elle est en acier.",
       "Son bouchon est en plastique recyclé.",
-      "Elle garde vos boissons chaudes pendant douze heures.",
-      "Elle est garantie deux ans."
+      "Fabriquée en atelier partenaire, elle est garantie deux ans."
      ],
-     "a": 2,
+     "a": 0,
      "e": "Aucun essai n'appuie cette durée : la publier exposerait à un reproche de publicité trompeuse."
     }
    ]
@@ -690,10 +690,10 @@
     {
      "q": "À quoi sert de demander les objections d'un commercial sur votre plan ?",
      "o": [
-      "À obtenir la validation du service commercial à sa place",
-      "À prouver que le plan a été testé sur le terrain",
-      "À rallonger la présentation de quelques diapositives",
-      "À préparer les réponses et corriger les points faibles"
+      "À obtenir à sa place la validation commerciale",
+      "À prouver que le plan a été testé",
+      "À allonger la présentation du lancement",
+      "À préparer vos réponses et corriger les points faibles avant la réunion"
      ],
      "a": 3,
      "e": "C'est un entraînement ; l'avis réel du service reste à recueillir."
@@ -760,7 +760,7 @@
     {
      "type": "spot",
      "q": "Touchez la ligne à corriger dans le plan.",
-     "ctx": "Demande : campagne sur six semaines, enveloppe de 3 000 euros, objectif de 80 inscriptions à un atelier, une chargée de communication à mi-temps.",
+     "ctx": "Demande : campagne sur six semaines, enveloppe de 3 000 euros, objectif de 80 inscriptions à un atelier, publicité en ligne, lettre clients et réseau professionnel, suivi chaque vendredi.",
      "seg": [
       "La campagne dure six semaines et vise 80 inscriptions.",
       "Une enveloppe de 8 000 euros finance la publicité en ligne.",
@@ -894,7 +894,7 @@
  "consignes": [
   {
    "t": "Décliner une annonce",
-   "u": "Quand une même information doit paraître sur plusieurs supports.",
+   "u": "Quand une même information paraît sur plusieurs supports. Une annonce pas encore publique ne va que dans un outil validé.",
    "cadre": 1,
    "p": "Tu m'aides à communiquer pour une organisation. Voici la note de faits : {note de faits}. Public visé : {public}. Objectif : {action attendue du lecteur}. Rédige trois versions : une publication pour un réseau professionnel (moins de 600 caractères), un paragraphe pour la lettre d'information et une annonce de deux lignes. N'utilise que les faits de la note. N'ajoute ni prix, ni date, ni avantage, ni témoignage. Termine par la liste des informations qui manquent pour que le lecteur puisse agir.",
    "v": "Comparez dates, prix et conditions de chaque version avec votre note."
@@ -908,14 +908,14 @@
   },
   {
    "t": "Classer des avis clients",
-   "u": "Pour tirer des thèmes d'un lot de commentaires déjà débarrassés des identités.",
+   "u": "Pour tirer des thèmes de commentaires sans identités. Dans un outil validé pour ces données ; sinon, avec des avis publics ou inventés.",
    "cadre": 2,
    "p": "Le fichier joint contient des avis anonymisés sur {produit ou service}, recueillis pendant {période}. Classe-les en six thèmes au plus, positifs et négatifs séparés. Pour chaque thème, donne le nombre d'avis, deux extraits mot pour mot et une phrase de synthèse. Mets à part les avis inclassables. Ne reformule pas les extraits et ne déduis rien sur les auteurs. Si le fichier contient encore un nom ou un contact, signale-le sans le recopier.",
    "v": "Retrouvez les extraits dans le fichier et recomptez au moins un thème."
   },
   {
    "t": "Lire les résultats d'une campagne",
-   "u": "Pour préparer un bilan à partir de chiffres d'envoi ou de publication.",
+   "u": "Pour préparer un bilan de campagne. Dans un outil validé pour ces chiffres ; sinon, avec des valeurs modifiées.",
    "cadre": 1,
    "p": "Voici les résultats de {nom de la campagne} : {chiffres de la campagne}. Objectif fixé au départ : {objectif}. Définition des indicateurs : {formules utilisées}. Compare les résultats à l'objectif, donne la formule de chaque taux pour que je la recalcule, distingue ce que les chiffres montrent de ce qu'ils ne permettent pas de conclure, puis propose deux essais à mener la prochaine fois. N'invente aucune moyenne de secteur.",
    "v": "Recalculez chaque taux et relisez les phrases qui affirment une cause."
@@ -929,14 +929,14 @@
   },
   {
    "t": "Relecture avant publication",
-   "u": "Juste avant d'envoyer un contenu à la validation.",
+   "u": "Juste avant d'envoyer un contenu à la validation. Un texte pas encore publié ne va que dans un outil validé.",
    "cadre": 1,
    "p": "Relis ce texte destiné à {canal} : {texte à publier}. Voici les faits validés : {faits validés}. Dresse un tableau des problèmes : passage exact, nature (fait différent, promesse non prévue, allégation à prouver, personne identifiable, droit à vérifier, faute) et correction proposée. Ne réécris pas tout le texte. Ne déclare pas qu'il est conforme au droit : indique seulement les points à faire valider et par quel type de personne.",
    "v": "Traitez chaque ligne et faites valider les allégations par la personne compétente."
   },
   {
    "t": "Brief créatif",
-   "u": "Avant de confier un visuel ou une vidéo à un créatif ou à une agence.",
+   "u": "Avant de confier un visuel ou une vidéo à un créatif ou à une agence. Outil non validé : ni client ni projet identifiable.",
    "cadre": 1,
    "p": "Rédige un brief créatif d'une page à partir de mes notes : {notes sur le projet}. Cible : {cible}. Livrables et formats : {livrables}. Rubriques : contexte, cible, message unique, preuve, ton, contraintes, échéances, critères de validation. Laisse « à préciser » quand mes notes ne disent rien, sans compléter à ma place. Après le brief, pose les cinq questions qu'un graphiste poserait en le recevant.",
    "v": "Vérifiez qu'il n'y a qu'un message principal et que les « à préciser » sont traités."
@@ -948,5 +948,142 @@
    "p": "Construis un calendrier éditorial de {nombre de semaines} semaines pour {objectif de communication}. Canaux utilisés : {canaux}. Temps de préparation disponible par semaine : {heures disponibles}. Présente un tableau : semaine, canal, sujet, format, temps estimé, fonction responsable, date limite de validation. Respecte le temps disponible et propose des réutilisations d'un même contenu. Marque « à confirmer » toute date d'événement que je ne t'ai pas donnée.",
    "v": "Additionnez le temps par semaine et contrôlez chaque date ajoutée."
   }
- ]
+ ],
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant affirme qu'une plateforme limite les publications à un nombre précis de caractères. Que faites-vous avant de caler votre texte ?",
+    "o": [
+     "Vous reprenez le nombre, il est donné sans hésitation",
+     "Vous lui demandez de confirmer la limite",
+     "Vous consultez l'aide officielle de la plateforme",
+     "Vous gardez le nombre pour les publications peu importantes"
+    ],
+    "a": 2,
+    "e": "Les formats changent souvent : seule l'aide de la plateforme donne la limite en vigueur."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, ce qui distingue une accroche d'un appel à l'action et quelle part de clics obtient en moyenne une lettre d'information.",
+    "seg": [
+     "L'accroche sert à retenir le lecteur dès la première ligne.",
+     "Une lettre d'information obtient en moyenne 3,7 % de clics.",
+     "L'appel à l'action dit ce que le lecteur doit faire ensuite.",
+     "Pour situer vos résultats, comparez-les d'abord à vos envois précédents."
+    ],
+    "a": 1,
+    "e": "Une moyenne aussi précise, sans source, sort de la mémoire du modèle : ni l'année, ni le secteur, ni la définition ne sont connus."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant les règles de mention d'un partenariat rémunéré avec un créateur de contenu. Vérifiez sur un site officiel.",
+    "c": "Vous avez noté ce qui est confirmé, ce qui est faux et ce que vous n'avez pas retrouvé, avec la page consultée."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Fichiers de clients et de prospects, adresses électroniques, historiques d'achats, budgets et résultats non publiés, annonces sous embargo, lancements à venir, contrats avec les agences et les créateurs : rien de cela ne se saisit dans un outil d'IA non validé par l'entreprise."
+   ],
+   "notions.3": [
+    "L'annonce sous embargo",
+    "Un communiqué sur un lancement ou un rapprochement encore secret ne doit pas passer par un outil grand public, même pour une simple relecture. Retirer le nom du produit ne suffit pas : la date et les caractéristiques peuvent le désigner. Travaillez dans un outil validé pour ce niveau de confidentialité, ou sur une annonce inventée."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez faire alléger le bilan d'une campagne, avec budget et résultats, dans un outil non validé. Quelle pratique est correcte ?",
+    "o": [
+     "Coller le bilan après avoir effacé le nom de la marque",
+     "Construire un bilan fictif de même structure",
+     "Coller le bilan en demandant de ne rien mémoriser",
+     "Envoyer le bilan sur votre messagerie personnelle d'abord"
+    ],
+    "a": 1,
+    "e": "La structure suffit pour travailler la forme ; les vrais chiffres restent dans les outils validés."
+   },
+   "quiz.3": {
+    "q": "Le lancement sera annoncé la semaine prochaine. Peut-on coller le communiqué dans un assistant grand public pour le relire ?",
+    "o": [
+     "Oui, puisqu'il sera bientôt public",
+     "Oui, en masquant seulement le nom du produit",
+     "Non, tant qu'il est sous embargo",
+     "Oui, depuis un compte personnel"
+    ],
+    "a": 2,
+    "e": "Avant sa publication, l'information reste confidentielle, quel que soit le délai restant."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Export d'abonnés à la lettre",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Publication déjà parue",
+      "Utilisable comme exemple de ton"
+     ],
+     [
+      "Bilan chiffré d'une campagne",
+      "Version fictive pour s'exercer"
+     ]
+    ],
+    "e": "Ce qui est public peut servir ; ce qui identifie des personnes ou révèle un résultat reste protégé."
+   },
+   "ex.1": {
+    "t": "Constituez un dossier d'entraînement : une publication déjà parue, un communiqué inventé, cinq avis clients fictifs, un brief fictif et un tableau de résultats aux chiffres inventés.",
+    "c": "Cinq documents prêts, sans client réel ni chiffre interne."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme rédacteur chargé de la lettre aux clients d'un commerce de quartier ») oriente le vocabulaire, l'angle et le niveau d'exigence. Le rôle ne remplace pas le contexte : sans les faits et le public, le texte reste passe-partout."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Fais un post sur notre atelier. » Solide : « Je communique pour une boutique de quartier. Rédige une publication pour un réseau social à partir de la note fictive ci-dessous, pour des habitants qui ne nous connaissent pas, en 400 caractères au plus, sans ajouter d'offre ni de témoignage. »"
+   ],
+   "quiz.0": {
+    "q": "Laquelle de ces demandes est la plus exploitable ?",
+    "o": [
+     "« Rends ce communiqué plus percutant et plus moderne »",
+     "« Réduis ce communiqué à 600 caractères pour nos clients, sans retirer la date ni la condition »",
+     "« Tu es le meilleur rédacteur publicitaire du pays, réécris ce communiqué comme tu sais le faire »",
+     "« Que vaut ce communiqué ? »"
+    ],
+    "a": 1,
+    "e": "La longueur, le lecteur et ce qu'il faut garder sont dits : le résultat se contrôle."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je communique pour une boutique de quartier"
+     ],
+     [
+      "Tâche",
+      "Rédige une publication"
+     ],
+     [
+      "Format",
+      "400 caractères au plus"
+     ],
+     [
+      "Limite",
+      "Sans ajouter d'offre ni de témoignage"
+     ]
+    ],
+    "e": "Contexte, tâche, matière, format et limites font une demande solide."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Fais un post sur notre atelier » suffit pour obtenir une publication prête à paraître.",
+    "a": false,
+    "e": "Il manque les faits, le public, la longueur et les limites : l'assistant les inventera."
+   }
+  }
+ }
 }

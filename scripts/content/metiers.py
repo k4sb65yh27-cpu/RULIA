@@ -57,7 +57,7 @@ def apply(steps, src, profils, comps):
     for s in lot: s.update(bloc=bloc, voie="metier", profil=pid)
     steps[i:i] = lot
     i += len(lot)
-    extra[pid] = {"scenario": d["scenario"], "consignes": d["consignes"], "socle": d.get("socle", {})}
+    extra[pid] = {"scenario": d["scenario"], "consignes": d["consignes"], "socle": d["socle"]}
   for pid, v in plus["metiers"].items():
     extra[pid] = {"scenario": v["scenario"], "consignes": v["consignes"], "socle": v.get("socle", {})}
     next(p for p in profils if p["id"] == pid)["mots"] = v["mots"]

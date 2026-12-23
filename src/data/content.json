@@ -387,11 +387,11 @@
    "notions": [
     [
      "Prédiction",
-     "Un assistant comme Claude, ChatGPT, Copilot ou Vibe (Mistral, anciennement Le Chat) repose sur un grand modèle de langage (LLM). Il produit sa réponse en prédisant, morceau après morceau, la suite la plus probable du texte. Il ne consulte pas une base de faits : il génère un texte plausible."
+     "Vous demandez à l'assistant l'heure de fermeture de la déchetterie. Il répond « 18 h », sans hésiter. Sur place, elle est fermée depuis 17 h. Il n'a rien consulté : il a écrit ce qui semblait probable. Claude, ChatGPT, Copilot et Vibe (Mistral, anciennement Le Chat) reposent tous sur un grand modèle de langage (LLM), un programme qui a appris, à partir d'énormes quantités de textes, à prédire la suite la plus probable d'une phrase. Il ne vérifie pas dans une base de faits. Une réponse bien tournée peut donc être fausse."
     ],
     [
      "Token et contexte",
-     "Le texte est découpé en tokens (mots courts, fragments, signes). La fenêtre de contexte est la quantité de texte que l'assistant prend en compte en une fois : vos consignes, les pièces jointes, l'historique et sa propre réponse. Au-delà, il oublie le début."
+     "L'assistant lit et écrit par petits morceaux de texte, un mot court ou un bout de mot, que l'on appelle des tokens. Il ne peut en tenir compte que d'une certaine quantité à la fois : c'est la fenêtre de contexte. Imaginez un établi de taille fixe. Vos messages, les fichiers joints et ses propres réponses y prennent tous de la place. Quand l'établi déborde, ce que vous aviez posé en premier tombe : l'assistant oublie le début de l'échange, y compris vos consignes."
     ],
     [
      "Date de coupure",
@@ -434,21 +434,21 @@
     {
      "q": "Comment un assistant produit-il sa réponse ?",
      "o": [
+      "Il prédit, morceau par morceau, la suite la plus probable du texte",
       "Il recopie la page web la plus fiable",
-      "Il prédit la suite de texte la plus probable",
       "Il interroge une base de faits validée",
       "Il assemble des réponses écrites par des experts"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Le modèle génère un texte plausible ; il ne consulte pas de base de faits par défaut."
     },
     {
      "q": "La fenêtre de contexte désigne :",
      "o": [
       "La durée pendant laquelle vos conversations sont conservées",
-      "Le nombre de questions autorisées par jour",
+      "Le nombre de questions que vous pouvez poser en une journée",
       "La quantité de texte prise en compte en une fois",
-      "La zone de saisie visible à l'écran"
+      "La zone de l'écran dans laquelle vous écrivez vos messages"
      ],
      "a": 2,
      "e": "Consignes, pièces jointes, historique et réponse doivent tenir dans cette fenêtre."
@@ -467,23 +467,23 @@
     {
      "q": "Pourquoi l'assistant peut-il ignorer un texte officiel paru le mois dernier ?",
      "o": [
-      "Il écarte les textes officiels",
-      "Ses données s'arrêtent à une date de coupure",
+      "Il écarte par prudence les textes officiels trop récents",
       "Il ne lit que les textes publiés en anglais ou en version consolidée",
-      "Les textes récents sont trop courts pour lui"
+      "Il ignore les textes courts",
+      "Ses données s'arrêtent à une date de coupure"
      ],
-     "a": 1,
+     "a": 3,
      "e": "Sans recherche web ni document fourni, il ne connaît que ses données d'entraînement."
     },
     {
      "q": "Vous passez de ChatGPT à Claude. Qu'est-ce qui reste valable ?",
      "o": [
-      "Les noms exacts des menus",
       "Les réflexes de consigne et de vérification",
-      "Les mêmes limites de taille pour les fichiers joints",
+      "Les noms exacts des menus",
+      "La même taille maximale de fichier",
       "Le même historique de conversations"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Les fonctions changent de nom ; la méthode reste la même."
     }
    ],
@@ -585,10 +585,10 @@
      "quiz.3": {
       "q": "Pourquoi l'assistant peut-il ignorer un décret paru le mois dernier ?",
       "o": [
-       "Il écarte les textes réglementaires",
+       "Il écarte par prudence les textes réglementaires récents",
        "Ses données s'arrêtent à une date de coupure",
        "Il ne lit que les textes publiés en anglais ou en version consolidée",
-       "Les décrets sont trop courts pour lui"
+       "Il ignore les textes courts"
       ],
       "a": 1,
       "e": "Sans recherche web ni document fourni, il ne connaît que ses données d'entraînement."
@@ -608,9 +608,9 @@
      "quiz.2": {
       "q": "L'assistant cite un brevet antérieur avec son numéro de publication. Que faire ?",
       "o": [
-       "L'utiliser : un numéro aussi précis prouve qu'il existe",
+       "L'utiliser : un numéro précis prouve qu'il existe",
        "Lui demander s'il est certain de sa référence",
-       "Le retrouver dans Espacenet",
+       "Le retrouver dans Espacenet et lire le document lui-même",
        "Le garder pour une note interne seulement"
       ],
       "a": 2,
@@ -652,11 +652,11 @@
     ],
     [
      "Former les équipes",
-     "L'AI Act (règlement (UE) 2024/1689) impose aux entreprises qui utilisent des systèmes d'IA de prendre des mesures de maîtrise de l'IA pour leur personnel (article 4). Selon la Commission européenne, l'omnibus IA entré en vigueur le 27 juillet 2026 simplifie cette exigence, la Commission et les États membres jouant un rôle accru dans sa promotion."
+     "Une entreprise qui utilise des systèmes d'IA doit prendre des mesures pour aider le personnel à acquérir une maîtrise suffisante de l'IA (article 4 de l'AI Act, règlement (UE) 2024/1689, assoupli par l'omnibus entré en vigueur en juillet 2026). La loi n'impose ni examen ni diplôme : une formation adaptée au poste et des règles d'usage claires vont dans ce sens."
     ],
     [
      "Trois questions avant d'activer",
-     "Une nouvelle fonction apparaît dans votre assistant ? Avant de cliquer : agit-elle sans que je valide chaque étape ? lit-elle un compte ou un service (messagerie, fichiers, agenda) ? continue-t-elle quand je ferme la fenêtre ? Trois non : vous restez dans une conversation. Un seul oui : la fonction sort de la conversation ; demandez au RSI avant de l'utiliser. La fiche « Répond, lit, agit » du profil reprend ce réflexe."
+     "Une nouvelle fonction apparaît dans votre assistant ? Avant de cliquer : agit-elle sans que je valide chaque étape ? lit-elle un compte ou un service (messagerie, fichiers, agenda) ? continue-t-elle quand je ferme la fenêtre ? Trois non : vous restez dans une conversation. Un seul oui : la fonction sort de la conversation ; demandez au service informatique (DSI ou RSSI) avant de l'utiliser. La fiche « Répond, lit, agit » du profil reprend ce réflexe."
     ],
     [
      "Réduire la sensibilité",
@@ -664,7 +664,7 @@
     ],
     [
      "Dans le doute",
-     "Retenez le niveau le plus sensible et attendez d'avoir la réponse : votre responsable pour le contenu, le DPO pour les données personnelles, le RSI pour l'outil. S'abstenir n'est jamais une faute."
+     "Retenez le niveau le plus sensible et attendez d'avoir la réponse : votre responsable pour le contenu, le DPO pour les données personnelles, le service informatique (DSI ou RSSI) pour l'outil. S'abstenir n'est jamais une faute."
     ]
    ],
    "res": [
@@ -720,56 +720,56 @@
      "q": "Vous voulez faire reformuler le compte rendu d'une réunion avec un partenaire. Quelle pratique est correcte ?",
      "o": [
       "Le coller après avoir retiré les noms",
-      "Travailler sur une version fictive de même structure",
       "Le déposer sur un Drive personnel d'abord",
-      "Le coller en demandant à l'assistant de rester confidentiel"
+      "Le coller en exigeant la confidentialité",
+      "Travailler sur une version fictive de même structure"
      ],
-     "a": 1,
+     "a": 3,
      "e": "Un document fictif de même structure permet de s'entraîner sans exposer le dossier."
     },
     {
      "q": "Pourquoi retirer le nom de la contrepartie ne suffit-il pas ?",
      "o": [
-      "Les noms sont rétablis automatiquement",
+      "L'assistant rétablit de lui-même les noms que vous avez retirés",
+      "L'outil refuse de traiter un texte dont les noms ont été retirés",
       "Le contexte suffit souvent à reconnaître le dossier",
-      "L'outil refuse les textes anonymisés",
-      "Le nom figure encore dans les métadonnées du fichier joint"
+      "La contrepartie doit d'abord donner son accord à ce retrait"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Montants, technologie, dates et structure identifient encore le dossier."
     },
     {
      "q": "Qui fixe les outils d'IA permis dans l'entreprise ?",
      "o": [
-      "Chaque salarié selon son métier",
+      "Chaque salarié, selon les besoins de son métier",
       "L'éditeur de l'outil d'IA",
-      "L'entreprise, dans ses règles internes",
-      "Le partenaire concerné, dans l'accord de confidentialité"
+      "Le partenaire concerné, dans l'accord de confidentialité",
+      "L'entreprise, dans ses règles internes"
      ],
-     "a": 2,
+     "a": 3,
      "e": "Le cadre d'usage est une décision de l'entreprise, qui peut évoluer."
     },
     {
      "q": "Une invention n'est pas encore déposée. Peut-on la décrire à un assistant grand public ?",
      "o": [
-      "Oui, si l'on demande expressément la confidentialité à l'outil",
+      "Oui, si l'on demande à l'outil de garder le secret",
+      "Non, c'est une communication hors engagement de confidentialité",
       "Oui, si la description reste courte",
-      "Non, c'est une communication hors engagement",
       "Oui, si le compte est personnel"
      ],
-     "a": 2,
+     "a": 1,
      "e": "Hors engagement de confidentialité, la communication fait courir un risque sur la nouveauté."
     },
     {
      "q": "Selon l'article 4 de l'AI Act, l'entreprise qui utilise l'IA doit :",
      "o": [
-      "Interdire l'IA aux non-spécialistes",
-      "Prendre des mesures de maîtrise de l'IA pour son personnel",
-      "Déclarer chaque usage à la CNIL",
-      "Faire certifier chaque salarié par un examen national annuel"
+      "Prendre des mesures pour aider son personnel à acquérir une maîtrise suffisante de l'IA",
+      "Interdire l'IA à tous les salariés qui n'en sont pas spécialistes",
+      "Déclarer à la CNIL chaque usage de l'IA dans l'entreprise",
+      "Faire passer à chaque salarié un examen national annuel"
      ],
-     "a": 1,
-     "e": "Il s'agit de mesures de formation et de sensibilisation adaptées aux rôles."
+     "a": 0,
+     "e": "Ces mesures (formation, sensibilisation) s'adaptent au rôle de chacun. L'article 4 du règlement (UE) 2024/1689 a été assoupli par l'omnibus entré en vigueur en juillet 2026."
     },
     {
      "q": "Une fenêtre propose : « Laissez l'assistant surveiller vos courriels et vous prévenir chaque matin. » Qu'en penser ?",
@@ -889,7 +889,7 @@
       "o": [
        "Le coller après avoir retiré le nom",
        "Travailler sur un NDA fictif de même structure",
-       "Le déposer sur un Drive personnel d'abord",
+       "Le déposer d'abord sur un Drive personnel, puis le coller",
        "Le coller en demandant à l'assistant de rester confidentiel"
       ],
       "a": 1,
@@ -929,12 +929,12 @@
      "quiz.0": {
       "q": "Vous voulez faire structurer une déclaration d'invention reçue. Quelle pratique est correcte ?",
       "o": [
-       "La coller après avoir retiré les noms",
        "Travailler sur une déclaration fictive de même structure",
+       "La coller après avoir retiré les noms",
        "La déposer sur un Drive personnel d'abord",
-       "La coller en demandant à l'assistant de rester confidentiel"
+       "La coller en exigeant la confidentialité"
       ],
-      "a": 1,
+      "a": 0,
       "e": "Une déclaration fictive de même structure permet de s'entraîner sans exposer l'invention."
      }
     },
@@ -1005,7 +1005,7 @@
     ],
     [
      "Exemple",
-     "Faible : « Résume ce rapport. » Solide : « Je travaille à la direction d'une structure de valorisation. Résume le rapport fictif ci-dessous pour le conseil d'administration : faits marquants, chiffres clés, décisions à prendre, en huit lignes au plus, sans ajouter d'information. »"
+     "Faible : « Résume ce rapport. » Solide : « Je suis salarié d'une association de quartier. Résume le rapport d'activité fictif ci-dessous pour le conseil d'administration : faits marquants, chiffres clés, décisions à prendre, en huit lignes au plus, sans ajouter d'information. »"
     ],
     [
      "Délimiter les documents",
@@ -1063,42 +1063,42 @@
     {
      "q": "Quel élément manque à : « Rédige un courriel de relance » ?",
      "o": [
-      "Le verbe d'action",
       "Le destinataire et le contexte",
-      "La langue française",
+      "Le verbe d'action qui dit quoi faire",
+      "La langue à employer",
       "La formule de politesse de fin de courriel"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Sans destinataire ni contexte, l'assistant invente un cas générique."
     },
     {
      "q": "À quoi sert d'indiquer un rôle ?",
      "o": [
       "À agrandir la fenêtre de contexte",
-      "À orienter vocabulaire et angle",
       "À supprimer les hallucinations",
+      "À orienter le vocabulaire et l'angle de la réponse",
       "À réduire le coût de la demande"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Le rôle oriente la réponse ; il ne garantit pas l'exactitude."
     },
     {
      "q": "Pourquoi séparer le texte à traiter de la consigne ?",
      "o": [
-      "Pour que l'assistant les distingue",
-      "Pour chiffrer le document",
-      "Parce qu'il ne lit pas le texte brut",
-      "Pour diviser le coût par deux"
+      "Pour chiffrer le document avant son envoi",
+      "Parce que l'assistant ne lit pas le texte brut",
+      "Pour diviser par deux le coût de la demande",
+      "Pour que l'assistant les distingue"
      ],
-     "a": 0,
+     "a": 3,
      "e": "La séparation évite de prendre une phrase du document pour une instruction."
     },
     {
      "q": "La « règle du collègue » consiste à :",
      "o": [
-      "Faire valider chaque réponse obtenue par un collègue du service",
-      "Relire la demande comme un collègue sans contexte",
-      "Poser la question en équipe",
+      "Faire valider chaque réponse par un collègue",
+      "Relire la demande comme un collègue qui ne connaît pas le dossier",
+      "Poser la question en réunion d'équipe",
       "Copier la demande d'un collègue"
      ],
      "a": 1,
@@ -1112,11 +1112,11 @@
      "pairs": [
       [
        "Contexte",
-       "Je travaille à la direction d'une structure de valorisation"
+       "Je suis salarié d'une association de quartier"
       ],
       [
        "Tâche",
-       "Résume le rapport"
+       "Résume le rapport d'activité"
       ],
       [
        "Format",
@@ -1131,7 +1131,7 @@
     },
     {
      "type": "tf",
-     "q": "« Résume ce rapport » suffit pour obtenir une synthèse adaptée au conseil d'administration.",
+     "q": "« Résume ce rapport » suffit pour obtenir une synthèse adaptée au conseil d'administration de l'association.",
      "a": false,
      "e": "Il manque le destinataire, l'angle, la longueur et les limites."
     },
@@ -1195,7 +1195,7 @@
        "« Analyse ce contrat en détail »",
        "« Que penses-tu de ce contrat ? »",
        "« Liste les clauses de durée, article et citation, en tableau »",
-       "« Tu es un expert reconnu du droit des contrats : fais au mieux »"
+       "« Tu es un expert du droit des contrats : fais au mieux »"
       ],
       "a": 2,
       "e": "Tâche précise, matière identifiée, format défini."
@@ -1242,12 +1242,12 @@
      "quiz.0": {
       "q": "Laquelle de ces demandes est la plus exploitable ?",
       "o": [
-       "« Analyse cette publication en détail »",
+       "« Analyse cette publication en détail et dis-moi ce qu'il faut en retenir »",
        "« Que penses-tu de cette publication ? »",
-       "« Liste les applications citées, avec la page, en tableau »",
-       "« Tu es un expert reconnu du transfert de technologie : fais au mieux »"
+       "« Tu es un expert reconnu du transfert de technologie : fais au mieux »",
+       "« Liste les applications citées, avec la page, en tableau »"
       ],
-      "a": 2,
+      "a": 3,
       "e": "Tâche précise, matière identifiée, format défini."
      },
      "drills.0": {
@@ -1292,12 +1292,12 @@
      "quiz.0": {
       "q": "Laquelle de ces demandes est la plus exploitable ?",
       "o": [
-       "« Analyse ce brevet en détail »",
-       "« Que penses-tu de ce brevet ? »",
+       "« Analyse ce brevet en détail, sans rien laisser de côté »",
        "« Liste les revendications indépendantes, en tableau »",
+       "« Que penses-tu de ce brevet et de l'invention qu'il décrit ? »",
        "« Tu es un ingénieur brevet chevronné : fais au mieux, sans rien oublier »"
       ],
-      "a": 2,
+      "a": 1,
       "e": "Tâche précise, matière identifiée, format défini."
      },
      "drills.0": {
@@ -1392,34 +1392,34 @@
     {
      "q": "La réponse est trop longue et trop familière. Le meilleur réflexe :",
      "o": [
-      "Recommencer la même demande depuis le tout début",
-      "Demander « fais mieux »",
       "Dire « trois paragraphes, ton professionnel »",
+      "Recommencer la même demande depuis le tout début",
+      "Demander « fais mieux », puis attendre une version plus réussie",
       "Changer d'assistant"
      ],
-     "a": 2,
+     "a": 0,
      "e": "Une correction précise s'applique au brouillon existant."
     },
     {
      "q": "Pourquoi faire poser des questions à l'assistant avant une tâche complexe ?",
      "o": [
-      "Pour gagner du temps de saisie sur les demandes suivantes",
-      "Pour qu'il révèle ce qui lui manque",
+      "Pour gagner du temps de saisie",
       "Pour tester ses connaissances",
+      "Pour qu'il révèle les informations qui lui manquent",
       "Pour allonger sa réponse"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Il identifie les informations manquantes au lieu de les inventer."
     },
     {
      "q": "Quand ouvrir une nouvelle conversation ?",
      "o": [
-      "À chaque nouvelle question posée, sans aucune exception",
-      "Quand le sujet change ou que l'échange s'enlise",
+      "À chaque nouvelle question posée",
       "Jamais : l'historique aide toujours",
-      "Seulement en fin de journée"
+      "Seulement en fin de journée",
+      "Quand le sujet change ou que l'échange s'enlise"
      ],
-     "a": 1,
+     "a": 3,
      "e": "Un historique long ou erroné pèse sur les réponses suivantes."
     },
     {
@@ -1436,10 +1436,10 @@
     {
      "q": "L'auto-relecture par l'assistant :",
      "o": [
-      "Remplace votre relecture",
+      "Remplace la vôtre dès que le texte est court",
       "Aide, sans remplacer votre relecture",
-      "Est inutile sur un texte court de quelques lignes",
-      "Garantit l'absence d'erreur"
+      "Est inutile sur un texte de quelques lignes",
+      "Garantit que le texte ne contient plus d'erreur"
      ],
      "a": 1,
      "e": "Elle améliore souvent le texte, mais la responsabilité reste la vôtre."
@@ -1604,23 +1604,23 @@
     {
      "q": "Le document ne mentionne pas de date limite. Que doit prévoir la demande ?",
      "o": [
-      "Rien, l'assistant le verra",
       "La valeur « non mentionné » si absent",
-      "De la déduire de la date de publication",
+      "Rien : l'assistant signalera de lui-même l'absence de date",
+      "De déduire la date à partir de celle de la publication",
       "De retirer ce champ du tableau"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Sans cette consigne, l'assistant risque de combler le vide."
     },
     {
      "q": "Un PDF scanné est joint. Premier réflexe ?",
      "o": [
-      "Vérifier qu'un passage a bien été lu",
       "Demander directement la synthèse complète du document",
-      "Le convertir en image",
-      "Le traduire en anglais"
+      "Le convertir en image pour alléger le fichier",
+      "Le traduire en anglais avant toute question",
+      "Vérifier qu'un passage a bien été lu"
      ],
-     "a": 0,
+     "a": 3,
      "e": "La reconnaissance du texte peut être défaillante."
     },
     {
@@ -1628,7 +1628,7 @@
      "o": [
       "Le nombre de mots exact à respecter",
       "Le lecteur et son besoin",
-      "La police de caractères",
+      "La police de caractères souhaitée",
       "Le nom de l'auteur"
      ],
      "a": 1,
@@ -1650,8 +1650,8 @@
      "o": [
       "Demander une réponse plus courte et plus synthétique",
       "Exiger les passages cités à l'appui",
-      "Augmenter le nombre de questions",
-      "Joindre le document deux fois"
+      "Poser la même question plusieurs fois de suite",
+      "Joindre le document deux fois pour insister"
      ],
      "a": 1,
      "e": "Les citations rendent la réponse contrôlable."
@@ -1749,33 +1749,33 @@
       "q": "Le contrat ne mentionne pas le droit applicable. Que doit prévoir la demande ?",
       "o": [
        "Rien, l'assistant le verra",
-       "La valeur « non mentionné » si absent",
        "De le déduire de la nationalité des parties",
+       "La valeur « non mentionné » si la clause est absente",
        "De retirer ce champ du tableau"
       ],
-      "a": 1,
+      "a": 2,
       "e": "Sans cette consigne, l'assistant risque de combler le vide."
      },
      "quiz.2": {
       "q": "Un bon résumé commence par préciser :",
       "o": [
+       "Le lecteur et la décision qu'il doit prendre",
        "Le nombre de mots exact à respecter",
-       "Le lecteur et son besoin",
        "La police de caractères",
        "Le nom de l'auteur"
       ],
-      "a": 1,
+      "a": 0,
       "e": "Un résumé pour un décideur n'est pas celui d'un juriste."
      },
      "quiz.3": {
       "q": "Pour comparer deux versions d'un contrat, la sortie la plus utile est :",
       "o": [
        "Un avis général sur l'évolution entre les deux textes",
-       "Un tableau article par article avec citations",
-       "Un résumé de la version finale",
-       "La liste des articles inchangés"
+       "Un résumé complet de la version finale, clause par clause",
+       "La liste des articles inchangés",
+       "Un tableau article par article avec citations"
       ],
-      "a": 1,
+      "a": 3,
       "e": "Le tableau rend chaque différence vérifiable."
      },
      "drills.3": {
@@ -1884,34 +1884,34 @@
     {
      "q": "Quelle consigne réduit le plus les réponses inventées sur un document ?",
      "o": [
-      "« Sois exhaustif, précis et complet dans ta réponse »",
-      "« Réponds sans hésiter »",
       "« Si ce n'est pas dans le texte, dis-le »",
+      "« Sois exhaustif, précis et complet dans ta réponse »",
+      "« Réponds sans hésiter, même en cas de doute »",
       "« Tu es le meilleur expert »"
      ],
-     "a": 2,
+     "a": 0,
      "e": "Autoriser l'ignorance évite de combler les vides."
     },
     {
      "q": "L'assistant donne trois sources web. Que faire ?",
      "o": [
       "Les citer telles quelles",
-      "Ouvrir chacune et vérifier ce qu'elle dit",
       "Garder la plus récente",
-      "Demander trois autres sources pour confirmer les premières"
+      "Ouvrir chacune et vérifier ce qu'elle dit",
+      "Demander trois autres sources"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Une source citée peut ne pas soutenir l'affirmation."
     },
     {
      "q": "Où vérifier un chiffre de l'INSEE cité par l'assistant ?",
      "o": [
-      "Sur le site de l'INSEE, dans la publication d'origine",
       "Dans la réponse d'un second assistant",
-      "Sur un blog récent qui le reprend et le commente en détail",
-      "Dans la mémoire de l'assistant"
+      "Sur un blog récent qui le commente en détail",
+      "Dans la mémoire de l'assistant",
+      "Sur le site de l'INSEE, dans la publication d'origine"
      ],
-     "a": 0,
+     "a": 3,
      "e": "La source officielle donne le chiffre exact et sa date."
     },
     {
@@ -1928,12 +1928,12 @@
     {
      "q": "Un courriel rédigé avec l'IA contient une erreur. Qui en répond ?",
      "o": [
-      "L'éditeur de l'outil",
+      "L'éditeur de l'outil d'IA utilisé",
+      "Le service informatique de l'entreprise",
       "La personne qui l'envoie",
-      "Le service informatique",
       "Personne, puisque le texte a été produit par l'IA"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Ce qui part sous votre nom vous engage."
     }
    ],
@@ -1996,12 +1996,12 @@
      "q": "Touchez l'affirmation qui ne tient pas.",
      "ctx": "La page officielle que vous avez fournie dit : la bibliothèque municipale ferme le lundi et ouvre le samedi de 10 h à 17 h.",
      "seg": [
-      "Elle ferme ce jour-là à 19 h.",
       "La bibliothèque est fermée le lundi.",
       "Le samedi, elle ouvre à 10 h.",
+      "Elle ferme ce jour-là à 19 h.",
       "La source est la page officielle que vous avez fournie."
      ],
-     "a": 0,
+     "a": 2,
      "e": "La page indique 17 h. Une source citée ne garantit rien tant qu'on ne l'a pas relue."
     }
    ],
@@ -2021,12 +2021,12 @@
      "quiz.2": {
       "q": "Où vérifier un article du Code de la propriété intellectuelle ?",
       "o": [
-       "Sur Légifrance, version en vigueur",
        "Dans la réponse d'un second assistant",
-       "Sur un blog juridique récent",
-       "Dans la mémoire de l'assistant"
+       "Sur Légifrance, version en vigueur",
+       "Sur un blog juridique récent qui le commente",
+       "Dans la mémoire de l'assistant, en insistant"
       ],
-      "a": 0,
+      "a": 1,
       "e": "La source officielle donne la rédaction en vigueur."
      },
      "drills.1": {
@@ -2096,7 +2096,7 @@
       "q": "Où vérifier le statut d'un brevet européen cité par l'assistant ?",
       "o": [
        "Dans le Registre européen des brevets",
-       "Dans la réponse d'un second assistant",
+       "Dans la réponse d'un second assistant, pour comparer",
        "Sur le site web du déposant, rubrique actualités",
        "Dans la mémoire de l'assistant"
       ],
@@ -2189,23 +2189,23 @@
     {
      "q": "Comment obtenir un texte dans votre style ?",
      "o": [
+      "Fournir un ou deux textes écrits par vous",
       "Demander « écris comme un humain »",
-      "Fournir un ou deux de vos textes",
       "Utiliser une température élevée",
       "Changer de langue"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Des exemples réels transmettent le ton mieux qu'une consigne abstraite."
     },
     {
      "q": "Lequel est un signe fréquent d'un texte généré ?",
      "o": [
-      "Des phrases de longueur variable",
-      "Des énumérations en trois par réflexe",
+      "Des phrases de longueur variable, courtes ou longues",
       "Une idée par paragraphe",
+      "Des énumérations en trois par réflexe",
       "Des chiffres précis, datés et accompagnés de leur source"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Le trio systématique est un tic d'écriture générée."
     },
     {
@@ -2222,10 +2222,10 @@
     {
      "q": "Vous traduisez un cahier des charges technique. Que vérifier ?",
      "o": [
-      "La longueur de la traduction par rapport à l'original",
+      "La longueur, qui doit être celle de l'original",
       "Les termes techniques et faux amis",
-      "La ponctuation seulement",
-      "Le nombre de phrases"
+      "La ponctuation et les majuscules seulement",
+      "Le nombre de phrases dans chaque paragraphe"
      ],
      "a": 1,
      "e": "Un faux ami peut changer le sens d'une exigence."
@@ -2233,12 +2233,12 @@
     {
      "q": "Quel usage garde le mieux la maîtrise du fond ?",
      "o": [
-      "Faire tout écrire puis signer",
-      "Écrire un premier jet puis faire clarifier",
+      "Faire tout écrire, relire rapidement puis signer",
       "Demander plusieurs textes et en fusionner deux",
+      "Écrire un premier jet puis faire clarifier",
       "Copier un modèle trouvé en ligne"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Le fond reste le vôtre, l'assistant améliore la forme."
     }
    ],
@@ -2334,12 +2334,12 @@
      "quiz.3": {
       "q": "Vous traduisez une revendication. Que vérifier ?",
       "o": [
-       "La longueur de la traduction par rapport à l'original",
        "Chaque terme technique et les faux amis",
+       "La longueur face à l'original",
        "La ponctuation seulement",
        "Le nombre de phrases"
       ],
-      "a": 1,
+      "a": 0,
       "e": "Un terme mal traduit peut changer la portée."
      }
     }
@@ -2407,56 +2407,56 @@
      "q": "Pourquoi demander le raisonnement avant la conclusion ?",
      "o": [
       "Pour économiser des mots",
-      "Pour que la conclusion s'appuie dessus",
-      "Pour que le texte produit soit plus long et plus complet",
-      "L'ordre est indifférent"
+      "Pour que le texte soit plus long",
+      "L'ordre est indifférent",
+      "Pour que la conclusion s'appuie dessus"
      ],
-     "a": 1,
+     "a": 3,
      "e": "Écrit avant, le raisonnement sert la réponse."
     },
     {
      "q": "Quel est le risque d'exemples trop semblables ?",
      "o": [
-      "L'assistant les imite trop",
       "L'assistant refuse de répondre",
-      "Le coût double",
-      "Ils sont ignorés"
+      "L'assistant les imite trop",
+      "Le coût de la demande est doublé",
+      "L'assistant finit par les ignorer"
      ],
-     "a": 0,
+     "a": 1,
      "e": "Variez les exemples et couvrez les cas limites."
     },
     {
      "q": "Une tâche demande d'extraire, comparer puis rédiger. Meilleure approche ?",
      "o": [
-      "Tout demander en une fois",
       "Découper en étapes contrôlées",
+      "Tout demander en une fois, avec une longue consigne",
       "Demander une réponse courte",
       "Changer d'assistant à chaque étape"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Chaque étape se vérifie avant la suivante."
     },
     {
      "q": "Pour choisir entre trois options, vous imposez :",
      "o": [
       "La conclusion attendue",
-      "Les critères et leur poids",
       "La longueur de la réponse",
+      "Les critères et le poids de chacun",
       "Le nom des options seulement"
      ],
-     "a": 1,
+     "a": 2,
      "e": "La grille rend la recommandation discutable et vérifiable."
     },
     {
-     "q": "Dans un cas fictif, qui est co-titulaire d'une invention ?",
+     "q": "Vous avez trois devis et une grille pondérée. L'assistant recommande le B. Que faites-vous ?",
      "o": [
-      "Celui qui a financé la recherche",
-      "Celui qui a apporté une contribution inventive",
-      "Celui qui a fourni le matériel",
-      "Celui qui a consacré le plus de temps aux expériences"
+      "Vous retenez le B : la grille a tranché",
+      "Vous relancez jusqu'à ce que l'assistant confirme le B",
+      "Vous laissez la grille et suivez votre première impression",
+      "Vous contrôlez les notes et vous décidez"
      ],
-     "a": 1,
-     "e": "La co-titularité repose sur l'apport inventif, non sur les ressources."
+     "a": 3,
+     "e": "La grille éclaire le choix ; la décision reste la vôtre."
     }
    ],
    "drills": [
@@ -2596,11 +2596,11 @@
     ],
     [
      "Les skills",
-     "Certains assistants acceptent des skills : un dossier d'instructions, parfois accompagné de scripts, qui apprend une méthode à l'assistant (par exemple les skills officiels d'Anthropic pour Word, Excel ou PowerPoint). À ce stade, les skills relèvent de l'utilisation sur projets personnels, et l'ajout d'un skill nécessite de demander l'aval du RSI ou du référent IA. La voie Expert y revient (E5)."
+     "Certains assistants acceptent des skills : un dossier d'instructions, parfois accompagné de scripts, qui apprend une méthode à l'assistant (par exemple les skills officiels d'Anthropic pour Word, Excel ou PowerPoint). À ce stade, les skills relèvent de l'utilisation sur projets personnels, et l'ajout d'un skill nécessite de demander l'aval du service informatique (DSI ou RSSI) ou du référent IA. La voie Expert y revient (E5)."
     ],
     [
      "Les fonctions qui agissent seules",
-     "Les assistants courants ajoutent des fonctions qui agissent à votre place, sans toujours employer le mot agent. Exemple : les dots de ChatGPT travaillent en arrière-plan sur leur propre ordinateur dans le cloud, suivent des tâches planifiées et lisent les applications connectées pour s'en souvenir. Les trois questions de S2 suffisent à les reconnaître. Sans accord du RSI, elles ne se branchent sur aucun compte professionnel, et une tâche automatisée reste sous votre supervision."
+     "Les assistants courants ajoutent des fonctions qui agissent à votre place, sans toujours employer le mot agent. Exemple : les dots de ChatGPT travaillent en arrière-plan sur leur propre ordinateur dans le cloud, suivent des tâches planifiées et lisent les applications connectées pour s'en souvenir. Les trois questions de S2 suffisent à les reconnaître. Sans accord du service informatique (DSI ou RSSI), elles ne se branchent sur aucun compte professionnel, et une tâche automatisée reste sous votre supervision."
     ]
    ],
    "res": [
@@ -2640,7 +2640,7 @@
     },
     {
      "t": "Ouvrez le menu des outils et des réglages de votre assistant, sans rien activer. Classez chaque fonction proposée en trois colonnes : elle répond, elle lit un service, elle agit seule.",
-     "c": "Vous savez repérer les fonctions qui sortent de la conversation ; celles dont l'aide de l'éditeur ne permet pas de trancher sont notées pour le RSI."
+     "c": "Vous savez repérer les fonctions qui sortent de la conversation ; celles dont l'aide de l'éditeur ne permet pas de trancher sont notées pour le service informatique (DSI ou RSSI)."
     }
    ],
    "quiz": [
@@ -2669,34 +2669,34 @@
     {
      "q": "La mémoire de l'assistant contient une information confidentielle. Que faire ?",
      "o": [
-      "La laisser, elle est privée",
       "L'effacer et éviter de la saisir",
+      "La laisser, puisque la mémoire est privée",
       "Changer de compte",
       "Demander à l'assistant de l'oublier en conversation"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Effacez depuis les réglages et ne saisissez pas ce type d'information."
     },
     {
      "q": "La recherche approfondie rend un rapport sourcé. Ensuite ?",
      "o": [
-      "Le transmettre tel quel",
+      "Le transmettre tel quel au destinataire",
+      "Le traduire pour le rendre plus clair",
       "Vérifier les sources clés",
-      "Le traduire",
       "Le raccourcir de moitié avant de le lire"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Les sources se vérifient, quel que soit le mode."
     },
     {
      "q": "Pourquoi les noms de fonctions de ce chapitre sont-ils marqués comme évolutifs ?",
      "o": [
-      "Ils changent souvent selon les outils",
       "Ils sont secrets",
       "Ils sont réservés aux comptes développeurs payants",
-      "Ils n'existent qu'en anglais"
+      "Ils n'existent qu'en anglais dans les menus",
+      "Ils changent souvent selon les outils"
      ],
-     "a": 0,
+     "a": 3,
      "e": "Les éditeurs renomment et modifient souvent leurs fonctions."
     },
     {
@@ -2884,23 +2884,23 @@
     {
      "q": "Qu'est-ce qu'un bon gabarit ?",
      "o": [
+      "Une conversation réussie, archivée",
       "Une demande avec variables, usage et limite",
-      "Une conversation réussie, archivée en entier pour la relire",
       "Une réponse copiée dans un document",
       "Une liste de mots-clés"
      ],
-     "a": 0,
+     "a": 1,
      "e": "Le gabarit se réutilise sur d'autres données."
     },
     {
      "q": "Pour quelle tâche l'IA aide-t-elle le moins ?",
      "o": [
-      "Un premier jet de courriel",
       "La décision finale sur un dossier",
+      "Un premier jet de courriel de relance",
       "La synthèse d'un compte rendu de réunion interne",
-      "La reformulation d'un paragraphe"
+      "La reformulation d'un paragraphe trop long"
      ],
-     "a": 1,
+     "a": 0,
      "e": "La décision reste humaine."
     },
     {
@@ -3287,11 +3287,11 @@
      "q": "Quelle est la différence entre limite d'usage et limite de longueur ?",
      "o": [
       "Aucune : ce sont deux noms pour la même chose",
-      "La première porte sur une période, la seconde sur une conversation",
-      "La première concerne les fichiers, la seconde les images jointes",
-      "La première vaut pour les offres gratuites, la seconde pour les payantes"
+      "La première concerne les fichiers, la seconde les images",
+      "La première vise les offres gratuites, la seconde les payantes",
+      "La première porte sur une période, la seconde sur une conversation"
      ],
-     "a": 1,
+     "a": 3,
      "e": "La limite d'usage se renouvelle dans le temps ; la limite de longueur tient à la fenêtre de contexte."
     },
     {
@@ -3306,7 +3306,7 @@
      "e": "Le résumé relu remplace l'historique et coûte bien moins cher."
     },
     {
-     "q": "Vous interrogez chaque semaine le même guide interne public. Le plus économe :",
+     "q": "Vous interrogez chaque semaine le même guide public. Le plus économe :",
      "o": [
       "Le joindre à chaque nouvelle conversation",
       "Le placer une fois dans un projet",
@@ -3321,8 +3321,8 @@
      "o": [
       "Rien : tous les outils sont gratuits",
       "La réflexion approfondie et la recherche web",
-      "Le correcteur orthographique de votre navigateur web",
-      "L'historique des conversations précédentes"
+      "Le correcteur orthographique",
+      "L'historique des conversations"
      ],
      "a": 1,
      "e": "Une tâche simple n'a besoin ni d'un long raisonnement ni d'une recherche."
@@ -3515,12 +3515,12 @@
     {
      "q": "Laquelle de ces demandes limite le plus la complaisance ?",
      "o": [
+      "« Donne les trois arguments les plus solides contre 30 jours »",
       "« Ce délai de 30 jours est raisonnable, n'est-ce pas ? »",
       "« Confirme que 30 jours est un délai raisonnable »",
-      "« Donne les trois arguments les plus solides contre 30 jours »",
-      "« Tu es bien d'accord avec moi que 30 jours suffisent largement, non ? »"
+      "« Tu es d'accord que 30 jours suffisent, non ? »"
      ],
-     "a": 2,
+     "a": 0,
      "e": "Demander les objections évite de souffler la réponse attendue."
     },
     {
@@ -3549,11 +3549,11 @@
      "q": "Chez Claude, que se passe-t-il quand vous cliquez sur le pouce levé ?",
      "o": [
       "Rien : le clic reste sur votre appareil",
-      "Seule la dernière réponse est transmise, puis effacée",
-      "La conversation entière est transmise et conservée jusqu'à cinq ans",
-      "Le modèle apprend aussitôt votre préférence et l'applique dans toutes vos conversations"
+      "Seule la dernière réponse est transmise, puis effacée au bout d'un mois",
+      "Le modèle apprend aussitôt votre préférence et l'applique dans toutes vos conversations",
+      "La conversation entière est transmise et conservée jusqu'à cinq ans"
      ],
-     "a": 2,
+     "a": 3,
      "e": "Anthropic stocke toute la conversation liée au retour et peut s'en servir pour l'entraînement."
     }
    ],
@@ -3677,7 +3677,7 @@
     ],
     [
      "Fouille de textes et de données",
-     "La directive (UE) 2019/790 autorise la fouille de textes et de données, sans condition pour la recherche scientifique (art. 3) et, pour les autres usages, sauf réserve expresse des titulaires de droits (art. 4) ; en France, l'article L. 122-5-3 du CPI la transpose. L'AI Act (art. 53) demande aux fournisseurs de modèles d'usage général une politique de respect du droit d'auteur et un résumé public des contenus d'entraînement."
+     "La directive (UE) 2019/790 prévoit deux exceptions pour la fouille de textes et de données. Celle de l'article 3 est réservée aux organismes de recherche et aux institutions du patrimoine culturel, à des fins de recherche scientifique, sur des œuvres auxquelles ils ont accès licitement. Celle de l'article 4 couvre les autres usages, là aussi avec un accès licite, sauf réserve expresse des titulaires de droits. En France, l'article L. 122-5-3 du CPI les transpose. L'AI Act (art. 53) demande aux fournisseurs de modèles d'usage général une politique de respect du droit d'auteur et un résumé public des contenus d'entraînement."
     ],
     [
      "Avant de saisir une invention",
@@ -3773,7 +3773,7 @@
      "q": "Quelle tâche peut-on confier à l'assistant sur un brevet publié ?",
      "o": [
       "Décider si la revendication 1 est bien inventive",
-      "Lister les caractéristiques de la revendication 1",
+      "Lister les caractéristiques de la revendication 1, avec citation",
       "Désigner les inventeurs à partir de la description",
       "Fixer la date de priorité à retenir pour le dépôt"
      ],
@@ -4819,7 +4819,7 @@
     ],
     [
      "Exemple : les skills officiels d'Anthropic",
-     "Anthropic publie des skills prêts à l'emploi, par exemple pour créer des documents Word, des classeurs Excel ou des présentations PowerPoint. Ils servent ici de modèles de structure : un nom, une description qui dit quand s'en servir, des instructions, parfois des scripts. À ce stade, les skills relèvent de l'utilisation sur projets personnels ; l'ajout d'un skill nécessite de demander l'aval du RSI ou du référent IA."
+     "Anthropic publie des skills prêts à l'emploi, par exemple pour créer des documents Word, des classeurs Excel ou des présentations PowerPoint. Ils servent ici de modèles de structure : un nom, une description qui dit quand s'en servir, des instructions, parfois des scripts. À ce stade, les skills relèvent de l'utilisation sur projets personnels ; l'ajout d'un skill nécessite de demander l'aval du service informatique (DSI ou RSSI) ou du référent IA."
     ],
     [
      "Activer et déclencher",
@@ -4831,7 +4831,7 @@
     ],
     [
      "Risques et règle d'usage",
-     "Un skill peut contenir des scripts et des instructions que l'assistant suit. Anthropic cite deux risques principaux : l'injection de prompt et la fuite de données. À ce stade, les skills relèvent de l'utilisation sur projets personnels ; l'ajout d'un skill nécessite de demander l'aval du RSI ou du référent IA."
+     "Un skill peut contenir des scripts et des instructions que l'assistant suit. Anthropic cite deux risques principaux : l'injection de prompt et la fuite de données. À ce stade, les skills relèvent de l'utilisation sur projets personnels ; l'ajout d'un skill nécessite de demander l'aval du service informatique (DSI ou RSSI) ou du référent IA."
     ]
    ],
    "res": [
@@ -5946,7 +5946,7 @@
     ],
     [
      "Règle d'usage",
-     "À ce stade, les skills relèvent de l'utilisation sur projets personnels ; l'ajout d'un skill nécessite de demander l'aval du RSI ou du référent IA. Les skills publiés par des tiers ne servent pas d'exemple dans ce parcours."
+     "À ce stade, les skills relèvent de l'utilisation sur projets personnels ; l'ajout d'un skill nécessite de demander l'aval du service informatique (DSI ou RSSI) ou du référent IA. Les skills publiés par des tiers ne servent pas d'exemple dans ce parcours."
     ],
     [
      "Données",
@@ -5991,12 +5991,12 @@
      "q": "Vous voulez ajouter un skill. Que faire d'abord ?",
      "o": [
       "L'installer puis prévenir si quelqu'un pose la question",
-      "Demander l'aval du RSI ou du référent IA",
+      "Demander l'aval du service informatique (DSI ou RSSI) ou du référent IA",
       "Choisir le skill le plus téléchargé du moment",
       "Le tester sur un vrai dossier pour juger de son intérêt"
      ],
      "a": 1,
-     "e": "À ce stade, les skills relèvent de l'utilisation sur projets personnels ; l'ajout d'un skill nécessite de demander l'aval du RSI ou du référent IA."
+     "e": "À ce stade, les skills relèvent de l'utilisation sur projets personnels ; l'ajout d'un skill nécessite de demander l'aval du service informatique (DSI ou RSSI) ou du référent IA."
     },
     {
      "q": "Sur quelles données s'exercer ?",
@@ -7030,7 +7030,7 @@
   {
    "t": "Skill",
    "th": "Fonctions de l'assistant",
-   "d": "Dossier contenant un fichier SKILL.md : des instructions réutilisables, parfois des scripts, que l'assistant charge quand sa description correspond à la tâche. À ce stade, les skills relèvent de projets personnels ; leur ajout nécessite l'aval du RSI ou du référent IA.",
+   "d": "Dossier contenant un fichier SKILL.md : des instructions réutilisables, parfois des scripts, que l'assistant charge quand sa description correspond à la tâche. À ce stade, les skills relèvent de projets personnels ; leur ajout nécessite l'aval du service informatique ou du référent IA.",
    "ex": "Les skills officiels d'Anthropic pour créer des documents Word, Excel ou PowerPoint.",
    "step": "s9b"
   },
@@ -7782,7 +7782,7 @@
    "cadre": 1,
    "titre": "Faire le tri",
    "consigne": "Voici les fonctions que me propose mon assistant : [collez les noms du menu]. Pour chacune, dis si elle répond seulement, lit un service ou un fichier, ou agit sans moi, et ce qui te permet de le dire. Signale celles dont la description ne permet pas de trancher.",
-   "critere": "Vous avez vérifié chaque classement dans l'aide de l'éditeur ; celles qui lisent un service ou agissent seules attendent l'accord du RSI."
+   "critere": "Vous avez vérifié chaque classement dans l'aide de l'éditeur ; celles qui lisent un service ou agissent seules attendent l'accord du service informatique."
   }
  ],
  "NEWS": [
@@ -9155,7 +9155,7 @@
     ]
    }
   ],
-  "pied": "Dans le doute, abstenez-vous et demandez : votre responsable pour le contenu, le DPO pour les données personnelles, le RSI pour l'outil. S'abstenir n'est jamais une faute.",
+  "pied": "Dans le doute, abstenez-vous et demandez : votre responsable pour le contenu, le DPO pour les données personnelles, le service informatique pour l'outil. S'abstenir n'est jamais une faute.",
   "regles": [
    "Seuls les outils de la liste de votre structure servent au travail.",
    "Un compte professionnel, jamais un compte personnel pour du travail.",

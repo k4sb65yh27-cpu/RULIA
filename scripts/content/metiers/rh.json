@@ -95,10 +95,10 @@
     {
      "q": "Un manager vous demande « une annonce pour un comptable, vite ». Que donnez-vous à l'assistant ?",
      "o": [
-      "L'intitulé et le secteur, il connaît le métier",
-      "Missions, conditions, compétences et ce qui peut s'apprendre, recueillis auprès du manager",
+      "L'intitulé et le secteur, puisqu'il connaît le métier",
+      "Les missions, les conditions, les compétences et ce qui peut s'apprendre",
       "La fiche de paie de la personne qui quitte le poste, sans son nom",
-      "Les CV des dernières personnes recrutées à ce poste, pour qu'il en déduise le profil qui réussit"
+      "Les CV des dernières personnes recrutées, pour qu'il en déduise le profil"
      ],
      "a": 1,
      "e": "Sans la réalité du poste, l'annonce est interchangeable et souvent trop exigeante."
@@ -106,10 +106,10 @@
     {
      "q": "L'assistant propose « vous êtes jeune diplômé et plein d'énergie ».",
      "o": [
-      "Vous gardez, l'annonce vise un premier emploi",
+      "Vous gardez la formule, puisque l'annonce vise un premier emploi",
       "Vous ajoutez « ou junior dans l'âme »",
-      "Vous remplacez par les compétences attendues et le niveau d'autonomie",
-      "Vous gardez en précisant que tous les âges sont bienvenus en fin d'annonce"
+      "Vous dites les compétences attendues",
+      "Vous précisez en fin d'annonce que tous les âges sont bienvenus"
      ],
      "a": 2,
      "e": "La formule vise un âge. Le besoin réel se dit en compétences."
@@ -118,9 +118,9 @@
      "q": "Pourquoi séparer l'indispensable du souhaité ?",
      "o": [
       "Pour ne pas écarter des profils capables d'apprendre le reste",
-      "Pour allonger l'annonce",
+      "Pour que l'annonce soit plus longue et mieux référencée par les sites d'emploi",
       "Pour que l'assistant puisse attribuer une note à chaque candidature reçue",
-      "Pour justifier un salaire plus bas"
+      "Pour justifier une rémunération d'entrée plus basse au moment de l'offre"
      ],
      "a": 0,
      "e": "Une liste d'exigences trop longue dissuade des candidats compétents."
@@ -128,21 +128,21 @@
     {
      "q": "L'annonce générée mentionne « deux jours de télétravail ». Rien n'a été dit à ce sujet.",
      "o": [
-      "Vous gardez, c'est courant aujourd'hui",
+      "Vous gardez la mention, devenue courante dans ce type de métier",
       "Vous écrivez « télétravail possible » par prudence",
-      "Vous laissez le manager découvrir la phrase après publication",
-      "Vous retirez et vérifiez ce qui est réellement prévu"
+      "Vous la retirez et vérifiez auprès du manager ce qui est prévu",
+      "Vous attendez la réaction du manager après publication"
      ],
-     "a": 3,
+     "a": 2,
      "e": "Un avantage annoncé sans décision devient un litige à l'entretien."
     },
     {
      "q": "Après la relecture des biais par l'assistant, que reste-t-il à faire ?",
      "o": [
-      "Rien, l'annonce est certifiée conforme",
-      "La relire vous-même et vérifier les règles applicables",
-      "Demander à un second assistant de signer la conformité",
-      "La publier et attendre les retours"
+      "Rien, l'annonce est désormais certifiée",
+      "La relire vous-même et vérifier les règles",
+      "Demander à un second assistant de confirmer qu'elle est conforme",
+      "La publier, puis corriger selon les retours des candidats"
      ],
      "a": 1,
      "e": "L'assistant signale des formulations ; il ne garantit pas la conformité."
@@ -204,16 +204,16 @@
     },
     {
      "type": "spot",
-     "q": "Touchez le passage à retirer avant publication.",
+     "q": "Touchez le passage à corriger avant publication.",
      "ctx": "Vous avez donné : assistant de gestion, saisie des commandes et accueil téléphonique, temps plein, horaires fixes, aucune prime prévue, formation au logiciel sur place.",
      "seg": [
-      "Vous saisissez les commandes et assurez l'accueil téléphonique.",
-      "Le poste est à temps plein, avec des horaires fixes.",
-      "Une prime annuelle récompense votre engagement.",
-      "La formation au logiciel se fait sur place à votre arrivée."
+      "Rejoignez-nous à temps partiel, avec des horaires fixes.",
+      "Vous saisissez les commandes.",
+      "Vous assurez aussi l'accueil téléphonique.",
+      "La formation au logiciel se fait sur place."
      ],
-     "a": 2,
-     "e": "Aucune prime n'est prévue."
+     "a": 0,
+     "e": "Le poste est à temps plein : l'annonce attirerait des candidats sur une information fausse."
     }
    ]
   },
@@ -233,7 +233,7 @@
     ],
     [
      "Pas de tri de candidatures",
-     "On ne demande pas à l'assistant de classer, noter ou écarter des personnes. L'AI Act classe à haut risque les systèmes d'IA utilisés pour recruter ou évaluer, avec des obligations précises. Un assistant de rédaction n'est pas fait pour cela, et la décision doit rester humaine."
+     "On ne demande pas à l'assistant de classer, noter ou écarter des personnes. L'AI Act classe à haut risque les systèmes d'IA utilisés pour recruter ou évaluer, avec des obligations dont l'application est échelonnée : vérifiez le calendrier. Le RGPD et l'interdiction de discriminer s'appliquent déjà. La décision reste humaine."
     ],
     [
      "Des données personnelles partout",
@@ -245,7 +245,7 @@
     ],
     [
      "Plan de formation à partir de totaux",
-     "Donnez des besoins agrégés par métier ou par service, un budget et des priorités, sans liste nominative. Demandez un calendrier et un tableau des effectifs par action. Vérifiez les additions dans le tableur et les obligations de formation auprès d'une source officielle."
+     "Donnez des besoins agrégés par métier ou par service et des priorités, sans liste nominative. Le budget et les effectifs internes ne se saisissent que dans un outil validé pour ces données ; sinon, avec des valeurs modifiées. Demandez un calendrier et un tableau par action, puis vérifiez les additions et les obligations auprès d'une source officielle."
     ]
    ],
    "res": [
@@ -281,21 +281,21 @@
     {
      "q": "Vous avez quarante CV pour un poste. Que demandez-vous à l'assistant ?",
      "o": [
-      "De classer les CV du meilleur au moins bon",
-      "D'écarter les parcours avec des interruptions",
-      "De préparer avec vous la grille de critères, avant lecture des CV",
-      "De retenir les dix premiers après anonymisation des noms et des adresses"
+      "De classer les CV du meilleur au moins bon selon le poste",
+      "D'écarter les parcours qui comportent des interruptions",
+      "De retenir les dix premiers après anonymisation des noms",
+      "De bâtir la grille de critères"
      ],
-     "a": 2,
+     "a": 3,
      "e": "L'outil aide à construire la méthode ; la lecture et la décision restent les vôtres."
     },
     {
      "q": "Comment comparer deux versions d'un accord d'entreprise fictif ?",
      "o": [
-      "Tableau article par article avec les deux passages cités",
-      "Demander « qu'est-ce qui a changé ? » et faire confiance au résumé",
+      "Un tableau article par article, avec les deux passages cités",
+      "Demander « qu'est-ce qui a changé ? » et reprendre le résumé",
       "Comparer la longueur des deux fichiers",
-      "Demander quelle version est la meilleure pour les salariés"
+      "Demander quelle version est la meilleure"
      ],
      "a": 0,
      "e": "Les passages cités rendent chaque ligne vérifiable."
@@ -303,20 +303,20 @@
     {
      "q": "Un tableau d'absences sans les noms, pour une équipe de quatre personnes :",
      "o": [
-      "Il est anonyme, on peut le joindre partout",
+      "Il est anonyme et peut être joint à n'importe quel outil sans précaution",
       "Il suffit de mélanger les lignes avant de le joindre",
-      "Il n'est personnel que si les motifs sont détaillés",
-      "Il permet encore de reconnaître les personnes"
+      "Il permet encore de reconnaître les personnes",
+      "Il n'est personnel que si les motifs d'absence sont détaillés"
      ],
-     "a": 3,
+     "a": 2,
      "e": "Dans un petit groupe, les dates et les durées suffisent à identifier quelqu'un."
     },
     {
      "q": "Qu'est-ce qui rend une grille d'entretien utilisable ?",
      "o": [
       "Une note globale calculée par l'assistant",
-      "Des repères observables, les mêmes pour chaque candidat",
-      "Des questions différentes selon l'impression laissée par le CV",
+      "Des repères observables, les mêmes pour chaque candidat rencontré",
+      "Des questions adaptées à l'impression laissée par le CV",
       "Le plus grand nombre de critères possible"
      ],
      "a": 1,
@@ -325,10 +325,10 @@
     {
      "q": "L'assistant produit un plan de formation avec un total de 186 jours.",
      "o": [
-      "Vous le présentez tel quel",
-      "Vous lui demandez de confirmer",
-      "Vous refaites la somme dans le tableur",
-      "Vous arrondissez à 190 pour garder une marge"
+      "Vous le présentez tel quel, puisqu'il vient d'un calcul automatique",
+      "Vous demandez à l'assistant de confirmer le total annoncé",
+      "Vous refaites vous-même dans le tableur la somme des jours de chaque action",
+      "Vous arrondissez à 190 pour garder une petite marge de sécurité"
      ],
      "a": 2,
      "e": "Les erreurs d'addition sont fréquentes et discrètes."
@@ -468,9 +468,9 @@
      "q": "Quelle question donne une réponse exploitable sur un préavis ?",
      "o": [
       "« Quelle est la durée du préavis ? »",
-      "« Préavis de démission, cadre en CDI, telle convention collective, en France : quels textes vérifier ? »",
-      "« Combien de temps avant de partir ? »",
-      "« Donne-moi la règle générale du préavis, valable dans toutes les entreprises, pour tous les statuts et tous les pays, avec le détail des exceptions »"
+      "« Préavis de démission d'un cadre en CDI en France, telle convention : quels textes ? »",
+      "« Combien de temps faut-il rester avant de partir d'une entreprise ? »",
+      "« Donne-moi la règle générale du préavis pour toutes les entreprises et tous les statuts, exceptions comprises »"
      ],
      "a": 1,
      "e": "Statut, contrat et convention changent la réponse."
@@ -478,10 +478,10 @@
     {
      "q": "L'assistant cite un arrêt avec sa date et son numéro.",
      "o": [
-      "La précision garantit qu'il existe",
+      "La précision de la référence garantit son existence",
       "Vous demandez à l'assistant de confirmer",
-      "Vous le recherchez dans Judilibre avant de le mentionner",
-      "Vous le citez au conditionnel dans votre note, en précisant qu'il provient d'un assistant"
+      "Vous le recherchez dans Judilibre",
+      "Vous le citez au conditionnel, en précisant qu'il vient d'un assistant"
      ],
      "a": 2,
      "e": "Des références complètes et inventées se produisent régulièrement."
@@ -490,7 +490,7 @@
      "q": "La réponse correspond au Code du travail. Est-elle applicable chez vous ?",
      "o": [
       "Il reste à voir la convention collective et les accords",
-      "Oui, la loi l'emporte toujours sur les conventions et les accords",
+      "Oui, car la loi l'emporte toujours sur les conventions et les accords",
       "Oui, si l'assistant l'a confirmé une seconde fois",
       "Non, un assistant se trompe forcément"
      ],
@@ -500,10 +500,10 @@
     {
      "q": "Un salarié conteste une retenue sur son bulletin. Que demandez-vous à l'assistant ?",
      "o": [
-      "De recalculer le bulletin collé dans la conversation",
-      "De trancher qui a raison",
-      "De donner les taux en vigueur de mémoire pour refaire la retenue",
-      "La liste des points à contrôler pour ce type de retenue"
+      "De recalculer le bulletin que vous collez dans la conversation",
+      "De trancher qui, du salarié ou de la paie, a raison",
+      "De refaire la retenue avec les taux qu'il connaît",
+      "La liste des points à contrôler pour ce type de retenue sur un bulletin"
      ],
      "a": 3,
      "e": "Il aide à raisonner ; le calcul se vérifie dans le logiciel de paie et les textes."
@@ -511,10 +511,10 @@
     {
      "q": "Pour une situation de harcèlement signalée, quel usage reste raisonnable ?",
      "o": [
-      "Coller les témoignages pour qu'il évalue les faits",
-      "Préparer, sans éléments identifiants, les étapes et les questions à poser au juriste",
+      "Coller les témoignages pour qu'il évalue la gravité des faits rapportés",
+      "Préparer les questions à poser au juriste, sans élément identifiant",
       "Lui demander la sanction adaptée",
-      "Faire rédiger la conclusion de l'enquête interne à partir d'un résumé sans noms des échanges avec les témoins"
+      "Faire rédiger la conclusion de l'enquête à partir d'un résumé sans noms"
      ],
      "a": 1,
      "e": "Les faits et la qualification ne se confient pas à l'outil."
@@ -581,10 +581,10 @@
      "seg": [
       "La durée de la période d'essai dépend notamment du contrat et de la catégorie.",
       "La convention collective applicable peut ajouter des conditions.",
-      "Votre convention prévoit ici une période d'essai de deux mois.",
-      "Vérifiez le contrat de travail et les textes en vigueur avant de répondre."
+      "Vérifiez le contrat de travail et les textes en vigueur avant de répondre.",
+      "Ici, votre convention prévoit une période d'essai de deux mois."
      ],
-     "a": 2,
+     "a": 3,
      "e": "La convention n'a pas été donnée : l'assistant ne peut pas savoir ce qu'elle prévoit."
     }
    ]
@@ -601,7 +601,7 @@
    "notions": [
     [
      "Partir des textes validés",
-     "Fournissez les règles à expliquer : horaires, congés, sécurité, interlocuteurs, sans données de salariés. Demandez à l'assistant de s'y tenir et de signaler les rubriques manquantes. S'il comble lui-même, le nouvel arrivant apprendra une règle qui n'existe pas chez vous."
+     "Fournissez les règles à expliquer : horaires, congés, sécurité, interlocuteurs, sans données de salariés, dans un outil validé pour ces documents internes ; sinon, avec des valeurs modifiées. Demandez à l'assistant de s'y tenir et de signaler les rubriques manquantes. S'il comble lui-même, le nouvel arrivant apprendra une règle qui n'existe pas chez vous."
     ],
     [
      "Écrire pour celui qui arrive",
@@ -649,10 +649,10 @@
     {
      "q": "Que fournissez-vous pour un livret d'accueil ?",
      "o": [
-      "Le nom du secteur, pour un livret type",
-      "Les règles internes validées et le public visé",
+      "Le nom du secteur d'activité, pour obtenir un livret type",
+      "Les règles validées et le public",
       "Le livret d'une autre entreprise à reformuler",
-      "Les dossiers des derniers arrivants pour repérer leurs difficultés"
+      "Les dossiers des derniers arrivants, pour repérer leurs difficultés"
      ],
      "a": 1,
      "e": "Le livret décrit vos règles, pas celles d'ailleurs."
@@ -660,10 +660,10 @@
     {
      "q": "La règle dit « les chaussures de sécurité sont obligatoires ». Le livret écrit « sont recommandées ».",
      "o": [
-      "Le ton est plus accueillant, vous gardez",
-      "Vous ajoutez « fortement » devant recommandées",
-      "Vous rétablissez l'obligation et contrôlez les autres formulations",
-      "Vous gardez la formule et renvoyez au règlement intérieur pour le détail des obligations"
+      "Vous gardez la formule, car le ton est plus accueillant",
+      "Vous ajoutez « fortement » devant le mot « recommandées »",
+      "Vous rétablissez l'obligation et contrôlez les autres formulations du livret",
+      "Vous gardez et renvoyez au règlement intérieur"
      ],
      "a": 2,
      "e": "Une obligation adoucie peut mettre quelqu'un en danger."
@@ -671,10 +671,10 @@
     {
      "q": "Quelle demande donne une formation plus utile ?",
      "o": [
-      "Vingt diapositives détaillant tout le règlement",
-      "Un texte à lire à voix haute",
-      "Un quiz de cinquante questions de mémoire sur l'ensemble des articles du règlement",
-      "Un objectif observable, une durée et des mises en situation"
+      "Vingt diapositives détaillant tout le règlement intérieur de l'entreprise",
+      "Un texte à lire à voix haute devant les nouveaux arrivants",
+      "Un quiz de mémoire sur l'ensemble des articles",
+      "Un objectif, une durée et des mises en situation"
      ],
      "a": 3,
      "e": "On apprend en faisant, sur des cas proches du poste."
@@ -682,10 +682,10 @@
     {
      "q": "Qui valide la partie sécurité du livret ?",
      "o": [
-      "La personne compétente en sécurité dans l'entreprise",
-      "L'assistant, en se relisant",
+      "La personne compétente en sécurité",
+      "L'assistant, en relisant son propre texte",
       "Le premier nouvel arrivant qui le lit, avec ses remarques",
-      "Personne si le texte est clair"
+      "Personne, dès lors que le texte est clair"
      ],
      "a": 0,
      "e": "La compétence ne se délègue pas à l'outil."
@@ -693,10 +693,10 @@
     {
      "q": "Comment repérer une règle ajoutée par l'assistant ?",
      "o": [
-      "En relisant le livret une fois de plus",
+      "En relisant le livret une seconde fois à tête reposée",
       "En demandant en face de chaque phrase le passage source",
-      "En comptant le nombre de pages",
-      "En demandant à l'assistant s'il a inventé quelque chose dans ce document"
+      "En comparant le nombre de pages du livret et celui des règles",
+      "En demandant à l'assistant s'il a inventé quelque chose"
      ],
      "a": 1,
      "e": "Une phrase sans source saute aux yeux dans un tableau."
@@ -921,7 +921,7 @@
   },
   {
    "t": "Comparaison de deux versions",
-   "u": "Pour un accord, un règlement ou une charte qui change.",
+   "u": "Pour un accord, un règlement ou une charte qui change. Document interne : outil validé ; sinon, avec des valeurs modifiées.",
    "cadre": 2,
    "p": "Je joins deux versions de {document} : l'ancienne et la nouvelle. Compare-les article par article dans un tableau : numéro ou titre, passage ancien, passage nouveau, nature du changement (ajout, suppression, modification). Signale en premier les suppressions et les changements de délais, de droits ou d'obligations pour {population concernée}. Cite mot pour mot. N'interprète pas la légalité : indique les points à soumettre au juriste.",
    "v": "Retrouvez les citations dans les deux fichiers, surtout les suppressions."
@@ -942,10 +942,147 @@
   },
   {
    "t": "Livret d'accueil",
-   "u": "Pour accueillir les nouveaux arrivants.",
+   "u": "Pour accueillir les nouveaux arrivants. Règles internes : outil validé ; sinon, avec des valeurs et des contacts modifiés.",
    "cadre": 1,
    "p": "Rédige un livret d'accueil pour {public} à partir des seules règles suivantes : {règles validées}. Organise-le par moment : premier jour, première semaine, premier mois. Phrases courtes, sigles expliqués. Conserve exactement les obligations, les interdictions, les délais et les contacts. N'ajoute aucune règle ni aucun avantage. Termine par la liste des rubriques manquantes et par un tableau reliant chaque règle du livret au passage fourni.",
    "v": "Contrôlez les obligations, les délais et les contacts contre vos textes."
   }
- ]
+ ],
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant affirme qu'une convention collective prévoit un préavis de trois mois et cite l'article. Que faites-vous ?",
+    "o": [
+     "Vous reprenez la durée, puisque l'article est cité",
+     "Vous ouvrez la convention à jour et lisez l'article",
+     "Vous demandez à l'assistant s'il confirme l'article",
+     "Vous annoncez la durée au salarié avec réserve"
+    ],
+    "a": 1,
+    "e": "Un article cité avec assurance peut être inventé ou dépassé. Seul le texte à jour tranche."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, à quoi sert un entretien professionnel et ce qui a changé récemment.",
+    "seg": [
+     "Un entretien professionnel porte sur le parcours et les perspectives de la personne.",
+     "Il se distingue d'un entretien d'évaluation.",
+     "Depuis mars dernier, il doit avoir lieu tous les quinze mois.",
+     "Pour les règles à jour, consultez le texte officiel."
+    ],
+    "a": 2,
+    "e": "Sans recherche web, une nouveauté datée et chiffrée vient de la mémoire du modèle : elle peut être fausse."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant une règle sociale vérifiable, par exemple la durée maximale de la période d'essai pour une catégorie de salariés. Comparez avec Légifrance ou service-public.fr.",
+    "c": "Le carnet note au moins un écart, ou confirme l'exactitude après lecture du texte officiel."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "CV, comptes rendus d'entretien, bulletins de paie, motifs d'absence, arrêts de travail, évaluations, sanctions, litiges, rémunérations individuelles, projets de réorganisation non annoncés : rien de cela ne se saisit dans un outil non validé par votre entreprise pour ces données."
+   ],
+   "notions.3": [
+    "La situation d'un salarié",
+    "Arrêt maladie, handicap, conflit, procédure disciplinaire : sans nom, un service, un poste et une date suffisent à reconnaître la personne. La santé est une donnée sensible. Demandez la règle générale, appliquez-la vous-même et passez par un juriste quand l'enjeu est lourd."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez vous entraîner à synthétiser un compte rendu d'entretien. Quelle pratique est correcte ?",
+    "o": [
+     "Coller un vrai compte rendu en retirant le nom",
+     "Rédiger un compte rendu fictif de même structure",
+     "Coller celui d'une personne qui a quitté l'entreprise",
+     "Coller le vrai et demander de l'oublier ensuite"
+    ],
+    "a": 1,
+    "e": "Un compte rendu inventé suffit pour travailler la forme de la synthèse."
+   },
+   "quiz.3": {
+    "q": "La seule comptable d'une agence est en arrêt et vous préparez son retour. Que demandez-vous à un assistant non validé ?",
+    "o": [
+     "Un plan de reprise à partir de son arrêt, sans son nom",
+     "Le même plan en écrivant « une personne du service »",
+     "Une trame générale d'entretien de retour après absence",
+     "Son dossier résumé, dans une conversation temporaire"
+    ],
+    "a": 2,
+    "e": "Être seule à ce poste la désigne. Une trame générale ne porte sur personne."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Offre d'emploi publiée",
+      "Peut être collée"
+     ],
+     [
+      "CV d'un candidat",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Grille d'entretien à créer",
+      "Partir du poste, sans personne"
+     ]
+    ],
+    "e": "Ce qui porte sur une personne reste dans les outils prévus."
+   },
+   "ex.1": {
+    "t": "Constituez cinq documents d'entraînement, publics ou inventés : une offre d'emploi publiée, un CV fictif, un compte rendu d'entretien inventé, un règlement fictif, un tableau d'absences fictif.",
+    "c": "Cinq documents prêts, aucun tiré d'un dossier de salarié ou de candidat."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme un chargé de recrutement qui écrit à des candidats » ou « comme un gestionnaire de paie qui explique une rubrique à un salarié ») oriente le vocabulaire, le ton et le niveau de détail. Le rôle ne remplace pas les faits du poste."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Écris une annonce pour un comptable. » Solide : « Je recrute un comptable à temps plein, chargé de la saisie et des clôtures. Rédige une annonce de 200 mots, ton direct, sans exiger de diplôme ni promettre d'avantage que je ne cite pas. »"
+   ],
+   "quiz.0": {
+    "q": "Laquelle de ces demandes est la plus exploitable ?",
+    "o": [
+     "« Aide-moi à recruter quelqu'un de bien »",
+     "« Tu es un recruteur réputé, trouve la meilleure annonce »",
+     "« Que penses-tu de notre façon de recruter ? »",
+     "« Propose cinq questions d'entretien sur ces trois compétences, avec des repères »"
+    ],
+    "a": 3,
+    "e": "La tâche, la matière et le format sont donnés."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je recrute un comptable à temps plein"
+     ],
+     [
+      "Tâche",
+      "Rédige une annonce"
+     ],
+     [
+      "Format",
+      "Deux cents mots, ton direct"
+     ],
+     [
+      "Limite",
+      "Sans avantage non cité"
+     ]
+    ],
+    "e": "Chaque élément évite à l'assistant de deviner."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Écris une annonce pour un comptable » suffit pour obtenir une annonce fidèle au poste.",
+    "a": false,
+    "e": "Sans missions ni conditions, l'assistant invente une annonce moyenne."
+   }
+  }
+ }
 }

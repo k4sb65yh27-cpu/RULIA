@@ -17,7 +17,7 @@
    "notions": [
     [
      "Un format de point stable",
-     "Fixez une trame et gardez-la d'un mois à l'autre : avancement par jalon, écarts, risques, décisions attendues, prochaines actions avec responsable et échéance. Exemple : « Range mes notes dans ces cinq rubriques. Écris “à préciser” quand un responsable ou une date manque, sans les inventer. »"
+     "Fixez une trame et gardez-la d'un mois à l'autre : avancement par jalon, écarts, risques, décisions attendues, actions avec responsable et échéance. Dans un outil validé pour vos notes, demandez : « Range mes notes dans ces cinq rubriques. Écris “à préciser” quand un responsable ou une date manque, sans les inventer. »"
     ],
     [
      "Fait, prévu, envisagé",
@@ -65,10 +65,10 @@
     {
      "q": "Vos notes disent « on pourrait tester un second matériau ». Le point indique « essai du second matériau prévu ». Que faire ?",
      "o": [
-      "Laisser, c'est l'intention du laboratoire",
+      "Laisser : le laboratoire a sûrement l'intention de le faire",
       "Supprimer toute mention du second matériau",
       "Reclasser en piste envisagée, non décidée",
-      "Ajouter une date pour que l'action soit suivie"
+      "Ajouter une date pour que l'action soit suivie d'effet"
      ],
      "a": 2,
      "e": "Une piste évoquée n'est pas une action au plan."
@@ -76,10 +76,10 @@
     {
      "q": "Qu'ajouter à la consigne pour éviter des échéances inventées ?",
      "o": [
-      "« Écris à préciser si la date manque »",
-      "« Propose une date raisonnable à chaque fois »",
-      "« Sois précis sur toutes les dates »",
-      "« Rédige le point de façon professionnelle »"
+      "« Écris à préciser si la date manque, sans en proposer. »",
+      "« Propose une date raisonnable partout. »",
+      "« Sois précis sur toutes les dates du point. »",
+      "« Rédige le point de façon professionnelle. »"
      ],
      "a": 0,
      "e": "L'assistant a alors une sortie honnête pour l'information absente."
@@ -112,7 +112,7 @@
       "Coller le vrai compte rendu en retirant le nom du laboratoire",
       "Utiliser le projet d'une autre équipe",
       "Garder la structure et inventer le contenu",
-      "Envoyer seulement les pages chiffrées"
+      "Ne garder que les pages chiffrées"
      ],
      "a": 2,
      "e": "Les résultats et les montants identifient un projet, même sans nom."
@@ -208,7 +208,7 @@
    "notions": [
     [
      "Donner le plan en tableau",
-     "Collez une version fictive : lots, tâches, mois de début et de fin, livrables, jalons, coûts par poste. Demandez une liste d'incohérences, pas une réécriture. Exemple : « Repère les tâches qui démarrent avant le livrable dont elles dépendent et les lots sans budget ou sans livrable. »"
+     "Collez lots, tâches, mois, livrables, jalons et coûts, dans un outil validé pour ces données ; sinon, avec un projet et des montants modifiés. Demandez une liste d'incohérences, pas une réécriture : « Repère les tâches qui démarrent avant le livrable dont elles dépendent et les lots sans budget ou sans livrable. »"
     ],
     [
      "Recalculer, toujours",
@@ -262,8 +262,8 @@
      "o": [
       "« Mon plan de travail est-il cohérent ? »",
       "« Liste les dépendances non respectées. »",
-      "« Réécris ce plan en plus clair et plus court. »",
-      "« Donne ton avis général sur ce projet. »"
+      "« Réécris ce plan de travail en plus clair, plus court et mieux présenté. »",
+      "« Donne ton avis général sur la qualité de ce projet. »"
      ],
      "a": 1,
      "e": "Une vérification nommée produit des écarts localisés."
@@ -293,8 +293,8 @@
     {
      "q": "Le budget du tableau et celui du texte diffèrent. Que demander d'abord ?",
      "o": [
-      "De supprimer le montant du texte",
-      "D'aligner le tableau sur le texte sans commentaire",
+      "De retirer le montant du texte",
+      "D'aligner le tableau sur le montant du texte sans commentaire",
       "La liste des lignes à l'origine de l'écart",
       "D'arrondir les deux montants"
      ],
@@ -304,9 +304,9 @@
     {
      "q": "Qui fixe le seuil technique d'un jalon ?",
      "o": [
-      "Le laboratoire et vous, selon le besoin visé",
-      "L'assistant, d'après les usages du domaine",
-      "Le premier industriel contacté, sans discussion",
+      "Le laboratoire et vous, à partir du besoin visé",
+      "L'assistant, d'après les usages courants du domaine",
+      "Le premier industriel contacté, sans autre discussion",
       "La valeur la plus facile à atteindre"
      ],
      "a": 0,
@@ -455,7 +455,7 @@
     {
      "q": "Comment décrire votre recherche de concurrents ?",
      "o": [
-      "Par le besoin de l'utilisateur et ses exigences",
+      "Par le besoin de l'utilisateur et les exigences auxquelles une solution doit répondre",
       "Par le seul nom de votre technique de laboratoire",
       "Avec la description complète de l'invention non déposée",
       "Par le nom du laboratoire et de ses chercheurs"
@@ -466,9 +466,9 @@
     {
      "q": "Une taille de marché apparaît sans source. Que faire ?",
      "o": [
-      "La garder comme ordre de grandeur dans le dossier",
-      "La moyenner avec un second chiffre sans source",
-      "La présenter comme une estimation de l'équipe",
+      "La garder dans le dossier à titre d'ordre de grandeur",
+      "La moyenner avec un autre chiffre",
+      "La présenter comme votre estimation",
       "La retrouver à la source ou l'écarter"
      ],
      "a": 3,
@@ -501,7 +501,7 @@
      "o": [
       "Elle suffit pour un premier comité",
       "Elle vaut pour la France seulement",
-      "Elle est fiable si la recherche web est active",
+      "Elle est fiable si la recherche web était active au moment de la réponse",
       "Rien : c'est à analyser par un spécialiste"
      ],
      "a": 3,
@@ -567,12 +567,12 @@
      "q": "Touchez la conclusion à retirer.",
      "ctx": "Recherche effectuée : trois fournisseurs trouvés proposant un suivi en continu ; aucune donnée sur leurs prix ni sur leurs ventes.",
      "seg": [
-      "Trois fournisseurs proposent un suivi en continu.",
+      "Le marché du suivi en continu est peu disputé et facile à prendre.",
+      "La recherche a trouvé trois fournisseurs qui proposent ce suivi.",
       "Leurs prix n'ont pas été trouvés.",
-      "Leurs volumes de vente sont également inconnus.",
-      "Le marché est donc peu disputé et facile à prendre."
+      "Leurs volumes de vente sont inconnus eux aussi."
      ],
-     "a": 3,
+     "a": 0,
      "e": "Trois noms sans prix ni ventes ne permettent aucune conclusion sur la concurrence."
     }
    ],
@@ -657,7 +657,7 @@
     {
      "q": "Le dossier écrit « des industriels sont intéressés ». Vous avez eu un échange oral avec un seul. Que faire ?",
      "o": [
-      "Laisser au pluriel, d'autres suivront sans doute",
+      "Laisser au pluriel, d'autres suivront",
       "Décrire précisément l'échange, sans généraliser",
       "Remplacer par « le marché est demandeur »",
       "Demander à l'assistant de citer des noms plausibles"
@@ -679,10 +679,10 @@
     {
      "q": "Comment vérifier qu'un dossier ne contient pas d'affirmation en l'air ?",
      "o": [
-      "Un tableau qui relie chaque affirmation à une pièce",
-      "Demander à l'assistant si le dossier est assez solide",
+      "Un tableau affirmation et pièce",
+      "Demander à l'assistant si le dossier paraît assez solide",
       "Relire une fois à voix haute",
-      "Raccourcir le texte de moitié"
+      "Raccourcir le texte de moitié pour ne garder que le fort"
      ],
      "a": 0,
      "e": "Les cases vides montrent où la preuve manque."
@@ -690,8 +690,8 @@
     {
      "q": "À quoi sert la répétition avec un contradicteur ?",
      "o": [
-      "À connaître à l'avance la décision du comité",
-      "À repérer les questions sans réponse",
+      "À connaître d'avance la décision que prendra le comité",
+      "À repérer les questions auxquelles vous ne savez pas répondre",
       "À remplacer l'avis d'un expert technique",
       "À obtenir une note objective du projet"
      ],
@@ -849,7 +849,7 @@
      "q": "Quels documents placer dans les connaissances d'un projet ?",
      "o": [
       "Les dossiers en cours, pour gagner du temps",
-      "Des modèles publics ou validés pour cet usage",
+      "Des modèles publics ou validés",
       "Les courriels reçus dans la semaine, triés par expéditeur",
       "Tous les fichiers du service sans tri"
      ],
@@ -871,7 +871,7 @@
      "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
      "o": [
       "Pour remplir un tableau de bord",
-      "Parce que l'impression de gain peut tromper",
+      "Parce que l'impression de gain peut tromper, dans un sens comme dans l'autre",
       "Parce que l'outil le demande",
       "Pour choisir l'offre d'abonnement la moins chère du marché"
      ],
@@ -882,12 +882,12 @@
      "q": "Quel format pour partager une méthode avec un collègue ?",
      "o": [
       "Une capture d'écran de la conversation qui a bien marché",
-      "Une fiche : usage, consigne, limites, exemple",
+      "Une fiche d'une page",
       "Un lien vers votre historique personnel",
       "Une explication orale en réunion"
      ],
      "a": 1,
-     "e": "La fiche se réutilise sans son auteur."
+     "e": "Usage, consigne, limites, exemple : la fiche se réutilise sans son auteur."
     }
    ],
    "drills": [
@@ -1065,9 +1065,9 @@
  "consignes": [
   {
    "t": "Point d'avancement mensuel",
-   "u": "Après une réunion de suivi, sur des notes autorisées dans l'outil.",
+   "u": "Après une réunion de suivi, dans un outil validé pour ces notes ; sinon, avec un projet modifié.",
    "cadre": 1,
-   "p": "Voici mes notes d'une réunion de suivi : {notes autorisées}. Rédige un point d'avancement pour {destinataires, par fonction} en cinq rubriques : avancement par jalon, écarts au plan, risques, décisions attendues, actions avec responsable et échéance. Distingue ce qui est fait, prévu et seulement envisagé. Écris « à préciser » pour toute date ou tout responsable absent. N'ajoute aucun résultat, engagement ou validation.",
+   "p": "Voici mes notes d'une réunion de suivi : {notes de la réunion}. Rédige un point d'avancement pour {destinataires, par fonction} en cinq rubriques : avancement par jalon, écarts au plan, risques, décisions attendues, actions avec responsable et échéance. Distingue ce qui est fait, prévu et seulement envisagé. Écris « à préciser » pour toute date ou tout responsable absent. N'ajoute aucun résultat, engagement ou validation.",
    "v": "Chaque statut correspond à ce qui a été dit en réunion."
   },
   {
@@ -1079,9 +1079,9 @@
   },
   {
    "t": "Contrôle de cohérence du plan",
-   "u": "Avant d'envoyer un plan de travail et son budget.",
+   "u": "Avant d'envoyer un plan et son budget. Outil non validé : projet et montants modifiés.",
    "cadre": 1,
-   "p": "Voici un plan de travail avec lots, tâches, calendrier, livrables, jalons et budget : {plan fictif ou validé}. Durée prévue : {durée du projet}. Sans le réécrire, liste les incohérences : dépendances non respectées, lots sans livrable ou sans budget, jalons hors calendrier, écarts entre le texte et le tableau, montants qui ne s'additionnent pas. Pour chaque total, montre le calcul. Signale ce qui manque pour conclure.",
+   "p": "Voici un plan de travail avec lots, tâches, calendrier, livrables, jalons et budget : {plan de travail et budget}. Durée prévue : {durée du projet}. Sans le réécrire, liste les incohérences : dépendances non respectées, lots sans livrable ou sans budget, jalons hors calendrier, écarts entre le texte et le tableau, montants qui ne s'additionnent pas. Pour chaque total, montre le calcul. Signale ce qui manque pour conclure.",
    "v": "Recalculez chaque total dans le tableur."
   },
   {
@@ -1100,25 +1100,161 @@
   },
   {
    "t": "Affirmations et preuves",
-   "u": "Avant de diffuser un dossier à un comité.",
+   "u": "Avant de diffuser un dossier, dans un outil validé ; sinon, avec un contenu modifié.",
    "cadre": 1,
    "p": "Voici un extrait de dossier : {texte du dossier}. Voici la liste des pièces disponibles : {liste des pièces}. Fais un tableau : chaque affirmation sur la performance, la maturité, la protection, le marché ou l'intérêt d'industriels, la pièce qui la soutient, ou « sans preuve ». Signale les mots qui vont plus loin que les pièces et propose une formulation exacte pour chacun.",
    "v": "Vérifiez que la pièce citée dit bien ce qui lui est attribué."
   },
   {
    "t": "Trame de présentation au comité",
-   "u": "Pour préparer le passage oral à partir du dossier.",
+   "u": "Pour préparer l'oral. Outil non validé : contenu et montants modifiés.",
    "cadre": 1,
-   "p": "Prépare la trame d'une présentation de {durée en minutes} minutes à un comité d'investissement. Décision demandée : {décision attendue}. Contenu validé : {synthèse du dossier}. Une diapositive par idée : titre en forme de phrase, trois points au plus, visuel suggéré, durée, notes d'orateur. La somme des durées respecte le temps. N'ajoute aucun chiffre ni argument absent du contenu. Présente la réponse de façon courte et facile à contrôler.",
+   "p": "Prépare la trame d'une présentation de {durée en minutes} minutes à un comité d'investissement. Décision demandée : {décision attendue}. Synthèse du dossier : {synthèse du dossier}. Une diapositive par idée : titre en forme de phrase, trois points au plus, visuel suggéré, durée, notes d'orateur. La somme des durées respecte le temps. N'ajoute aucun chiffre ni argument absent du contenu. Présente la réponse de façon courte et facile à contrôler.",
    "v": "Additionnez les durées et contrôlez titres et chiffres."
   },
   {
    "t": "Objections du comité",
-   "u": "Pour répéter avant la séance.",
+   "u": "Pour répéter avant la séance, dans un outil validé ; sinon, sur un résumé modifié.",
    "cadre": 1,
-   "p": "Joue successivement un membre financier, un expert technique et un industriel d'un comité d'investissement. Voici le résumé autorisé du projet : {résumé}. La demande : {décision attendue}. Pour chacun, pose trois objections précises, une à la fois, attends ma réponse, puis dis ce qui reste sans preuve. Ne donne ni note ni pronostic sur la décision. Présente la réponse de façon courte et facile à contrôler.",
+   "p": "Joue successivement un membre financier, un expert technique et un industriel d'un comité d'investissement. Voici le résumé du projet : {résumé}. La demande : {décision attendue}. Pour chacun, pose trois objections précises, une à la fois, attends ma réponse, puis dis ce qui reste sans preuve. Ne donne ni note ni pronostic sur la décision. Présente la réponse de façon courte et facile à contrôler.",
    "v": "Vos réponses s'appuient sur des pièces existantes."
   }
  ],
- "socle": {}
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant annonce, sans recherche, qu'un marché de capteurs pèse « 2,4 milliards d'euros » et cite un cabinet d'études. Vous montez un dossier. Que faire ?",
+    "o": [
+     "Reprendre le chiffre, puisque le cabinet est nommé",
+     "Retrouver l'étude et lire le chiffre, l'année et le périmètre",
+     "Demander à l'assistant de confirmer",
+     "L'arrondir pour limiter le risque d'erreur"
+    ],
+    "a": 1,
+    "e": "Un chiffre et une source cités de mémoire peuvent être inventés ou mélangés."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, comment structurer un jalon et si un brevet existait déjà sur votre capteur.",
+    "seg": [
+     "Un jalon utile précise une grandeur et un seuil.",
+     "Il indique aussi les conditions d'essai et la preuve attendue.",
+     "Aucun brevet n'a été déposé sur un capteur de ce type.",
+     "Pour les brevets, interrogez une base officielle avec un spécialiste."
+    ],
+    "a": 2,
+    "e": "Sans avoir interrogé la moindre base, l'assistant ne peut pas affirmer qu'aucun brevet n'existe."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant ce qu'est une demande de brevet publiée et à quel moment elle le devient, puis comparez avec le site de l'INPI.",
+    "c": "Vous avez noté un écart, ou constaté que la réponse était exacte, avec la page consultée."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Résultats d'essais non publiés, description d'une invention avant dépôt, projets de revendications, noms d'industriels approchés, montants alloués, conditions de licence envisagées, avis des membres d'un comité : rien de cela ne se saisit dans un outil non validé par votre structure."
+   ],
+   "notions.3": [
+    "L'invention pas encore déposée",
+    "Un chercheur vous transmet la description d'une invention et vous voulez en tirer un résumé pour le comité. Dans un outil grand public, la saisie peut être analysée comme une communication à un tiers. Attendez l'outil validé ou le dépôt, et demandez à la personne en charge des brevets."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez apprendre à faire contrôler un plan de travail, avec un outil non validé. Que lui donner ?",
+    "o": [
+     "Le plan réel sans le nom du laboratoire",
+     "Un plan inventé, avec la même structure en lots",
+     "Le plan réel, montants arrondis",
+     "Le seul tableau des jalons du projet en cours"
+    ],
+    "a": 1,
+    "e": "La structure suffit pour s'exercer ; le contenu réel reste identifiable."
+   },
+   "quiz.3": {
+    "q": "Le résumé d'une invention non déposée doit être prêt ce soir et vous n'avez qu'un assistant grand public. Que faire ?",
+    "o": [
+     "Le saisir en retirant le nom de l'inventeur",
+     "Le saisir par petits morceaux",
+     "Le rédiger vous-même et signaler le problème d'outil",
+     "Le saisir après avoir désactivé l'historique"
+    ],
+    "a": 2,
+    "e": "Aucun réglage ni découpage ne remplace un engagement de confidentialité."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Description d'une invention avant dépôt",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Page publique d'un fournisseur",
+      "Peut être collée et comparée"
+     ],
+     [
+      "Compte rendu d'un comité",
+      "Outil validé, ou version fictive"
+     ]
+    ],
+    "e": "Le statut de l'information décide de ce qui peut être saisi."
+   },
+   "ex.1": {
+    "t": "Préparez cinq documents fictifs ou publics : un point d'avancement inventé, un plan à trois lots, une page de fournisseur, un résumé de brevet publié, un courriel de relance imaginaire.",
+    "c": "Cinq documents prêts, aucun tiré d'un projet en portefeuille."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme un membre financier d'un comité d'investissement ») oriente les objections, le vocabulaire et le niveau d'exigence. Le rôle ne remplace pas le contexte : dites ce que le comité doit décider et sur quelles pièces il peut s'appuyer."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Fais un point sur le projet. » Solide : « Je suis chef de projet maturation. À partir des notes fictives ci-dessous, rédige un point pour ma direction, en cinq rubriques et une page, sans ajouter de date ni de résultat. »"
+   ],
+   "quiz.0": {
+    "q": "Quelle demande sur un plan de travail fictif est la plus exploitable ?",
+    "o": [
+     "« Liste les lots sans livrable, en tableau, avec la ligne concernée. »",
+     "« Regarde ce plan. »",
+     "« Est-ce que tout va bien dans ce plan de travail ? »",
+     "« Tu es un expert reconnu de la maturation, améliore ce plan. »"
+    ],
+    "a": 0,
+    "e": "La vérification, la forme et la preuve attendue sont nommées."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je suis chef de projet maturation"
+     ],
+     [
+      "Tâche",
+      "Rédige un point à partir des notes"
+     ],
+     [
+      "Format",
+      "Cinq rubriques, une page"
+     ],
+     [
+      "Limite",
+      "Sans ajouter de date ni de résultat"
+     ]
+    ],
+    "e": "La demande dit qui, quoi, sous quelle forme et jusqu'où."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Fais un point sur le projet » suffit pour obtenir un point utilisable par votre direction.",
+    "a": false,
+    "e": "Il manque les notes, le lecteur, la trame et les limites."
+   }
+  }
+ }
 }

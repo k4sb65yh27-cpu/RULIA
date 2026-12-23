@@ -17,7 +17,7 @@
    "notions": [
     [
      "Le compte rendu qui fait avancer",
-     "Demandez une structure courte : où en est le projet, ce qui a été décidé, les actions avec responsable et date, les points ouverts. Exemple : « À partir de mes notes, rédige un compte rendu d'une page. Distingue ce que le porteur a dit, ce que j'ai conseillé et ce qui est décidé. »"
+     "Demandez une structure courte : où en est le projet, ce qui a été décidé, les actions avec responsable et date, les points ouverts. Dans un outil validé pour ces notes, sinon sur un porteur inventé : « Rédige un compte rendu d'une page. Distingue ce que le porteur a dit, ce que j'ai conseillé et ce qui est décidé. »"
     ],
     [
      "Conseil, avis, décision",
@@ -65,9 +65,9 @@
     {
      "q": "Vos notes disent « piste : prêt d'honneur à regarder ». Le compte rendu écrit « un prêt d'honneur sera accordé ». Que faire ?",
      "o": [
-      "Laisser, cela encouragera le porteur",
+      "Laisser la phrase, elle encouragera le porteur à avancer",
       "Retirer tout ce qui parle de financement",
-      "Ajouter un montant probable et une date pour préciser",
+      "Ajouter un montant probable et une date",
       "Écrire que la piste reste à étudier"
      ],
      "a": 3,
@@ -87,10 +87,10 @@
     {
      "q": "Le porteur vous a parlé d'un conflit avec son associé. Où va cette information ?",
      "o": [
-      "Pas dans un outil non validé",
-      "Dans le compte rendu envoyé à toute l'équipe",
-      "Dans l'assistant, pour chercher une solution juridique",
-      "Dans l'assistant, avec les initiales seulement"
+      "Nulle part sans nécessité, et jamais dans un outil non validé",
+      "Dans le compte rendu envoyé à l'équipe",
+      "Dans l'assistant, pour chercher une issue",
+      "Dans l'assistant, avec les initiales"
      ],
      "a": 0,
      "e": "C'est une confidence sur des personnes, à traiter avec discrétion."
@@ -109,7 +109,7 @@
     {
      "q": "Qu'ajouter pour préparer la séance suivante ?",
      "o": [
-      "Trois lignes : actions, hypothèses, question ouverte",
+      "Trois lignes à reprendre",
       "Un résumé complet de tous les échanges depuis l'entrée",
       "La mémoire de l'assistant, sans rien noter",
       "Un score de motivation du porteur"
@@ -177,13 +177,13 @@
      "q": "Touchez le passage à corriger avant envoi.",
      "ctx": "Notes : porteur fictif, cinq entretiens clients prévus, aucun encore réalisé ; prochaine séance dans trois semaines.",
      "seg": [
-      "Vous prévoyez cinq entretiens avec des clients.",
-      "Les premiers retours confirment leur intérêt.",
-      "Notez pour chacun le besoin exprimé.",
+      "Les premiers retours clients confirment l'intérêt pour votre offre.",
+      "Cinq entretiens avec des clients sont prévus.",
+      "Pour chacun, notez le besoin exprimé.",
       "Nous ferons le point dans trois semaines."
      ],
-     "a": 1,
-     "e": "Aucun entretien n'a eu lieu."
+     "a": 0,
+     "e": "Aucun entretien n'a encore eu lieu : il n'y a aucun retour."
     }
    ],
    "bloc": "Métier : incubation et startups",
@@ -258,8 +258,8 @@
      "o": [
       "« Liste les hypothèses et leur justification. »",
       "« Ce projet est-il bon ? »",
-      "« Réécris ce plan d'affaires pour qu'il convainque. »",
-      "« Donne une note de viabilité sur dix. »"
+      "« Réécris ce plan d'affaires pour qu'il convainque une banque. »",
+      "« Donne une note de viabilité sur dix et explique-la. »"
      ],
      "a": 0,
      "e": "Les hypothèses mises à plat se discutent une à une."
@@ -279,9 +279,9 @@
      "q": "Le plan est bénéficiaire sur l'année mais le solde devient négatif au mois 4. Que retenir ?",
      "o": [
       "Le résultat annuel suffit à rassurer un financeur",
-      "Il manquera de la trésorerie à financer",
-      "Il faut retirer le mois 4 du tableau",
-      "L'assistant s'est forcément trompé quelque part"
+      "Il manquera de la trésorerie, à financer avant ce mois",
+      "Il faut retirer le mois 4 du tableau présenté",
+      "L'assistant s'est forcément trompé"
      ],
      "a": 1,
      "e": "Un bénéfice annuel n'empêche pas un découvert en cours d'année."
@@ -289,10 +289,10 @@
     {
      "q": "Comment vérifier la cohérence entre texte et tableaux ?",
      "o": [
-      "Faire réécrire le texte à partir des tableaux",
+      "Faire réécrire le texte à partir des seuls tableaux",
       "Demander si l'ensemble paraît logique",
-      "Relire seulement le résumé du plan",
-      "Demander des rapprochements nommés un par un"
+      "Relire le résumé du plan",
+      "Demander des rapprochements nommés"
      ],
      "a": 3,
      "e": "Un rapprochement précis, effectif et salaires par exemple, donne un écart visible."
@@ -451,10 +451,10 @@
     {
      "q": "L'assistant propose une subvention sans lien. Que faire avant d'en parler au porteur ?",
      "o": [
-      "La mentionner en précisant qu'elle vient de l'IA",
+      "La mentionner en précisant que l'idée vient de l'assistant",
       "Retrouver la page officielle en vigueur",
       "Demander à l'assistant le montant maximal",
-      "La proposer si le nom semble sérieux"
+      "La proposer si son nom semble sérieux"
      ],
      "a": 1,
      "e": "Un dispositif non retrouvé peut être fermé ou inventé."
@@ -462,10 +462,10 @@
     {
      "q": "Quelle source fait foi pour les conditions d'un concours ?",
      "o": [
-      "Le règlement publié par l'organisateur",
+      "Le règlement publié par l'organisateur pour l'édition en cours",
       "La réponse de l'assistant avec recherche",
       "Un article récent d'un blog spécialisé",
-      "Le témoignage d'un lauréat d'une édition précédente"
+      "Le témoignage d'un lauréat"
      ],
      "a": 0,
      "e": "Seul le règlement de l'édition en cours engage l'organisateur."
@@ -485,7 +485,7 @@
      "q": "Comment chercher des concurrents sans dévoiler l'idée ?",
      "o": [
       "Donner le nom de marque envisagé",
-      "Coller le résumé du projet du porteur",
+      "Coller le résumé du projet rédigé par le porteur",
       "Décrire le besoin du client et le secteur",
       "Détailler le procédé pour que la recherche soit précise"
      ],
@@ -643,9 +643,9 @@
      "q": "Que fournir pour obtenir une trame de pitch utile ?",
      "o": [
       "Le nom du projet et un adjectif sur le ton",
-      "Un pitch célèbre à faire imiter par l'assistant, mot pour mot",
+      "Un pitch célèbre à imiter",
       "Durée, jury, décision attendue et faits validés",
-      "Le dossier confidentiel complet du porteur"
+      "Le dossier confidentiel complet que le porteur vous a remis"
      ],
      "a": 2,
      "e": "Ces éléments fixent le plan et évitent le remplissage."
@@ -664,10 +664,10 @@
     {
      "q": "Comment rendre la répétition avec le jury exigeante ?",
      "o": [
-      "Une question à la fois, avec relance, sans compliment",
-      "Demander dix questions d'un coup sans relance",
-      "Demander à l'assistant de féliciter le porteur",
-      "Demander des questions faciles pour commencer et finir"
+      "Une question à la fois, relance, pas de compliment",
+      "Dix questions d'un coup, auxquelles répondre par écrit ensuite",
+      "Des félicitations après chaque réponse",
+      "Des questions faciles au début et à la fin"
      ],
      "a": 0,
      "e": "La relance reproduit la pression d'un vrai échange."
@@ -675,10 +675,10 @@
     {
      "q": "Un plan de pitch annonce 5 minutes et ses parties totalisent 390 secondes. Que faire ?",
      "o": [
-      "Parler plus vite pendant la présentation",
+      "Parler plus vite",
       "Couper pour revenir à 300 secondes au plus",
-      "Se fier à la durée annoncée en titre",
-      "Garder, le jury tolère toujours un dépassement"
+      "Se fier à la durée annoncée en titre du plan",
+      "Garder, un jury tolère toujours un léger dépassement"
      ],
      "a": 1,
      "e": "390 secondes font 6 minutes 30 : il faut couper."
@@ -845,7 +845,7 @@
      "q": "Quels documents placer dans les connaissances d'un projet ?",
      "o": [
       "Les dossiers en cours, pour gagner du temps",
-      "Des modèles publics ou validés pour cet usage",
+      "Des modèles publics ou validés",
       "Les courriels reçus dans la semaine, triés par expéditeur",
       "Tous les fichiers du service sans tri"
      ],
@@ -867,7 +867,7 @@
      "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
      "o": [
       "Pour remplir un tableau de bord",
-      "Parce que l'impression de gain peut tromper",
+      "Parce que l'impression de gain peut tromper, dans un sens comme dans l'autre",
       "Parce que l'outil le demande",
       "Pour choisir l'offre d'abonnement la moins chère du marché"
      ],
@@ -878,12 +878,12 @@
      "q": "Quel format pour partager une méthode avec un collègue ?",
      "o": [
       "Une capture d'écran de la conversation qui a bien marché",
-      "Une fiche : usage, consigne, limites, exemple",
+      "Une fiche d'une page",
       "Un lien vers votre historique personnel",
       "Une explication orale en réunion"
      ],
      "a": 1,
-     "e": "La fiche se réutilise sans son auteur."
+     "e": "Usage, consigne, limites, exemple : la fiche se réutilise sans son auteur."
     }
    ],
    "drills": [
@@ -1061,28 +1061,28 @@
  "consignes": [
   {
    "t": "Compte rendu de suivi",
-   "u": "Après un entretien, avec des notes autorisées dans l'outil.",
+   "u": "Après un entretien, dans un outil validé pour ces notes ; sinon, avec un porteur et des détails modifiés.",
    "cadre": 1,
-   "p": "Voici mes notes d'un entretien d'accompagnement : {notes autorisées}. Rédige un compte rendu d'une page destiné à {destinataire, par fonction} : situation du projet, propos du porteur, conseils donnés, décisions, actions avec responsable et date, points ouverts. Ne transforme pas une piste en accord ni un conseil en obligation. Écris « à préciser » pour toute information absente. N'ajoute aucun chiffre.",
+   "p": "Voici mes notes d'un entretien d'accompagnement : {notes de l'entretien}. Rédige un compte rendu d'une page destiné à {destinataire, par fonction} : situation du projet, propos du porteur, conseils donnés, décisions, actions avec responsable et date, points ouverts. Ne transforme pas une piste en accord ni un conseil en obligation. Écris « à préciser » pour toute information absente. N'ajoute aucun chiffre.",
    "v": "Aucune piste n'est devenue un engagement."
   },
   {
    "t": "Retour franc à un porteur",
-   "u": "Quand un livrable ou un point du projet est insuffisant.",
+   "u": "Quand un point du projet est insuffisant. Outil non validé : rien qui permette de reconnaître le projet.",
    "cadre": 1,
    "p": "Aide-moi à écrire à un porteur de projet. Point faible : {point à corriger}. Faits observés : {faits}. Ce que j'attends : {attente précise} pour le {échéance}. Ton direct, respectueux, sans compliment ajouté ni jugement sur la personne. 120 mots au plus, avec une proposition d'aide concrète seulement si je l'ai mentionnée. Termine par une question qui invite à répondre.",
    "v": "Le message dit clairement ce qui doit changer."
   },
   {
    "t": "Hypothèses d'un plan d'affaires",
-   "u": "Pour relire un plan fictif ou autorisé avant un entretien.",
+   "u": "Pour relire un plan avant un entretien, dans un outil validé ; sinon, avec des chiffres et une activité modifiés.",
    "cadre": 1,
-   "p": "Voici un plan d'affaires : {plan fictif ou autorisé}. Liste ses hypothèses (clients, prix, volumes, délais de paiement, coûts, recrutements) dans un tableau avec la phrase citée et la mention justifiée, affirmée ou absente. Montre chaque calcul de revenu et signale les incohérences entre texte et tableaux. Classe cinq questions à poser au porteur par poids sur le résultat à {horizon}. Ne donne ni note ni verdict.",
+   "p": "Voici un plan d'affaires : {texte du plan d'affaires}. Liste ses hypothèses (clients, prix, volumes, délais de paiement, coûts, recrutements) dans un tableau avec la phrase citée et la mention justifiée, affirmée ou absente. Montre chaque calcul de revenu et signale les incohérences entre texte et tableaux. Classe cinq questions à poser au porteur par poids sur le résultat à {horizon}. Ne donne ni note ni verdict.",
    "v": "Recalculez les revenus et vérifiez les phrases citées."
   },
   {
    "t": "Trésorerie mois par mois",
-   "u": "Pour montrer au porteur où l'argent manquera.",
+   "u": "Pour montrer où l'argent manquera. Outil non validé : hypothèses et montants modifiés.",
    "cadre": 1,
    "p": "À partir de ces hypothèses : {hypothèses}, avec une trésorerie de départ de {montant de départ}, construis un tableau de trésorerie sur {nombre de mois} mois : encaissements, décaissements, solde. Donne les formules. Tiens compte des délais de paiement indiqués et écris « hypothèse manquante » quand il en faut une. Ne complète rien sans le signaler. Indique le mois au solde le plus bas.",
    "v": "Refaites les soldes au tableur."
@@ -1103,18 +1103,154 @@
   },
   {
    "t": "Trame de pitch minutée",
-   "u": "Pour structurer la présentation devant un jury.",
+   "u": "Pour structurer la présentation devant un jury. Outil non validé : projet et chiffres modifiés.",
    "cadre": 1,
    "p": "Propose une trame de pitch de {durée en minutes} minutes devant {type de jury}, pour obtenir {demande}. Faits validés : {faits validés}. Parties : problème, client, solution, preuves, modèle économique, équipe, demande. Pour chacune : message en une phrase, durée en secondes, visuel suggéré. Sépare preuves obtenues et objectifs. N'ajoute aucun chiffre ni client. Vérifie et affiche la somme des durées.",
    "v": "Additionnez les durées et chronométrez à voix haute."
   },
   {
    "t": "Jury simulé",
-   "u": "Pour entraîner le porteur avant le passage.",
+   "u": "Pour entraîner le porteur, dans un outil validé ; sinon, avec un résumé modifié.",
    "cadre": 1,
-   "p": "Tu joues un jury composé de {profils des jurés} devant un porteur. Résumé autorisé du projet : {résumé du projet}. Demande présentée : {demande}. Pose une seule question à la fois, relance sur les réponses vagues ou non chiffrées, sans compliment. Après {nombre de questions} questions, liste les réponses solides, les réponses fragiles et les preuves à réunir. Ne prédis pas la décision.",
+   "p": "Tu joues un jury composé de {profils des jurés} devant un porteur. Résumé du projet : {résumé du projet}. Demande présentée : {demande}. Pose une seule question à la fois, relance sur les réponses vagues ou non chiffrées, sans compliment. Après {nombre de questions} questions, liste les réponses solides, les réponses fragiles et les preuves à réunir. Ne prédis pas la décision.",
    "v": "Les points fragiles relevés correspondent à ce que vous avez observé."
   }
  ],
- "socle": {}
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "Un porteur demande s'il peut bénéficier d'une aide. L'assistant répond sans recherche : « 30 000 €, pour les entreprises de moins de trois ans ». Que faire ?",
+    "o": [
+     "Transmettre, la réponse est précise",
+     "Lire les conditions sur la page de l'organisme",
+     "Demander à l'assistant s'il en est sûr",
+     "Transmettre en ajoutant « sous réserve »"
+    ],
+    "a": 1,
+    "e": "Montants et conditions changent ; la mémoire du modèle peut être périmée ou fausse."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de le transmettre.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, comment préparer un porteur à un concours et quand le prochain dépôt ferme.",
+    "seg": [
+     "Commencez par lire la grille d'évaluation du concours.",
+     "Faites répéter la présentation en temps limité.",
+     "Le prochain dépôt ferme le 15 avril à midi.",
+     "La date se vérifie dans le règlement de l'édition en cours."
+    ],
+    "a": 2,
+    "e": "Sans recherche web, une date de clôture précise ne peut pas être tenue pour vraie."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant les conditions d'un dispositif d'aide à la création que vous connaissez, puis comparez avec la page officielle.",
+    "c": "Chaque condition est marquée exacte, fausse ou périmée, avec la page et sa date."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Idée non divulguée d'un porteur, description d'un procédé, prévisions financières, table de capitalisation, conflit entre associés, situation personnelle ou financière d'un fondateur, avis du comité de sélection : rien de cela ne se saisit dans un outil non validé par votre structure."
+   ],
+   "notions.3": [
+    "L'idée qui n'est pas encore protégée",
+    "Un porteur vous décrit un procédé qu'il n'a pas déposé et vous voulez préparer des questions. Ne saisissez pas la description dans un outil grand public : cela peut être analysé comme une communication à un tiers. Travaillez sur le besoin du client, en termes publics."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez essayer l'assistant sur la relecture d'un plan d'affaires, avec un outil non validé. Que choisir ?",
+    "o": [
+     "Le plan d'un porteur, sans le nom",
+     "Le plan d'un ancien lauréat",
+     "Un plan inventé, avec les mêmes rubriques",
+     "Le plan d'un porteur, chiffres retirés"
+    ],
+    "a": 2,
+    "e": "Une idée reste reconnaissable sans nom ni chiffres ; un plan inventé suffit pour apprendre."
+   },
+   "quiz.3": {
+    "q": "Un porteur vous envoie la description de son procédé non déposé et attend vos remarques demain. L'outil disponible est grand public. Que faire ?",
+    "o": [
+     "Lire et annoter vous-même, sans saisir la description",
+     "La saisir en remplaçant le nom du produit",
+     "La saisir, puis effacer l'historique",
+     "Lui demander son accord par courriel, puis la saisir"
+    ],
+    "a": 0,
+    "e": "L'accord du porteur ne rend pas l'outil confidentiel, et la protection peut être compromise."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Procédé non déposé d'un porteur",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Règlement publié d'un concours",
+      "Peut être collé tel quel"
+     ],
+     [
+      "Notes d'entretien",
+      "Outil validé, ou porteur inventé"
+     ]
+    ],
+    "e": "On distingue ce qui est public, ce qui vous est confié et ce qui attend une protection."
+   },
+   "ex.1": {
+    "t": "Préparez cinq documents fictifs ou publics : un plan d'affaires inventé, des notes d'entretien imaginaires, un règlement de concours publié, un pitch inventé, un tableau de trésorerie fictif.",
+    "c": "Cinq documents prêts, aucun venant d'un porteur accompagné."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme un membre de jury qui a déjà créé une entreprise » ou « comme un banquier ») oriente les questions et le vocabulaire. Le rôle ne remplace pas le contexte : précisez le stade du projet, la demande présentée et le temps disponible."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Aide mon porteur à pitcher. » Solide : « J'accompagne un porteur fictif qui répare des vélos à domicile. Propose une trame de pitch de 5 minutes pour un jury de financeurs, en tableau, sans ajouter de chiffre ni de client. »"
+   ],
+   "quiz.0": {
+    "q": "Quelle demande sur un plan d'affaires fictif est la plus exploitable ?",
+    "o": [
+     "« Que penses-tu de ce plan d'affaires ? »",
+     "« Sois un grand expert et dis-moi tout. »",
+     "« Améliore ce plan pour qu'il soit vraiment plus convaincant. »",
+     "« Liste les hypothèses de prix, avec la phrase citée, en tableau. »"
+    ],
+    "a": 3,
+    "e": "Tâche, matière et format sont précisés, et la réponse se contrôle."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "J'accompagne un porteur fictif"
+     ],
+     [
+      "Tâche",
+      "Propose une trame de pitch"
+     ],
+     [
+      "Format",
+      "5 minutes, en tableau"
+     ],
+     [
+      "Limite",
+      "Sans ajouter de chiffre ni de client"
+     ]
+    ],
+    "e": "Ces quatre éléments évitent un pitch générique et gonflé."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Aide mon porteur à pitcher » suffit pour obtenir une trame adaptée au jury.",
+    "a": false,
+    "e": "La durée, le jury, la demande et les faits manquent."
+   }
+  }
+ }
 }

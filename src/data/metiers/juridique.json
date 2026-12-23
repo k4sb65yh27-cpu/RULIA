@@ -67,29 +67,29 @@
      "o": [
       "Le nom du client et le montant en jeu",
       "Faits datés, fondement vérifié, demande, nature du courrier",
-      "L'intégralité du dossier pour qu'il choisisse ce qui compte",
+      "L'intégralité du dossier, pour qu'il trie lui-même",
       "Un modèle trouvé en ligne à recopier"
      ],
      "a": 1,
      "e": "Le fondement et la demande sont vos choix."
     },
     {
-     "q": "Le brouillon annonce « des pénalités de retard s'appliqueront de plein droit ». Vous n'avez rien fourni sur des pénalités.",
+     "q": "Vos faits disent que la livraison était prévue le 10 mai. Le brouillon écrit « le 10 juin ».",
      "o": [
-      "Vous gardez la phrase, elle incite à payer",
-      "Vous la gardez en ajoutant « selon l'usage en vigueur dans la profession »",
-      "Vous la retirez, sauf après vérification du contrat et du texte",
-      "Vous demandez à l'assistant de fixer un taux raisonnable"
+      "Vous l'envoyez, le destinataire connaît la vraie date",
+      "Vous corrigez et recontrôlez chaque date avec les pièces",
+      "Vous remplacez la date par « à la date convenue »",
+      "Vous demandez à l'assistant quelle date est la bonne"
      ],
-     "a": 2,
-     "e": "Une prétention sans base affaiblit le courrier et peut se retourner contre vous."
+     "a": 1,
+     "e": "Une date fausse fragilise tout le courrier : les pièces font foi."
     },
     {
      "q": "La version simplifiée répond « oui » quand votre note disait « oui, sous réserve d'un écrit ».",
      "o": [
       "Vous acceptez, le lecteur préfère une réponse nette",
-      "Vous ajoutez la réserve en bas de page",
-      "Vous renvoyez vers la note complète sans corriger la synthèse",
+      "Vous ajoutez la réserve en petits caractères au bas de la dernière page",
+      "Vous renvoyez le lecteur vers la note complète, sans corriger la synthèse",
       "Vous rétablissez la condition dans la première phrase"
      ],
      "a": 3,
@@ -99,7 +99,7 @@
      "q": "Qu'est-ce qui permet de contrôler vite un projet de courrier ?",
      "o": [
       "La liste des affirmations avec leur origine",
-      "Une seconde version plus longue",
+      "Une seconde version, plus longue et plus argumentée que la première",
       "Une note de qualité attribuée par l'assistant à son propre texte",
       "Le nombre d'articles cités"
      ],
@@ -260,10 +260,10 @@
     {
      "q": "Quelle demande d'extraction est la plus contrôlable ?",
      "o": [
-      "« Résume ce contrat »",
-      "« Tableau par thème : article, passage exact, ou absent »",
+      "« Résume-moi ce contrat de façon claire, précise et complète, clause par clause »",
+      "« Tableau par thème : article, texte exact, ou absent »",
       "« Dis-moi si ce contrat est bon pour nous et pourquoi il faudrait le signer »",
-      "« Liste les points importants »"
+      "« Liste tous les points importants de ce contrat et classe-les par gravité »"
      ],
      "a": 1,
      "e": "La citation permet de vérifier, la mention « absent » évite le remplissage."
@@ -271,9 +271,9 @@
     {
      "q": "Pour comparer la version signée à la version négociée, que faites-vous ?",
      "o": [
-      "Vous demandez à l'assistant si elles sont identiques",
+      "Vous demandez à l'assistant si les deux sont bien identiques",
       "Vous comparez les deux nombres de pages",
-      "Vous utilisez la comparaison de documents, puis l'assistant pour expliquer les écarts",
+      "La comparaison de documents, puis l'assistant pour les écarts",
       "Vous relisez attentivement les seules clauses financières, de responsabilité et de durée"
      ],
      "a": 2,
@@ -283,9 +283,9 @@
      "q": "L'assistant juge la clause de responsabilité « déséquilibrée ».",
      "o": [
       "Vous lui demandez à quelle position il la compare",
-      "Vous reprenez le mot dans votre avis",
+      "Vous reprenez le mot tel quel dans votre avis au service commercial",
       "Vous demandez une clause réécrite et l'envoyez à l'autre partie",
-      "Vous supprimez la clause"
+      "Vous supprimez la clause et laissez le droit commun s'appliquer au contrat"
      ],
      "a": 0,
      "e": "Sans référence, le jugement ne vaut pas avis."
@@ -474,9 +474,9 @@
     {
      "q": "Vous ne trouvez pas dans les bases un arrêt cité par l'assistant.",
      "o": [
-      "Il est sans doute ancien, vous le citez",
+      "Il est sans doute ancien ou non publié en ligne, vous le citez avec sa date",
       "Vous demandez à l'assistant le texte intégral et vous vous y fiez",
-      "Vous ne le citez pas tant qu'il n'est pas retrouvé",
+      "Vous ne le citez pas sans l'avoir retrouvé",
       "Vous le citez avec la mention « non publié »"
      ],
      "a": 2,
@@ -575,12 +575,12 @@
      "q": "Touchez l'affirmation à ne pas reprendre en l'état.",
      "ctx": "Vous avez demandé des pistes sur un défaut de conseil d'un prestataire informatique. Vous n'avez encore ouvert aucune base.",
      "seg": [
-      "La question porte sur l'étendue du devoir de conseil du prestataire.",
-      "Vous pouvez chercher avec les termes « obligation de conseil » et « prestataire informatique ».",
       "La Cour de cassation a définitivement jugé que le client n'a jamais à préciser ses besoins.",
+      "La question à creuser est l'étendue du devoir de conseil du prestataire.",
+      "Vous pouvez chercher avec les termes « obligation de conseil » et « prestataire informatique ».",
       "Les pièces contractuelles permettront de situer les obligations de chacun."
      ],
-     "a": 2,
+     "a": 0,
      "e": "Une position absolue, sans référence et non vérifiée, ne se reprend pas."
     }
    ],
@@ -669,8 +669,8 @@
     {
      "q": "Qu'est-ce qui rend une procédure applicable ?",
      "o": [
-      "Le rappel complet des textes en préambule",
-      "Un style soutenu et précis",
+      "Le rappel complet de tous les textes en préambule",
+      "Un style soutenu",
       "Qui fait quoi, dans quel délai, avec quelle preuve",
       "Une longueur suffisante pour couvrir tous les cas imaginables"
      ],
@@ -691,10 +691,10 @@
     {
      "q": "L'assistant conclut que votre politique est « conforme au RGPD ».",
      "o": [
-      "Vous l'indiquez dans la version diffusée",
-      "Vous demandez une attestation écrite",
+      "Vous l'indiquez telle quelle dans la version diffusée aux équipes",
+      "Vous demandez à l'assistant une attestation écrite et datée",
       "Vous lui faites répéter sa conclusion en citant à l'appui chacun des articles du règlement",
-      "Vous la traitez comme une liste de points à vérifier vous-même"
+      "Vous listez les points à vérifier vous-même"
      ],
      "a": 3,
      "e": "La conformité s'apprécie sur les pratiques réelles, pas sur un texte relu par un outil."
@@ -861,7 +861,7 @@
      "q": "Quels documents placer dans les connaissances d'un projet ?",
      "o": [
       "Les dossiers en cours, pour gagner du temps",
-      "Des modèles publics ou validés pour cet usage",
+      "Des modèles publics ou validés",
       "Les courriels reçus dans la semaine, triés par expéditeur",
       "Tous les fichiers du service sans tri"
      ],
@@ -883,7 +883,7 @@
      "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
      "o": [
       "Pour remplir un tableau de bord",
-      "Parce que l'impression de gain peut tromper",
+      "Parce que l'impression de gain peut tromper, dans un sens comme dans l'autre",
       "Parce que l'outil le demande",
       "Pour choisir l'offre d'abonnement la moins chère du marché"
      ],
@@ -894,12 +894,12 @@
      "q": "Quel format pour partager une méthode avec un collègue ?",
      "o": [
       "Une capture d'écran de la conversation qui a bien marché",
-      "Une fiche : usage, consigne, limites, exemple",
+      "Une fiche d'une page",
       "Un lien vers votre historique personnel",
       "Une explication orale en réunion"
      ],
      "a": 1,
-     "e": "La fiche se réutilise sans son auteur."
+     "e": "Usage, consigne, limites, exemple : la fiche se réutilise sans son auteur."
     }
    ],
    "drills": [
@@ -1084,42 +1084,42 @@
   },
   {
    "t": "Note pour un non-juriste",
-   "u": "Quand un avis doit être compris par un service opérationnel.",
+   "u": "Quand un avis doit être compris par un service opérationnel. Outil non validé : cas inventé ou valeurs modifiées.",
    "cadre": 1,
    "p": "Voici mon avis : {texte de l'avis}. Réécris-le pour {fonction du lecteur}, qui doit {décision à prendre}. Commence par la réponse en deux phrases, avec ses conditions. Puis les risques, ce qu'il faut faire et ce qu'il ne faut pas faire. Conserve toutes les réserves et ne transforme aucune possibilité en certitude. N'ajoute aucun fondement ni exemple juridique. Termine en listant ce que tu as supprimé ou simplifié.",
    "v": "Comparez les réserves et les conditions avec l'original."
   },
   {
    "t": "Extraction de clauses",
-   "u": "Au premier examen d'un contrat.",
+   "u": "Au premier examen d'un contrat. Outil non validé : cas inventé ou valeurs modifiées.",
    "cadre": 2,
    "p": "Je joins un contrat et ses annexes. Notre position : nous sommes {rôle dans le contrat}. Fais un tableau sur les thèmes suivants : {thèmes}. Pour chacun : article, passage cité mot pour mot, résumé en une ligne, renvois vers d'autres articles ou annexes. Écris « absent » si le contrat ne traite pas le thème. Liste les pièces citées mais non jointes. Ne conclus pas sur la validité ni sur l'opportunité de signer.",
    "v": "Retrouvez chaque citation dans le document."
   },
   {
    "t": "Écarts avec nos positions",
-   "u": "Avant une négociation.",
+   "u": "Avant une négociation. Outil non validé : cas inventé ou valeurs modifiées.",
    "cadre": 2,
    "p": "Je joins un projet de contrat. Voici nos positions de référence, classées par importance : {positions de référence}. Pour chaque position, indique : conforme, écart ou absent, avec le passage exact et son article. Pour les écarts, propose une rédaction de remplacement et un argument de négociation tenant compte de {contexte de la relation}. N'invoque ni jurisprudence ni usage. Signale les clauses nouvelles qui ne correspondent à aucune de nos positions.",
    "v": "Relisez le contrat en entier : une clause hors grille peut tout changer."
   },
   {
    "t": "Pistes de recherche",
-   "u": "Au démarrage d'une question nouvelle.",
+   "u": "Au démarrage d'une question nouvelle. Outil non validé : faits inventés.",
    "cadre": 1,
-   "p": "Voici des faits fictifs : {faits}. Droit applicable envisagé : {pays}. Date des faits : {date des faits}. Ne me donne pas de solution. Liste les qualifications possibles, les questions de droit, les arguments de chaque côté, les familles de textes à consulter et les mots-clés à chercher dans les bases officielles. Signale ce qui a pu changer récemment. Ne cite aucune décision ; si tu mentionnes un article, marque-le « à vérifier ».",
+   "p": "Voici les faits : {faits}. Droit applicable envisagé : {pays}. Date des faits : {date des faits}. Ne me donne pas de solution. Liste les qualifications possibles, les questions de droit, les arguments de chaque côté, les familles de textes à consulter et les mots-clés à chercher dans les bases officielles. Signale ce qui a pu changer récemment. Ne cite aucune décision ; si tu mentionnes un article, marque-le « à vérifier ».",
    "v": "Ouvrez chaque texte dans la base officielle avant de vous en servir."
   },
   {
    "t": "Fiche de registre",
-   "u": "Après l'entretien avec le service concerné.",
+   "u": "Après l'entretien avec le service concerné. Outil non validé : cas inventé ou valeurs modifiées.",
    "cadre": 1,
    "p": "Prépare une fiche de registre pour le traitement suivant : {description du traitement}. Informations recueillies auprès du service : {informations recueillies}. Rubriques : finalité, personnes concernées, catégories de données, destinataires, transferts, durée de conservation, mesures de sécurité, base légale envisagée. Remplis uniquement avec ce que je fournis et écris « à demander » ailleurs. Signale les données sensibles possibles et les questions à poser. Ne conclus pas sur la conformité.",
    "v": "Validez chaque rubrique avec le service et le délégué à la protection des données."
   },
   {
    "t": "Politique traduite pour un métier",
-   "u": "Pour rendre une règle applicable par une équipe.",
+   "u": "Pour rendre une règle applicable par une équipe. Outil non validé : cas inventé ou valeurs modifiées.",
    "cadre": 1,
    "p": "À partir de cette politique validée : {texte de la politique}, rédige une page destinée à {équipe visée}. Présente ce qu'il faut faire, ce qui est interdit, trois situations tirées de leur travail avec la conduite à tenir, et le contact : {fonction de contact}. Phrases courtes. N'ajoute aucun seuil, aucune exception ni aucune sanction qui ne figure pas dans la politique. Liste les situations que la politique ne permet pas de trancher.",
    "v": "Confrontez chaque situation au texte de la politique."
@@ -1132,5 +1132,141 @@
    "v": "Faites relire chaque corrigé au regard de la règle citée."
   }
  ],
- "socle": {}
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant cite un arrêt avec sa date et son numéro, à l'appui de votre position. Que faites-vous ?",
+    "o": [
+     "Vous le citez : un numéro aussi précis ne s'invente pas",
+     "Vous lui demandez de confirmer que l'arrêt existe",
+     "Vous le cherchez dans Judilibre ou Légifrance et le lisez",
+     "Vous le citez au conditionnel, sans donner le numéro"
+    ],
+    "a": 2,
+    "e": "Une référence complète peut être inventée ; seule la décision ouverte et lue compte."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, ce qu'est une mise en demeure.",
+    "seg": [
+     "Une mise en demeure demande à une partie d'exécuter ce qu'elle doit.",
+     "Un arrêt du 14 mars de la Cour de cassation l'impose toujours par lettre recommandée.",
+     "Son contenu dépend du contrat et de la situation.",
+     "Vérifiez les effets qui s'y attachent dans le texte officiel."
+    ],
+    "a": 1,
+    "e": "Une décision citée de mémoire, sans numéro ni lien, à l'appui d'une règle absolue : à vérifier ou à écarter."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant le texte d'un article du Code civil que vous utilisez souvent. Comparez mot à mot avec la version en vigueur sur Légifrance.",
+    "c": "Le carnet note les écarts, ou confirme le texte avec la date de la version consultée."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Dossiers clients, litiges en cours, consultations couvertes par le secret professionnel, contrats non publics, stratégie contentieuse et données d'infractions ne se saisissent pas dans un outil d'IA que la structure n'a pas validé pour ces données. Les faits seuls désignent souvent l'affaire, même sans noms."
+   ],
+   "notions.3": [
+    "Litige en cours",
+    "Une affaire en cours combine faits reconnaissables, stratégie et parfois secret professionnel. Remplacer les noms ne suffit pas. Pour vous faire aider sur la structure d'une argumentation avec un outil non validé, inventez un différend d'un autre secteur, avec d'autres dates et d'autres montants."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez faire reformuler un contrat en négociation avec un outil non validé. Quelle pratique est correcte ?",
+    "o": [
+     "Le coller après avoir noirci le nom des parties",
+     "Coller seulement les clauses les plus sensibles",
+     "Travailler sur un contrat inventé de même structure",
+     "Le coller en rappelant qu'il est confidentiel"
+    ],
+    "a": 2,
+    "e": "Objet, montants et clauses suffisent à reconnaître l'opération."
+   },
+   "quiz.3": {
+    "q": "Un litige est en cours. Que pouvez-vous demander à un assistant grand public ?",
+    "o": [
+     "D'évaluer vos chances, pièces anonymisées jointes",
+     "Un plan d'argumentation sur un différend inventé",
+     "De résumer les conclusions adverses sans les noms",
+     "De rédiger la réponse, historique désactivé"
+    ],
+    "a": 1,
+    "e": "La structure se travaille sur un cas inventé ; le dossier reste dans les outils validés."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Pièce d'un dossier en cours",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Code publié sur Légifrance",
+      "Utilisable librement"
+     ],
+     [
+      "Contrat à étudier pour se former",
+      "Version inventée pour s'exercer"
+     ]
+    ],
+    "e": "Secret, litige et contrats non publics ne sortent pas des outils validés."
+   },
+   "ex.1": {
+    "t": "Constituez cinq documents fictifs ou publics : contrat inventé, courrier fictif, note fictive, décision publiée, page d'un site officiel.",
+    "c": "Aucun des cinq documents ne vient d'un dossier réel."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme un juriste qui conseille un service commercial ») oriente le vocabulaire et le degré de précaution. Il ne fournit ni les faits, ni le droit applicable, ni la question posée, et ne rend aucune référence plus sûre."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Est-ce que cette clause est valable ? » Solide : « Je suis juriste d'entreprise. Sur la clause inventée ci-dessous, liste en tableau les points à vérifier pour un contrat entre professionnels, sans citer de décision ni conclure. »"
+   ],
+   "quiz.0": {
+    "q": "Laquelle de ces demandes est la plus exploitable ?",
+    "o": [
+     "« Dis-moi si ce contrat est bon et s'il faut vraiment le signer »",
+     "« Analyse tout ce contrat comme le ferait un grand cabinet »",
+     "« Extrais durée et résiliation, article et texte exact, ou absent »",
+     "« Trouve-moi la jurisprudence qui me donnera raison »"
+    ],
+    "a": 2,
+    "e": "Thèmes, forme et cas d'absence sont fixés, et tout se contrôle."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je suis juriste d'entreprise"
+     ],
+     [
+      "Tâche",
+      "Liste les points à vérifier"
+     ],
+     [
+      "Format",
+      "En tableau"
+     ],
+     [
+      "Limite",
+      "Aucune décision citée, aucune conclusion"
+     ]
+    ],
+    "e": "Contexte, tâche, format et limite évitent à l'assistant de deviner."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Est-ce que cette clause est valable ? » suffit pour obtenir un avis exploitable.",
+    "a": false,
+    "e": "Sans la clause, le contexte ni le droit applicable, la réponse sera générale et peut-être inventée."
+   }
+  }
+ }
 }

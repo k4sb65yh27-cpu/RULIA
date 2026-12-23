@@ -66,23 +66,23 @@
     {
      "q": "Que donner à l'assistant avant de demander un courriel de prospection ?",
      "o": [
+      "Technologie en version publique, cible, attente et limites",
       "Uniquement le nom de l'entreprise visée",
-      "Technologie publique, cible, attente et limites",
-      "La déclaration d'invention complète, pour qu'il ait tout le contexte",
+      "La déclaration d'invention complète",
       "Une liste de formules de politesse à utiliser"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Avec ces éléments, le premier jet est presque toujours utilisable."
     },
     {
      "q": "Comment obtenir une version par cible sans tout réécrire ?",
      "o": [
       "Recommencer une nouvelle conversation, de zéro, pour chaque cible",
+      "Demander dix variantes au hasard, puis en garder une par entreprise",
       "Donner une base commune et des faits propres à chaque cible",
-      "Demander dix variantes au hasard et choisir",
       "Changer d'assistant pour chaque entreprise"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Le fond reste commun ; l'accroche s'appuie sur des faits de la cible."
     },
     {
@@ -110,12 +110,12 @@
     {
      "q": "Comment régler le ton le plus sûrement ?",
      "o": [
-      "Fournir un ancien courriel fictif comme modèle",
       "Écrire la consigne en majuscules",
-      "Demander un ton « professionnel et adapté au destinataire »",
-      "Laisser l'assistant choisir seul"
+      "Demander un ton « professionnel »",
+      "Laisser l'assistant choisir seul",
+      "Fournir un ancien courriel fictif comme modèle"
      ],
-     "a": 0,
+     "a": 3,
      "e": "Un exemple guide mieux qu'un adjectif."
     }
    ],
@@ -172,6 +172,20 @@
      "q": "Préciser ce qui ne doit pas être dit fait partie d'une bonne consigne.",
      "a": true,
      "e": "Les limites évitent les promesses implicites et les fuites."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la phrase que vos éléments ne permettent pas d'écrire.",
+     "ctx": "Vos éléments publics : un revêtement antigivre mis au point par un laboratoire, testé sur des plaques d'aluminium. Cible : un fabricant d'éoliennes. Objectif : obtenir un échange de trente minutes.",
+     "seg": [
+      "Nous vous écrivons en tant que fabricant d'éoliennes.",
+      "Un laboratoire a mis au point un revêtement antigivre.",
+      "Il a été testé sur des plaques d'aluminium.",
+      "Son efficacité est déjà démontrée sur des pales en service.",
+      "Seriez-vous disponible pour un échange de trente minutes ?"
+     ],
+     "a": 3,
+     "e": "Les essais portent sur des plaques, pas sur des pales. L'industriel posera la question dès le premier rendez-vous."
     }
    ],
    "bloc": "Métier : chargé de transfert",
@@ -244,7 +258,7 @@
      "q": "Par quoi commencer une proposition commerciale avec l'assistant ?",
      "o": [
       "Demander directement le texte complet",
-      "Faire produire puis corriger un plan",
+      "Faire produire un plan court, puis le corriger",
       "Lui demander de fixer les prix",
       "Lui donner le dossier du partenaire"
      ],
@@ -349,6 +363,19 @@
      "q": "Un total calculé par l'assistant se recalcule dans le tableur.",
      "a": true,
      "e": "Une erreur de calcul est fréquente et peu visible."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le chiffre qui ne correspond pas au business plan.",
+     "ctx": "Business plan fictif : trois licences la première année, à 20 000 € chacune ; redevance de 4 % sur les ventes ; aucune exclusivité.",
+     "seg": [
+      "Les licences rapporteraient 80 000 € la première année.",
+      "Ce montant repose sur trois licences à 20 000 € chacune.",
+      "Une redevance de 4 % sur les ventes s'y ajoute.",
+      "Aucune exclusivité n'est prévue."
+     ],
+     "a": 0,
+     "e": "Trois licences à 20 000 € font 60 000 €. Les données de départ sont bien recopiées, le total est faux : il se recalcule dans le tableur."
     }
    ],
    "bloc": "Métier : chargé de transfert",
@@ -421,12 +448,12 @@
     {
      "q": "Pourquoi activer la recherche web pour une liste d'entreprises ?",
      "o": [
-      "Pour obtenir une réponse plus longue",
       "Sans elle, l'assistant répond de mémoire",
+      "Pour obtenir une réponse plus longue et plus détaillée",
       "Parce que l'outil refuse sinon de répondre",
-      "Pour masquer les entreprises disparues"
+      "Pour masquer les sociétés disparues"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Sa mémoire s'arrête à une date de coupure."
     },
     {
@@ -443,23 +470,23 @@
     {
      "q": "La liste d'entreprises produite par l'assistant est :",
      "o": [
-      "Une cible validée à contacter",
+      "Une liste de cibles validées, prêtes à contacter",
+      "Une liste complète du secteur visé",
       "Un point de départ à vérifier",
-      "Une liste complète du secteur",
-      "Une source citable en comité"
+      "Une source que l'on peut citer en comité"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Chaque ligne se vérifie avant usage."
     },
     {
      "q": "Comment resserrer une liste trop large ?",
      "o": [
       "Recommencer la même demande",
-      "Relancer avec un critère précis à chaque fois",
-      "Demander une liste deux fois plus longue pour avoir plus de choix",
-      "Changer d'assistant"
+      "Demander une liste plus longue",
+      "Changer d'assistant",
+      "Relancer avec un critère précis à chaque fois"
      ],
-     "a": 1,
+     "a": 3,
      "e": "Une relance ciblée vaut mieux qu'une nouvelle demande vague."
     },
     {
@@ -527,6 +554,19 @@
      "q": "L'assistant voit les bases de données payantes auxquelles votre structure est abonnée.",
      "a": false,
      "e": "Il ne voit que le web public et ce que vous lui fournissez."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la phrase qui déforme l'étude.",
+     "ctx": "L'étude que vous avez ouverte, publiée en 2019, estime le marché européen de ces capteurs à 300 millions d'euros. Vous n'avez pas d'autre source.",
+     "seg": [
+      "L'étude disponible date de 2019.",
+      "Elle chiffre le marché à 300 millions d'euros.",
+      "Ce montant couvre le marché mondial.",
+      "Aucune autre source ne le confirme à ce stade."
+     ],
+     "a": 2,
+     "e": "L'étude parle du marché européen. Un bon chiffre rattaché au mauvais périmètre fausse toute la présentation."
     }
    ],
    "bloc": "Métier : chargé de transfert",
@@ -596,12 +636,12 @@
    ],
    "quiz": [
     {
-     "q": "Que donner à l'assistant avant de demander une trame ?",
+     "q": "Vous passez en comité et voulez une trame. Quelles informations mettre dans la demande ?",
      "o": [
       "Le titre de la présentation seulement",
-      "Public, décision attendue, durée et chiffres validés",
-      "Le dossier complet du projet, pour que rien ne soit oublié",
-      "Une présentation d'un concurrent"
+      "Le public, la décision attendue, la durée et les chiffres validés",
+      "Tout le dossier du projet, pour que l'assistant choisisse quoi retenir",
+      "Une présentation d'un concurrent, à imiter"
      ],
      "a": 1,
      "e": "Le public et la décision attendue structurent tout le reste."
@@ -609,23 +649,23 @@
     {
      "q": "Quel titre de diapositive est le plus utile ?",
      "o": [
-      "Marché",
       "Le marché visé croît de façon régulière",
-      "Données et chiffres clés du marché visé",
+      "Marché",
+      "Chiffres clés du marché visé",
       "Annexe 2"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Un titre affirmatif porte le message."
     },
     {
      "q": "L'assistant propose un chiffre de marché pour illustrer une diapositive. Que faire ?",
      "o": [
-      "Le garder s'il paraît plausible",
-      "Le remplacer par un chiffre sourcé que vous avez vérifié",
+      "Le garder s'il paraît plausible, en précisant qu'il est approximatif",
       "L'arrondir pour qu'il paraisse moins précis et plus prudent",
+      "Le remplacer par un chiffre sourcé que vous avez vérifié",
       "Le déplacer dans une annexe"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Un chiffre sans source est une invention."
     },
     {
@@ -640,14 +680,14 @@
      "e": "On les découvre à son bureau plutôt qu'en séance."
     },
     {
-     "q": "Où se fait la mise en forme finale ?",
+     "q": "La trame est corrigée. Où monter les diapositives que verra l'industriel ?",
      "o": [
-      "Dans l'assistant, diapositive par diapositive",
-      "Dans l'outil de présentation de l'entreprise",
+      "Dans la conversation, diapositive après diapositive",
       "Dans un logiciel de dessin",
-      "Dans le courriel d'envoi"
+      "Dans le courriel envoyé au comité",
+      "Dans l'outil de présentation de votre structure"
      ],
-     "a": 1,
+     "a": 3,
      "e": "L'assistant prépare le fond et la trame."
     }
    ],
@@ -704,6 +744,19 @@
      "q": "Les notes de l'orateur peuvent être préparées avec l'assistant.",
      "a": true,
      "e": "Elles se relisent comme le reste."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le titre de diapositive à corriger avant le comité.",
+     "ctx": "Décision attendue : financer un prototype. Faits validés : preuve de concept obtenue ; un industriel a demandé une démonstration ; aucun contrat signé.",
+     "seg": [
+      "La preuve de concept est obtenue.",
+      "Un industriel s'est engagé à acheter la technologie.",
+      "Aucun contrat n'est signé à ce jour.",
+      "Le comité est invité à financer un prototype."
+     ],
+     "a": 1,
+     "e": "Une demande de démonstration marque un intérêt, sans engagement d'achat. Un titre affirmatif doit d'abord être vrai."
     }
    ],
    "bloc": "Métier : chargé de transfert",
@@ -792,8 +845,8 @@
      "q": "Quels documents placer dans les connaissances d'un projet ?",
      "o": [
       "Les dossiers en cours, pour gagner du temps",
-      "Des modèles publics ou validés pour cet usage",
-      "Les courriels reçus dans la semaine, triés par expéditeur",
+      "Des modèles publics ou des documents validés pour cet usage",
+      "Les courriels reçus dans la semaine",
       "Tous les fichiers du service sans tri"
      ],
      "a": 1,
@@ -802,34 +855,34 @@
     {
      "q": "Avant d'adopter un assistant personnalisé, il faut :",
      "o": [
+      "Le tester sur trois cas fictifs",
       "Le partager tout de suite à toute l'équipe",
-      "Le tester sur trois cas fictifs différents",
-      "Lui donner un nom facile à retenir",
+      "Lui donner un nom facile à retenir par tous",
       "Activer toutes les options disponibles"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Plusieurs cas révèlent les consignes ambiguës."
     },
     {
      "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
      "o": [
-      "Pour remplir un tableau de bord",
-      "Parce que l'impression de gain peut tromper",
+      "Pour remplir le tableau de bord demandé par la direction",
       "Parce que l'outil le demande",
+      "Parce que l'impression de gain peut tromper",
       "Pour choisir l'offre d'abonnement la moins chère du marché"
      ],
-     "a": 1,
+     "a": 2,
      "e": "La mesure tranche entre impression et réalité."
     },
     {
      "q": "Quel format pour partager une méthode avec un collègue ?",
      "o": [
       "Une capture d'écran de la conversation qui a bien marché",
-      "Une fiche : usage, consigne, limites, exemple",
       "Un lien vers votre historique personnel",
-      "Une explication orale en réunion"
+      "Une explication orale en réunion, avec démonstration",
+      "Une fiche : usage, consigne, limites, exemple"
      ],
-     "a": 1,
+     "a": 3,
      "e": "La fiche se réutilise sans son auteur."
     }
    ],
@@ -1045,7 +1098,7 @@
    "t": "Proposition face au business plan",
    "u": "Pour contrôler la cohérence des chiffres sur des documents fictifs ou validés.",
    "cadre": 2,
-   "p": "Compare la proposition et le plan d'affaires joints, tous deux fictifs ou validés pour cet outil. Dresse un tableau : chiffre de la proposition, page, valeur correspondante dans le plan, page, écart, ou « non trouvé ». Vérifie en particulier {postes à contrôler} sur la période {période}. Donne les formules des totaux plutôt que des résultats calculés de tête. Ne corrige rien sans me le dire.",
+   "p": "Compare la proposition et le plan d'affaires joints. Dresse un tableau : chiffre de la proposition, page, valeur correspondante dans le plan, page, écart, ou « non trouvé ». Vérifie en particulier {postes à contrôler} sur la période {période}. Donne les formules des totaux plutôt que des résultats calculés de tête. Ne corrige rien sans me le dire.",
    "v": "Recalculez les totaux dans le tableur et justifiez chaque « non trouvé »."
   },
   {

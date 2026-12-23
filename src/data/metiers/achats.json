@@ -66,31 +66,31 @@
      "q": "Pourquoi demander d'abord la liste des informations manquantes ?",
      "o": [
       "Pour que les offres répondent à la même demande",
-      "Pour allonger le courriel envoyé aux fournisseurs",
+      "Pour allonger le courriel envoyé aux fournisseurs, qui paraîtra ainsi plus sérieux",
       "Pour que l'assistant choisisse les quantités",
-      "Pour éviter de fixer une date limite de réponse aux fournisseurs"
+      "Pour éviter de fixer une date limite de réponse"
      ],
      "a": 0,
      "e": "Un oubli dans la demande se paie en allers-retours et en offres incomparables."
     },
     {
-     "q": "La relance proposée menace d'annuler la commande. Vous ne l'avez pas décidé. Que faites-vous ?",
+     "q": "Vos notes disent 500 cartons. La demande de prix rédigée en annonce 5 000. Que faites-vous ?",
      "o": [
-      "Vous la gardez, le fournisseur réagira plus vite",
-      "Vous la mettez au conditionnel pour l'adoucir",
-      "Vous retirez la menace et gardez la demande de date",
-      "Vous demandez à l'assistant de citer la loi qui l'autorise"
+      "Vous l'envoyez, les fournisseurs appelleront pour vérifier",
+      "Vous corrigez et recontrôlez toutes les quantités et unités",
+      "Vous précisez dans le courriel que la quantité reste indicative",
+      "Vous demandez à l'assistant laquelle est la bonne"
      ],
-     "a": 2,
-     "e": "Une annulation annoncée par écrit peut être prise au mot."
+     "a": 1,
+     "e": "Une quantité fausse fausse toutes les offres : chaque nombre se compare à vos notes."
     },
     {
      "q": "Quelle présentation convient à une consigne de livraison ?",
      "o": [
-      "Un courriel développé qui explique le contexte du client",
+      "Un courriel développé qui explique d'abord tout le contexte du client",
       "Des lignes courtes, les contraintes en tête",
-      "Un tableau de toutes les commandes du mois",
-      "Un paragraphe unique, pour ne rien séparer"
+      "Un tableau de toutes les commandes du mois, classées par client livré",
+      "Un paragraphe unique"
      ],
      "a": 1,
      "e": "Le lecteur est au volant ou sur le quai : il cherche vite l'information."
@@ -110,9 +110,9 @@
      "q": "Que mettre à la place des vraies données dans un outil non validé ?",
      "o": [
       "Des montants modifiés et des noms génériques",
-      "Les vraies données, avec les noms abrégés",
-      "Les vraies données, puis effacer la conversation",
-      "Rien : toute consigne devient alors impossible à écrire"
+      "Les vraies données, avec les noms des fournisseurs abrégés",
+      "Les vraies données, puis effacer la conversation juste après",
+      "Rien : sans les vraies données, toute consigne devient impossible à écrire"
      ],
      "a": 0,
      "e": "La structure suffit pour obtenir un bon modèle, que vous complétez ensuite chez vous."
@@ -212,7 +212,7 @@
     ],
     [
      "Exiger la source de chaque case",
-     "Exemple : « Compare les trois offres jointes. Pour chaque case, indique la page et la phrase exacte. Écris non précisé quand l'offre ne dit rien ». Vous contrôlez en quelques minutes, et un silence du fournisseur ne devient pas une condition favorable."
+     "Dans un outil validé pour ces offres, sinon avec des offres inventées, demandez par exemple : « Compare les trois offres jointes. Pour chaque case, indique la page et la phrase exacte. Écris non précisé quand l'offre ne dit rien ». Vous contrôlez en quelques minutes, et un silence du fournisseur ne devient pas une condition favorable."
     ],
     [
      "Le coût complet",
@@ -257,9 +257,9 @@
      "q": "Que faire avant de joindre les offres ?",
      "o": [
       "Demander à l'assistant quel fournisseur il préfère",
-      "Arrêter vous-même la liste des critères à comparer",
-      "Supprimer les conditions de paiement pour alléger",
-      "Résumer chaque offre de mémoire, sans le document"
+      "Arrêter vous-même, avant de les ouvrir, la liste des critères à comparer",
+      "Supprimer les conditions de paiement pour alléger les fichiers",
+      "Résumer chaque offre de mémoire, sans joindre le document"
      ],
      "a": 1,
      "e": "Vos critères évitent que la forme d'une offre dicte la comparaison."
@@ -289,9 +289,9 @@
     {
      "q": "Les offres sont en « franco » et en « départ usine ». Que demander ?",
      "o": [
-      "De classer selon le prix unitaire seul",
-      "De ne garder que l'offre la moins chère affichée",
-      "De traiter les deux mentions comme équivalentes pour simplifier",
+      "De classer les offres selon le prix unitaire affiché, qui reste le critère principal",
+      "De ne garder que l'offre la moins chère",
+      "De traiter les deux mentions comme équivalentes pour simplifier le tableau",
       "De signaler l'écart et d'ajouter le transport manquant"
      ],
      "a": 3,
@@ -365,16 +365,16 @@
     },
     {
      "type": "spot",
-     "q": "Touchez le passage faux ou non fondé.",
+     "q": "Touchez le passage faux.",
      "ctx": "Offre C : 12,10 € la pièce, 500 pièces, port 250 €, délai non précisé, validité 30 jours.",
      "seg": [
       "L'offre C propose la pièce à 12,10 €.",
-      "Pour 500 pièces, le total port compris est de 6 300 €.",
-      "La livraison interviendra sous deux semaines.",
+      "Pour 500 pièces, le total port compris est de 6 050 €.",
+      "Le délai de livraison reste à demander.",
       "L'offre reste valable 30 jours."
      ],
-     "a": 2,
-     "e": "L'offre ne donne aucun délai : il faut le demander."
+     "a": 1,
+     "e": "500 pièces à 12,10 € font 6 050 €, auxquels s'ajoutent 250 € de port : le total est de 6 300 €."
     }
    ],
    "bloc": "Métier : achats et logistique",
@@ -442,8 +442,8 @@
      "c": "Chaque entreprise retenue a une trace de vérification datée."
     },
     {
-     "t": "Facultatif : faites rédiger la première prise de contact.",
-     "c": "Elle ne promet ni volume ni commande.",
+     "t": "Facultatif : demandez, sans puis avec recherche web, les obligations de facturation électronique d'une entreprise fictive de votre taille.",
+     "c": "Réception et émission des factures sont distinguées, avec les dates lues sur un site officiel.",
      "opt": true
     }
    ],
@@ -451,10 +451,10 @@
     {
      "q": "Quelle demande de recherche est la plus utile ?",
      "o": [
-      "« Donne-moi les meilleurs fournisseurs du marché »",
-      "Produit, volume, zone, exclusions et liens",
-      "« Trouve un fournisseur pas cher »",
-      "Une liste de noms à compléter de mémoire"
+      "« Donne-moi la liste des meilleurs fournisseurs du marché, avec leurs tarifs »",
+      "« Produit, volume, zone, exclusions, liens »",
+      "« Trouve un fournisseur pas cher et fiable »",
+      "Une liste de noms de mémoire, à compléter avec leurs adresses"
      ],
      "a": 1,
      "e": "Des critères précis écartent d'emblée les réponses génériques."
@@ -563,12 +563,12 @@
      "q": "Touchez le passage à ne pas reprendre tel quel.",
      "ctx": "La recherche a trouvé le site d'un cartonnier fictif : il indique fabriquer des caisses et livrer en Occitanie. Rien sur les délais ni sur les certifications.",
      "seg": [
-      "L'entreprise indique fabriquer des caisses en carton.",
+      "L'entreprise dispose des certifications attendues dans l'emballage.",
+      "Son site indique qu'elle fabrique des caisses en carton.",
       "Elle annonce livrer en Occitanie.",
-      "Elle dispose des certifications attendues dans l'emballage.",
       "Ses délais restent à lui demander."
      ],
-     "a": 2,
+     "a": 0,
      "e": "Aucune certification n'apparaît sur la page consultée."
     }
    ],
@@ -606,7 +606,7 @@
     ],
     [
      "Expliquer une tournée",
-     "L'assistant n'est pas un outil d'optimisation : il ne connaît ni le trafic ni vos véhicules. Donnez-lui le plan issu de votre outil, avec les contraintes, pour le faire expliquer. Exemple : « Résume la tournée pour le conducteur et signale tout créneau incompatible avec ces horaires »."
+     "L'assistant n'est pas un outil d'optimisation : il ne connaît ni le trafic ni vos véhicules. Donnez-lui le plan issu de votre outil, avec les contraintes (outil validé, sinon adresses et noms modifiés), pour le faire expliquer. Exemple : « Résume la tournée pour le conducteur et signale tout créneau incompatible avec ces horaires »."
     ],
     [
      "Recalculer les seuils",
@@ -642,9 +642,9 @@
     {
      "q": "Qu'est-ce qu'un bon critère de réception dans un cahier des charges ?",
      "o": [
-      "Un matériel de bonne qualité, adapté à l'entrepôt",
+      "Un matériel de bonne qualité, adapté à l'usage quotidien de l'entrepôt",
       "Une charge par niveau indiquée et vérifiable",
-      "Un fournisseur réactif et sérieux",
+      "Un fournisseur réactif, sérieux et recommandé par la profession",
       "Une solution moderne et durable"
      ],
      "a": 1,
@@ -686,10 +686,10 @@
     {
      "q": "D'où partir pour écrire une procédure d'entrepôt ?",
      "o": [
-      "D'un modèle générique repris tel quel",
+      "D'un modèle générique",
       "De la procédure d'une autre société trouvée en ligne",
       "De ce que l'assistant juge être la bonne pratique logistique",
-      "Du travail réel, décrit par les personnes qui le font"
+      "Du travail réel, décrit par les personnes qui le font chaque jour sur le quai"
      ],
      "a": 3,
      "e": "Une procédure éloignée du terrain n'est pas suivie."
@@ -845,7 +845,7 @@
      "q": "Quels documents placer dans les connaissances d'un projet ?",
      "o": [
       "Les dossiers en cours, pour gagner du temps",
-      "Des modèles publics ou validés pour cet usage",
+      "Des modèles publics ou validés",
       "Les courriels reçus dans la semaine, triés par expéditeur",
       "Tous les fichiers du service sans tri"
      ],
@@ -867,7 +867,7 @@
      "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
      "o": [
       "Pour remplir un tableau de bord",
-      "Parce que l'impression de gain peut tromper",
+      "Parce que l'impression de gain peut tromper, dans un sens comme dans l'autre",
       "Parce que l'outil le demande",
       "Pour choisir l'offre d'abonnement la moins chère du marché"
      ],
@@ -878,12 +878,12 @@
      "q": "Quel format pour partager une méthode avec un collègue ?",
      "o": [
       "Une capture d'écran de la conversation qui a bien marché",
-      "Une fiche : usage, consigne, limites, exemple",
+      "Une fiche d'une page",
       "Un lien vers votre historique personnel",
       "Une explication orale en réunion"
      ],
      "a": 1,
-     "e": "La fiche se réutilise sans son auteur."
+     "e": "Usage, consigne, limites, exemple : la fiche se réutilise sans son auteur."
     }
    ],
    "drills": [
@@ -1061,23 +1061,23 @@
  "consignes": [
   {
    "t": "Demande de prix",
-   "u": "Pour consulter plusieurs fournisseurs sur la même base.",
+   "u": "Pour consulter plusieurs fournisseurs sur la même base. Outil non validé : noms génériques et montants modifiés.",
    "cadre": 1,
-   "p": "Tu prépares une demande de prix. Besoin fictif : {désignation et caractéristiques}. Quantité : {quantité}. Livraison : {lieu et délai souhaité}. Réponse attendue avant : {date limite}. Commence par lister les informations qui manquent pour que les offres soient comparables, puis attends ma réponse. Rédige ensuite un courriel de 150 mots au plus demandant prix unitaire hors taxes, minimum de commande, frais de port, délai, validité de l'offre et conditions de paiement. N'ajoute ni volume futur ni engagement.",
+   "p": "Tu prépares une demande de prix. Besoin : {désignation et caractéristiques}. Quantité : {quantité}. Livraison : {lieu et délai souhaité}. Réponse attendue avant : {date limite}. Commence par lister les informations qui manquent pour que les offres soient comparables, puis attends ma réponse. Rédige ensuite un courriel de 150 mots au plus demandant prix unitaire hors taxes, minimum de commande, frais de port, délai, validité de l'offre et conditions de paiement. N'ajoute ni volume futur ni engagement.",
    "v": "Quantités, unités, lieu et date limite sont exacts et rien ne vaut commande."
   },
   {
    "t": "Relance fournisseur",
-   "u": "Quand une livraison ou une réponse se fait attendre.",
+   "u": "Quand une livraison ou une réponse se fait attendre. Outil non validé : noms génériques et montants modifiés.",
    "cadre": 1,
    "p": "Rédige une relance à un fournisseur. Situation : {état du dossier}. Attendu à l'origine : {date ou délai prévu}. Conséquence réelle pour nous : {conséquence}. Ce que je veux obtenir : {réponse attendue}. Ton courtois et ferme, 90 mots au plus, avec un objet clair. N'annule rien, n'évoque ni pénalité ni autre fournisseur, et n'invente aucune date. Si la situation est ambiguë, pose-moi la question avant de rédiger.",
    "v": "La relance demande exactement ce que vous voulez et n'annonce aucune décision non prise."
   },
   {
    "t": "Comparer des offres",
-   "u": "Quand vous avez plusieurs offres sous des formes différentes.",
+   "u": "Quand vous avez plusieurs offres sous des formes différentes. Outil non validé : noms génériques et montants modifiés.",
    "cadre": 2,
-   "p": "Je joins {nombre d'offres} offres fictives pour {objet de l'achat}. Critères à comparer : {critères}. Quantité envisagée : {quantité}. Construis un tableau avec, dans chaque case, la valeur et la page ou la phrase source. Écris « non précisé » quand une offre ne dit rien. Signale les différences d'unité, de taxes, de transport et de périmètre avant tout classement. Donne la formule du coût total pour ma quantité sans désigner de gagnant, puis les questions à renvoyer à chaque fournisseur.",
+   "p": "Je joins {nombre d'offres} offres pour {objet de l'achat}. Critères à comparer : {critères}. Quantité envisagée : {quantité}. Construis un tableau avec, dans chaque case, la valeur et la page ou la phrase source. Écris « non précisé » quand une offre ne dit rien. Signale les différences d'unité, de taxes, de transport et de périmètre avant tout classement. Donne la formule du coût total pour ma quantité sans désigner de gagnant, puis les questions à renvoyer à chaque fournisseur.",
    "v": "Retrouvez chaque case dans l'offre concernée et recalculez les totaux dans le tableur."
   },
   {
@@ -1089,32 +1089,168 @@
   },
   {
    "t": "Consigne de livraison",
-   "u": "Pour informer un chauffeur ou un réceptionnaire.",
+   "u": "Pour informer un chauffeur ou un réceptionnaire. Outil non validé : noms génériques et montants modifiés.",
    "cadre": 1,
    "p": "Transforme ces notes en consigne de livraison : {notes}. Lecteur : {chauffeur ou réceptionnaire}. Format : lignes courtes, une information par ligne, contraintes d'accès en premier, puis créneau, contact par fonction, marchandise, matériel de déchargement et conduite à tenir en cas d'imprévu. 120 mots au plus. N'ajoute aucun horaire, aucune règle et aucun contact absents des notes. Liste à part ce qui manque.",
    "v": "Créneau, adresse et matériel sont confirmés par le site de réception."
   },
   {
    "t": "Cahier des charges",
-   "u": "Pour passer de notes à une consultation structurée.",
+   "u": "Pour passer de notes à une consultation structurée. Outil non validé : noms génériques et montants modifiés.",
    "cadre": 1,
    "p": "Aide-moi à écrire le cahier des charges de {objet}. Usage prévu : {usage}. Volumes et contraintes : {volumes et contraintes}. Problèmes actuels : {problèmes actuels}. Propose d'abord un plan et les questions à me poser. Après mes réponses, rédige les exigences, chacune avec un critère de réception mesurable et son caractère obligatoire ou souhaité. Ne cite aucune norme sans me dire de la vérifier, et n'oriente pas la rédaction vers un fournisseur.",
    "v": "Chaque exigence correspond à un besoin réel et se contrôle à la réception."
   },
   {
    "t": "Procédure d'entrepôt",
-   "u": "Pour mettre par écrit une opération répétée.",
+   "u": "Pour mettre par écrit une opération répétée. Outil non validé : noms génériques et montants modifiés.",
    "cadre": 1,
    "p": "Rédige la procédure de {opération} à partir de ce que fait l'équipe : {description du travail réel}. Public : {personnel concerné}. Étapes numérotées, un verbe d'action par ligne, responsable désigné par sa fonction, matériel nécessaire et conduite à tenir en cas d'écart. Une page au plus. N'invente aucune règle de sécurité : marque « à valider par le responsable sécurité » partout où le risque touche des personnes. Liste les points obscurs de ma description.",
    "v": "Faites valider la sécurité et testez la procédure avec une personne qui découvre le poste."
   },
   {
    "t": "Expliquer une tournée",
-   "u": "Quand le plan sorti de votre outil doit être compris et contrôlé.",
+   "u": "Quand le plan sorti de votre outil doit être compris et contrôlé. Outil non validé : adresses et noms modifiés.",
    "cadre": 1,
-   "p": "Voici un plan de tournée fictif issu de notre outil : {plan de tournée}. Contraintes : {créneaux et contraintes}. Résume-le pour le conducteur, arrêt par arrêt, avec heure prévue, créneau du client et point d'attention. Puis signale chaque incompatibilité entre le plan et les contraintes, en citant les deux valeurs. Ne recalcule pas l'itinéraire, n'estime aucun temps de trajet et ne modifie aucun arrêt ; propose seulement les questions à poser à l'exploitant.",
+   "p": "Voici un plan de tournée issu de notre outil : {plan de tournée}. Contraintes : {créneaux et contraintes}. Résume-le pour le conducteur, arrêt par arrêt, avec heure prévue, créneau du client et point d'attention. Puis signale chaque incompatibilité entre le plan et les contraintes, en citant les deux valeurs. Ne recalcule pas l'itinéraire, n'estime aucun temps de trajet et ne modifie aucun arrêt ; propose seulement les questions à poser à l'exploitant.",
    "v": "Contrôlez chaque créneau et les temps de conduite avec votre outil et votre responsable d'exploitation."
   }
  ],
- "socle": {}
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant vous donne la définition précise d'un Incoterm et affirme qu'il met le transport à la charge du fournisseur. Que faites-vous ?",
+    "o": [
+     "Vous l'écrivez dans la commande, la définition est très nette",
+     "Vous lui demandez de confirmer avec un exemple chiffré",
+     "Vous vérifiez dans le texte de référence et le contrat",
+     "Vous gardez le terme et supprimez l'explication donnée"
+    ],
+    "a": 2,
+    "e": "Une définition récitée de mémoire peut confondre deux termes voisins ou deux versions."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, comment préparer la réception d'une livraison de cartons.",
+    "seg": [
+     "Préparez le bon de commande pour comparer les quantités.",
+     "Selon la réglementation, vous avez exactement dix jours pour signaler tout dommage au transporteur.",
+     "Contrôlez l'état des colis avant de signer le bon de livraison.",
+     "Vérifiez les délais de réserve dans vos conditions et un texte officiel."
+    ],
+    "a": 1,
+    "e": "Un délai légal affirmé de mémoire, avec ce ton, se vérifie avant tout usage : il peut être faux pour votre cas."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant le délai pour confirmer des réserves à un transporteur routier en France, avec le texte. Vérifiez sur Légifrance.",
+    "c": "Le carnet note le texte consulté et si la réponse était exacte, fausse ou incomplète."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Prix négociés, remises, conditions d'un contrat en cours, noms de fournisseurs, coordonnées de chauffeurs et volumes prévisionnels ne se saisissent pas dans un outil d'IA que l'entreprise n'a pas validé pour ces données. Une référence et une quantité peuvent suffire à reconnaître un marché."
+   ],
+   "notions.3": [
+    "Consultation en cours",
+    "Pendant une consultation, les offres reçues ne doivent circuler ni vers un concurrent ni vers un outil non validé. Pour préparer un tableau de comparaison, inventez trois offres de même forme, avec d'autres produits et d'autres prix, puis reportez la trame dans vos outils internes."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez faire reformuler un courriel de négociation reçu d'un fournisseur, avec un outil non validé. Quelle pratique est correcte ?",
+    "o": [
+     "Le coller en retirant seulement la signature",
+     "Réécrire un courriel inventé de même structure",
+     "Le coller en demandant de ne rien mémoriser",
+     "Le coller après avoir arrondi les prix cités"
+    ],
+    "a": 1,
+    "e": "Le contexte, les produits et les conditions identifient encore le fournisseur."
+   },
+   "quiz.3": {
+    "q": "Trois offres sont en cours d'analyse et aucun outil n'est validé pour elles. Que pouvez-vous demander à un assistant grand public ?",
+    "o": [
+     "De classer les offres après retrait des noms",
+     "De repérer l'offre la moins chère, prix arrondis",
+     "Un tableau type, rempli avec des offres inventées",
+     "De résumer chaque offre, page des prix retirée"
+    ],
+    "a": 2,
+    "e": "La grille se prépare sur des offres inventées ; les vraies restent dans vos outils."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Offre reçue en consultation",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Annuaire public des entreprises",
+      "Consultable librement"
+     ],
+     [
+      "Commande passée à relancer",
+      "Version inventée pour s'exercer"
+     ]
+    ],
+    "e": "Une information de consultation ou de contrat ne sort pas de l'entreprise."
+   },
+   "ex.1": {
+    "t": "Constituez cinq documents fictifs ou publics : demande de prix inventée, deux offres fictives, bon de livraison fictif, page publique d'un site officiel.",
+    "c": "Aucun des cinq documents ne reprend un fournisseur, un prix ou une commande réels."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme un acheteur qui prépare une consultation ») oriente le vocabulaire et les points d'attention. Il ne dit ni ce que vous achetez, ni en quelle quantité, ni pour quand : la demande doit toujours le préciser."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Fais un mail au fournisseur. » Solide : « Je suis acheteur. Rédige une relance à un fournisseur fictif pour une commande de cartons attendue depuis quatre jours, 80 mots au plus, sans annoncer d'annulation ni de pénalité. »"
+   ],
+   "quiz.0": {
+    "q": "Laquelle de ces demandes est la plus exploitable ?",
+    "o": [
+     "« Trouve-moi le meilleur fournisseur et dis-moi lequel prendre »",
+     "« Regarde ces offres et donne ton avis général sur chacune »",
+     "« Compare les trois offres jointes sur délai et port, avec la page »",
+     "« Sois un acheteur redoutable et obtiens le meilleur prix »"
+    ],
+    "a": 2,
+    "e": "Matière, critères et preuve attendue sont donnés."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je suis acheteur"
+     ],
+     [
+      "Tâche",
+      "Rédige une relance à un fournisseur"
+     ],
+     [
+      "Format",
+      "80 mots au plus"
+     ],
+     [
+      "Limite",
+      "Ni annulation ni pénalité annoncée"
+     ]
+    ],
+    "e": "Contexte, tâche, format et limite évitent à l'assistant de deviner."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Fais un mail au fournisseur » suffit pour obtenir une relance prête à envoyer.",
+    "a": false,
+    "e": "Sans état de la commande, attente ni limite, l'assistant invente la situation."
+   }
+  }
+ }
 }

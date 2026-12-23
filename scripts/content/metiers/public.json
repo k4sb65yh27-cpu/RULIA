@@ -95,21 +95,21 @@
     {
      "q": "Que coller dans l'assistant pour préparer une réponse à un usager ?",
      "o": [
-      "Sa lettre, après avoir masqué le nom",
-      "Sa lettre accompagnée de la fiche de son dossier, pour une réponse sur mesure",
+      "Sa lettre, après avoir soigneusement masqué le nom et l'adresse",
       "La question type, sans élément identifiant",
-      "Son numéro de dossier et la question"
+      "Sa lettre avec la fiche de son dossier, pour une réponse sur mesure",
+      "Son numéro de dossier et sa question"
      ],
-     "a": 2,
+     "a": 1,
      "e": "Une lettre masquée contient encore des détails qui identifient la personne."
     },
     {
      "q": "Dans quel ordre présenter un courrier clair ?",
      "o": [
-      "La réponse, la démarche, les pièces, le contact",
-      "Références, textes applicables, puis réponse",
-      "Formules de politesse, historique, puis réponse",
-      "Les exceptions d'abord, la règle ensuite"
+      "La réponse, puis la démarche, les pièces à fournir et enfin le contact",
+      "Les références et les textes, puis la réponse",
+      "L'historique de la demande, puis la réponse",
+      "Les exceptions, puis la règle"
      ],
      "a": 0,
      "e": "Le lecteur cherche d'abord la réponse et ce qu'il doit faire."
@@ -117,34 +117,34 @@
     {
      "q": "La version claire a supprimé la mention des voies de recours. Que faites-vous ?",
      "o": [
-      "Vous acceptez, le texte est plus lisible",
-      "Vous la rétablissez telle que prévue au modèle",
-      "Vous la remplacez par « contactez-nous »",
-      "Vous la renvoyez sur le site internet de la collectivité, pour alléger le courrier"
+      "Vous acceptez la suppression, car le texte devient plus lisible",
+      "Vous la remplacez par une invitation à contacter le service",
+      "Vous la renvoyez vers le site de la collectivité pour alléger",
+      "Vous la rétablissez telle quelle"
      ],
-     "a": 1,
+     "a": 3,
      "e": "La clarté ne retire aucune information due à l'usager."
     },
     {
      "q": "L'assistant écrit « votre dossier sera traité sous quinze jours ». Que faites-vous ?",
      "o": [
-      "Vous gardez ce délai, qui paraît raisonnable pour un service administratif",
+      "Vous gardez ce délai, qui paraît raisonnable pour ce service",
+      "Vous l'écrivez seulement si la procédure le prévoit et que le service le tient",
       "Vous écrivez « rapidement » à la place",
-      "Vous doublez le délai par prudence",
-      "Vous ne l'écrivez que s'il est prévu et tenable"
+      "Vous doublez le délai par prudence"
      ],
-     "a": 3,
+     "a": 1,
      "e": "Un délai annoncé par le service est attendu par l'usager."
     },
     {
      "q": "Quel avantage a un courrier type à crochets ?",
      "o": [
-      "La structure sort de l'outil, les données n'y entrent pas",
-      "Il évite toute relecture avant l'envoi",
-      "Il permet de répondre aux usagers sans avoir à connaître la règle applicable",
-      "Il rend la signature inutile"
+      "Il évite au service de relire la réponse avant de l'envoyer à l'usager",
+      "La structure vient de l'outil, les données n'y entrent pas",
+      "Il permet de répondre sans connaître la règle qui s'applique",
+      "Il dispense de signer"
      ],
-     "a": 0,
+     "a": 1,
      "e": "Les données se saisissent dans le logiciel du service."
     }
    ],
@@ -191,7 +191,7 @@
       ],
       [
        "Voies de recours",
-       "Droit mal informé"
+       "Usager privé d'un recours"
       ]
      ],
      "e": "Chaque oubli a une conséquence concrète."
@@ -204,16 +204,16 @@
     },
     {
      "type": "spot",
-     "q": "Touchez le passage à retirer.",
+     "q": "Touchez le passage à corriger.",
      "ctx": "Vous avez fourni ceci : la demande de salle se fait par formulaire, à déposer à l'accueil. La mairie répond par écrit. Aucun délai n'est fixé.",
      "seg": [
-      "Pour réserver la salle, remplissez le formulaire.",
-      "Déposez-le ensuite à l'accueil de la mairie.",
-      "Vous recevrez une réponse sous huit jours.",
-      "La réponse vous sera adressée par écrit."
+      "Pour réserver la salle, téléphonez à la mairie.",
+      "Le formulaire se dépose à l'accueil.",
+      "La mairie vous répondra par écrit.",
+      "Aucun délai de réponse n'est fixé à ce jour."
      ],
-     "a": 2,
-     "e": "Aucun délai n'est fixé : l'assistant en a inventé un."
+     "a": 0,
+     "e": "La demande se fait par formulaire : un usager qui téléphone n'aura rien déposé."
     }
    ]
   },
@@ -277,7 +277,7 @@
     {
      "q": "Quel document pouvez-vous joindre à un assistant non validé ?",
      "o": [
-      "Une délibération publiée par la commune",
+      "Une délibération publiée",
       "La demande d'aide d'une famille, sans le nom",
       "Les offres reçues pour un marché en cours",
       "La main courante de la police municipale"
@@ -288,32 +288,32 @@
     {
      "q": "Quelle demande facilite le contrôle ?",
      "o": [
-      "Résumez ce règlement",
-      "Dites-moi ce qui est important pour un agent d'accueil et comment l'appliquer",
-      "Un tableau avec l'article et la phrase exacte",
-      "Expliquez ce règlement avec des exemples"
+      "Résumez ce règlement en une page",
+      "Dites-moi ce qui est important pour un agent d'accueil",
+      "Expliquez ce règlement avec des exemples tirés de la vie courante",
+      "Un tableau : chaque règle, son article et la phrase exacte du texte"
      ],
-     "a": 2,
+     "a": 3,
      "e": "Avec la citation, chaque ligne se vérifie vite."
     },
     {
      "q": "Que signifie « non trouvé » dans le tableau ?",
      "o": [
-      "La règle n'existe nulle part",
-      "L'usager est dispensé de remplir la condition, puisque le texte n'en parle pas",
-      "Le service peut décider librement",
-      "Le document fourni ne le précise pas, à vérifier ailleurs"
+      "La règle n'existe dans aucun texte applicable à la commune",
+      "L'usager est dispensé de la condition, faute de mention",
+      "Le document ne le précise pas : à chercher ailleurs",
+      "Le service décide librement"
      ],
-     "a": 3,
+     "a": 2,
      "e": "Le silence d'un texte ne vaut ni interdiction ni dispense."
     },
     {
      "q": "Dans une comparaison, « doit » est devenu « peut ». Que faites-vous ?",
      "o": [
-      "Rien, la phrase garde le même sujet",
-      "Vous vérifiez dans les deux textes et signalez le changement",
-      "Vous demandez à l'assistant de choisir le verbe qui correspond le mieux à l'esprit",
-      "Vous retenez la version la plus souple"
+      "Rien de particulier, puisque la phrase garde le même sujet et le même objet",
+      "Vous vérifiez dans les deux textes et le signalez",
+      "Vous demandez à l'assistant quel verbe correspond le mieux à l'esprit du texte",
+      "Vous retenez la version la plus souple pour l'usager"
      ],
      "a": 1,
      "e": "Une obligation devenue une faculté change la règle appliquée."
@@ -321,10 +321,10 @@
     {
      "q": "Un instructeur demande à l'assistant s'il faut refuser un dossier. Que faut-il en penser ?",
      "o": [
-      "C'est acceptable si le dossier est anonyme",
-      "C'est acceptable pour un premier avis écrit",
+      "Acceptable si le dossier a été anonymisé avant d'être collé",
+      "Acceptable pour un premier avis écrit",
       "La décision et sa motivation reviennent à l'administration",
-      "L'assistant peut le faire si le règlement est joint et que la demande est bien décrite"
+      "Acceptable si le règlement est joint"
      ],
      "a": 2,
      "e": "L'outil aide à lire la règle, pas à trancher un cas."
@@ -459,10 +459,10 @@
     {
      "q": "L'assistant cite un article avec son numéro, sans lien. Que faites-vous ?",
      "o": [
-      "Vous le citez, le numéro est précis",
-      "Vous demandez à l'assistant de confirmer que cet article est bien en vigueur",
+      "Vous le citez, puisque le numéro est précis",
+      "Vous demandez à l'assistant de confirmer qu'il est en vigueur",
       "Vous le citez au conditionnel",
-      "Vous l'ouvrez sur le site officiel avant tout usage"
+      "Vous l'ouvrez et le lisez sur le site officiel avant tout usage de la référence"
      ],
      "a": 3,
      "e": "Un numéro précis peut être faux ou renvoyer à un texte abrogé."
@@ -470,10 +470,10 @@
     {
      "q": "Que vérifier après avoir ouvert un article ?",
      "o": [
-      "Sa longueur et son style",
-      "Son état et ses dates de vigueur",
-      "Le nombre de sites qui le citent",
-      "Qu'il figure dans la réponse en premier"
+      "Sa longueur et la clarté de sa rédaction",
+      "Son état et ses dates",
+      "Le nombre de sites qui le reprennent",
+      "Sa place dans la réponse de l'assistant"
      ],
      "a": 1,
      "e": "Seule la version applicable au moment utile compte."
@@ -481,10 +481,10 @@
     {
      "q": "Une fiche pratique et le texte semblent diverger. Que faites-vous ?",
      "o": [
-      "Vous vous reportez au texte et signalez la question",
-      "Vous suivez la fiche, plus lisible",
-      "Vous prenez la réponse de l'assistant pour départager",
-      "Vous choisissez la solution la plus favorable"
+      "Vous vous reportez au texte et signalez la divergence",
+      "Vous suivez la fiche pratique, qui est plus récente et bien plus lisible",
+      "Vous demandez à l'assistant de départager les deux",
+      "Vous retenez la solution la plus favorable à l'usager"
      ],
      "a": 0,
      "e": "La fiche explique ; le texte fait foi, et un doute se remonte."
@@ -492,10 +492,10 @@
     {
      "q": "Quelle question convient à un outil non validé ?",
      "o": [
-      "Monsieur X peut-il obtenir ce permis ?",
-      "Voici le dossier de mon voisin de bureau, est-il complet ?",
-      "Quels textes encadrent l'affichage des actes d'une commune ?",
-      "Cet agent du service mérite-t-il la sanction que sa hiérarchie envisage ?"
+      "Monsieur X peut-il obtenir ce permis au vu de sa situation ?",
+      "Ce dossier de demande, collé ci-dessous, est-il complet ?",
+      "Quels textes encadrent l'affichage des actes ?",
+      "Cet agent mérite-t-il la sanction que sa hiérarchie envisage ?"
      ],
      "a": 2,
      "e": "Elle porte sur la règle, pas sur une personne."
@@ -503,10 +503,10 @@
     {
      "q": "Pourquoi noter la date de consultation ?",
      "o": [
-      "Pour allonger la note de synthèse",
-      "Parce que le texte peut changer ensuite",
-      "Pour prouver à la hiérarchie le temps qui a été consacré à la recherche",
-      "Parce que l'assistant l'exige"
+      "Pour montrer le temps passé",
+      "Pour permettre de savoir quelle version a été examinée, le texte pouvant changer",
+      "Pour donner à la note un aspect plus complet",
+      "Parce que l'assistant l'exige dans sa réponse"
      ],
      "a": 1,
      "e": "Celui qui relit saura quelle version a été examinée."
@@ -573,10 +573,10 @@
      "seg": [
       "Une page officielle traite de la publicité des actes.",
       "Les actes doivent être portés à la connaissance du public.",
-      "La durée d'affichage obligatoire est de six mois.",
-      "Le texte applicable reste à retrouver sur Légifrance."
+      "Le texte applicable reste à retrouver sur Légifrance.",
+      "La durée d'affichage obligatoire est de six mois."
      ],
-     "a": 2,
+     "a": 3,
      "e": "La page ne donne aucune durée : ce chiffre n'a pas de source."
     }
    ]
@@ -641,9 +641,9 @@
     {
      "q": "Que demander pour une note destinée à un élu ?",
      "o": [
-      "La décision que la collectivité doit prendre",
+      "La décision que la collectivité devrait prendre",
       "Contexte, options, limites et points à vérifier",
-      "Un texte le plus long possible pour tout couvrir",
+      "Un texte aussi long que possible, pour que rien ne manque au dossier",
       "Une note favorable à l'option préférée du service"
      ],
      "a": 1,
@@ -652,10 +652,10 @@
     {
      "q": "Comment obtenir un compte rendu d'une réunion sensible ?",
      "o": [
-      "Coller la transcription en retirant les noms",
-      "Dicter les débats puis faire résumer",
+      "Coller la transcription après avoir retiré les noms",
+      "Dicter les débats à l'assistant, puis lui faire résumer",
       "Envoyer les notes en précisant qu'elles sont internes",
-      "Demander une trame et la remplir hors de l'outil"
+      "Demander une trame vide"
      ],
      "a": 3,
      "e": "La trame s'obtient sans le contenu."
@@ -663,10 +663,10 @@
     {
      "q": "Le projet n'est pas voté. Comment le présenter aux habitants ?",
      "o": [
-      "Comme acquis, pour éviter les débats",
-      "En ne donnant aucune information",
-      "En disant ce qui est décidé et ce qui ne l'est pas",
-      "Avec le calendrier ferme que l'assistant propose, pour rassurer les riverains"
+      "Comme acquis, pour éviter que la réunion ne tourne au débat",
+      "En attendant le vote pour en parler",
+      "En séparant ce qui est décidé de ce qui reste à l'étude",
+      "Avec le calendrier ferme proposé par l'assistant"
      ],
      "a": 2,
      "e": "La clarté sur l'état du projet évite les fausses attentes."
@@ -675,9 +675,9 @@
      "q": "À quoi sert de demander les questions probables ?",
      "o": [
       "À préparer des réponses fondées sur le dossier",
-      "À les éviter pendant la réunion",
-      "À laisser l'assistant répondre en direct",
-      "À raccourcir la présentation au strict minimum"
+      "À écarter ces sujets de l'ordre du jour avant la séance",
+      "À laisser l'assistant répondre en direct aux habitants présents",
+      "À raccourcir la présentation"
      ],
      "a": 0,
      "e": "On découvre les points faibles avant la séance."
@@ -685,10 +685,10 @@
     {
      "q": "Quel élément vérifier en priorité sur un support public ?",
      "o": [
-      "La police de caractères",
-      "Le nombre d'images",
-      "L'ordre des logos en bas de page et la couleur du bandeau de titre",
-      "Montants, dates et engagements annoncés"
+      "La police de caractères et les couleurs",
+      "Le nombre d'images par diapositive",
+      "L'ordre des logos et le bandeau de titre",
+      "Les montants, les dates et les engagements qui sont annoncés au public"
      ],
      "a": 3,
      "e": "Ce sont les points que le public retiendra et opposera."
@@ -892,7 +892,7 @@
   },
   {
    "t": "Réponse type à une question fréquente",
-   "u": "Pour le guichet, le téléphone ou la messagerie.",
+   "u": "Pour le guichet, le téléphone ou la messagerie. Outil non validé : seulement des règles et démarches déjà publiques.",
    "cadre": 1,
    "p": "Rédigez une réponse type à cette question fréquente : {question générale}. Service : {type de service}. Appuyez-vous uniquement sur ces informations : {règle et démarche validées}. Ton courtois et neutre, phrases courtes, {nombre de mots} mots au plus. Mettez entre crochets ce qui dépend de chaque demande. N'annoncez aucun résultat ni délai absent de mes informations, et listez ce qui vous manque.",
    "v": "La démarche et les pièces correspondent à la procédure en vigueur."
@@ -927,7 +927,7 @@
   },
   {
    "t": "Support de réunion publique",
-   "u": "Pour expliquer un projet aux habitants.",
+   "u": "Pour expliquer un projet aux habitants. Tant que le projet n'est pas public, seulement dans un outil validé ; sinon, avec des éléments modifiés.",
    "cadre": 1,
    "p": "Préparez le plan de {nombre de diapositives} diapositives pour présenter {projet} à {public}. Pour chacune : un titre en forme de phrase, trois idées au plus, un visuel suggéré. Distinguez clairement ce qui est décidé, à l'étude et inconnu, à partir de ces seuls éléments : {éléments validés}. Ton neutre, mots courants. Ajoutez les questions probables du public sans inventer de réponse.",
    "v": "Aucune date, aucun montant ni engagement ne dépasse ce qui est validé."
@@ -939,5 +939,142 @@
    "p": "Créez une trame vide de compte rendu pour une réunion de type {type de réunion} dans {type de structure}. Rubriques : présents par fonction, ordre du jour, points abordés, décisions, actions avec responsable désigné par sa fonction et échéance, points à soumettre à {instance}. Ajoutez une consigne de rédaction neutre et factuelle sous chaque rubrique. La trame tient sur deux pages au plus.",
    "v": "La trame suit les usages de votre collectivité et ne contient aucune donnée."
   }
- ]
+ ],
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant affirme qu'un article précis du code fixe à deux mois le délai de réponse dans votre cas. Que faites-vous ?",
+    "o": [
+     "Vous citez l'article, puisqu'il donne un numéro et un délai",
+     "Vous ouvrez l'article sur Légifrance et vérifiez sa version en vigueur",
+     "Vous demandez à l'assistant s'il confirme ce délai",
+     "Vous annoncez le délai à l'usager en restant prudent"
+    ],
+    "a": 1,
+    "e": "Numéro et délai peuvent être faux avec la même assurance. Seul le texte en vigueur fait foi."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, ce qu'est une délibération et ce qui a changé récemment à son sujet.",
+    "seg": [
+     "Une délibération est une décision votée par une assemblée.",
+     "Au niveau d'une commune, elle est adoptée par le conseil municipal.",
+     "Depuis mars dernier, elle doit être affichée pendant quarante-cinq jours.",
+     "Pour les règles à jour, consultez Légifrance."
+    ],
+    "a": 2,
+    "e": "Sans recherche web, une nouveauté datée et chiffrée vient de la mémoire du modèle : elle peut être inventée."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant une information officielle vérifiable, par exemple les pièces demandées pour une démarche courante et leur source. Comparez avec service-public.fr ou le site officiel compétent.",
+    "c": "Le carnet note au moins un écart, ou confirme l'exactitude après lecture de la page officielle."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Identité et coordonnées des usagers, situations sociales, revenus, santé, numéros de dossier, plaques d'immatriculation, éléments sur les agents, offres d'un marché en cours, documents non publics : rien de cela ne se saisit dans un outil non validé par votre collectivité ou votre service."
+   ],
+   "notions.3": [
+    "Le dossier reconnaissable",
+    "Dans une commune, une situation se reconnaît vite même sans nom : une parcelle, une rue, un commerce ou un litige de voisinage suffisent. Il en va de même d'un sujet disciplinaire dans un petit service. Demandez la règle générale et appliquez-la vous-même au dossier."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez vous entraîner à simplifier un courrier de refus. Quelle pratique est correcte ?",
+    "o": [
+     "Coller un vrai refus après avoir effacé le nom",
+     "Rédiger un refus fictif de même structure",
+     "Coller un refus ancien, dont le délai de recours est passé",
+     "Coller un vrai refus en demandant la confidentialité"
+    ],
+    "a": 1,
+    "e": "Un courrier inventé de même forme suffit pour travailler la clarté."
+   },
+   "quiz.3": {
+    "q": "Un litige oppose la commune au seul boulanger du village. Que demandez-vous à un assistant non validé ?",
+    "o": [
+     "Le résumé du litige, en écrivant « un commerçant »",
+     "Un avis sur le dossier, sans le nom de la commune",
+     "Les règles générales sur l'occupation du domaine public",
+     "La même analyse, dans une conversation temporaire"
+    ],
+    "a": 2,
+    "e": "Le seul boulanger du village reste reconnaissable. La question générale ne désigne personne."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Délibération publiée",
+      "Peut être jointe"
+     ],
+     [
+      "Dossier d'un usager",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Modèle de courrier à créer",
+      "Trame à crochets complétée ensuite"
+     ]
+    ],
+    "e": "La nature du document décide de ce que l'on peut faire."
+   },
+   "ex.1": {
+    "t": "Constituez cinq documents d'entraînement, publics ou inventés : une délibération publiée, un règlement d'équipement, un courrier type, un compte rendu fictif, un tableau de demandes inventé.",
+    "c": "Cinq documents prêts, aucun issu d'un dossier en cours."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme un agent d'accueil qui explique une démarche » ou « comme un rédacteur qui prépare une note pour un élu ») oriente le vocabulaire, le niveau de détail et le ton. Le rôle ne remplace ni les faits, ni la règle applicable."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Réponds à cette demande de salle. » Solide : « Je suis à l'accueil d'une mairie. Rédige une réponse type qui explique comment réserver une salle par formulaire. Huit lignes, ton courtois, sans annoncer de délai ni d'accord. »"
+   ],
+   "quiz.0": {
+    "q": "Laquelle de ces demandes est la plus exploitable ?",
+    "o": [
+     "« Aide-moi à répondre aux gens à propos des salles »",
+     "« Tu es un juriste chevronné, dis-moi tout sur les salles »",
+     "« Que penses-tu de notre façon de prêter les salles ? »",
+     "« Fais un tableau des conditions de ce règlement, avec l'article »"
+    ],
+    "a": 3,
+    "e": "La tâche, la matière et le format sont donnés."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je suis à l'accueil d'une mairie"
+     ],
+     [
+      "Tâche",
+      "Rédige une réponse type sur la réservation"
+     ],
+     [
+      "Format",
+      "Huit lignes, ton courtois"
+     ],
+     [
+      "Limite",
+      "Sans annoncer de délai ni d'accord"
+     ]
+    ],
+    "e": "Chaque élément évite à l'assistant de deviner."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Réponds à cette demande de salle » suffit pour obtenir une réponse conforme à vos règles.",
+    "a": false,
+    "e": "L'assistant ne connaît ni la procédure ni le ton attendu : il les inventera."
+   }
+  }
+ }
 }

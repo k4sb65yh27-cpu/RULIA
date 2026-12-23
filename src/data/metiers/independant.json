@@ -17,7 +17,7 @@
    "notions": [
     [
      "Donner vos chiffres, pas les demander",
-     "L'assistant ignore vos tarifs, vos délais et vos conditions. Donnez la prestation, les quantités, les prix hors taxes, l'acompte et la durée de validité. Il rédige le descriptif et l'ordre des lignes ; les montants et les mentions obligatoires du devis, vous les contrôlez dans votre outil de facturation."
+     "L'assistant ignore vos tarifs, vos délais et vos conditions. Donnez la prestation, les quantités, les prix hors taxes, l'acompte et la validité ; dans un outil non vérifié pour ces données, avec des prix modifiés. Il rédige le descriptif et l'ordre des lignes ; les montants et les mentions obligatoires, vous les contrôlez dans votre outil de facturation."
     ],
     [
      "Un descriptif qui évite les litiges",
@@ -25,7 +25,7 @@
     ],
     [
      "La relance par paliers",
-     "Préparez trois messages : un rappel aimable, une relance datée, un dernier avis avant démarche. Indiquez le numéro de facture, le montant et l'échéance. Ne laissez pas l'assistant ajouter des pénalités ou des menaces : vérifiez d'abord ce que prévoient vos conditions et les règles en vigueur."
+     "Préparez trois messages : un rappel aimable, une relance datée, un dernier avis avant démarche, avec le numéro de facture, le montant et l'échéance. Entre professionnels, des pénalités de retard sont prévues par la loi : reprenez celles de vos conditions, jamais un taux proposé par l'assistant."
     ],
     [
      "Se présenter avec des faits",
@@ -49,11 +49,11 @@
    "ex": [
     {
      "t": "Pour une prestation fictive (trois jours de formation à la bureautique), faites rédiger le périmètre d'un devis avec inclus, non inclus et à fournir.",
-     "c": "Aucune prestation ni aucun prix n'a été ajouté ; les montants sont recalculés."
+     "c": "Les exclusions sont écrites et le total, recalculé à la main, est juste."
     },
     {
      "t": "Faites préparer trois relances graduées pour une facture fictive en retard.",
-     "c": "Chaque message donne référence, montant et échéance, sans menace ni pénalité inventée."
+     "c": "Chaque message donne la bonne référence, le bon montant et la bonne échéance, et le ton monte d'un seul cran à la fois."
     },
     {
      "t": "Facultatif : faites rédiger la présentation de votre activité en une phrase, un paragraphe et une page.",
@@ -65,10 +65,10 @@
     {
      "q": "Que fournissez-vous pour obtenir un bon texte de devis ?",
      "o": [
-      "Le métier exercé, l'assistant connaît les tarifs du marché",
-      "Prestation, quantités, prix, conditions et exclusions",
-      "Le carnet d'adresses avec l'historique de chaque client",
-      "Un devis d'un concurrent à recopier à l'identique"
+      "Le métier exercé, il connaît les tarifs du marché",
+      "La prestation, les quantités, les prix, les conditions et les exclusions",
+      "Le carnet d'adresses avec l'historique des clients",
+      "Un devis de concurrent à recopier à l'identique"
      ],
      "a": 1,
      "e": "L'assistant met en forme vos décisions. Il ne fixe pas vos prix."
@@ -93,7 +93,7 @@
       "Je demande à l'assistant de citer une loi à l'appui"
      ],
      "a": 0,
-     "e": "Pénalités et suites dépendent de vos conditions et des textes : rien ne s'invente."
+     "e": "Entre professionnels, la loi prévoit des pénalités de retard : reprenez celles de vos conditions, jamais un taux proposé par l'assistant."
     },
     {
      "q": "Quelle présentation de votre activité est la plus sûre à publier ?",
@@ -174,16 +174,16 @@
     },
     {
      "type": "spot",
-     "q": "Touchez le passage à retirer avant envoi.",
-     "ctx": "Facture F-12 de 600 €, échue le 5 du mois, non réglée. Premier rappel amical, aucune pénalité envisagée à ce stade.",
+     "q": "Touchez le passage à corriger avant envoi.",
+     "ctx": "Facture F-12 de 600 €, échue le 5 du mois, non réglée. La facture F-11 du même client est déjà payée. Vous voulez un premier rappel amical.",
      "seg": [
-      "Bonjour, sauf erreur de ma part,",
-      "la facture F-12 de 600 €, échue le 5, reste à régler.",
-      "Une pénalité de 60 € a été ajoutée à votre compte.",
+      "Bonjour, sauf erreur de ma part, la facture F-11 reste à régler.",
+      "Son montant est de 600 €.",
+      "Elle était à payer pour le 5.",
       "Merci de me dire si un élément vous manque."
      ],
-     "a": 2,
-     "e": "La pénalité n'existe pas dans vos consignes : elle a été inventée."
+     "a": 0,
+     "e": "La facture en retard est la F-12. En citant une facture déjà payée, vous perdez en crédit et le paiement attendra."
     }
    ],
    "bloc": "Métier : indépendants et TPE",
@@ -220,7 +220,7 @@
     ],
     [
      "Comparer le coût complet",
-     "Un abonnement à 29 € par mois avec 150 € de mise en service coûte 498 € la première année ; à 39 € sans frais, 468 €. La deuxième année, le premier redevient moins cher. Demandez le coût sur la durée réelle d'usage, puis refaites l'addition."
+     "Un abonnement à 29 € par mois avec 150 € de mise en service coûte 498 € la première année ; à 39 € sans frais, 468 €. La deuxième année, le premier devient moins cher en cumulé. Demandez le coût sur la durée réelle d'usage, puis refaites l'addition."
     ],
     [
      "Ce que l'assistant ne tranche pas",
@@ -442,8 +442,8 @@
      "c": "La réponse distingue ce qui est général de ce qui dépend du cas."
     },
     {
-     "t": "Choisissez deux informations chiffrées de la réponse et retrouvez-les sur un site officiel.",
-     "c": "Pour chacune, vous avez la page, sa date et le verdict confirmé ou non."
+     "t": "Demandez, sans puis avec recherche web, vos obligations de facturation électronique.",
+     "c": "La réception et l'émission sont distinguées, avec la date lue sur un site officiel."
     },
     {
      "t": "Facultatif : préparez une fiche de rendez-vous chez l'expert-comptable.",
@@ -456,9 +456,9 @@
      "q": "Quelle demande sur une obligation donnera la réponse la plus juste ?",
      "o": [
       "« Quelles sont les obligations d'une entreprise ? »",
-      "« Statut, activité, clientèle, pays : démarches et sources »",
-      "« Dis-moi simplement oui ou non, je n'ai pas le temps de lire »",
-      "« Fais comme si tu étais un juriste et réponds sans réserve »"
+      "« Mon statut, mon activité, mes clients en France : quelles démarches, avec sources ? »",
+      "« Dis-moi oui ou non, je n'ai pas le temps de lire »",
+      "« Fais comme un juriste et réponds sans réserve »"
      ],
      "a": 1,
      "e": "La règle dépend de votre situation ; sans elle, la réponse est moyenne pour tout le monde."
@@ -466,9 +466,9 @@
     {
      "q": "L'assistant donne un seuil de chiffre d'affaires au-delà duquel la TVA s'applique.",
      "o": [
-      "Je l'inscris dans mon tableau, il est précis",
-      "Je demande à l'assistant de confirmer le montant une seconde fois",
-      "Je le vérifie sur le site des impôts",
+      "Je l'inscris dans mon tableau, le montant est précis",
+      "Je lui demande de confirmer le montant une seconde fois",
+      "Je le vérifie à la date du jour sur le site des impôts",
       "Je prends une marge de sécurité et j'avance sans vérifier"
      ],
      "a": 2,
@@ -499,10 +499,10 @@
     {
      "q": "Comment juger qu'une page confirme bien l'information ?",
      "o": [
-      "Elle est officielle, à jour, et le dit vraiment",
+      "Elle est officielle, à jour, et le passage le dit vraiment",
       "Elle reprend les mots exacts de l'assistant",
-      "Elle est citée par plusieurs blogs qui se recopient",
-      "Son titre correspond à la question que j'ai posée"
+      "Elle est citée par plusieurs blogs",
+      "Son titre correspond à ma question"
      ],
      "a": 0,
      "e": "Ouvrir la page ne suffit pas : il faut lire le passage et regarder sa date."
@@ -853,7 +853,7 @@
      "q": "Quels documents placer dans les connaissances d'un projet ?",
      "o": [
       "Les dossiers en cours, pour gagner du temps",
-      "Des modèles publics ou validés pour cet usage",
+      "Des modèles publics ou validés",
       "Les courriels reçus dans la semaine, triés par expéditeur",
       "Tous les fichiers du service sans tri"
      ],
@@ -875,7 +875,7 @@
      "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
      "o": [
       "Pour remplir un tableau de bord",
-      "Parce que l'impression de gain peut tromper",
+      "Parce que l'impression de gain peut tromper, dans un sens comme dans l'autre",
       "Parce que l'outil le demande",
       "Pour choisir l'offre d'abonnement la moins chère du marché"
      ],
@@ -886,12 +886,12 @@
      "q": "Quel format pour partager une méthode avec un collègue ?",
      "o": [
       "Une capture d'écran de la conversation qui a bien marché",
-      "Une fiche : usage, consigne, limites, exemple",
+      "Une fiche d'une page",
       "Un lien vers votre historique personnel",
       "Une explication orale en réunion"
      ],
      "a": 1,
-     "e": "La fiche se réutilise sans son auteur."
+     "e": "Usage, consigne, limites, exemple : la fiche se réutilise sans son auteur."
     }
    ],
    "drills": [
@@ -1069,14 +1069,14 @@
  "consignes": [
   {
    "t": "Périmètre d'un devis",
-   "u": "Avant d'établir un devis dans votre outil de facturation.",
+   "u": "Avant d'établir un devis dans votre outil de facturation. Outil non vérifié pour vos tarifs : prix modifiés.",
    "cadre": 1,
    "p": "Je suis {activité exercée}. Un client souhaite {besoin décrit sans nom}. Voici mes prestations, quantités, prix hors taxes et conditions : {tarifs et conditions}. Rédige le texte du devis : objet, lignes, inclus, non inclus, à fournir par le client, acompte et validité. N'ajoute aucune prestation, aucun prix ni délai. Indique ce qui manque et les mentions que je dois vérifier avant envoi.",
    "v": "Les montants, le total et les mentions obligatoires dans votre outil."
   },
   {
    "t": "Relance graduée",
-   "u": "Facture échue et non réglée.",
+   "u": "Facture échue et non réglée. Outil non vérifié pour ces données : référence et montant modifiés, à rétablir avant envoi.",
    "cadre": 1,
    "p": "Rédige trois relances pour la facture {référence de facture} de {montant}, échue le {date d'échéance}, adressées à un client désigné « client A » : rappel aimable, relance avec nouvelle date de paiement souhaitée, dernier avis avant démarche. Chacune tient en 80 mots, reste courtoise et invite à signaler un désaccord. N'ajoute ni pénalité, ni frais, ni référence juridique que je n'ai pas fournis. Liste ce que je dois vérifier dans mes conditions.",
    "v": "Que le paiement n'est pas arrivé et qu'aucune pénalité n'a été ajoutée."
@@ -1104,7 +1104,7 @@
   },
   {
    "t": "Trésorerie sur trois mois",
-   "u": "Anticiper un creux avant qu'il arrive.",
+   "u": "Anticiper un creux avant qu'il arrive. Outil non vérifié pour vos comptes : montants modifiés.",
    "cadre": 1,
    "p": "Solde de départ : {solde}. Encaissements attendus par mois, avec leur degré de certitude : {encaissements}. Dépenses prévues par mois : {dépenses}. Présente un tableau mois par mois avec solde de début, entrées, sorties et solde de fin, formules visibles. Ajoute un scénario sans les encaissements incertains. Signale les dépenses fréquemment oubliées à vérifier, sans les chiffrer à ma place.",
    "v": "Chaque solde de fin et les échéances de cotisations et d'impôts."
@@ -1124,5 +1124,141 @@
    "v": "Que le total des heures et des coûts tient dans vos limites."
   }
  ],
- "socle": {}
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant affirme, chiffre à l'appui, jusqu'à quel montant de recettes vous restez dispensé de facturer la TVA. Que faire ?",
+    "o": [
+     "Le noter dans votre tableau de suivi",
+     "Lui demander s'il est sûr du montant",
+     "Le vérifier sur le site des impôts",
+     "Attendre d'en être proche pour y regarder"
+    ],
+    "a": 2,
+    "e": "Ce seuil peut changer et l'assistant peut réciter un ancien montant. Seul le site officiel à jour fait foi."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, comment choisir un logiciel de facturation et combien coûte aujourd'hui celui que vous utilisez.",
+    "seg": [
+     "Listez d'abord ce que vous facturez et à qui.",
+     "Votre abonnement actuel coûte 17 euros par mois hors taxes.",
+     "Vérifiez que le logiciel permet d'exporter vos données.",
+     "Pour le tarif du jour, consultez votre contrat ou l'éditeur."
+    ],
+    "a": 1,
+    "e": "Vous n'avez fourni ni contrat ni tarif et aucune recherche n'a été faite : ce prix ne repose sur rien."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez les conditions pour ne pas facturer la TVA quand on débute à son compte, puis comparez avec le site des impôts.",
+    "c": "Vous avez noté au moins un écart ou une condition oubliée, ou vérifié que la réponse était exacte et à jour."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Noms et coordonnées de vos clients, documents reçus sous confidentialité, relevés bancaires, IBAN, identifiants des sites officiels, marges et informations de santé : rien de cela ne se saisit dans un outil d'IA dont vous n'avez pas vérifié les conditions pour ces données."
+   ],
+   "notions.3": [
+    "Le dossier confié",
+    "Un client vous remet son fichier ou ses comptes pour travailler. Ces documents ne sont pas les vôtres : un accord de confidentialité peut interdire de les transmettre à un service tiers. Relisez ce que vous avez signé, demandez l'autorisation écrite, ou travaillez sur un exemple inventé de même structure."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez vous entraîner à reformuler un devis envoyé à un client. Que faites-vous ?",
+    "o": [
+     "Coller le devis après avoir ôté le nom",
+     "Monter un devis fictif avec les mêmes rubriques",
+     "Coller le devis dans une conversation temporaire",
+     "Le photographier au lieu de copier le texte"
+    ],
+    "a": 1,
+    "e": "Un devis fictif de même structure suffit pour apprendre, sans exposer le client ni vos prix."
+   },
+   "quiz.3": {
+    "q": "Un client vous confie son fichier de contacts sous accord de confidentialité. Vous voulez une formule de tri. Que faire ?",
+    "o": [
+     "Coller le fichier, la formule sera plus juste",
+     "Coller vingt lignes seulement, noms compris",
+     "Décrire les colonnes et tester sur des lignes inventées",
+     "Coller le fichier en demandant de ne pas le garder"
+    ],
+    "a": 2,
+    "e": "La formule dépend de la structure, pas des vraies données, qui restent chez vous."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Offre publique d'un fournisseur",
+      "Peut être jointe"
+     ],
+     [
+      "Devis envoyé à un client",
+      "Version fictive pour s'exercer"
+     ],
+     [
+      "Identifiants d'un site officiel",
+      "Jamais dans l'assistant"
+     ]
+    ],
+    "e": "La règle dépend de ce que l'information permet de faire et de qui elle concerne."
+   },
+   "ex.1": {
+    "t": "Préparez cinq documents d'entraînement fictifs ou publics : un devis inventé, une relance fictive, une offre publiée d'un fournisseur, un tableau de suivi imaginé, un courriel de prospect inventé.",
+    "c": "Cinq documents prêts, sans aucun client, compte ni prix venant de votre activité."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Un rôle oriente la réponse : « Agis comme un assistant de gestion qui aide un artisan à préparer un rendez-vous avec son comptable » donne l'angle et le niveau attendus. Le rôle ne remplace pas votre situation : statut, activité et clientèle restent à préciser."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Fais-moi une relance. » Solide : « Je suis graphiste à mon compte. La facture F-12 de 600 €, échue le 5, n'est pas réglée. Rédige un premier rappel aimable au client A, en quatre-vingts mots, sans pénalité ni menace. »"
+   ],
+   "quiz.0": {
+    "q": "Quelle demande donnera la relance la plus utilisable ?",
+    "o": [
+     "« Fais-moi une relance qui marche »",
+     "« Relance un client qui n'a pas payé sa facture »",
+     "« Rappel aimable, facture F-12 de 600 € échue le 5, 80 mots »",
+     "« Tu es expert en recouvrement, fais-le payer »"
+    ],
+    "a": 2,
+    "e": "La facture, le montant, l'échéance, le ton et la longueur sont donnés."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je suis graphiste, la facture F-12 est impayée"
+     ],
+     [
+      "Tâche",
+      "Rédige un premier rappel au client A"
+     ],
+     [
+      "Format",
+      "Quatre-vingts mots, ton aimable"
+     ],
+     [
+      "Limite",
+      "Sans pénalité ni menace"
+     ]
+    ],
+    "e": "Chaque élément retire une supposition à l'assistant."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Fais-moi une relance » suffit pour obtenir un message prêt à envoyer.",
+    "a": false,
+    "e": "Sans facture, montant, échéance ni ton voulu, l'assistant invente un cas qui n'est pas le vôtre."
+   }
+  }
+ }
 }

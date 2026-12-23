@@ -24,7 +24,7 @@ async function onboarding(p, profil) {
   // Troisième écran : cran du cadre professionnel (« Je ne sais pas » règle le cran 1).
   await p.getByRole('button', { name: 'Continuer', exact: true }).click();
   await p.waitForTimeout(400);
-  await p.getByRole('button', { name: 'Je ne sais pas', exact: true }).click();
+  await p.getByRole('radio', { name: /Je ne sais pas/ }).click();
   await p.getByRole('button', { name: /^(Commencer|Reprendre le parcours)$/ }).click();
   await p.waitForTimeout(500);
 }

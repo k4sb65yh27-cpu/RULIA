@@ -3,7 +3,7 @@
 # indices d'exercices restent inchangés, donc les progressions restent valides.
 from socle import mcq, tf, cloze, match
 
-REGLE_SKILLS = "À ce stade, les skills relèvent de l'utilisation sur projets personnels ; l'ajout d'un skill nécessite de demander l'aval du RSI ou du référent IA."
+REGLE_SKILLS = "À ce stade, les skills relèvent de l'utilisation sur projets personnels ; l'ajout d'un skill nécessite de demander l'aval du service informatique ou du référent IA."
 
 SRC_PLUS = {
  "promptbp": {"n": "Anthropic, Prompting best practices", "u": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct"},
@@ -31,7 +31,7 @@ REV = [
  ("bonus", "notions.0", ["Skills officiels", "Anthropic fournit des skills pour créer des documents Word, des classeurs Excel et des présentations PowerPoint. Au poste, les exercices de cet atelier se font avec la création de documents intégrée à l'assistant ; les skills officiels s'essaient sur un projet personnel."], {}),
  ("bonus", "notions.1", ["Règle d'usage", REGLE_SKILLS + " Les skills publiés par des tiers ne servent pas d'exemple dans ce parcours."], {}),
  ("bonus", "quiz.0", mcq("Que permettent les skills officiels présentés dans cet atelier ?", ["Signer des documents à la place de leur auteur", "Accéder à de nouveaux modèles sans compte", "Créer des documents Word, Excel et PowerPoint", "Entraîner un modèle de langage sur vos données"], 2, "Anthropic les fournit pour produire des documents bureautiques."), {}),
- ("bonus", "quiz.1", mcq("Vous voulez ajouter un skill. Que faire d'abord ?", ["L'installer puis prévenir si quelqu'un pose la question", "Demander l'aval du RSI ou du référent IA", "Choisir le skill le plus téléchargé du moment", "Le tester sur un vrai dossier pour juger de son intérêt"], 1, REGLE_SKILLS), {}),
+ ("bonus", "quiz.1", mcq("Vous voulez ajouter un skill. Que faire d'abord ?", ["L'installer puis prévenir si quelqu'un pose la question", "Demander l'aval du service informatique ou du référent IA", "Choisir le skill le plus téléchargé du moment", "Le tester sur un vrai dossier pour juger de son intérêt"], 1, REGLE_SKILLS), {}),
  ("bonus", "drills.2", match("Associez chaque skill officiel à ce qu'il produit.", [["Skill Word", "Document de traitement de texte"], ["Skill Excel", "Classeur avec formules"], ["Skill PowerPoint", "Présentation"]], "Ces trois skills sont fournis par Anthropic."), {}),
  ("bonus", "quiz.3", mcq("Quel dépôt réunit les skills officiels d'Anthropic ?", ["anthropics/courses, dépôt de cours archivé", "anthropics/skills", "Un dépôt personnel repéré sur un forum", "microsoft/autogen, dépôt d'un framework"], 1, "anthropics/skills est le dépôt officiel."), {}),
  ("bonus", "res", [["anthskills", "Dépôt officiel anthropics/skills : lire la structure d'un skill de document."], ["skillsuse", "Anthropic : activer et utiliser des skills (en anglais)."]], {}),

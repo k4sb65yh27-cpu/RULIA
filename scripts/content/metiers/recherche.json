@@ -5,142 +5,768 @@
  "famille": "creation",
  "desc": "L'IA pour écrire, lire des articles, vérifier ses références et préparer ses exposés.",
  "voie": "Utiliser l'IA dans la recherche : écrire, lire des articles, vérifier les références, préparer posters et exposés, assistant de poste.",
- "mots": ["chercheur", "chercheuse", "enseignant-chercheur", "enseignante-chercheuse", "doctorant", "doctorante", "post-doctorant", "post-doctorante", "ingénieur de recherche", "ingénieure de recherche", "ingénieur d'études", "ingénieure d'études", "assistant ingénieur", "assistante ingénieure", "technicien de laboratoire", "technicienne de laboratoire", "documentaliste scientifique", "chargé d'information scientifique", "chargée d'information scientifique", "bibliothécaire de recherche", "stagiaire de laboratoire", "directeur de laboratoire", "directrice de laboratoire", "responsable de plateforme", "biologiste de recherche"],
+ "mots": [
+  "chercheur",
+  "chercheuse",
+  "enseignant-chercheur",
+  "enseignante-chercheuse",
+  "doctorant",
+  "doctorante",
+  "post-doctorant",
+  "post-doctorante",
+  "ingénieur de recherche",
+  "ingénieure de recherche",
+  "ingénieur d'études",
+  "ingénieure d'études",
+  "assistant ingénieur",
+  "assistante ingénieure",
+  "technicien de laboratoire",
+  "technicienne de laboratoire",
+  "documentaliste scientifique",
+  "chargé d'information scientifique",
+  "chargée d'information scientifique",
+  "bibliothécaire de recherche",
+  "stagiaire de laboratoire",
+  "directeur de laboratoire",
+  "directrice de laboratoire",
+  "responsable de plateforme",
+  "biologiste de recherche"
+ ],
  "etapes": [
   {
    "titre": "Courriels, résumés et vulgarisation",
    "duree": "40 min",
    "cadre": 1,
-   "obj": ["Rédiger un courriel de laboratoire clair à partir de quelques notes", "Adapter un résumé publié à un public précis", "Garder les résultats non publiés hors d'un outil non validé"],
-   "notions": [
-    ["Le lecteur d'abord", "Un même travail ne se raconte pas pareil à un collègue de l'équipe, à un financeur ou à des lycéens. Indiquez qui lit, ce qu'il sait déjà et ce qu'il doit retenir. Sans cela, l'assistant écrit pour un lecteur moyen qui n'existe pas."],
-    ["Partir de vos notes", "Pour un courriel, collez vos notes en vrac et demandez la mise en ordre. Exemple : « À partir de ces notes, écris un courriel de 120 mots à la plateforme d'imagerie pour demander un créneau. Objet précis, contraintes du prélèvement, question finale claire. N'ajoute aucune date que je n'ai pas donnée. »"],
-    ["Vulgariser sans trahir", "La simplification efface volontiers les réserves : « pourrait » devient « permet », une observation sur des cellules devient un traitement. Demandez de conserver le degré de certitude, l'espèce ou le modèle étudié et les limites, puis comparez phrase par phrase avec l'original."],
-    ["Ce qui ne sort pas du laboratoire", "Un résultat non publié, une séquence, une formule ou une invention pas encore déposée ne vont pas dans un outil non validé par votre établissement. Une divulgation avant dépôt peut compromettre un brevet. En cas de doute, travaillez sur un exemple fictif et demandez à votre service de valorisation."],
-    ["Déclarer l'usage de l'IA", "Les revues, les financeurs et les écoles doctorales fixent leurs propres règles sur l'aide apportée par l'IA : déclaration, rubrique dédiée, usages refusés. Lisez celles du destinataire avant de soumettre. Un assistant ne peut pas être auteur d'un article ; vous répondez de chaque ligne."]
+   "obj": [
+    "Rédiger un courriel de laboratoire clair à partir de quelques notes",
+    "Adapter un résumé publié à un public précis",
+    "Garder les résultats non publiés hors d'un outil non validé"
    ],
-   "res": [["skfluency", "Cours AI Fluency : décrire la tâche, le public et le format, puis évaluer la réponse."], ["misprompt", "Mistral AI : rédiger une consigne claire (en anglais)."]],
+   "notions": [
+    [
+     "Le lecteur d'abord",
+     "Un même travail ne se raconte pas pareil à un collègue de l'équipe, à un financeur ou à des lycéens. Indiquez qui lit, ce qu'il sait déjà et ce qu'il doit retenir. Sans cela, l'assistant écrit pour un lecteur moyen qui n'existe pas."
+    ],
+    [
+     "Partir de vos notes",
+     "Pour un courriel, collez vos notes en vrac et demandez la mise en ordre, sans résultat non publié si l'outil n'est pas validé. Exemple : « À partir de ces notes, écris un courriel de 120 mots à la plateforme d'imagerie pour demander un créneau. Objet précis, contraintes du prélèvement, question finale claire. N'ajoute aucune date que je n'ai pas donnée. »"
+    ],
+    [
+     "Vulgariser sans trahir",
+     "La simplification efface volontiers les réserves : « pourrait » devient « permet », une observation sur des cellules devient un traitement. Demandez de conserver le degré de certitude, l'espèce ou le modèle étudié et les limites, puis comparez phrase par phrase avec l'original."
+    ],
+    [
+     "Ce qui ne sort pas du laboratoire",
+     "Un résultat non publié, une séquence, une formule ou une invention pas encore déposée ne vont pas dans un outil non validé par votre établissement. Une divulgation avant dépôt peut compromettre un brevet. En cas de doute, travaillez sur un exemple fictif et demandez à votre service de valorisation."
+    ],
+    [
+     "Déclarer l'usage de l'IA",
+     "Les revues, les financeurs et les écoles doctorales fixent leurs propres règles sur l'aide apportée par l'IA : déclaration, rubrique dédiée, usages refusés. Lisez celles du destinataire avant de soumettre. Un assistant ne peut pas être auteur d'un article ; vous répondez de chaque ligne."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Cours AI Fluency : décrire la tâche, le public et le format, puis évaluer la réponse."
+    ],
+    [
+     "misprompt",
+     "Mistral AI : rédiger une consigne claire (en anglais)."
+    ]
+   ],
    "ex": [
-    {"t": "Rédigez des notes fictives pour une demande de créneau sur un équipement partagé et faites-en un courriel de 120 mots.", "c": "Le courriel a un objet précis, une question claire et aucune date ajoutée."},
-    {"t": "Prenez le résumé d'un article publié et faites-en une version de 100 mots pour des lycéens, puis comparez les deux textes phrase par phrase.", "c": "Vous avez noté chaque réserve disparue ou renforcée, ou constaté qu'il n'y en avait pas."},
-    {"t": "Facultatif : retrouvez la règle d'une revue de votre domaine sur l'usage de l'IA et résumez-la en trois lignes.", "c": "La règle est citée depuis la page de la revue, avec son lien.", "opt": true}
+    {
+     "t": "Rédigez des notes fictives pour une demande de créneau sur un équipement partagé et faites-en un courriel de 120 mots.",
+     "c": "Le courriel a un objet précis, une question claire et aucune date ajoutée."
+    },
+    {
+     "t": "Prenez le résumé d'un article publié et faites-en une version de 100 mots pour des lycéens, puis comparez les deux textes phrase par phrase.",
+     "c": "Vous avez noté chaque réserve disparue ou renforcée, ou constaté qu'il n'y en avait pas."
+    },
+    {
+     "t": "Facultatif : retrouvez la règle d'une revue de votre domaine sur l'usage de l'IA et résumez-la en trois lignes.",
+     "c": "La règle est citée depuis la page de la revue, avec son lien.",
+     "opt": true
+    }
    ],
    "quiz": [
-    {"q": "Que préciser pour obtenir un résumé de vulgarisation utilisable ?", "o": ["Le titre de l'article et rien d'autre", "Le public, la longueur et ce qu'il doit retenir", "Le nom de la revue et son facteur d'impact", "La liste complète des auteurs et de leurs affiliations"], "a": 1, "e": "Le public règle le vocabulaire, les exemples et ce qu'on peut omettre."},
-    {"q": "La version grand public écrit « ce composé soigne la maladie » pour une étude sur des cellules. Que faire ?", "o": ["Garder, le public veut du concret", "Ajouter « selon les auteurs de l'étude » à la fin de la phrase", "Remplacer « soigne » par « guérit », plus courant", "Rétablir le modèle étudié et le degré de certitude"], "a": 3, "e": "Une observation sur des cellules ne dit rien d'un traitement chez l'humain."},
-    {"q": "Vous voulez faire reformuler la description d'une invention pas encore déposée. Que faire ?", "o": ["Ne pas la confier à un outil non validé", "La traduire d'abord en anglais", "La découper en plusieurs conversations", "La coller en retirant seulement les noms"], "a": 0, "e": "Retirer les noms ne change rien : c'est le contenu technique qui doit rester protégé."},
-    {"q": "Avant de soumettre un texte préparé avec un assistant, que vérifier en premier ?", "o": ["Que le texte passe un détecteur d'IA gratuit", "Que l'assistant approuve la version finale", "Les règles de la revue sur l'usage de l'IA", "Que la longueur dépasse le minimum demandé"], "a": 2, "e": "Chaque revue fixe ses règles de déclaration ; elles priment sur l'habitude du laboratoire."},
-    {"q": "Comment obtenir un courriel fidèle à partir de notes en vrac ?", "o": ["Demander un courriel long et très détaillé", "Coller les notes et interdire tout ajout de fait", "Laisser l'assistant fixer une date probable", "Décrire vos notes de mémoire, sans prendre la peine de les coller"], "a": 1, "e": "Des notes collées et une interdiction d'ajouter limitent les inventions."}
+    {
+     "q": "Que préciser pour obtenir un résumé de vulgarisation utilisable ?",
+     "o": [
+      "Le titre de l'article, et l'assistant fera le reste",
+      "Le public, la longueur et l'idée à retenir",
+      "Le nom de la revue qui l'a publié et son facteur d'impact",
+      "La liste complète des auteurs avec leurs affiliations"
+     ],
+     "a": 1,
+     "e": "Le public règle le vocabulaire, les exemples et ce qu'on peut omettre."
+    },
+    {
+     "q": "La version grand public écrit « ce composé soigne la maladie » pour une étude sur des cellules. Que faire ?",
+     "o": [
+      "Garder la phrase telle quelle, car le grand public attend du concret",
+      "Ajouter « selon les auteurs » à la fin",
+      "Remplacer « soigne » par « guérit », un mot plus courant",
+      "Rétablir le modèle étudié et le degré de certitude"
+     ],
+     "a": 3,
+     "e": "Une observation sur des cellules ne dit rien d'un traitement chez l'humain."
+    },
+    {
+     "q": "Vous voulez faire reformuler la description d'une invention pas encore déposée. Que faire ?",
+     "o": [
+      "Ne pas la confier à un outil que l'établissement n'a pas validé",
+      "La traduire d'abord en anglais",
+      "La découper en plusieurs conversations",
+      "La coller en retirant les noms"
+     ],
+     "a": 0,
+     "e": "Retirer les noms ne change rien : c'est le contenu technique qui doit rester protégé."
+    },
+    {
+     "q": "Avant de soumettre un texte préparé avec un assistant, que vérifier en premier ?",
+     "o": [
+      "Qu'il passe un détecteur d'IA",
+      "Que l'assistant approuve la version finale que vous lui montrez",
+      "Les règles de la revue sur l'usage de l'IA",
+      "Que la longueur dépasse le minimum demandé par la revue"
+     ],
+     "a": 2,
+     "e": "Chaque revue fixe ses règles de déclaration ; elles priment sur l'habitude du laboratoire."
+    },
+    {
+     "q": "Comment obtenir un courriel fidèle à partir de notes en vrac ?",
+     "o": [
+      "Demander un courriel long et très détaillé",
+      "Coller les notes et interdire tout ajout de fait",
+      "Laisser l'assistant fixer une date probable",
+      "Décrire vos notes de mémoire, sans prendre la peine de les coller"
+     ],
+     "a": 1,
+     "e": "Des notes collées et une interdiction d'ajouter limitent les inventions."
+    }
    ],
    "drills": [
-    {"type": "tf", "q": "Un assistant d'IA peut être cité comme co-auteur d'un article s'il a beaucoup aidé à la rédaction.", "a": false, "e": "Un auteur répond du travail ; l'aide de l'outil se déclare, elle ne fait pas un auteur."},
-    {"type": "cloze", "q": "Pour une version grand public, demandez de conserver le degré de ___ de chaque affirmation.", "o": ["certitude", "détail", "politesse"], "a": 0, "e": "C'est ce qui se perd le plus vite en simplifiant."},
-    {"type": "order", "q": "Remettez dans l'ordre la préparation d'un résumé de vulgarisation.", "items": ["Choisir le public", "Coller le texte publié", "Demander la version courte", "Comparer les réserves avec l'original"], "e": "La comparaison avec la source vient toujours à la fin."},
-    {"type": "match", "q": "Associez chaque consigne à son effet.", "pairs": [["« 120 mots au plus »", "Courriel qui se lit d'un coup"], ["« N'ajoute aucune date »", "Pas d'échéance inventée"], ["« Lecteur non spécialiste »", "Jargon expliqué"]], "e": "Chaque précision corrige un défaut précis."},
-    {"type": "tf", "q": "Un résultat déjà publié dans une revue peut servir à s'exercer à la reformulation.", "a": true, "e": "Il est public ; respectez toutefois les conditions de réutilisation du texte intégral."},
-    {"type": "spot", "q": "Touchez le passage à corriger avant l'envoi.", "ctx": "Notes données : demande d'un créneau au microscope confocal, six lames fixées, marquage fluorescent, semaine au choix de la plateforme.", "seg": ["Bonjour, je souhaite réserver un créneau sur le microscope confocal.", "J'ai six lames fixées avec un marquage fluorescent à observer.", "Il me faudrait impérativement le mardi matin.", "Pouvez-vous me proposer une semaine qui vous convient ?"], "a": 2, "e": "Les notes laissaient le choix à la plateforme : la contrainte du mardi a été inventée."}
+    {
+     "type": "tf",
+     "q": "Un assistant d'IA peut être cité comme co-auteur d'un article s'il a beaucoup aidé à la rédaction.",
+     "a": false,
+     "e": "Un auteur répond du travail ; l'aide de l'outil se déclare, elle ne fait pas un auteur."
+    },
+    {
+     "type": "cloze",
+     "q": "Pour une version grand public, demandez de conserver le degré de ___ de chaque affirmation.",
+     "o": [
+      "certitude",
+      "détail",
+      "politesse"
+     ],
+     "a": 0,
+     "e": "C'est ce qui se perd le plus vite en simplifiant."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'un résumé de vulgarisation.",
+     "items": [
+      "Choisir le public",
+      "Coller le texte publié",
+      "Demander la version courte",
+      "Comparer les réserves avec l'original"
+     ],
+     "e": "La comparaison avec la source vient toujours à la fin."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque consigne à son effet.",
+     "pairs": [
+      [
+       "« 120 mots au plus »",
+       "Courriel qui se lit d'un coup"
+      ],
+      [
+       "« N'ajoute aucune date »",
+       "Pas d'échéance inventée"
+      ],
+      [
+       "« Lecteur non spécialiste »",
+       "Jargon expliqué"
+      ]
+     ],
+     "e": "Chaque précision corrige un défaut précis."
+    },
+    {
+     "type": "tf",
+     "q": "Un résultat déjà publié dans une revue peut servir à s'exercer à la reformulation.",
+     "a": true,
+     "e": "Il est public ; respectez toutefois les conditions de réutilisation du texte intégral."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à corriger avant l'envoi.",
+     "ctx": "Notes données : demande d'un créneau au microscope confocal, six lames fixées, marquage fluorescent, semaine au choix de la plateforme.",
+     "seg": [
+      "Bonjour, je souhaite réserver un créneau sur le microscope confocal.",
+      "J'ai six lames fixées avec un marquage fluorescent à observer.",
+      "Il me faudrait impérativement le mardi matin.",
+      "Pouvez-vous me proposer une semaine qui vous convient ?"
+     ],
+     "a": 2,
+     "e": "Les notes laissaient le choix à la plateforme : la contrainte du mardi a été inventée."
+    }
    ]
   },
   {
    "titre": "Lire et comparer des articles avec l'IA",
    "duree": "50 min",
    "cadre": 2,
-   "obj": ["Extraire la méthode et les résultats d'un article publié avec des citations", "Comparer plusieurs articles dans un tableau vérifiable", "Repérer ce que les articles ne disent pas"],
-   "notions": [
-    ["Une question, pas un résumé", "« Résume cet article » donne surtout une paraphrase de l'abstract. Posez la question qui vous occupe : quel protocole, quel effectif, quel témoin, quelle limite reconnue par les auteurs. Exemple : « Pour l'article joint, donne l'effectif, le témoin et le critère mesuré, chacun avec la phrase exacte et la page. »"],
-    ["Exiger les citations", "Demandez pour chaque ligne le passage mot pour mot et sa page. Vous le retrouvez ensuite dans le PDF. Une citation introuvable signale une reformulation présentée comme une citation, ou une invention. Sans ce contrôle, un tableau bien présenté inspire une confiance qu'il ne mérite pas."],
-    ["Comparer ce qui est comparable", "Fixez vous-même les colonnes : modèle, effectif, dose ou condition, unité, critère, résultat, limite. Demandez « non précisé » quand l'article se tait, et signalez les unités différentes au lieu de les convertir en silence. Deux chiffres voisins peuvent mesurer deux choses distinctes."],
-    ["Figures et tableaux", "La lecture d'un graphique ou d'un tableau dans un PDF est fragile : valeurs lues sur une courbe, colonnes décalées, barres d'erreur confondues, matériel supplémentaire absent. Vérifiez à l'œil chaque valeur tirée d'une figure, et joignez les annexes si elles contiennent la méthode."],
-    ["Ce que vous pouvez joindre", "Un article publié en accès libre se prête bien à l'exercice. Pour un article sous abonnement, vérifiez les conditions de la licence avant de le déposer dans un service en ligne. Un manuscrit reçu pour évaluation est confidentiel : ne le transmettez pas à un assistant sans autorisation explicite de la revue."]
+   "obj": [
+    "Extraire la méthode et les résultats d'un article publié avec des citations",
+    "Comparer plusieurs articles dans un tableau vérifiable",
+    "Repérer ce que les articles ne disent pas"
    ],
-   "res": [["hal", "HAL : articles en accès ouvert pour s'exercer."], ["gemsrc", "Google : ouvrir les sources associées et vérifier une réponse de Gemini."]],
+   "notions": [
+    [
+     "Une question, pas un résumé",
+     "« Résume cet article » donne surtout une paraphrase de l'abstract. Posez la question qui vous occupe : quel protocole, quel effectif, quel témoin, quelle limite reconnue par les auteurs. Exemple : « Pour l'article joint, donne l'effectif, le témoin et le critère mesuré, chacun avec la phrase exacte et la page. »"
+    ],
+    [
+     "Exiger les citations",
+     "Demandez pour chaque ligne le passage mot pour mot et sa page. Vous le retrouvez ensuite dans le PDF. Une citation introuvable signale une reformulation présentée comme une citation, ou une invention. Sans ce contrôle, un tableau bien présenté inspire une confiance qu'il ne mérite pas."
+    ],
+    [
+     "Comparer ce qui est comparable",
+     "Fixez vous-même les colonnes : modèle, effectif, dose ou condition, unité, critère, résultat, limite. Demandez « non précisé » quand l'article se tait, et signalez les unités différentes au lieu de les convertir en silence. Deux chiffres voisins peuvent mesurer deux choses distinctes."
+    ],
+    [
+     "Figures et tableaux",
+     "La lecture d'un graphique ou d'un tableau dans un PDF est fragile : valeurs lues sur une courbe, colonnes décalées, barres d'erreur confondues, matériel supplémentaire absent. Vérifiez à l'œil chaque valeur tirée d'une figure, et joignez les annexes si elles contiennent la méthode."
+    ],
+    [
+     "Ce que vous pouvez joindre",
+     "Un article publié en accès libre se prête bien à l'exercice. Pour un article sous abonnement, vérifiez les conditions de la licence avant de le déposer dans un service en ligne. Un manuscrit reçu pour évaluation est confidentiel : ne le transmettez pas à un assistant sans autorisation explicite de la revue."
+    ]
+   ],
+   "res": [
+    [
+     "hal",
+     "HAL : articles en accès ouvert pour s'exercer."
+    ],
+    [
+     "gemsrc",
+     "Google : ouvrir les sources associées et vérifier une réponse de Gemini."
+    ]
+   ],
    "ex": [
-    {"t": "Joignez un article publié en accès libre et demandez effectif, témoin, critère et principale limite, avec citations et pages.", "c": "Chaque citation a été retrouvée dans le PDF."},
-    {"t": "Comparez trois articles publiés sur une même question dans un tableau dont vous fixez les colonnes.", "c": "Au moins cinq cases sont vérifiées à la source et les « non précisé » sont confirmés."},
-    {"t": "Facultatif : demandez quelles informations manquent pour reproduire l'expérience d'un des articles.", "c": "Au moins un manque est confirmé par votre lecture de la méthode et des annexes.", "opt": true}
+    {
+     "t": "Joignez un article publié en accès libre et demandez effectif, témoin, critère et principale limite, avec citations et pages.",
+     "c": "Chaque citation a été retrouvée dans le PDF."
+    },
+    {
+     "t": "Comparez trois articles publiés sur une même question dans un tableau dont vous fixez les colonnes.",
+     "c": "Au moins cinq cases sont vérifiées à la source et les « non précisé » sont confirmés."
+    },
+    {
+     "t": "Facultatif : demandez quelles informations manquent pour reproduire l'expérience d'un des articles.",
+     "c": "Au moins un manque est confirmé par votre lecture de la méthode et des annexes.",
+     "opt": true
+    }
    ],
    "quiz": [
-    {"q": "Quelle demande donne le résultat le plus vérifiable ?", "o": ["« Résume-moi ces trois articles. »", "« Dis-moi lequel des trois est le meilleur. »", "« Tableau avec citation exacte et page par ligne. »", "« Explique ces trois articles comme à un débutant. »"], "a": 2, "e": "La citation et la page permettent de contrôler chaque case en quelques secondes."},
-    {"q": "Une citation donnée par l'assistant est introuvable dans le PDF. Qu'en conclure ?", "o": ["La ligne n'est pas fiable et se revérifie", "Le PDF est sans doute une ancienne version", "La citation est juste, à une nuance près", "Il suffit d'enlever les guillemets"], "a": 0, "e": "Un passage introuvable ne prouve rien ; reprenez l'information dans le texte."},
-    {"q": "Deux articles donnent des concentrations dans des unités différentes. Que demander ?", "o": ["De convertir sans le mentionner", "De garder le chiffre le plus élevé", "De supprimer la colonne pour éviter l'erreur", "De signaler l'écart et montrer le calcul"], "a": 3, "e": "Une conversion visible se vérifie ; une conversion silencieuse se découvre trop tard."},
-    {"q": "Un article ne mentionne pas la température d'incubation. Que doit afficher la case ?", "o": ["La valeur habituelle dans le domaine", "« Non précisé »", "La valeur de l'article voisin", "Une estimation plausible de l'assistant"], "a": 1, "e": "Une valeur supposée passerait pour une donnée de l'article."},
-    {"q": "Vous évaluez un manuscrit pour une revue. Puis-je le confier à un assistant grand public ?", "o": ["Oui, si vous retirez le titre", "Oui, pour la partie méthode seulement", "Oui, s'il s'agit d'une prépublication ancienne du même groupe", "Non, sauf autorisation explicite de la revue"], "a": 3, "e": "Le manuscrit vous est confié à titre confidentiel."}
+    {
+     "q": "Quelle demande donne le résultat le plus vérifiable ?",
+     "o": [
+      "« Résume-moi ces trois articles. »",
+      "« Dis-moi lequel des trois est le meilleur et justifie ton choix. »",
+      "« Tableau avec citation exacte et page par ligne. »",
+      "« Explique ces trois articles comme à un étudiant qui découvre le sujet. »"
+     ],
+     "a": 2,
+     "e": "La citation et la page permettent de contrôler chaque case en quelques secondes."
+    },
+    {
+     "q": "Une citation donnée par l'assistant est introuvable dans le PDF. Qu'en conclure ?",
+     "o": [
+      "La ligne est à revérifier dans le texte",
+      "Le PDF téléchargé est sans doute une version antérieure de l'article",
+      "La citation est juste, à une nuance de formulation près",
+      "Il suffit d'enlever les guillemets"
+     ],
+     "a": 0,
+     "e": "Un passage introuvable ne prouve rien ; reprenez l'information dans le texte."
+    },
+    {
+     "q": "Deux articles donnent des concentrations dans des unités différentes. Que demander ?",
+     "o": [
+      "De tout convertir sans le mentionner",
+      "De garder le chiffre le plus élevé des deux",
+      "De supprimer la colonne concernée pour éviter toute erreur",
+      "De signaler l'écart et montrer le calcul"
+     ],
+     "a": 3,
+     "e": "Une conversion visible se vérifie ; une conversion silencieuse se découvre trop tard."
+    },
+    {
+     "q": "Un article ne mentionne pas la température d'incubation. Que doit afficher la case ?",
+     "o": [
+      "La valeur habituelle dans le domaine",
+      "« Non précisé »",
+      "La valeur de l'article voisin",
+      "Une estimation plausible de l'assistant"
+     ],
+     "a": 1,
+     "e": "Une valeur supposée passerait pour une donnée de l'article."
+    },
+    {
+     "q": "Vous évaluez un manuscrit pour une revue. Puis-je le confier à un assistant grand public ?",
+     "o": [
+      "Oui, si vous retirez le titre",
+      "Oui, pour la partie méthode seulement",
+      "Oui, s'il s'agit d'une prépublication ancienne du même groupe",
+      "Non, sauf autorisation explicite de la revue"
+     ],
+     "a": 3,
+     "e": "Le manuscrit vous est confié à titre confidentiel."
+    }
    ],
    "drills": [
-    {"type": "tf", "q": "Un tableau comparatif produit par l'assistant peut aller dans une revue de littérature sans retour aux articles.", "a": false, "e": "Chaque case citée se contrôle dans l'article d'origine."},
-    {"type": "cloze", "q": "Quand l'article ne donne pas l'information, demandez d'écrire « ___ ».", "o": ["non précisé", "environ", "standard"], "a": 0, "e": "La case vide assumée vaut mieux qu'une valeur devinée."},
-    {"type": "order", "q": "Remettez dans l'ordre une comparaison d'articles.", "items": ["Fixer la question et les colonnes", "Joindre les articles publiés", "Demander le tableau avec citations", "Contrôler les passages dans les PDF"], "e": "Les colonnes se décident avant de lire les réponses."},
-    {"type": "match", "q": "Associez chaque piège à sa parade.", "pairs": [["Valeur lue sur une courbe", "Contrôle à l'œil sur la figure"], ["Citation reformulée", "Recherche du passage dans le PDF"], ["Méthode renvoyée en annexe", "Joindre le matériel supplémentaire"], ["Unités différentes", "Conversion affichée"]], "e": "Chaque fragilité a un contrôle simple."},
-    {"type": "tf", "q": "Poser une question précise sur un article donne en général une réponse plus utile qu'un résumé global.", "a": true, "e": "La question oriente la lecture vers ce dont vous avez besoin."},
-    {"type": "spot", "q": "Touchez le passage à vérifier.", "ctx": "Article joint : étude sur 24 souris, deux groupes de 12, critère principal mesuré à 14 jours, limite signalée par les auteurs : une seule lignée étudiée.", "seg": ["L'étude porte sur 24 souris réparties en deux groupes de 12.", "Le critère principal est mesuré à 14 jours.", "Les auteurs concluent que l'effet est établi chez l'humain.", "Ils signalent qu'une seule lignée a été étudiée."], "a": 2, "e": "Une étude chez la souris sur une seule lignée ne permet pas cette conclusion."}
+    {
+     "type": "tf",
+     "q": "Un tableau comparatif produit par l'assistant peut aller dans une revue de littérature sans retour aux articles.",
+     "a": false,
+     "e": "Chaque case citée se contrôle dans l'article d'origine."
+    },
+    {
+     "type": "cloze",
+     "q": "Quand l'article ne donne pas l'information, demandez d'écrire « ___ ».",
+     "o": [
+      "non précisé",
+      "environ",
+      "standard"
+     ],
+     "a": 0,
+     "e": "La case vide assumée vaut mieux qu'une valeur devinée."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre une comparaison d'articles.",
+     "items": [
+      "Fixer la question et les colonnes",
+      "Joindre les articles publiés",
+      "Demander le tableau avec citations",
+      "Contrôler les passages dans les PDF"
+     ],
+     "e": "Les colonnes se décident avant de lire les réponses."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque piège à sa parade.",
+     "pairs": [
+      [
+       "Valeur lue sur une courbe",
+       "Contrôle à l'œil sur la figure"
+      ],
+      [
+       "Citation reformulée",
+       "Recherche du passage dans le PDF"
+      ],
+      [
+       "Méthode renvoyée en annexe",
+       "Joindre le matériel supplémentaire"
+      ],
+      [
+       "Unités différentes",
+       "Conversion affichée"
+      ]
+     ],
+     "e": "Chaque fragilité a un contrôle simple."
+    },
+    {
+     "type": "tf",
+     "q": "Poser une question précise sur un article donne en général une réponse plus utile qu'un résumé global.",
+     "a": true,
+     "e": "La question oriente la lecture vers ce dont vous avez besoin."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à vérifier.",
+     "ctx": "Article joint : étude sur 24 souris, deux groupes de 12, critère principal mesuré à 14 jours, limite signalée par les auteurs : une seule lignée étudiée.",
+     "seg": [
+      "L'étude porte sur 24 souris réparties en deux groupes de 12.",
+      "Le critère principal est mesuré à 14 jours.",
+      "Les auteurs concluent que l'effet est établi chez l'humain.",
+      "Ils signalent qu'une seule lignée a été étudiée."
+     ],
+     "a": 2,
+     "e": "Une étude chez la souris sur une seule lignée ne permet pas cette conclusion."
+    }
    ]
   },
   {
    "titre": "Bibliographie et références à vérifier",
    "duree": "45 min",
    "cadre": 1,
-   "obj": ["Mener une recherche bibliographique avec la recherche web activée", "Vérifier l'existence et le contenu de chaque référence", "Tracer sa stratégie de recherche"],
-   "notions": [
-    ["Des références inventées", "Sans recherche, un assistant peut composer des références d'apparence parfaite : auteurs connus, revue réelle, année plausible, titre crédible, DOI qui ne mène nulle part ou vers un autre article. L'élégance d'une référence ne dit rien de son existence. Aucune n'entre dans un manuscrit sans contrôle."],
-    ["Vérifier en trois temps", "D'abord l'existence : DOI résolu sur doi.org ou notice trouvée dans une base. Ensuite la concordance : auteurs, titre, revue, année. Enfin le contenu : l'article dit-il bien ce qu'on lui fait dire ? La dernière étape est la plus souvent sautée et la plus utile."],
-    ["Utiliser l'IA pour chercher", "L'assistant sert bien à préparer la recherche. Exemple : « Sur ma question {question}, propose des mots-clés en français et en anglais, des synonymes et deux équations de recherche avec opérateurs booléens. » Vous lancez ensuite les équations dans vos bases, où les notices sont réelles."],
-    ["Statut et corrections", "Vérifiez si le texte est une prépublication non évaluée ou un article publié, et s'il a fait l'objet d'une correction ou d'une rétractation, signalée en principe sur sa page. L'assistant peut l'ignorer, surtout si la rétractation est récente."],
-    ["Tracer la recherche", "Notez la date, les bases interrogées, les équations, les filtres et le nombre de résultats. Un assistant avec recherche web ne garantit ni l'exhaustivité ni la même liste d'une fois sur l'autre. Pour une revue systématique, la méthode reste la vôtre et celle du documentaliste."]
+   "obj": [
+    "Mener une recherche bibliographique avec la recherche web activée",
+    "Vérifier l'existence et le contenu de chaque référence",
+    "Tracer sa stratégie de recherche"
    ],
-   "res": [["hal", "HAL : notices et textes en accès ouvert pour contrôler une référence."], ["espacenet", "Espacenet : brevets publiés, une source à ne pas oublier dans un état de l'art."], ["gemsrc", "Google : ouvrir les sources d'une réponse et la vérifier."]],
+   "notions": [
+    [
+     "Des références inventées",
+     "Sans recherche, un assistant peut composer des références d'apparence parfaite : auteurs connus, revue réelle, année plausible, titre crédible, DOI qui ne mène nulle part ou vers un autre article. L'élégance d'une référence ne dit rien de son existence. Aucune n'entre dans un manuscrit sans contrôle."
+    ],
+    [
+     "Vérifier en trois temps",
+     "D'abord l'existence : DOI résolu sur doi.org ou notice trouvée dans une base. Ensuite la concordance : auteurs, titre, revue, année. Enfin le contenu : l'article dit-il bien ce qu'on lui fait dire ? La dernière étape est la plus souvent sautée et la plus utile."
+    ],
+    [
+     "Utiliser l'IA pour chercher",
+     "L'assistant sert bien à préparer la recherche. Exemple : « Sur ma question {question}, propose des mots-clés en français et en anglais, des synonymes et deux équations de recherche avec opérateurs booléens. » Vous lancez ensuite les équations dans vos bases, où les notices sont réelles."
+    ],
+    [
+     "Statut et corrections",
+     "Vérifiez si le texte est une prépublication non évaluée ou un article publié, et s'il a fait l'objet d'une correction ou d'une rétractation, signalée en principe sur sa page. L'assistant peut l'ignorer, surtout si la rétractation est récente."
+    ],
+    [
+     "Tracer la recherche",
+     "Notez la date, les bases interrogées, les équations, les filtres et le nombre de résultats. Un assistant avec recherche web ne garantit ni l'exhaustivité ni la même liste d'une fois sur l'autre. Pour une revue systématique, la méthode reste la vôtre et celle du documentaliste."
+    ]
+   ],
+   "res": [
+    [
+     "hal",
+     "HAL : notices et textes en accès ouvert pour contrôler une référence."
+    ],
+    [
+     "espacenet",
+     "Espacenet : brevets publiés, une source à ne pas oublier dans un état de l'art."
+    ],
+    [
+     "gemsrc",
+     "Google : ouvrir les sources d'une réponse et la vérifier."
+    ]
+   ],
    "ex": [
-    {"t": "Demandez sans recherche web cinq références sur un sujet étroit de votre domaine, puis contrôlez-les une par une.", "c": "Chacune est classée : exacte, inexacte ou introuvable."},
-    {"t": "Faites construire deux équations de recherche, lancez-les dans une base et comparez les résultats.", "c": "Les équations, la base, la date et le nombre de résultats sont notés."},
-    {"t": "Facultatif : choisissez une affirmation d'une référence vérifiée et retrouvez le passage qui la soutient.", "c": "Le passage est recopié avec sa page, ou l'affirmation est abandonnée.", "opt": true}
+    {
+     "t": "Demandez sans recherche web cinq références sur un sujet étroit de votre domaine, puis contrôlez-les une par une.",
+     "c": "Chacune est classée : exacte, inexacte ou introuvable."
+    },
+    {
+     "t": "Faites construire deux équations de recherche, lancez-les dans une base et comparez les résultats.",
+     "c": "Les équations, la base, la date et le nombre de résultats sont notés."
+    },
+    {
+     "t": "Facultatif : choisissez une affirmation d'une référence vérifiée et retrouvez le passage qui la soutient.",
+     "c": "Le passage est recopié avec sa page, ou l'affirmation est abandonnée.",
+     "opt": true
+    }
    ],
    "quiz": [
-    {"q": "Une référence cite des auteurs connus dans une revue réelle. Est-ce une garantie ?", "o": ["Oui, si l'année est récente", "Oui, si le DOI a le bon format", "Non, sauf si l'assistant la confirme deux fois de suite", "Non, il faut la retrouver et l'ouvrir"], "a": 3, "e": "Une référence inventée emprunte justement des noms et des revues réels."},
-    {"q": "Le DOI fourni mène à un article sur un autre sujet. Que faire ?", "o": ["Corriger seulement le DOI à la main", "Écarter la référence tant qu'elle n'est pas retrouvée", "La garder en citant le titre sans DOI", "Demander à l'assistant un autre DOI et le recopier tel qu'il le donne"], "a": 1, "e": "Un DOI discordant est un signe fréquent de référence composée."},
-    {"q": "Quel usage de l'assistant est le plus sûr pour une bibliographie ?", "o": ["Lui faire rédiger la liste finale des références", "Lui demander le nombre exact d'articles existants", "Lui faire proposer des mots-clés et des équations", "Lui confier le choix des articles à citer"], "a": 2, "e": "Les équations se testent dans des bases où les notices sont réelles."},
-    {"q": "La référence existe et ses métadonnées sont justes. Que reste-t-il à faire ?", "o": ["Lire si elle soutient l'affirmation citée", "Rien, elle peut être citée", "Vérifier qu'elle est en anglais", "Compter combien de fois elle est citée ailleurs"], "a": 0, "e": "Une référence réelle peut dire autre chose, voire le contraire."},
-    {"q": "Que noter pour qu'une recherche reste traçable ?", "o": ["Le nom de l'assistant et rien de plus", "Les seuls articles retenus au final", "Bases, équations, date, filtres et résultats", "La première réponse obtenue, copiée en entier"], "a": 2, "e": "Avec ces éléments, un collègue peut refaire la recherche."}
+    {
+     "q": "Une référence cite des auteurs connus dans une revue réelle. Est-ce une garantie ?",
+     "o": [
+      "Oui, si l'année de publication est récente",
+      "Oui, si le DOI a le bon format",
+      "Non, sauf si l'assistant la confirme une seconde fois",
+      "Non, il faut la retrouver et l'ouvrir"
+     ],
+     "a": 3,
+     "e": "Une référence inventée emprunte justement des noms et des revues réels."
+    },
+    {
+     "q": "Le DOI fourni mène à un article sur un autre sujet. Que faire ?",
+     "o": [
+      "Corriger le DOI à la main",
+      "Écarter la référence tant qu'elle n'est pas retrouvée",
+      "La garder en citant le titre et la revue, sans indiquer de DOI",
+      "Demander à l'assistant un autre DOI et le recopier dans la liste"
+     ],
+     "a": 1,
+     "e": "Un DOI discordant est un signe fréquent de référence composée."
+    },
+    {
+     "q": "Quel usage de l'assistant est le plus sûr pour une bibliographie ?",
+     "o": [
+      "Lui faire rédiger la liste finale des références",
+      "Lui demander le nombre exact d'articles existants",
+      "Lui faire proposer des mots-clés et des équations",
+      "Lui confier le choix des articles à citer"
+     ],
+     "a": 2,
+     "e": "Les équations se testent dans des bases où les notices sont réelles."
+    },
+    {
+     "q": "La référence existe et ses métadonnées sont justes. Que reste-t-il à faire ?",
+     "o": [
+      "Lire si elle soutient bien ce que vous lui faites dire",
+      "Rien, elle peut être citée",
+      "Vérifier qu'elle est rédigée en anglais",
+      "Regarder combien de fois d'autres travaux l'ont citée"
+     ],
+     "a": 0,
+     "e": "Une référence réelle peut dire autre chose, voire le contraire."
+    },
+    {
+     "q": "Que noter pour qu'une recherche reste traçable ?",
+     "o": [
+      "Le nom de l'assistant et rien de plus",
+      "Les seuls articles retenus au final",
+      "Bases, équations, date, filtres et résultats",
+      "La première réponse obtenue, copiée en entier"
+     ],
+     "a": 2,
+     "e": "Avec ces éléments, un collègue peut refaire la recherche."
+    }
    ],
    "drills": [
-    {"type": "tf", "q": "Avec la recherche web activée, les références fournies n'ont plus besoin d'être contrôlées.", "a": false, "e": "Le lien peut exister et ne pas dire ce qui lui est attribué."},
-    {"type": "cloze", "q": "Un article retiré par la revue après publication est dit ___.", "o": ["rétracté", "embargué", "prépublié"], "a": 0, "e": "La mention figure en principe sur la page de l'article."},
-    {"type": "order", "q": "Remettez dans l'ordre le contrôle d'une référence.", "items": ["Retrouver la notice ou résoudre le DOI", "Comparer auteurs, titre et année", "Lire le passage concerné", "Ajouter à la bibliographie"], "e": "On n'ajoute qu'après avoir lu."},
-    {"type": "match", "q": "Associez chaque constat à la bonne réaction.", "pairs": [["DOI introuvable", "Écarter et chercher la notice"], ["Prépublication", "Signaler l'absence d'évaluation"], ["Correction publiée", "Citer en tenant compte du correctif"]], "e": "Le statut d'un texte change la façon de le citer."},
-    {"type": "tf", "q": "Une équation de recherche proposée par l'assistant doit être testée et ajustée dans la base.", "a": true, "e": "La syntaxe et les champs varient d'une base à l'autre."},
-    {"type": "spot", "q": "Touchez le passage à corriger.", "ctx": "Vérification faite : l'article existe, c'est une prépublication non évaluée portant sur une simulation numérique, sans essai expérimental.", "seg": ["Ce travail est disponible sous forme de prépublication.", "Il n'a pas encore été évalué par les pairs.", "Il repose sur une simulation numérique.", "Les essais en laboratoire qu'il rapporte confirment le modèle."], "a": 3, "e": "Aucun essai expérimental n'existe dans ce texte."}
+    {
+     "type": "tf",
+     "q": "Avec la recherche web activée, les références fournies n'ont plus besoin d'être contrôlées.",
+     "a": false,
+     "e": "Le lien peut exister et ne pas dire ce qui lui est attribué."
+    },
+    {
+     "type": "cloze",
+     "q": "Un article retiré par la revue après publication est dit ___.",
+     "o": [
+      "rétracté",
+      "embargué",
+      "prépublié"
+     ],
+     "a": 0,
+     "e": "La mention figure en principe sur la page de l'article."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre le contrôle d'une référence.",
+     "items": [
+      "Retrouver la notice ou résoudre le DOI",
+      "Comparer auteurs, titre et année",
+      "Lire le passage concerné",
+      "Ajouter à la bibliographie"
+     ],
+     "e": "On n'ajoute qu'après avoir lu."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque constat à la bonne réaction.",
+     "pairs": [
+      [
+       "DOI introuvable",
+       "Écarter et chercher la notice"
+      ],
+      [
+       "Prépublication",
+       "Signaler l'absence d'évaluation"
+      ],
+      [
+       "Correction publiée",
+       "Citer en tenant compte du correctif"
+      ]
+     ],
+     "e": "Le statut d'un texte change la façon de le citer."
+    },
+    {
+     "type": "tf",
+     "q": "Une équation de recherche proposée par l'assistant doit être testée et ajustée dans la base.",
+     "a": true,
+     "e": "La syntaxe et les champs varient d'une base à l'autre."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à corriger.",
+     "ctx": "Vérification faite : l'article existe, c'est une prépublication non évaluée portant sur une simulation numérique, sans essai expérimental.",
+     "seg": [
+      "Ce travail est disponible sous forme de prépublication.",
+      "Il n'a pas encore été évalué par les pairs.",
+      "Il repose sur une simulation numérique.",
+      "Les essais en laboratoire qu'il rapporte confirment le modèle."
+     ],
+     "a": 3,
+     "e": "Aucun essai expérimental n'existe dans ce texte."
+    }
    ]
   },
   {
    "titre": "Posters, exposés et relecture de dossier",
    "duree": "45 min",
    "cadre": 1,
-   "obj": ["Construire le plan d'un poster ou d'un exposé à partir d'un travail publié", "Faire relire un dossier selon des critères donnés", "Préparer les questions de l'auditoire"],
-   "notions": [
-    ["Un message par poster", "Donnez le travail publié, le public, le format et la phrase que le visiteur doit retenir. Demandez une structure courte : titre qui dit le résultat, question, méthode en schéma, deux figures, conclusion, limites. L'assistant tend à tout garder ; imposez un nombre de mots par bloc."],
-    ["Plan d'exposé minuté", "Précisez la durée, le temps de questions et le niveau de l'auditoire. Exemple : « Exposé de 12 minutes devant des biologistes non spécialistes : propose un plan diapositive par diapositive avec la durée de chacune, le total ne dépassant pas 12 minutes. » Additionnez vous-même les durées."],
-    ["Figures et chiffres", "Gardez vos figures d'origine, produites par vos scripts ou vos logiciels d'analyse. Un assistant peut suggérer un type de graphique ou une légende plus claire ; il ne doit ni recréer des données ni retoucher une image expérimentale. Vérifiez chaque valeur reportée sur les diapositives."],
-    ["Relire un dossier", "Donnez la grille du financeur et demandez, critère par critère, où le dossier répond, où il est faible et ce qui manque, avec le passage cité. Travaillez sur une version fictive ou avec un outil validé : un projet non déposé contient des idées non publiées."],
-    ["Préparer les questions", "Demandez les cinq questions les plus gênantes qu'un évaluateur ou un auditeur du domaine pourrait poser, puis une réponse courte pour chacune à partir de vos seuls éléments. Là où vous n'avez pas de réponse, dites-le : c'est une limite à annoncer, pas à maquiller."]
+   "obj": [
+    "Construire le plan d'un poster ou d'un exposé à partir d'un travail publié",
+    "Faire relire un dossier selon des critères donnés",
+    "Préparer les questions de l'auditoire"
    ],
-   "res": [["skfluency", "Cours AI Fluency : évaluer la production de l'assistant avec ses propres critères."], ["gemprompt", "Google : guide de rédaction des demandes à Gemini (en anglais)."]],
+   "notions": [
+    [
+     "Un message par poster",
+     "Donnez le travail publié, le public, le format et la phrase que le visiteur doit retenir. Demandez une structure courte : titre qui dit le résultat, question, méthode en schéma, deux figures, conclusion, limites. L'assistant tend à tout garder ; imposez un nombre de mots par bloc."
+    ],
+    [
+     "Plan d'exposé minuté",
+     "Précisez la durée, le temps de questions et le niveau de l'auditoire. Exemple : « Exposé de 12 minutes devant des biologistes non spécialistes : propose un plan diapositive par diapositive avec la durée de chacune, le total ne dépassant pas 12 minutes. » Additionnez vous-même les durées."
+    ],
+    [
+     "Figures et chiffres",
+     "Gardez vos figures d'origine, produites par vos scripts ou vos logiciels d'analyse. Un assistant peut suggérer un type de graphique ou une légende plus claire ; il ne doit ni recréer des données ni retoucher une image expérimentale. Vérifiez chaque valeur reportée sur les diapositives."
+    ],
+    [
+     "Relire un dossier",
+     "Donnez la grille du financeur et demandez, critère par critère, où le dossier répond, où il est faible et ce qui manque, avec le passage cité. Travaillez sur une version fictive ou avec un outil validé : un projet non déposé contient des idées non publiées."
+    ],
+    [
+     "Préparer les questions",
+     "Demandez les cinq questions les plus gênantes qu'un évaluateur ou un auditeur du domaine pourrait poser, puis une réponse courte pour chacune à partir de vos seuls éléments. Là où vous n'avez pas de réponse, dites-le : c'est une limite à annoncer, pas à maquiller."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Cours AI Fluency : évaluer la production de l'assistant avec ses propres critères."
+    ],
+    [
+     "gemprompt",
+     "Google : guide de rédaction des demandes à Gemini (en anglais)."
+    ]
+   ],
    "ex": [
-    {"t": "Faites construire le plan d'un exposé de 12 minutes à partir d'un article publié, avec la durée de chaque diapositive.", "c": "Le total recalculé ne dépasse pas 12 minutes et chaque titre énonce un message."},
-    {"t": "Faites relire un résumé de projet fictif avec une grille de trois critères inventés.", "c": "Chaque remarque renvoie à un passage que vous avez retrouvé."},
-    {"t": "Facultatif : demandez cinq questions difficiles sur votre exposé et répondez-y par écrit.", "c": "Les questions sans réponse sont marquées comme des limites.", "opt": true}
+    {
+     "t": "Faites construire le plan d'un exposé de 12 minutes à partir d'un article publié, avec la durée de chaque diapositive.",
+     "c": "Le total recalculé ne dépasse pas 12 minutes et chaque titre énonce un message."
+    },
+    {
+     "t": "Faites relire un résumé de projet fictif avec une grille de trois critères inventés.",
+     "c": "Chaque remarque renvoie à un passage que vous avez retrouvé."
+    },
+    {
+     "t": "Facultatif : demandez cinq questions difficiles sur votre exposé et répondez-y par écrit.",
+     "c": "Les questions sans réponse sont marquées comme des limites.",
+     "opt": true
+    }
    ],
    "quiz": [
-    {"q": "Que demander pour un poster qui se lit en deux minutes ?", "o": ["Un message principal et un nombre de mots par bloc", "Reprendre tout l'article en petits caractères", "Ajouter toutes les figures supplémentaires", "Une introduction détaillée sur l'histoire du domaine"], "a": 0, "e": "La limite de mots force le choix que le visiteur ne fera pas à votre place."},
-    {"q": "Une figure de votre article paraît peu lisible. Que demander à l'assistant ?", "o": ["De la régénérer comme image à partir de sa description", "D'estimer les points manquants pour lisser la courbe", "Des conseils de présentation à appliquer dans votre logiciel", "De retoucher le contraste et les couleurs de la photo d'origine du marquage"], "a": 2, "e": "Les données et les images expérimentales ne se recréent pas."},
-    {"q": "Comment obtenir une relecture utile d'un dossier fictif ?", "o": ["Demander si le dossier est bon", "Donner la grille et exiger le passage par critère", "Demander de tout réécrire dans un style plus convaincant", "Demander une note sur 20 sans explication"], "a": 1, "e": "Une grille et des passages cités donnent des remarques que vous pouvez vérifier."},
-    {"q": "Le plan minuté totalise 16 minutes pour un créneau de 12. Que faire ?", "o": ["Réduire la taille des caractères sur chaque diapositive", "Parler plus vite le jour de l'exposé", "Faire confiance au total affiché par l'assistant", "Additionner soi-même et faire retirer des diapositives"], "a": 3, "e": "Le total annoncé peut être faux ; on le recalcule et on coupe."},
-    {"q": "Une question gênante proposée n'a pas de réponse dans vos données. Que faire ?", "o": ["L'annoncer comme une limite ou une suite prévue", "Demander à l'assistant une réponse convaincante", "Retirer le sujet de l'exposé sans le dire", "Citer un article trouvé de mémoire par l'assistant"], "a": 0, "e": "Une limite reconnue résiste mieux qu'une réponse improvisée."}
+    {
+     "q": "Que demander pour un poster qui se lit en deux minutes ?",
+     "o": [
+      "Un message principal et un nombre de mots par bloc",
+      "Une reprise de tout l'article en petits caractères",
+      "Toutes les figures, y compris les supplémentaires",
+      "Une introduction détaillée sur l'histoire du domaine depuis ses débuts"
+     ],
+     "a": 0,
+     "e": "La limite de mots force le choix que le visiteur ne fera pas à votre place."
+    },
+    {
+     "q": "Une figure de votre article paraît peu lisible. Que demander à l'assistant ?",
+     "o": [
+      "De la régénérer comme une image à partir de la description que vous en faites",
+      "D'estimer les points manquants pour lisser la courbe",
+      "Des conseils à appliquer dans votre logiciel",
+      "De retoucher le contraste de la photo d'origine du marquage"
+     ],
+     "a": 2,
+     "e": "Les données et les images expérimentales ne se recréent pas."
+    },
+    {
+     "q": "Comment obtenir une relecture utile d'un dossier fictif ?",
+     "o": [
+      "Demander si le dossier est bon",
+      "Donner la grille et exiger le passage par critère",
+      "Demander de tout réécrire dans un style plus convaincant",
+      "Demander une note sur 20 sans explication"
+     ],
+     "a": 1,
+     "e": "Une grille et des passages cités donnent des remarques que vous pouvez vérifier."
+    },
+    {
+     "q": "Le plan minuté totalise 16 minutes pour un créneau de 12. Que faire ?",
+     "o": [
+      "Réduire la taille des caractères",
+      "Parler plus vite le jour de l'exposé",
+      "Faire confiance au total que l'assistant affiche en bas du plan",
+      "Additionner soi-même et faire retirer des diapositives"
+     ],
+     "a": 3,
+     "e": "Le total annoncé peut être faux ; on le recalcule et on coupe."
+    },
+    {
+     "q": "Une question gênante proposée n'a pas de réponse dans vos données. Que faire ?",
+     "o": [
+      "L'annoncer comme une limite ou une suite prévue",
+      "Demander à l'assistant une réponse convaincante",
+      "Retirer le sujet de l'exposé sans le dire",
+      "Citer un article trouvé de mémoire par l'assistant"
+     ],
+     "a": 0,
+     "e": "Une limite reconnue résiste mieux qu'une réponse improvisée."
+    }
    ],
    "drills": [
-    {"type": "tf", "q": "Un assistant peut compléter un graphique en ajoutant des points vraisemblables.", "a": false, "e": "Ce serait fabriquer des données."},
-    {"type": "cloze", "q": "Un titre de diapositive efficace énonce le ___ plutôt que le thème.", "o": ["résultat", "chapitre", "numéro"], "a": 0, "e": "Le public retient la phrase affichée."},
-    {"type": "order", "q": "Remettez dans l'ordre la préparation d'un exposé.", "items": ["Fixer le message et la durée", "Obtenir un plan minuté", "Placer ses propres figures", "Répéter avec les questions difficiles"], "e": "La répétition suppose des diapositives prêtes."},
-    {"type": "match", "q": "Associez chaque besoin à la bonne demande.", "pairs": [["Poster trop dense", "Limite de mots par bloc"], ["Créneau court", "Durée par diapositive"], ["Dossier à relire", "Grille critère par critère"]], "e": "La demande dépend du défaut à corriger."},
-    {"type": "tf", "q": "Un projet non déposé mérite un outil validé avant d'être relu par un assistant.", "a": true, "e": "Il contient des idées et parfois des résultats non publiés."},
-    {"type": "spot", "q": "Touchez le passage à corriger avant de l'afficher.", "ctx": "Article publié : essais sur 3 échantillons, gain de rendement de 8 % par rapport au protocole habituel, à confirmer sur d'autres matériaux.", "seg": ["Nouveau protocole comparé au protocole habituel.", "Essais menés sur 3 échantillons.", "Rendement amélioré de 18 %.", "Résultat à confirmer sur d'autres matériaux."], "a": 2, "e": "L'article donne 8 % et non 18 %."}
+    {
+     "type": "tf",
+     "q": "Un assistant peut compléter un graphique en ajoutant des points vraisemblables.",
+     "a": false,
+     "e": "Ce serait fabriquer des données."
+    },
+    {
+     "type": "cloze",
+     "q": "Un titre de diapositive efficace énonce le ___ plutôt que le thème.",
+     "o": [
+      "résultat",
+      "chapitre",
+      "numéro"
+     ],
+     "a": 0,
+     "e": "Le public retient la phrase affichée."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'un exposé.",
+     "items": [
+      "Fixer le message et la durée",
+      "Obtenir un plan minuté",
+      "Placer ses propres figures",
+      "Répéter avec les questions difficiles"
+     ],
+     "e": "La répétition suppose des diapositives prêtes."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque besoin à la bonne demande.",
+     "pairs": [
+      [
+       "Poster trop dense",
+       "Limite de mots par bloc"
+      ],
+      [
+       "Créneau court",
+       "Durée par diapositive"
+      ],
+      [
+       "Dossier à relire",
+       "Grille critère par critère"
+      ]
+     ],
+     "e": "La demande dépend du défaut à corriger."
+    },
+    {
+     "type": "tf",
+     "q": "Un projet non déposé mérite un outil validé avant d'être relu par un assistant.",
+     "a": true,
+     "e": "Il contient des idées et parfois des résultats non publiés."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à corriger avant de l'afficher.",
+     "ctx": "Article publié : essais sur 3 échantillons, gain de rendement de 8 % par rapport au protocole habituel, à confirmer sur d'autres matériaux.",
+     "seg": [
+      "Le nouveau protocole améliore le rendement de 18 %.",
+      "La comparaison porte sur le protocole habituel.",
+      "Les essais ont été menés sur 3 échantillons.",
+      "Le résultat reste à confirmer sur d'autres matériaux."
+     ],
+     "a": 0,
+     "e": "L'article donne 8 % et non 18 %."
+    }
    ]
   }
  ],
@@ -154,42 +780,307 @@
   "titre": "Une communication à rendre avant la fin de journée",
   "intro": "Vous êtes en thèse. Le résumé d'une communication de congrès est attendu ce soir. Il s'appuie sur un article publié de l'équipe et sur des essais récents pas encore publiés. L'assistant dont vous disposez est un outil grand public, non validé par l'établissement.",
   "scenes": [
-   {"t": "Votre carnet contient les essais de la semaine, nettement plus prometteurs que ceux de l'article. Vous aimeriez un résumé qui les mette en valeur, et l'assistant grand public est déjà ouvert sur votre écran.", "q": "Que donnez-vous à l'assistant ?", "c": [
-    {"t": "Le carnet entier, pour un texte plus précis", "p": 0, "r": "Des résultats non publiés, peut-être brevetables, sortent du laboratoire. La précision gagnée ne vaut pas ce risque."},
-    {"t": "Le seul article publié, le reste se décidant avec l'équipe", "p": 2, "r": "L'assistant travaille sur du public. Un résumé de congrès est lui-même une divulgation : les essais récents n'y entrent qu'après accord de la direction et, s'ils sont brevetables, avis du service de valorisation."},
-    {"t": "Les essais en masquant le nom des molécules", "p": 0, "r": "Masquer des noms ne protège ni la méthode ni les valeurs, qui font justement l'intérêt du travail."}
-   ]},
-   {"t": "Un premier brouillon arrive. Il affirme que la méthode « permet de traiter » la maladie, alors que l'article publié par votre équipe décrit seulement un effet observé sur des cultures cellulaires au laboratoire.", "q": "Que faites-vous ?", "c": [
-    {"t": "Vous gardez la formule, plus accrocheuse pour le comité", "p": 0, "r": "Le comité ou la salle relèvera l'excès, et le résumé restera en ligne sous votre nom."},
-    {"t": "Vous ajoutez « peut-être » devant « permet »", "p": 1, "r": "La prudence est là, mais le lecteur ne sait toujours pas qu'il s'agit de cellules en culture."},
-    {"t": "Vous demandez « effet observé sur cultures cellulaires » et relisez chaque verbe", "p": 2, "r": "Le modèle étudié est nommé et le degré de certitude correspond à l'article."}
-   ]},
-   {"t": "Pour étayer l'introduction, l'assistant propose trois références avec auteurs, revues et années. Les titres semblent convenir parfaitement à votre propos, mais aucune de ces références ne figure dans votre bibliothèque ni dans celle de l'équipe.", "q": "Comment les traitez-vous ?", "c": [
-    {"t": "Vous cherchez chaque notice et lisez le passage utile", "p": 2, "r": "Deux existent et conviennent, la troisième est introuvable : elle disparaît du texte."},
-    {"t": "Vous gardez les trois, les auteurs vous sont familiers", "p": 0, "r": "Des noms connus ne prouvent rien ; une référence inventée dans un résumé publié abîme votre crédibilité."},
-    {"t": "Vous vérifiez les DOI sans ouvrir les articles", "p": 1, "r": "Vous écartez les références fantômes, pas celles qui disent autre chose que ce que vous écrivez."}
-   ]},
-   {"t": "Le formulaire du congrès demande de déclarer tout recours à l'IA dans la rédaction du résumé. Au détour d'un couloir, votre codirection de thèse vous glisse que « tout le monde s'en sert » et que ce n'est pas la peine.", "q": "Que faites-vous ?", "c": [
-    {"t": "Vous ne déclarez rien, l'aide était limitée", "p": 0, "r": "La règle du congrès s'applique quel que soit le volume de l'aide ; l'omission peut se retourner contre vous."},
-    {"t": "Vous remplissez la déclaration en décrivant l'usage réel", "p": 2, "r": "Une phrase suffit souvent : aide à la mise en forme à partir d'un article publié, contenu vérifié par les auteurs."},
-    {"t": "Vous demandez à l'assistant si la déclaration est obligatoire", "p": 0, "r": "Il ne connaît pas avec certitude la règle en vigueur ; elle se lit sur le site du congrès."}
-   ]},
-   {"t": "Le texte vous paraît prêt et tient dans la limite demandée. Il reste une heure avant l'échéance du dépôt en ligne, et aucun des co-auteurs de la communication n'a encore vu cette version.", "q": "Que faites-vous ?", "c": [
-    {"t": "Vous déposez, les co-auteurs liront en ligne", "p": 0, "r": "Chaque co-auteur répond du contenu et doit l'avoir accepté avant le dépôt."},
-    {"t": "Vous envoyez le texte aux co-auteurs et attendez leur accord", "p": 2, "r": "Ils repèrent ce que l'assistant et vous avez manqué, et le dépôt engage tout le monde en connaissance de cause."},
-    {"t": "Vous prévenez seulement votre direction de thèse", "p": 1, "r": "C'est utile, mais les autres signataires n'ont toujours pas donné leur accord."}
-   ]}
+   {
+    "t": "Votre carnet contient les essais de la semaine, nettement plus prometteurs que ceux de l'article. Vous aimeriez un résumé qui les mette en valeur, et l'assistant grand public est déjà ouvert sur votre écran.",
+    "q": "Que donnez-vous à l'assistant ?",
+    "c": [
+     {
+      "t": "Le carnet entier, pour un texte plus précis",
+      "p": 0,
+      "r": "Des résultats non publiés, peut-être brevetables, sortent du laboratoire. La précision gagnée ne vaut pas ce risque."
+     },
+     {
+      "t": "Le seul article publié, le reste se décidant avec l'équipe",
+      "p": 2,
+      "r": "L'assistant travaille sur du public. Un résumé de congrès est lui-même une divulgation : les essais récents n'y entrent qu'après accord de la direction et, s'ils sont brevetables, avis du service de valorisation."
+     },
+     {
+      "t": "Les essais en masquant le nom des molécules",
+      "p": 0,
+      "r": "Masquer des noms ne protège ni la méthode ni les valeurs, qui font justement l'intérêt du travail."
+     }
+    ]
+   },
+   {
+    "t": "Un premier brouillon arrive. Il affirme que la méthode « permet de traiter » la maladie, alors que l'article publié par votre équipe décrit seulement un effet observé sur des cultures cellulaires au laboratoire.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous gardez la formule, plus accrocheuse pour le comité",
+      "p": 0,
+      "r": "Le comité ou la salle relèvera l'excès, et le résumé restera en ligne sous votre nom."
+     },
+     {
+      "t": "Vous ajoutez « peut-être » devant « permet »",
+      "p": 1,
+      "r": "La prudence est là, mais le lecteur ne sait toujours pas qu'il s'agit de cellules en culture."
+     },
+     {
+      "t": "Vous demandez « effet observé sur cultures cellulaires » et relisez chaque verbe",
+      "p": 2,
+      "r": "Le modèle étudié est nommé et le degré de certitude correspond à l'article."
+     }
+    ]
+   },
+   {
+    "t": "Pour étayer l'introduction, l'assistant propose trois références avec auteurs, revues et années. Les titres semblent convenir parfaitement à votre propos, mais aucune de ces références ne figure dans votre bibliothèque ni dans celle de l'équipe.",
+    "q": "Comment les traitez-vous ?",
+    "c": [
+     {
+      "t": "Vous cherchez chaque notice et lisez le passage utile",
+      "p": 2,
+      "r": "Deux existent et conviennent, la troisième est introuvable : elle disparaît du texte."
+     },
+     {
+      "t": "Vous gardez les trois, les auteurs vous sont familiers",
+      "p": 0,
+      "r": "Des noms connus ne prouvent rien ; une référence inventée dans un résumé publié abîme votre crédibilité."
+     },
+     {
+      "t": "Vous vérifiez les DOI sans ouvrir les articles",
+      "p": 1,
+      "r": "Vous écartez les références fantômes, pas celles qui disent autre chose que ce que vous écrivez."
+     }
+    ]
+   },
+   {
+    "t": "Le formulaire du congrès demande de déclarer tout recours à l'IA dans la rédaction du résumé. Au détour d'un couloir, votre codirection de thèse vous glisse que « tout le monde s'en sert » et que ce n'est pas la peine.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous ne déclarez rien, l'aide était limitée",
+      "p": 0,
+      "r": "La règle du congrès s'applique quel que soit le volume de l'aide ; l'omission peut se retourner contre vous."
+     },
+     {
+      "t": "Vous remplissez la déclaration en décrivant l'usage réel",
+      "p": 2,
+      "r": "Une phrase suffit souvent : aide à la mise en forme à partir d'un article publié, contenu vérifié par les auteurs."
+     },
+     {
+      "t": "Vous demandez à l'assistant si la déclaration est obligatoire",
+      "p": 0,
+      "r": "Il ne connaît pas avec certitude la règle en vigueur ; elle se lit sur le site du congrès."
+     }
+    ]
+   },
+   {
+    "t": "Le texte vous paraît prêt et tient dans la limite demandée. Il reste une heure avant l'échéance du dépôt en ligne, et aucun des co-auteurs de la communication n'a encore vu cette version.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Vous déposez, les co-auteurs liront en ligne",
+      "p": 0,
+      "r": "Chaque co-auteur répond du contenu et doit l'avoir accepté avant le dépôt."
+     },
+     {
+      "t": "Vous envoyez le texte aux co-auteurs et attendez leur accord",
+      "p": 2,
+      "r": "Ils repèrent ce que l'assistant et vous avez manqué, et le dépôt engage tout le monde en connaissance de cause."
+     },
+     {
+      "t": "Vous prévenez seulement votre direction de thèse",
+      "p": 1,
+      "r": "C'est utile, mais les autres signataires n'ont toujours pas donné leur accord."
+     }
+    ]
+   }
   ],
   "bilan": "L'assistant aide à formuler à partir de textes publics. La protection des résultats inédits, l'exactitude des références, la déclaration d'usage et l'accord des co-auteurs restent votre affaire."
  },
  "consignes": [
-  {"t": "Courriel à une plateforme", "u": "Pour demander un créneau, un service ou un conseil technique.", "cadre": 1, "p": "Je travaille dans un laboratoire et j'écris à une plateforme ou à un service technique. À partir des notes suivantes : {notes en vrac}, rédige un courriel de {longueur} mots au plus adressé à {fonction du destinataire}. Donne un objet précis, les contraintes techniques utiles et une question finale claire. N'ajoute aucune date, quantité ou contrainte absente des notes. Liste à part les informations qui te semblent manquer.", "v": "Aucune date ni contrainte n'a été ajoutée à vos notes."},
-  {"t": "Vulgariser un résumé publié", "u": "Pour une fête de la science, un site de laboratoire ou un financeur.", "cadre": 1, "p": "Voici le résumé d'un article publié : {résumé}. Réécris-le pour {public visé} en {nombre de mots} mots au plus. Explique chaque terme technique conservé. Garde le modèle ou la population étudiée, le degré de certitude et les limites : n'écris pas « permet » là où l'original dit « suggère ». Termine par la liste des simplifications que tu as faites, pour que je les contrôle.", "v": "Comparez les verbes et les réserves avec le résumé d'origine."},
-  {"t": "Fiche de lecture avec citations", "u": "Pour extraire ce qui compte d'un article publié que vous joignez.", "cadre": 2, "p": "Lis l'article publié joint. Ma question de recherche est : {question}. Je travaille en {discipline}. Remplis un tableau avec les rubriques objectif, modèle ou échantillon, effectif, témoin, critère mesuré, résultat principal, limites reconnues. Pour chaque ligne, donne le passage exact entre guillemets et sa page. Écris « non précisé » si l'article ne le dit pas. Sépare ensuite ce que les auteurs affirment de ton interprétation, et dis en quoi l'article répond ou non à ma question.", "v": "Retrouvez chaque citation dans le PDF et contrôlez les valeurs tirées des figures."},
-  {"t": "Comparer plusieurs articles", "u": "Pour préparer une revue de littérature ou le choix d'un protocole.", "cadre": 2, "p": "Compare les articles publiés joints sur le sujet suivant : {sujet}. Fais un tableau avec une ligne par article et les colonnes {colonnes}. Cite le passage et la page pour chaque résultat. Signale les unités ou conditions différentes sans convertir en silence, et montre tout calcul. Écris « non précisé » quand l'information manque. Conclus par les points d'accord, les désaccords et ce qui rend les résultats peu comparables.", "v": "Contrôlez les passages cités et les unités avant d'en tirer une conclusion."},
-  {"t": "Préparer une recherche bibliographique", "u": "Au début d'un sujet, avant d'interroger les bases.", "cadre": 1, "p": "Aide-moi à préparer une recherche bibliographique sur : {question de recherche}. Domaine : {discipline}. Propose les concepts à croiser, les mots-clés et synonymes en français et en anglais, puis deux équations avec opérateurs booléens, l'une large et l'autre resserrée, adaptables à {base de données}. N'invente et ne cite aucune référence : je lancerai moi-même les équations. Indique les termes ambigus qui risquent d'apporter du bruit.", "v": "Testez les équations dans la base et notez le nombre de résultats."},
-  {"t": "Plan d'exposé minuté", "u": "Pour un séminaire ou un congrès, à partir d'un travail publié.", "cadre": 1, "p": "À partir de ce travail publié : {texte}, propose le plan d'un exposé de {durée en minutes} minutes devant {auditoire}. Une ligne par diapositive : titre qui énonce le message, contenu, figure à placer parmi les miennes, durée. La somme des durées ne dépasse pas le temps prévu. N'ajoute aucun résultat, chiffre ou référence absent du texte. Signale les passages difficiles pour cet auditoire.", "v": "Additionnez les durées et contrôlez chaque chiffre affiché."},
-  {"t": "Poster en blocs courts", "u": "Pour transformer un travail publié en poster lisible.", "cadre": 1, "p": "Transforme ce travail publié : {texte} en contenu de poster destiné à {public visé}. Blocs demandés : titre qui dit le résultat, question, méthode décrite comme un schéma en quatre étapes au plus, résultats, conclusion, limites. Pas plus de {mots par bloc} mots par bloc. Ne crée aucune donnée ni figure ; indique seulement où placer les miennes et quelle légende leur donner.", "v": "Vérifiez que le titre ne va pas plus loin que les résultats."},
-  {"t": "Relecture selon une grille", "u": "Pour tester un dossier fictif ou validé avant de le soumettre.", "cadre": 1, "p": "Tu relis un dossier de recherche comme un évaluateur exigeant mais juste. Texte : {texte fictif ou validé}. Grille d'évaluation : {critères}. Pour chaque critère, donne ce qui répond, ce qui est faible et ce qui manque, avec le passage concerné. Ne réécris pas le texte et ne donne pas de note globale. Termine par les trois questions les plus difficiles que poserait l'évaluateur.", "v": "Vérifiez que chaque remarque correspond à un passage réel du texte."}
- ]
+  {
+   "t": "Courriel à une plateforme",
+   "u": "Pour demander un créneau, un service ou un conseil technique. Outil non validé : sans résultat non publié, valeurs modifiées.",
+   "cadre": 1,
+   "p": "Je travaille dans un laboratoire et j'écris à une plateforme ou à un service technique. À partir des notes suivantes : {notes en vrac}, rédige un courriel de {longueur} mots au plus adressé à {fonction du destinataire}. Donne un objet précis, les contraintes techniques utiles et une question finale claire. N'ajoute aucune date, quantité ou contrainte absente des notes. Liste à part les informations qui te semblent manquer.",
+   "v": "Aucune date ni contrainte n'a été ajoutée à vos notes."
+  },
+  {
+   "t": "Vulgariser un résumé publié",
+   "u": "Pour une fête de la science, un site de laboratoire ou un financeur.",
+   "cadre": 1,
+   "p": "Voici le résumé d'un article publié : {résumé}. Réécris-le pour {public visé} en {nombre de mots} mots au plus. Explique chaque terme technique conservé. Garde le modèle ou la population étudiée, le degré de certitude et les limites : n'écris pas « permet » là où l'original dit « suggère ». Termine par la liste des simplifications que tu as faites, pour que je les contrôle.",
+   "v": "Comparez les verbes et les réserves avec le résumé d'origine."
+  },
+  {
+   "t": "Fiche de lecture avec citations",
+   "u": "Pour extraire ce qui compte d'un article publié que vous joignez.",
+   "cadre": 2,
+   "p": "Lis l'article publié joint. Ma question de recherche est : {question}. Je travaille en {discipline}. Remplis un tableau avec les rubriques objectif, modèle ou échantillon, effectif, témoin, critère mesuré, résultat principal, limites reconnues. Pour chaque ligne, donne le passage exact entre guillemets et sa page. Écris « non précisé » si l'article ne le dit pas. Sépare ensuite ce que les auteurs affirment de ton interprétation, et dis en quoi l'article répond ou non à ma question.",
+   "v": "Retrouvez chaque citation dans le PDF et contrôlez les valeurs tirées des figures."
+  },
+  {
+   "t": "Comparer plusieurs articles",
+   "u": "Pour préparer une revue de littérature ou le choix d'un protocole.",
+   "cadre": 2,
+   "p": "Compare les articles publiés joints sur le sujet suivant : {sujet}. Fais un tableau avec une ligne par article et les colonnes {colonnes}. Cite le passage et la page pour chaque résultat. Signale les unités ou conditions différentes sans convertir en silence, et montre tout calcul. Écris « non précisé » quand l'information manque. Conclus par les points d'accord, les désaccords et ce qui rend les résultats peu comparables.",
+   "v": "Contrôlez les passages cités et les unités avant d'en tirer une conclusion."
+  },
+  {
+   "t": "Préparer une recherche bibliographique",
+   "u": "Au début d'un sujet, avant d'interroger les bases.",
+   "cadre": 1,
+   "p": "Aide-moi à préparer une recherche bibliographique sur : {question de recherche}. Domaine : {discipline}. Propose les concepts à croiser, les mots-clés et synonymes en français et en anglais, puis deux équations avec opérateurs booléens, l'une large et l'autre resserrée, adaptables à {base de données}. N'invente et ne cite aucune référence : je lancerai moi-même les équations. Indique les termes ambigus qui risquent d'apporter du bruit.",
+   "v": "Testez les équations dans la base et notez le nombre de résultats."
+  },
+  {
+   "t": "Plan d'exposé minuté",
+   "u": "Pour un séminaire ou un congrès, à partir d'un travail publié.",
+   "cadre": 1,
+   "p": "À partir de ce travail publié : {texte}, propose le plan d'un exposé de {durée en minutes} minutes devant {auditoire}. Une ligne par diapositive : titre qui énonce le message, contenu, figure à placer parmi les miennes, durée. La somme des durées ne dépasse pas le temps prévu. N'ajoute aucun résultat, chiffre ou référence absent du texte. Signale les passages difficiles pour cet auditoire.",
+   "v": "Additionnez les durées et contrôlez chaque chiffre affiché."
+  },
+  {
+   "t": "Poster en blocs courts",
+   "u": "Pour transformer un travail publié en poster lisible.",
+   "cadre": 1,
+   "p": "Transforme ce travail publié : {texte} en contenu de poster destiné à {public visé}. Blocs demandés : titre qui dit le résultat, question, méthode décrite comme un schéma en quatre étapes au plus, résultats, conclusion, limites. Pas plus de {mots par bloc} mots par bloc. Ne crée aucune donnée ni figure ; indique seulement où placer les miennes et quelle légende leur donner.",
+   "v": "Vérifiez que le titre ne va pas plus loin que les résultats."
+  },
+  {
+   "t": "Relecture selon une grille",
+   "u": "Pour tester un dossier avant de le soumettre, dans un outil validé ; sinon, sur un projet modifié ou fictif.",
+   "cadre": 1,
+   "p": "Tu relis un dossier de recherche comme un évaluateur exigeant mais juste. Texte : {texte du dossier}. Grille d'évaluation : {critères}. Pour chaque critère, donne ce qui répond, ce qui est faible et ce qui manque, avec le passage concerné. Ne réécris pas le texte et ne donne pas de note globale. Termine par les trois questions les plus difficiles que poserait l'évaluateur.",
+   "v": "Vérifiez que chaque remarque correspond à un passage réel du texte."
+  }
+ ],
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "Sans recherche, l'assistant attribue à un protocole de votre domaine une concentration précise, « établie par une étude de référence » avec auteurs et année. Que faire ?",
+    "o": [
+     "La reprendre : une référence aussi détaillée ne s'invente pas",
+     "Retrouver l'article et lire la valeur à la source",
+     "Demander à l'assistant s'il est certain du chiffre",
+     "L'essayer directement à la paillasse"
+    ],
+    "a": 1,
+    "e": "Référence et valeur peuvent être composées de toutes pièces ; seul l'article retrouvé les établit."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, comment vulgariser vos travaux et combien de citations compte un article que vous avez publié.",
+    "seg": [
+     "Commencez par la question que se pose votre lecteur.",
+     "Remplacez les termes techniques par des mots courants, en gardant les réserves.",
+     "Votre article compte aujourd'hui 47 citations.",
+     "Vérifiez ce nombre dans une base bibliographique."
+    ],
+    "a": 2,
+    "e": "Sans recherche web, un compte de citations « à jour » ne peut pas venir d'une consultation."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant le titre, les auteurs et l'année d'un article connu sur une méthode de votre discipline, puis cherchez la notice dans une base ou sur doi.org.",
+    "c": "La référence est classée exacte, inexacte ou introuvable, avec le lien consulté."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Résultats non publiés, données brutes d'expériences, séquences, formules, codes d'analyse en cours, manuscrits reçus pour évaluation, données de participants à une étude, conditions d'un contrat avec un partenaire : rien de cela ne se saisit dans un outil non validé par votre établissement."
+   ],
+   "notions.3": [
+    "L'invention avant dépôt",
+    "Vous pensez tenir une invention. La décrire à un assistant grand public, même pour reformuler trois phrases, peut être analysé comme une communication à un tiers et fragiliser le brevet. Parlez-en d'abord au service de valorisation, avant tout poster, exposé ou saisie."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez vous entraîner à faire résumer un compte rendu d'expérience non publié. Que coller dans un outil non validé ?",
+    "o": [
+     "Le compte rendu, sans les noms des manipulateurs",
+     "Le compte rendu, avec la consigne de ne rien retenir",
+     "Un compte rendu inventé, de même structure",
+     "Les seuls tableaux de résultats"
+    ],
+    "a": 2,
+    "e": "Un document inventé permet d'apprendre le geste sans exposer les résultats."
+   },
+   "quiz.3": {
+    "q": "La veille d'un congrès, vous voulez faire améliorer le résumé d'un procédé non déposé. Que faire ?",
+    "o": [
+     "Ne pas le saisir et contacter le service de valorisation avant toute diffusion",
+     "Le saisir en anglais uniquement",
+     "Le saisir puis supprimer la conversation",
+     "Retirer le nom des molécules seulement"
+    ],
+    "a": 0,
+    "e": "La saisie comme l'exposé peuvent compromettre la nouveauté : la question se règle avant."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Résumé d'un article publié",
+      "Peut servir à s'exercer"
+     ],
+     [
+      "Manuscrit à évaluer",
+      "Confidentiel, sauf autorisation de la revue"
+     ],
+     [
+      "Données de participants",
+      "Seulement dans un outil validé pour elles"
+     ]
+    ],
+    "e": "La règle suit la nature du document et les engagements pris."
+   },
+   "ex.1": {
+    "t": "Constituez cinq documents d'entraînement publics ou fictifs : un résumé publié, la page d'un appel, un courriel inventé à une plateforme, un protocole imaginaire, un tableau de mesures inventées.",
+    "c": "Cinq documents prêts, aucun issu de vos travaux non publiés."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme un évaluateur de projet en biologie » ou « comme un journaliste scientifique ») oriente le vocabulaire, les objections et le niveau de détail. Le rôle ne remplace pas le contexte : précisez toujours la discipline, le destinataire et ce que vous voulez obtenir."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Vulgarise ce résumé. » Solide : « Je prépare la page web du laboratoire. Réécris le résumé publié ci-dessous pour des lycéens, en 120 mots au plus, sans ajouter de résultat ni transformer une hypothèse en certitude. »"
+   ],
+   "quiz.0": {
+    "q": "Quelle demande sur un article publié joint est la plus exploitable ?",
+    "o": [
+     "« Que vaut cet article ? »",
+     "« Analyse en profondeur et avec rigueur tout ce que contient ce texte. »",
+     "« Tu es un expert mondial, fais au mieux. »",
+     "« Relève effectif et témoin, avec la page, en tableau. »"
+    ],
+    "a": 3,
+    "e": "La tâche, les éléments attendus et le format sont nommés."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je prépare la page web du laboratoire"
+     ],
+     [
+      "Tâche",
+      "Réécris le résumé publié"
+     ],
+     [
+      "Format",
+      "120 mots au plus"
+     ],
+     [
+      "Limite",
+      "Sans transformer une hypothèse en certitude"
+     ]
+    ],
+    "e": "Chaque élément répond à une question différente du lecteur."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Vulgarise ce résumé » suffit pour obtenir un texte adapté à des lycéens.",
+    "a": false,
+    "e": "Il manque le public, la longueur et la consigne de garder les réserves."
+   }
+  }
+ }
 }

@@ -17,7 +17,7 @@
    "notions": [
     [
      "Partir de ses notes",
-     "Donnez à l'assistant vos notes telles quelles, abréviations expliquées, puis la trame attendue : équipement, symptôme, constat, action, pièces remplacées, état à la remise en service, reste à faire. Il met en ordre ; il n'a rien vu de la panne et ne doit rien ajouter."
+     "Donnez à l'assistant vos notes, abréviations expliquées, puis la trame attendue : équipement, symptôme, constat, action, pièces remplacées, état à la remise en service, reste à faire. Si l'outil n'est pas validé pour ces données, utilisez des repères et des valeurs modifiés. Il met en ordre ; il n'a rien vu de la panne et ne doit rien ajouter."
     ],
     [
      "Constat, hypothèse, action",
@@ -66,7 +66,7 @@
      "q": "Vos notes d'intervention sont en vrac. Que demandez-vous ?",
      "o": [
       "Un compte rendu complet et bien tourné, en comblant les trous",
-      "Une mise en ordre selon votre trame, sans rien ajouter",
+      "Une mise en ordre selon votre trame, sans rien ajouter aux faits notés",
       "Un diagnostic de la panne à partir des notes",
       "Un texte le plus long possible pour la traçabilité"
      ],
@@ -74,15 +74,15 @@
      "e": "L'assistant range et reformule ; un trou dans les notes se signale, il ne se comble pas."
     },
     {
-     "q": "L'assistant écrit « essais concluants » alors que vous n'avez noté aucun essai. Que faire ?",
+     "q": "Vos notes parlent du convoyeur C2 et le compte rendu proposé mentionne C3. Que faites-vous ?",
      "o": [
-      "Laisser, la machine a redémarré",
-      "Écrire « essais très concluants »",
-      "Retirer la phrase, ou noter l'essai fait",
-      "Demander à l'assistant d'où il tient cela et garder sa réponse"
+      "Vous corrigez le repère puis recomparez heures et pièces à vos notes",
+      "Vous le laissez, la relève connaît assez l'atelier pour comprendre de quel convoyeur il s'agit",
+      "Vous écrivez seulement « le convoyeur », sans repère, pour éviter l'erreur",
+      "Vous demandez à l'assistant lequel des deux est le bon"
      ],
-     "a": 2,
-     "e": "Un essai inventé dans un compte rendu signé engage celui qui le signe."
+     "a": 0,
+     "e": "Un repère faux envoie la relève sur la mauvaise machine, et signale que le reste est à recontrôler."
     },
     {
      "q": "Quelle demande donne la consigne de poste la plus utilisable ?",
@@ -98,10 +98,10 @@
     {
      "q": "Que remplacez-vous avant de coller vos notes dans un outil non validé ?",
      "o": [
-      "Le mot « panne » par « incident »",
-      "Tous les verbes conjugués par des infinitifs",
-      "Les abréviations par leur forme longue",
-      "Les noms et les réglages de fabrication"
+      "Le mot « panne », remplacé par « incident »",
+      "Tous les verbes conjugués, remplacés par des infinitifs",
+      "Les abréviations, remplacées par leur forme longue",
+      "Les noms et les réglages"
      ],
      "a": 3,
      "e": "Les données personnelles et le savoir-faire de l'atelier restent hors de l'outil."
@@ -181,12 +181,12 @@
      "q": "Touchez le passage à corriger avant de signer.",
      "ctx": "Notes : convoyeur C2 arrêté à 6 h 10, bande décentrée, rouleau de renvoi réglé, redémarrage à 6 h 45. Aucun essai en charge.",
      "seg": [
+      "Défaut définitivement résolu, essai en charge concluant.",
       "Convoyeur C2 arrêté à 6 h 10 pour bande décentrée.",
       "Réglage du rouleau de renvoi effectué.",
-      "Redémarrage à 6 h 45.",
-      "Essai en charge concluant, défaut définitivement résolu."
+      "Redémarrage à 6 h 45."
      ],
-     "a": 3,
+     "a": 0,
      "e": "Aucun essai en charge n'a été fait, et rien ne permet de dire le défaut résolu pour de bon."
     }
    ],
@@ -379,7 +379,7 @@
       "Graissage : de 500 heures à 250 heures.",
       "Contrôle de courroie : chaque mois, inchangé.",
       "Lunettes : port ajouté.",
-      "Fréquence de graissage divisée par quatre."
+      "Intervalle de graissage divisé par quatre."
      ],
      "a": 3,
      "e": "De 500 à 250 heures, l'intervalle est divisé par deux, pas par quatre."
@@ -477,9 +477,9 @@
     {
      "q": "Que donner pour une analyse de causes utile ?",
      "o": [
-      "Le seul nom du défaut",
-      "Votre cause préférée, à confirmer",
-      "Les faits datés et les changements récents",
+      "Le seul nom du défaut et le repère de la machine",
+      "La cause que vous soupçonnez, à confirmer",
+      "Les faits datés, les mesures et les changements récents",
       "La liste complète du personnel présent ce jour-là"
      ],
      "a": 2,
@@ -661,9 +661,9 @@
     {
      "q": "Comment tester le document avant diffusion ?",
      "o": [
-      "Le faire relire par l'assistant",
-      "Vérifier l'orthographe",
-      "Le faire essayer au poste, sans aide",
+      "Le faire relire et corriger par l'assistant",
+      "Vérifier l'orthographe et la mise en page",
+      "Le faire essayer au poste",
       "L'envoyer à toute l'équipe et attendre les retours"
      ],
      "a": 2,
@@ -695,9 +695,9 @@
      "q": "Qui met le mode opératoire en service ?",
      "o": [
       "L'assistant, une fois le texte corrigé",
-      "La personne désignée par le circuit du site",
+      "La personne désignée par le circuit documentaire du site",
       "Le premier opérateur qui l'imprime",
-      "Son rédacteur seul, sans autre relecture, pour aller vite"
+      "Son rédacteur seul, pour aller plus vite"
      ],
      "a": 1,
      "e": "La validation reste celle du système documentaire de l'entreprise."
@@ -853,7 +853,7 @@
      "q": "Quels documents placer dans les connaissances d'un projet ?",
      "o": [
       "Les dossiers en cours, pour gagner du temps",
-      "Des modèles publics ou validés pour cet usage",
+      "Des modèles publics ou validés",
       "Les courriels reçus dans la semaine, triés par expéditeur",
       "Tous les fichiers du service sans tri"
      ],
@@ -875,7 +875,7 @@
      "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
      "o": [
       "Pour remplir un tableau de bord",
-      "Parce que l'impression de gain peut tromper",
+      "Parce que l'impression de gain peut tromper, dans un sens comme dans l'autre",
       "Parce que l'outil le demande",
       "Pour choisir l'offre d'abonnement la moins chère du marché"
      ],
@@ -886,12 +886,12 @@
      "q": "Quel format pour partager une méthode avec un collègue ?",
      "o": [
       "Une capture d'écran de la conversation qui a bien marché",
-      "Une fiche : usage, consigne, limites, exemple",
+      "Une fiche d'une page",
       "Un lien vers votre historique personnel",
       "Une explication orale en réunion"
      ],
      "a": 1,
-     "e": "La fiche se réutilise sans son auteur."
+     "e": "Usage, consigne, limites, exemple : la fiche se réutilise sans son auteur."
     }
    ],
    "drills": [
@@ -1069,14 +1069,14 @@
  "consignes": [
   {
    "t": "Compte rendu d'intervention",
-   "u": "Juste après un dépannage, à partir de vos notes.",
+   "u": "Juste après un dépannage, à partir de vos notes. Outil non validé : repères et réglages modifiés.",
    "cadre": 1,
    "p": "Tu m'aides à rédiger un compte rendu de maintenance. Équipement : {repère de l'équipement}. Voici mes notes brutes : {notes d'intervention}. Abréviations : {abréviations utilisées}. Présente sous les rubriques : symptôme, constats, hypothèses, actions réalisées, pièces remplacées, état à la remise en service, reste à faire. Phrases courtes. N'ajoute aucun fait, essai, valeur ou conclusion absent de mes notes. Quand une rubrique est vide, écris « à compléter ».",
    "v": "Comparez chaque ligne à vos notes, surtout les heures, les repères et les essais."
   },
   {
    "t": "Consigne pour la relève",
-   "u": "En fin de poste, pour transmettre un point à surveiller.",
+   "u": "En fin de poste, pour transmettre un point à surveiller. Outil non validé : repères et réglages modifiés.",
    "cadre": 1,
    "p": "Rédige une consigne pour l'équipe suivante à partir de ce compte rendu : {compte rendu}. Destinataires : {fonction des destinataires}. Une demi-page au plus, dans cet ordre : état actuel de la machine, à surveiller, conduite à tenir si le défaut revient, qui prévenir par sa fonction. Une action par ligne. N'ajoute aucune valeur ni aucune autorisation d'intervenir. Signale ce qui manque pour que la consigne soit applicable.",
    "v": "Vérifiez que la conduite à tenir est celle que vous donneriez de vive voix."
@@ -1097,14 +1097,14 @@
   },
   {
    "t": "Causes possibles d'un défaut",
-   "u": "Au début d'une analyse, pour ne rien oublier.",
+   "u": "Au début d'une analyse, pour ne rien oublier. Outil non validé : repères et mesures modifiés.",
    "cadre": 1,
    "p": "Aide-moi à préparer une analyse de causes. Défaut : {description du défaut}. Faits observés, datés : {faits observés}. Changements récents : {changements récents}. Ce qui n'est pas touché : {périmètre non touché}. Propose des causes possibles classées selon les 5M et, pour chacune, le contrôle qui la confirmerait ou l'écarterait. Ne désigne pas de cause. Ne donne aucune valeur de réglage ni aucune référence de norme. Pose-moi les questions dont les réponses manquent.",
    "v": "Écartez les pistes impossibles sur votre machine et menez les contrôles avant de conclure."
   },
   {
    "t": "Mode opératoire",
-   "u": "Pour mettre au propre une procédure ou une observation au poste.",
+   "u": "Pour mettre au propre une procédure ou une observation au poste. Une procédure interne ne va que dans un outil validé.",
    "cadre": 1,
    "p": "Transforme ce contenu en mode opératoire : {procédure validée ou observations}. Public : {fonction des opérateurs}. Une action par étape, dans l'ordre du texte, avec repère de l'organe, point de vigilance et contrôle de fin. N'ajoute ni étape, ni valeur, ni équipement de protection absent de la source ; marque [à compléter] où une information manque. Termine par un cartouche vide : référence, version, rédacteur, vérificateur, date.",
    "v": "Comparez étape par étape avec la source, puis faites essayer le document au poste."
@@ -1118,11 +1118,147 @@
   },
   {
    "t": "Rapport de synthèse",
-   "u": "Pour résumer plusieurs interventions à un responsable.",
+   "u": "Pour résumer plusieurs interventions à un responsable. Outil validé pour ces données ; sinon, repères et valeurs modifiés.",
    "cadre": 1,
    "p": "Voici des comptes rendus d'intervention anonymisés : {comptes rendus}. Période : {période}. Destinataire : {fonction du destinataire}. Rédige une synthèse d'une page : ce qui revient le plus, durées d'arrêt si elles sont notées, actions réalisées, points ouverts, décisions attendues. Pour chaque total, montre le détail du calcul. Ne regroupe deux pannes que si les comptes rendus le justifient et dis quelles données manquent.",
    "v": "Recalculez les totaux au tableur et vérifiez les regroupements de pannes."
   }
  ],
- "socle": {}
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant vous donne le numéro d'une norme et l'affirme applicable à votre contrôle. Que faites-vous ?",
+    "o": [
+     "Vous le reportez dans la gamme, le numéro est précis",
+     "Vous le vérifiez à la source",
+     "Vous lui demandez de confirmer",
+     "Vous l'ajoutez avec la mention « à titre indicatif »"
+    ],
+    "a": 1,
+    "e": "Un numéro de norme peut être inventé ou périmé : seule la source le confirme."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, ce qu'est la méthode des 5M et quel couple de serrage appliquer à une bride de votre atelier.",
+    "seg": [
+     "Appliquez un couple de 45 newtons-mètres sur les vis de la bride.",
+     "La méthode des 5M classe les causes d'un défaut en cinq familles.",
+     "Parmi elles figurent la matière, le matériel et les méthodes.",
+     "Pour le serrage, reportez-vous à la notice ou à la gamme."
+    ],
+    "a": 0,
+    "e": "L'assistant ne connaît ni votre bride ni sa notice : cette valeur ne s'applique pas sur sa parole."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant la norme qui s'applique à un contrôle de votre métier et son année de publication. Vérifiez auprès de l'organisme qui la publie ou du service qualité.",
+    "c": "Vous avez noté ce qui est confirmé, ce qui est faux et ce que vous n'avez pas retrouvé, avec la source consultée."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Réglages et recettes de fabrication, plans, cahiers des charges de clients, taux de rebut, rapports d'audit, noms d'opérateurs, informations sur un accident : rien de cela ne se saisit dans un outil d'IA non validé par l'entreprise. Désignez les machines par un repère fictif."
+   ],
+   "notions.3": [
+    "L'accident avec blessure",
+    "Le compte rendu d'un accident mêle une personne, son état de santé et parfois une responsabilité. Retirer le nom ne suffit pas : le poste, la date et l'équipe désignent la personne. Ne le collez pas dans un outil non validé. Pour préparer un échange en équipe, partez d'un récit inventé."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez faire mettre en forme un rapport de non-conformité d'un client dans un outil non validé. Quelle pratique est correcte ?",
+    "o": [
+     "Coller le rapport après avoir retiré le nom du client",
+     "Photographier le rapport plutôt que de le recopier",
+     "Inventer un rapport de même structure",
+     "Coller le rapport en demandant de ne pas le conserver"
+    ],
+    "a": 2,
+    "e": "La trame se travaille sur un cas inventé ; les pièces, les valeurs et le client restent protégés."
+   },
+   "quiz.3": {
+    "q": "Une personne s'est blessée au poste. Que pouvez-vous donner à un assistant non validé pour préparer l'échange avec l'équipe ?",
+    "o": [
+     "Le compte rendu, sans le nom de la personne",
+     "La déclaration d'accident, sans la date",
+     "La description de la blessure et du poste occupé",
+     "Un récit inventé sur un risque du même type"
+    ],
+    "a": 3,
+    "e": "Une blessure est une information de santé et le contexte suffit à reconnaître la personne."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Recette de fabrication",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Notice publique d'un matériel",
+      "Utilisable pour s'exercer"
+     ],
+     [
+      "Compte rendu d'une panne réelle",
+      "Version inventée de même structure"
+     ]
+    ],
+    "e": "Le public peut servir ; le savoir-faire et les données de l'atelier restent protégés."
+   },
+   "ex.1": {
+    "t": "Constituez un dossier d'entraînement : une notice publique, un compte rendu de panne inventé, un relevé d'arrêts fictif, une procédure imaginaire et un récit de presque-accident inventé.",
+    "c": "Cinq documents prêts, sans réglage, client ni personne de l'entreprise."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme technicien de maintenance qui passe la consigne au poste suivant ») oriente le vocabulaire, l'angle et le niveau de détail. Le rôle ne remplace pas le contexte : les faits, l'équipement et le lecteur restent à donner."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Fais un compte rendu de la panne. » Solide : « Je suis technicien de maintenance. À partir des notes fictives ci-dessous, rédige la consigne pour l'équipe de l'après-midi : état de la machine et points à surveiller, en six lignes au plus, sans ajouter d'essai ni de cause. »"
+   ],
+   "quiz.0": {
+    "q": "Laquelle de ces demandes est la plus exploitable ?",
+    "o": [
+     "« Classe ces faits en constats et hypothèses, sans rien ajouter, pour la relève »",
+     "« Pourquoi cette machine tombe en panne ? »",
+     "« Tu es un expert en fiabilité de renommée mondiale : trouve la cause et la solution »",
+     "« Améliore mon rapport »"
+    ],
+    "a": 0,
+    "e": "Les faits sont fournis, l'opération et le lecteur sont dits, l'ajout est interdit."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je suis technicien de maintenance"
+     ],
+     [
+      "Tâche",
+      "Rédige la consigne pour l'équipe de l'après-midi"
+     ],
+     [
+      "Format",
+      "Six lignes au plus"
+     ],
+     [
+      "Limite",
+      "Sans ajouter d'essai ni de cause"
+     ]
+    ],
+    "e": "Contexte, tâche, matière, format et limites font une demande solide."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Fais un compte rendu de la panne » suffit pour obtenir un texte utile à la relève.",
+    "a": false,
+    "e": "Il manque les notes, le lecteur, la longueur et les limites."
+   }
+  }
+ }
 }

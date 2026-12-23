@@ -17,7 +17,7 @@
    "notions": [
     [
      "Des faits, pas seulement une demande",
-     "Pour une relance, donnez le numéro fictif de la facture, son montant TTC, son échéance, les relances déjà faites et la suite décidée. Sans ces faits, l'assistant comble les vides : il invente des pénalités, un délai de paiement ou une menace que personne n'a validée."
+     "Pour une relance, donnez le repère de la facture, son montant TTC, son échéance, les relances déjà faites et la suite décidée. Sans ces faits, l'assistant comble les vides par des inventions. Entre professionnels, des pénalités de retard sont prévues par la loi : reprenez celles de vos conditions, jamais un taux proposé. Outil non validé : chiffres modifiés."
     ],
     [
      "Graduer le ton",
@@ -25,7 +25,7 @@
     ],
     [
      "Le commentaire suit les causes",
-     "L'assistant voit qu'un écart existe, pas pourquoi. Fournissez le tableau et les causes que vous connaissez, puis demandez : « Commente uniquement avec les causes listées ; pour les autres écarts, écris cause à confirmer ». Vous évitez l'explication plausible et fausse."
+     "L'assistant voit qu'un écart existe, pas pourquoi. Fournissez le tableau (dans un outil validé pour ces données, sinon avec des valeurs modifiées) et les causes que vous connaissez, puis demandez : « Commente uniquement avec les causes listées ; pour les autres écarts, écris cause à confirmer ». Vous évitez l'explication plausible et fausse."
     ],
     [
      "Favorable ou défavorable",
@@ -65,10 +65,10 @@
     {
      "q": "Que donner à l'assistant pour une relance de facture ?",
      "o": [
-      "Le nom complet du client et son relevé d'identité bancaire",
-      "Référence fictive, montant, échéance et suite décidée",
+      "Le nom complet du client, ses coordonnées et son relevé d'identité bancaire",
+      "La référence, le montant, l'échéance, les relances faites et la suite décidée",
       "Seulement la phrase « relance ce client »",
-      "Tout l'historique comptable du compte"
+      "Tout l'historique comptable du compte, pour qu'il choisisse ce qui est utile"
      ],
      "a": 1,
      "e": "Avec ces quatre éléments, il n'a rien à inventer sur la facture."
@@ -76,10 +76,10 @@
     {
      "q": "Le commentaire proposé attribue la baisse du chiffre d'affaires à la météo. Vous n'en avez rien dit. Que faire ?",
      "o": [
-      "Garder la phrase, elle paraît vraisemblable",
+      "Garder la phrase, elle paraît vraisemblable en cette saison",
       "Demander à l'assistant d'insister davantage sur ce point",
       "Retirer la cause, ou la confirmer avant de l'écrire",
-      "Ajouter un pourcentage pour la rendre plus solide"
+      "Ajouter un pourcentage"
      ],
      "a": 2,
      "e": "Une cause plausible reste une invention tant que vous ne l'avez pas vérifiée."
@@ -88,9 +88,9 @@
      "q": "Les frais de transport dépassent le budget. Comment éviter un commentaire à contresens ?",
      "o": [
       "Préciser qu'il s'agit d'une charge et donner la convention",
-      "Demander un ton positif pour l'ensemble du document",
+      "Demander un ton positif",
       "Supprimer la ligne du tableau avant de la coller",
-      "Laisser l'assistant deviner le sens de chaque ligne d'après son intitulé"
+      "Laisser l'assistant deviner le sens de chaque ligne d'après son seul intitulé"
      ],
      "a": 0,
      "e": "Sur une charge, un dépassement est en général défavorable : dites-le."
@@ -256,8 +256,8 @@
     {
      "q": "Qu'indiquer pour obtenir une formule utilisable du premier coup ?",
      "o": [
-      "La taille approximative du fichier",
-      "Colonnes, ligne de départ, langue et cas à part",
+      "La taille approximative du fichier et son nombre d'onglets",
+      "Colonnes, ligne de départ, langue du tableur et cas à part",
       "Le nom de l'entreprise et le service qui va recevoir le tableau",
       "Seulement le mot « écart »"
      ],
@@ -279,9 +279,9 @@
      "q": "La formule proposée affiche une erreur quand le budget vaut zéro. Que demander ?",
      "o": [
       "De traiter ce cas, par une cellule vide ou une mention",
-      "De remplacer tous les zéros par des uns",
-      "De supprimer les lignes concernées du tableau",
-      "De calculer les pourcentages à la main dans la conversation"
+      "De remplacer tous les zéros du budget par des uns",
+      "De supprimer du tableau les lignes dont le budget est nul",
+      "De calculer tous les pourcentages à la main, dans la conversation"
      ],
      "a": 0,
      "e": "Le cas est prévisible : il se traite dans la formule, sans toucher aux données."
@@ -446,8 +446,8 @@
      "c": "Au moins une condition est vérifiée dans la source et notée."
     },
     {
-     "t": "Facultatif : rédigez la note de trois lignes à transmettre à un expert-comptable.",
-     "c": "Elle expose les faits, la question et les textes déjà lus.",
+     "t": "Facultatif : demandez, sans puis avec recherche web, les obligations de facturation électronique d'une société fictive de votre taille.",
+     "c": "Réception et émission des factures sont distinguées, avec les dates lues sur un site officiel.",
      "opt": true
     }
    ],
@@ -567,12 +567,12 @@
      "q": "Touchez la conclusion qui n'est pas fondée.",
      "ctx": "Vous avez décrit l'achat d'un ordinateur sans donner son prix, sa durée d'utilisation ni les règles internes de votre société.",
      "seg": [
+      "Votre ordinateur est à passer en charge.",
       "Le classement en charge ou en immobilisation dépend notamment de la durée d'utilisation et du montant.",
       "Vos règles internes et la tolérance fiscale en vigueur sont à vérifier.",
-      "Votre ordinateur doit donc être passé en charge.",
       "Indiquez son prix et sa durée d'utilisation prévue pour poursuivre."
      ],
-     "a": 2,
+     "a": 0,
      "e": "Ni le prix ni la durée ne sont connus : rien ne permet de conclure."
     }
    ],
@@ -646,8 +646,8 @@
     {
      "q": "Que préciser avant de demander une synthèse de résultats ?",
      "o": [
-      "La police et les couleurs de la diapositive",
-      "Le lecteur, la décision attendue et la durée",
+      "La police, les couleurs et le modèle de diapositive",
+      "Le lecteur, la décision attendue de lui et la durée dont vous disposez",
       "Le nombre de pages du tableau source",
       "L'outil comptable qui a produit les chiffres du trimestre"
      ],
@@ -657,10 +657,10 @@
     {
      "q": "Quel titre de diapositive retenir ?",
      "o": [
-      "« Analyse des charges du trimestre écoulé »",
-      "« Transport : chiffres et commentaires »",
+      "« Analyse détaillée des charges du trimestre écoulé par nature »",
+      "« Transport : chiffres et commentaires du trimestre, avec le détail »",
       "« Point sur la situation financière générale de la période »",
-      "« Le coût du transport dépasse le budget de 15 % »"
+      "« Le transport dépasse le budget de 15 % »"
      ],
      "a": 3,
      "e": "Le titre énonce le message ; la diapositive le prouve."
@@ -849,7 +849,7 @@
      "q": "Quels documents placer dans les connaissances d'un projet ?",
      "o": [
       "Les dossiers en cours, pour gagner du temps",
-      "Des modèles publics ou validés pour cet usage",
+      "Des modèles publics ou validés",
       "Les courriels reçus dans la semaine, triés par expéditeur",
       "Tous les fichiers du service sans tri"
      ],
@@ -871,7 +871,7 @@
      "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
      "o": [
       "Pour remplir un tableau de bord",
-      "Parce que l'impression de gain peut tromper",
+      "Parce que l'impression de gain peut tromper, dans un sens comme dans l'autre",
       "Parce que l'outil le demande",
       "Pour choisir l'offre d'abonnement la moins chère du marché"
      ],
@@ -882,12 +882,12 @@
      "q": "Quel format pour partager une méthode avec un collègue ?",
      "o": [
       "Une capture d'écran de la conversation qui a bien marché",
-      "Une fiche : usage, consigne, limites, exemple",
+      "Une fiche d'une page",
       "Un lien vers votre historique personnel",
       "Une explication orale en réunion"
      ],
      "a": 1,
-     "e": "La fiche se réutilise sans son auteur."
+     "e": "Usage, consigne, limites, exemple : la fiche se réutilise sans son auteur."
     }
    ],
    "drills": [
@@ -1065,16 +1065,16 @@
  "consignes": [
   {
    "t": "Relance de facture",
-   "u": "Quand une facture est échue et qu'il faut écrire au client.",
+   "u": "Quand une facture est échue et qu'il faut écrire au client. Outil non validé : chiffres modifiés.",
    "cadre": 1,
-   "p": "Tu m'aides à relancer un client. Facture fictive {référence}, montant {montant TTC}, échue depuis {nombre de jours} jours. Niveau de relance : {première, deuxième ou dernière}. Suite prévue par notre procédure : {suite prévue}. Rédige un courriel courtois et ferme de 100 mots au plus, avec un objet. Demande une date de règlement et prévois le cas où le paiement est déjà parti. N'ajoute ni pénalité, ni délai, ni menace que je n'ai pas donnés. S'il te manque une information, liste-la à la fin.",
+   "p": "Tu m'aides à relancer un client. Facture {repère de la facture}, montant {montant TTC}, échue depuis {nombre de jours} jours. Niveau de relance : {première, deuxième ou dernière}. Suite prévue par notre procédure : {suite prévue}. Rédige un courriel courtois et ferme de 100 mots au plus, avec un objet. Demande une date de règlement et prévois le cas où le paiement est déjà parti. N'ajoute ni pénalité, ni délai, ni menace que je n'ai pas donnés. S'il te manque une information, liste-la à la fin.",
    "v": "Le montant, l'ancienneté du retard et la suite annoncée correspondent à la facture et à la procédure."
   },
   {
    "t": "Commentaire d'écarts",
-   "u": "Pour commenter un tableau budget et réalisé en clôture.",
+   "u": "Pour commenter un tableau budget et réalisé en clôture. Outil non validé : chiffres modifiés.",
    "cadre": 1,
-   "p": "Voici un tableau fictif budget et réalisé : {tableau}. Causes connues : {causes connues}. Lecteur : {destinataire}. Rédige un commentaire de 150 mots au plus. Pour chaque écart significatif, au-delà de {seuil}, indique le montant, le pourcentage du budget et le sens, favorable ou défavorable, selon qu'il s'agit d'un produit ou d'une charge. Utilise seulement les causes listées ; sinon écris « cause à confirmer ». Présente tes calculs dans un tableau séparé pour que je les contrôle. N'invente aucune prévision.",
+   "p": "Voici un tableau budget et réalisé : {tableau}. Causes connues : {causes connues}. Lecteur : {destinataire}. Rédige un commentaire de 150 mots au plus. Pour chaque écart significatif, au-delà de {seuil}, indique le montant, le pourcentage du budget et le sens, favorable ou défavorable, selon qu'il s'agit d'un produit ou d'une charge. Utilise seulement les causes listées ; sinon écris « cause à confirmer ». Présente tes calculs dans un tableau séparé pour que je les contrôle. N'invente aucune prévision.",
    "v": "Recalculez les écarts dans le tableur et vérifiez que chaque cause citée vient de votre liste."
   },
   {
@@ -1086,39 +1086,175 @@
   },
   {
    "t": "Contrôles avant clôture",
-   "u": "Pour dresser la liste des vérifications d'un classeur.",
+   "u": "Pour dresser la liste des vérifications d'un classeur. Outil non validé : chiffres modifiés.",
    "cadre": 2,
-   "p": "Je joins un classeur fictif : {contenu du classeur}. Il sert à {usage du classeur}. Propose une liste de contrôles de cohérence : totaux, doublons, montants au format texte, dates hors période, signes incohérents. Pour chaque contrôle, donne la formule ou le filtre à utiliser et ce qu'un résultat anormal signifierait. Signale les anomalies que tu repères en citant l'onglet et la cellule. Ne modifie aucune valeur et ne présente comme certain que ce que tu as lu.",
+   "p": "Je joins un classeur : {contenu du classeur}. Il sert à {usage du classeur}. Propose une liste de contrôles de cohérence : totaux, doublons, montants au format texte, dates hors période, signes incohérents. Pour chaque contrôle, donne la formule ou le filtre à utiliser et ce qu'un résultat anormal signifierait. Signale les anomalies que tu repères en citant l'onglet et la cellule. Ne modifie aucune valeur et ne présente comme certain que ce que tu as lu.",
    "v": "Retrouvez chaque anomalie signalée dans la cellule citée avant de la corriger."
   },
   {
    "t": "Question de règle",
-   "u": "Avant de traiter une opération comptable ou fiscale inhabituelle.",
+   "u": "Avant de traiter une opération comptable ou fiscale inhabituelle. Outil non validé : situation modifiée.",
    "cadre": 1,
-   "p": "Contexte fictif : {type de structure}, {régime d'imposition}. Opération : {description de l'opération}. Exercice concerné : {exercice}. Quels critères déterminent le traitement comptable et fiscal ? Appuie-toi sur une recherche web et donne pour chaque point un lien vers une source officielle (Légifrance, BOFiP, Autorité des normes comptables). Indique les conditions, les exceptions, les informations qui te manquent et les cas où la réponse changerait. Ne tranche pas si les faits ne suffisent pas.",
+   "p": "Contexte : {type de structure}, {régime d'imposition}. Opération : {description de l'opération}. Exercice concerné : {exercice}. Quels critères déterminent le traitement comptable et fiscal ? Appuie-toi sur une recherche web et donne pour chaque point un lien vers une source officielle (Légifrance, BOFiP, Autorité des normes comptables). Indique les conditions, les exceptions, les informations qui te manquent et les cas où la réponse changerait. Ne tranche pas si les faits ne suffisent pas.",
    "v": "Ouvrez chaque source et vérifiez qu'elle est en vigueur et vise bien votre cas."
   },
   {
    "t": "Synthèse pour la direction",
-   "u": "Pour transformer un tableau de résultats en messages.",
+   "u": "Pour transformer un tableau de résultats en messages. Outil non validé : chiffres modifiés.",
    "cadre": 1,
-   "p": "Voici des résultats fictifs : {tableau des résultats}. Lecteur : {destinataire}. Décision attendue : {décision attendue}. Propose trois messages classés par importance, chacun en une phrase, suivi des chiffres qui le prouvent. Sépare constat, cause et proposition. Une cause que je n'ai pas fournie doit être présentée comme une hypothèse à vérifier. Garde une seule unité et une seule règle d'arrondi. Termine par la liste des informations qui manquent pour décider.",
+   "p": "Voici des résultats : {tableau des résultats}. Lecteur : {destinataire}. Décision attendue : {décision attendue}. Propose trois messages classés par importance, chacun en une phrase, suivi des chiffres qui le prouvent. Sépare constat, cause et proposition. Une cause que je n'ai pas fournie doit être présentée comme une hypothèse à vérifier. Garde une seule unité et une seule règle d'arrondi. Termine par la liste des informations qui manquent pour décider.",
    "v": "Chaque chiffre se retrouve dans le tableau source avec la bonne unité."
   },
   {
    "t": "Plan de présentation",
-   "u": "Pour préparer un point de résultats en réunion.",
+   "u": "Pour préparer un point de résultats en réunion. Outil non validé : chiffres modifiés.",
    "cadre": 1,
    "p": "Je présente {sujet} à {public} en {durée} minutes. Voici mes messages et mes chiffres : {messages et chiffres}. Propose un plan diapositive par diapositive, avec pour chacune un titre qui affirme le message, trois éléments au plus, le graphique ou tableau conseillé et deux phrases de commentaire oral. N'ajoute aucun chiffre ni aucune cause. Signale les titres que les chiffres fournis ne suffisent pas à démontrer, et ce qu'il faudrait pour les appuyer.",
    "v": "Chaque titre est démontré par sa diapositive et le temps annoncé est tenable."
   },
   {
    "t": "Questions difficiles",
-   "u": "La veille d'une réunion de résultats.",
+   "u": "La veille d'une réunion de résultats. Outil non validé : chiffres modifiés.",
    "cadre": 1,
-   "p": "Tu joues un membre de la direction exigeant, attentif à la trésorerie et aux écarts. Voici ma synthèse fictive : {synthèse}. La réunion porte sur {objet de la réunion}. Pose les cinq questions les plus gênantes, une par une, et attends ma réponse avant la suivante. Après chaque réponse, dis en deux phrases ce qui reste faible et quel document la renforcerait. N'invente pas de chiffre pour m'aider ; si ma réponse n'est pas prouvée, dis-le.",
+   "p": "Tu joues un membre de la direction exigeant, attentif à la trésorerie et aux écarts. Voici ma synthèse : {synthèse}. La réunion porte sur {objet de la réunion}. Pose les cinq questions les plus gênantes, une par une, et attends ma réponse avant la suivante. Après chaque réponse, dis en deux phrases ce qui reste faible et quel document la renforcerait. N'invente pas de chiffre pour m'aider ; si ma réponse n'est pas prouvée, dis-le.",
    "v": "Vérifiez dans vos documents les réponses que vous comptez donner en séance."
   }
  ],
- "socle": {}
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant affirme qu'au-delà d'un montant précis, qu'il cite, un achat doit obligatoirement être immobilisé. Que faites-vous ?",
+    "o": [
+     "Vous appliquez ce montant à toutes les factures du mois",
+     "Vous cherchez la règle au BOFiP et dans vos règles internes",
+     "Vous lui demandez s'il est bien sûr du chiffre annoncé",
+     "Vous retenez un montant un peu plus bas, par prudence"
+    ],
+    "a": 1,
+    "e": "Un seuil donné de mémoire peut être périmé ou concerner un autre cas : seule la source en vigueur fait foi."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, comment distinguer une charge d'une immobilisation.",
+    "seg": [
+     "Une immobilisation est un bien destiné à servir durablement à l'activité.",
+     "Une charge correspond en général à une consommation de la période.",
+     "Le seuil en dessous duquel tout passe en charge est aujourd'hui fixé à 800 € exactement, sans exception.",
+     "Vérifiez la règle applicable à votre société dans un texte officiel."
+    ],
+    "a": 2,
+    "e": "Un montant affirmé de mémoire, « aujourd'hui » et « sans exception », se vérifie à la source avant tout usage."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant le taux normal de TVA en France et le texte qui le fixe. Vérifiez les deux sur une source officielle.",
+    "c": "Le carnet note si le taux et la référence étaient exacts, faux ou introuvables."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Salaires, coordonnées bancaires, noms de clients et leurs encours, résultats non publiés, prévisions de trésorerie et pièces comptables ne se saisissent pas dans un outil d'IA que l'entreprise n'a pas validé pour ces données. Un montant et une date peuvent suffire à reconnaître un tiers ou une opération."
+   ],
+   "notions.3": [
+    "Résultats non publiés",
+    "Avant leur publication, des résultats ou une prévision sont des informations très sensibles, même sans nom d'entreprise. Pour préparer un commentaire ou un plan de présentation avec un outil non validé, gardez la structure du tableau et remplacez tous les montants par des valeurs inventées."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez une formule pour le fichier de paie et l'outil n'est pas validé. Comment procéder ?",
+    "o": [
+     "Coller le fichier après avoir masqué la colonne des noms",
+     "Coller dix lignes réelles, puis effacer la conversation",
+     "Décrire les colonnes et donner des lignes inventées",
+     "Envoyer le fichier en demandant la confidentialité"
+    ],
+    "a": 2,
+    "e": "La formule dépend de la structure, pas des vraies valeurs."
+   },
+   "quiz.3": {
+    "q": "La clôture n'est pas publiée. Que pouvez-vous confier à un assistant grand public ?",
+    "o": [
+     "Le compte de résultat, sans le nom de la société",
+     "Un tableau de même forme avec des montants inventés",
+     "Les seuls écarts réels, sans les intitulés des lignes",
+     "Le résultat net arrondi, pour préparer le message"
+    ],
+    "a": 1,
+    "e": "Des valeurs inventées permettent de préparer la trame sans rien divulguer."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Fichier de paie réel",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Taux publié sur un site officiel",
+      "Utilisable librement"
+     ],
+     [
+      "Tableau de clôture non publié",
+      "Valeurs inventées pour s'exercer"
+     ]
+    ],
+    "e": "La sensibilité de la donnée décide de l'outil et du support."
+   },
+   "ex.1": {
+    "t": "Constituez cinq documents fictifs ou publics : facture inventée, relevé fictif, tableau budget et réalisé fictif, comptes publiés d'une association, page d'un site officiel.",
+    "c": "Aucun des cinq documents ne vient de votre comptabilité."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme un contrôleur de gestion qui explique à un chef de service ») oriente le vocabulaire et le niveau de détail. Il ne fournit ni les chiffres, ni les causes, ni la convention de signe : cela reste à écrire dans la demande."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Commente ce tableau. » Solide : « Je prépare la clôture mensuelle. Commente pour un chef de service le tableau fictif ci-dessous, en cinq lignes au plus, sans avancer de cause que je n'ai pas donnée. »"
+   ],
+   "quiz.0": {
+    "q": "Laquelle de ces demandes est la plus exploitable ?",
+    "o": [
+     "« Écart en % entre B et C, vide si B vaut zéro, explique la formule »",
+     "« Fais-moi une bonne formule pour ce tableau de dépenses »",
+     "« Calcule les écarts comme on le fait d'habitude en gestion »",
+     "« Tu es un expert du tableur : optimise tout ce qui peut l'être »"
+    ],
+    "a": 0,
+    "e": "Colonnes, calcul, cas particulier et explication sont donnés."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je prépare la clôture mensuelle"
+     ],
+     [
+      "Tâche",
+      "Commente le tableau pour un chef de service"
+     ],
+     [
+      "Format",
+      "Cinq lignes au plus"
+     ],
+     [
+      "Limite",
+      "Aucune cause que je n'ai pas donnée"
+     ]
+    ],
+    "e": "Contexte, tâche, format et limite évitent à l'assistant de deviner."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Commente ce tableau » suffit pour obtenir un commentaire fiable à envoyer.",
+    "a": false,
+    "e": "Sans lecteur, convention ni causes, l'assistant suppose et peut inventer des explications."
+   }
+  }
+ }
 }

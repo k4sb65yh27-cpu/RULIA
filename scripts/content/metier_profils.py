@@ -50,10 +50,10 @@ def assistant_de_poste(pid, titre, taches, ex1, ex2):
    ],
    [
     mcq("À quoi servent les instructions permanentes d'un projet ?", ["À stocker durablement les dossiers en cours du service", "À appliquer les mêmes règles à chaque échange", "À agrandir la fenêtre de contexte", "À couper la recherche web"], 1, "Elles évitent de répéter rôle, format et règles à chaque demande."),
-    mcq("Quels documents placer dans les connaissances d'un projet ?", ["Les dossiers en cours, pour gagner du temps", "Des modèles publics ou validés pour cet usage", "Les courriels reçus dans la semaine, triés par expéditeur", "Tous les fichiers du service sans tri"], 1, "Les connaissances sont lues à chaque échange et parfois partagées."),
+    mcq("Quels documents placer dans les connaissances d'un projet ?", ["Les dossiers en cours, pour gagner du temps", "Des modèles publics ou validés", "Les courriels reçus dans la semaine, triés par expéditeur", "Tous les fichiers du service sans tri"], 1, "Les connaissances sont lues à chaque échange et parfois partagées."),
     mcq("Avant d'adopter un assistant personnalisé, il faut :", ["Le partager tout de suite à toute l'équipe", "Le tester sur trois cas fictifs différents", "Lui donner un nom facile à retenir", "Activer toutes les options disponibles"], 1, "Plusieurs cas révèlent les consignes ambiguës."),
-    mcq("Pourquoi mesurer le temps passé avec et sans assistant ?", ["Pour remplir un tableau de bord", "Parce que l'impression de gain peut tromper", "Parce que l'outil le demande", "Pour choisir l'offre d'abonnement la moins chère du marché"], 1, "La mesure tranche entre impression et réalité."),
-    mcq("Quel format pour partager une méthode avec un collègue ?", ["Une capture d'écran de la conversation qui a bien marché", "Une fiche : usage, consigne, limites, exemple", "Un lien vers votre historique personnel", "Une explication orale en réunion"], 1, "La fiche se réutilise sans son auteur.")
+    mcq("Pourquoi mesurer le temps passé avec et sans assistant ?", ["Pour remplir un tableau de bord", "Parce que l'impression de gain peut tromper, dans un sens comme dans l'autre", "Parce que l'outil le demande", "Pour choisir l'offre d'abonnement la moins chère du marché"], 1, "La mesure tranche entre impression et réalité."),
+    mcq("Quel format pour partager une méthode avec un collègue ?", ["Une capture d'écran de la conversation qui a bien marché", "Une fiche d'une page", "Un lien vers votre historique personnel", "Une explication orale en réunion"], 1, "Usage, consigne, limites, exemple : la fiche se réutilise sans son auteur.")
    ],
    [
     tf("Les documents placés dans un projet partagé peuvent être vus par ses membres.", True, "D'où la règle : documents publics ou validés seulement."),

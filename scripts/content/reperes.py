@@ -31,7 +31,7 @@ TROIS_Q = ["Agit-elle sans que je valide chaque étape ?", "Lit-elle un compte o
 
 APPEND = {
  "so2": {
-  "notions": [["Trois questions avant d'activer", "Une nouvelle fonction apparaît dans votre assistant ? Avant de cliquer : " + " ".join(q[0].lower() + q[1:] for q in TROIS_Q) + " Trois non : vous restez dans une conversation. Un seul oui : la fonction sort de la conversation ; demandez au RSI avant de l'utiliser. La fiche « Répond, lit, agit » du profil reprend ce réflexe."], ["Réduire la sensibilité", "Avant de renoncer à l'assistant, transformez la tâche : généraliser, fractionner, raisonner sur un cas fictif. Remplacer un nom ne suffit pas, la donnée reste personnelle. Pour une invention avant dépôt, aucune de ces méthodes ne suffit."], ["Dans le doute", "Retenez le niveau le plus sensible et attendez d'avoir la réponse : votre responsable pour le contenu, le DPO pour les données personnelles, le RSI pour l'outil. S'abstenir n'est jamais une faute."]],
+  "notions": [["Trois questions avant d'activer", "Une nouvelle fonction apparaît dans votre assistant ? Avant de cliquer : " + " ".join(q[0].lower() + q[1:] for q in TROIS_Q) + " Trois non : vous restez dans une conversation. Un seul oui : la fonction sort de la conversation ; demandez au service informatique avant de l'utiliser. La fiche « Répond, lit, agit » du profil reprend ce réflexe."], ["Réduire la sensibilité", "Avant de renoncer à l'assistant, transformez la tâche : généraliser, fractionner, raisonner sur un cas fictif. Remplacer un nom ne suffit pas, la donnée reste personnelle. Pour une invention avant dépôt, aucune de ces méthodes ne suffit."], ["Dans le doute", "Retenez le niveau le plus sensible et attendez d'avoir la réponse : votre responsable pour le contenu, le DPO pour les données personnelles, le service informatique pour l'outil. S'abstenir n'est jamais une faute."]],
   "quiz": [mcq("Une fenêtre propose : « Laissez l'assistant surveiller vos courriels et vous prévenir chaque matin. » Qu'en penser ?", ["Une option d'affichage sans conséquence", "Elle lit un compte et agit seule : à faire valider", "C'est permis puisque tout se passe dans la fenêtre du navigateur", "C'est permis si l'on désactive la mémoire"], 1, "Elle lit votre messagerie et continue sans vous : deux oui aux trois questions.")],
   "drills": [
    tf("Une fonction proposée dans la fenêtre du navigateur reste forcément dans le cadre navigateur.", False, "Le cadre se juge à ce que fait la fonction : lire un compte ou agir seule en sort."),
@@ -39,9 +39,9 @@ APPEND = {
   ],
  },
  "so9": {
-  "notions": [["Les fonctions qui agissent seules", "Les assistants courants ajoutent des fonctions qui agissent à votre place, sans toujours employer le mot agent. Exemple : les dots de ChatGPT travaillent en arrière-plan sur leur propre ordinateur dans le cloud, suivent des tâches planifiées et lisent les applications connectées pour s'en souvenir. Les trois questions de S2 suffisent à les reconnaître. Sans accord du RSI, elles ne se branchent sur aucun compte professionnel, et une tâche automatisée reste sous votre supervision."]],
+  "notions": [["Les fonctions qui agissent seules", "Les assistants courants ajoutent des fonctions qui agissent à votre place, sans toujours employer le mot agent. Exemple : les dots de ChatGPT travaillent en arrière-plan sur leur propre ordinateur dans le cloud, suivent des tâches planifiées et lisent les applications connectées pour s'en souvenir. Les trois questions de S2 suffisent à les reconnaître. Sans accord du service informatique, elles ne se branchent sur aucun compte professionnel, et une tâche automatisée reste sous votre supervision."]],
   "res": [["oaidots", "OpenAI : premiers pas avec un dot (en anglais)."]],
-  "ex": [{"t": "Ouvrez le menu des outils et des réglages de votre assistant, sans rien activer. Classez chaque fonction proposée en trois colonnes : elle répond, elle lit un service, elle agit seule.", "c": "Vous savez repérer les fonctions qui sortent de la conversation ; celles dont l'aide de l'éditeur ne permet pas de trancher sont notées pour le RSI."}],
+  "ex": [{"t": "Ouvrez le menu des outils et des réglages de votre assistant, sans rien activer. Classez chaque fonction proposée en trois colonnes : elle répond, elle lit un service, elle agit seule.", "c": "Vous savez repérer les fonctions qui sortent de la conversation ; celles dont l'aide de l'éditeur ne permet pas de trancher sont notées pour le service informatique."}],
   "quiz": [mcq("Quel indice signale une fonction qui agit seule, même sans le mot « agent » ?", ["Elle produit un tableau plutôt qu'un simple paragraphe de texte", "Elle continue après la fermeture de la fenêtre", "Elle répond en plusieurs langues", "Elle propose plusieurs modèles au choix"], 1, "Un travail qui se poursuit sans vous est le signe d'un agent.")],
   "drills": [
    cloze("Les dots de ChatGPT travaillent en ___ sur leur propre ordinateur dans le cloud.", ["arrière-plan", "mode avion", "local"], 0, "Aide d'OpenAI : ils poursuivent le travail entre deux conversations."),
@@ -62,7 +62,7 @@ GLOSS_REP = [
  {"t": "Action en arrière-plan", "th": "Fonctions de l'assistant", "d": "Travail que l'assistant poursuit sans vous, fenêtre fermée : surveillance, relance, tâche planifiée. C'est le signe d'une fonction qui sort de la conversation.", "ex": "Un rappel qui vérifie chaque matin une page et vous écrit s'il y a du nouveau.", "step": "so2"},
 ]
 
-DEFI_REP = {"id": "d37", "comp": "proteger", "cadre": 1, "titre": "Faire le tri", "consigne": "Voici les fonctions que me propose mon assistant : [collez les noms du menu]. Pour chacune, dis si elle répond seulement, lit un service ou un fichier, ou agit sans moi, et ce qui te permet de le dire. Signale celles dont la description ne permet pas de trancher.", "critere": "Vous avez vérifié chaque classement dans l'aide de l'éditeur ; celles qui lisent un service ou agissent seules attendent l'accord du RSI."}
+DEFI_REP = {"id": "d37", "comp": "proteger", "cadre": 1, "titre": "Faire le tri", "consigne": "Voici les fonctions que me propose mon assistant : [collez les noms du menu]. Pour chacune, dis si elle répond seulement, lit un service ou un fichier, ou agit sans moi, et ce qui te permet de le dire. Signale celles dont la description ne permet pas de trancher.", "critere": "Vous avez vérifié chaque classement dans l'aide de l'éditeur ; celles qui lisent un service ou agissent seules attendent l'accord du service informatique."}
 
 REPERE = {
  "titre": "Répond, lit, agit",
@@ -75,7 +75,7 @@ REPERE = {
   {"cadre": 2, "nom": "Lit", "desc": "L'assistant accède à un compte, un fichier ou un logiciel.", "ex": ["Connecter la messagerie, l'agenda ou un stockage", "Extension ou application de bureau", "Assistant dans le traitement de texte ou le tableur"]},
   {"cadre": 3, "nom": "Agit", "desc": "L'assistant agit ou continue sans vous.", "ex": ["Agent qui navigue, remplit ou achète à votre place", "Tâche planifiée, agent toujours actif (dots de ChatGPT)", "Agent de code, clé d'API"]},
  ],
- "pied": "Dans le doute, abstenez-vous et demandez : votre responsable pour le contenu, le DPO pour les données personnelles, le RSI pour l'outil. S'abstenir n'est jamais une faute.",
+ "pied": "Dans le doute, abstenez-vous et demandez : votre responsable pour le contenu, le DPO pour les données personnelles, le service informatique pour l'outil. S'abstenir n'est jamais une faute.",
 }
 
 

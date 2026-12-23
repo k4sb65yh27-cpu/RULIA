@@ -142,23 +142,23 @@
    "consignes": [
     {
      "t": "Grille de pré-revue",
-     "u": "Avant de lire un contrat fictif ou un modèle public.",
+     "u": "Première lecture d'un contrat. Outil non validé : modèle public ou contrat fictif seulement.",
      "cadre": 2,
-     "p": "Je suis juriste en valorisation de la recherche. Analyse le contrat joint, qui est un modèle public ou un document fictif, pour le compte de {partie représentée}. Dresse un tableau : clause, numéro d'article, citation exacte, point à discuter. Cherche en priorité : {clauses à examiner}. Ajoute la liste des clauses attendues pour un {type de contrat} et absentes du texte. Ne donne pas d'avis définitif sur le risque ; marque « non mentionné » quand l'information manque.",
+     "p": "Je suis juriste en valorisation de la recherche. Analyse le contrat joint pour le compte de {partie représentée}. Dresse un tableau : clause, numéro d'article, citation exacte, point à discuter. Cherche en priorité : {clauses à examiner}. Ajoute la liste des clauses attendues pour un {type de contrat} et absentes du texte. Ne donne pas d'avis définitif sur le risque ; marque « non mentionné » quand l'information manque.",
      "v": "Comparez chaque citation au texte et vérifiez les absences signalées."
     },
     {
      "t": "Rédactions de repli",
-     "u": "Pour préparer une négociation sur une clause délicate.",
+     "u": "Pour préparer une négociation. Outil non validé : clause réécrite sans rien du dossier.",
      "cadre": 1,
-     "p": "Voici une clause fictive : {texte de la clause}. Je représente {partie représentée} et la difficulté est la suivante : {difficulté}. Propose trois rédactions de repli, de la plus favorable à la plus conciliante. Pour chacune, indique ce qu'elle protège, ce qu'elle concède et l'objection probable de l'autre partie. N'invente aucune référence juridique ; si un point dépend d'un texte, écris « à vérifier dans le texte officiel ».",
+     "p": "Voici une clause : {texte de la clause}. Je représente {partie représentée} et la difficulté est la suivante : {difficulté}. Propose trois rédactions de repli, de la plus favorable à la plus conciliante. Pour chacune, indique ce qu'elle protège, ce qu'elle concède et l'objection probable de l'autre partie. N'invente aucune référence juridique ; si un point dépend d'un texte, écris « à vérifier dans le texte officiel ».",
      "v": "Confrontez chaque rédaction à votre politique de licence et aux autres engagements."
     },
     {
      "t": "Expliquer une clause à un chercheur",
      "u": "Quand un inventeur demande ce qu'une clause change pour lui.",
      "cadre": 1,
-     "p": "Explique à un chercheur non juriste la clause fictive ou anonyme suivante : {texte de la clause}. Sa question est : {question posée}. Réponds en dix lignes au plus, avec des phrases courtes et un exemple concret. Distingue ce que le texte dit clairement de ce qui reste ambigu. N'ajoute aucun droit ni aucune obligation absents de la clause, et termine par les points à confirmer avec le service juridique.",
+     "p": "Explique à un chercheur non juriste la clause suivante : {texte de la clause}. Sa question est : {question posée}. Réponds en dix lignes au plus, avec des phrases courtes et un exemple concret. Distingue ce que le texte dit clairement de ce qui reste ambigu. N'ajoute aucun droit ni aucune obligation absents de la clause, et termine par les points à confirmer avec le service juridique.",
      "v": "Relisez la réponse clause en main : un « vous pouvez » de trop engage."
     },
     {
@@ -179,14 +179,14 @@
      "t": "Chronologie des obligations",
      "u": "Pour ne pas manquer une échéance d'un contrat modèle ou fictif.",
      "cadre": 2,
-     "p": "À partir du document joint, fictif ou public, établis le tableau des obligations : partie tenue, action, échéance ou événement déclencheur, article, citation exacte. Concentre-toi sur {thème à suivre} et classe par ordre chronologique à partir de {événement de départ}. Quand une échéance n'est pas chiffrée, recopie la formule du texte sans la convertir en date. Liste à part les obligations sans échéance.",
+     "p": "À partir du document joint, établis le tableau des obligations : partie tenue, action, échéance ou événement déclencheur, article, citation exacte. Concentre-toi sur {thème à suivre} et classe par ordre chronologique à partir de {événement de départ}. Quand une échéance n'est pas chiffrée, recopie la formule du texte sans la convertir en date. Liste à part les obligations sans échéance.",
      "v": "Ouvrez les articles cités et recalculez vous-même les dates qui comptent."
     },
     {
      "t": "Contradicteur de clause",
      "u": "Avant d'envoyer votre proposition à l'autre partie.",
      "cadre": 1,
-     "p": "Tu représentes l'autre partie à un {type de contrat}. Voici ma rédaction, fictive ou anonyme : {texte proposé}. Attaque-la : ambiguïtés, situations non prévues, lectures contraires à mon intention, qui est la suivante : {intention}. Classe les trois faiblesses les plus sérieuses et propose pour chacune une correction minimale. Ne me rassure pas et ne cite aucune décision de justice sans la marquer « à vérifier ».",
+     "p": "Tu représentes l'autre partie à un {type de contrat}. Voici ma rédaction : {texte proposé}. Attaque-la : ambiguïtés, situations non prévues, lectures contraires à mon intention, qui est la suivante : {intention}. Classe les trois faiblesses les plus sérieuses et propose pour chacune une correction minimale. Ne me rassure pas et ne cite aucune décision de justice sans la marquer « à vérifier ».",
      "v": "Retenez les objections plausibles et testez la correction sur un cas concret."
     },
     {
@@ -376,7 +376,7 @@
      "t": "Proposition face au business plan",
      "u": "Pour contrôler la cohérence des chiffres sur des documents fictifs ou validés.",
      "cadre": 2,
-     "p": "Compare la proposition et le plan d'affaires joints, tous deux fictifs ou validés pour cet outil. Dresse un tableau : chiffre de la proposition, page, valeur correspondante dans le plan, page, écart, ou « non trouvé ». Vérifie en particulier {postes à contrôler} sur la période {période}. Donne les formules des totaux plutôt que des résultats calculés de tête. Ne corrige rien sans me le dire.",
+     "p": "Compare la proposition et le plan d'affaires joints. Dresse un tableau : chiffre de la proposition, page, valeur correspondante dans le plan, page, écart, ou « non trouvé ». Vérifie en particulier {postes à contrôler} sur la période {période}. Donne les formules des totaux plutôt que des résultats calculés de tête. Ne corrige rien sans me le dire.",
      "v": "Recalculez les totaux dans le tableur et justifiez chaque « non trouvé »."
     },
     {
@@ -786,7 +786,144 @@
      "p": "Construis le programme de {événement} pour {nombre de participants} participants, de {heure de début} à {heure de fin}. Contraintes : {contraintes}. Donne un tableau horaire avec pauses et temps de déplacement, puis la liste des réservations et des personnes à prévenir par fonction. Signale les chevauchements et ce qui reste à confirmer. N'invente ni salle ni prestataire. Prévois une marge en fin de journée.",
      "v": "Vérifiez la disponibilité réelle de chaque salle et intervenant."
     }
-   ]
+   ],
+   "socle": {
+    "so1": {
+     "quiz.2": {
+      "q": "L'assistant affirme qu'un justificatif de frais « se conserve exactement six ans » et cite un article. Vous rédigez la procédure de classement. Que faire ?",
+      "o": [
+       "Vérifier la règle sur un site officiel ou auprès de la comptabilité",
+       "L'écrire, puisque l'article est cité",
+       "Demander à l'assistant s'il en est certain",
+       "Écrire « environ six ans »"
+      ],
+      "a": 0,
+      "e": "Une durée et un article cités avec assurance peuvent être faux ; la source ou le service compétent tranche."
+     },
+     "drills.5": {
+      "type": "spot",
+      "q": "Touchez le passage à vérifier avant de vous en servir.",
+      "ctx": "Vous avez demandé, sans recherche web ni document, comment présenter un courrier et quel est le tarif postal actuel d'un recommandé.",
+      "seg": [
+       "Placez l'objet avant la formule d'appel.",
+       "Terminez par une formule de politesse adaptée au destinataire.",
+       "Le recommandé coûte aujourd'hui exactement 6,45 euros.",
+       "Pour le tarif en vigueur, consultez le site de l'opérateur postal."
+      ],
+      "a": 2,
+      "e": "Sans recherche web, un tarif « actuel » au centime près vient de la mémoire du modèle et peut être périmé ou inventé."
+     },
+     "ex.0": {
+      "t": "Sans recherche web, demandez à votre assistant la date des jours fériés de l'année prochaine, puis comparez avec un site officiel.",
+      "c": "Chaque date est marquée exacte ou fausse, avec la page consultée."
+     }
+    },
+    "so2": {
+     "notions.0": [
+      "Ce qui ne sort pas",
+      "Coordonnées et situations personnelles de collègues, arrêts de travail, régimes ou allergies, copies de pièces d'identité, coordonnées bancaires, agendas détaillés de la direction, contrats et devis en cours, mots de passe et codes d'accès : rien de cela ne se saisit dans un outil non validé par l'employeur."
+     ],
+     "notions.3": [
+      "L'agenda et la messagerie",
+      "Un assistant vous propose de lire la messagerie et l'agenda de la personne que vous assistez pour préparer ses journées. Ces boîtes contiennent des confidences et des données de tiers. Votre délégation ne vaut pas autorisation pour l'outil : demandez au service informatique (DSI ou RSSI) avant d'activer."
+     ],
+     "quiz.0": {
+      "q": "Vous voulez faire mettre au propre le compte rendu d'un comité de direction, avec un outil non validé. Comment vous entraîner ?",
+      "o": [
+       "Coller le compte rendu sans les noms",
+       "Coller seulement la page des décisions",
+       "Écrire un compte rendu inventé, avec les mêmes rubriques",
+       "Coller le compte rendu en demandant de l'oublier ensuite"
+      ],
+      "a": 2,
+      "e": "Les décisions d'une direction restent confidentielles sans les noms ; un document inventé suffit pour apprendre."
+     },
+     "quiz.3": {
+      "q": "L'assistant propose : « Connectez la messagerie de votre direction, je trierai les courriels et répondrai aux invitations. » Que faire ?",
+      "o": [
+       "Accepter, puisque vous gérez déjà cette boîte",
+       "Accepter en limitant le tri à la semaine",
+       "Accepter et relire les réponses le soir",
+       "Refuser tant que le service informatique ne l'a pas validé"
+      ],
+      "a": 3,
+      "e": "La fonction lit un compte et agit seule : elle sort de la simple conversation."
+     },
+     "drills.2": {
+      "type": "match",
+      "q": "Associez chaque situation à la bonne règle.",
+      "pairs": [
+       [
+        "Liste des participants avec leurs allergies",
+        "Jamais dans un outil non validé"
+       ],
+       [
+        "Programme public d'un salon",
+        "Peut être collé tel quel"
+       ],
+       [
+        "Courrier interne à reformuler",
+        "Outil validé, ou version fictive"
+       ]
+      ],
+      "e": "La règle dépend de ce que le document contient."
+     },
+     "ex.1": {
+      "t": "Préparez cinq documents fictifs ou publics : une invitation inventée, des notes de réunion imaginaires, deux devis fictifs, un tableau de réservations, une page d'un site officiel.",
+      "c": "Cinq documents prêts, aucun tiré d'un dossier réel."
+     }
+    },
+    "so3": {
+     "notions.2": [
+      "Rôle",
+      "Indiquer un rôle (« Agis comme une assistante de direction expérimentée » ou « comme le destinataire pressé qui lit sur son téléphone ») oriente le ton, l'ordre des informations et la longueur. Le rôle ne remplace pas le contexte : dites qui écrit, à qui et pour obtenir quoi."
+     ],
+     "notions.3": [
+      "Exemple",
+      "Faible : « Fais un mail pour la réunion. » Solide : « J'assiste une direction. Écris aux participants que la réunion fictive passe à vendredi 10 h, en huit lignes au plus, sans ajouter d'horaire de fin ni de salle. »"
+     ],
+     "quiz.0": {
+      "q": "Quelle demande sur deux devis fictifs est la plus exploitable ?",
+      "o": [
+       "« Compare ces devis. »",
+       "« Compare prix, livraison et annulation en tableau, avec le calcul. »",
+       "« Dis-moi lequel choisir, tu connais sûrement mieux que moi. »",
+       "« Tu es un acheteur expert, sois rigoureux. »"
+      ],
+      "a": 1,
+      "e": "Les critères, la forme et la preuve du calcul sont demandés ; le choix reste le vôtre."
+     },
+     "drills.0": {
+      "type": "match",
+      "q": "Associez chaque élément de la demande à son exemple.",
+      "pairs": [
+       [
+        "Contexte",
+        "J'assiste une direction"
+       ],
+       [
+        "Tâche",
+        "Écris aux participants"
+       ],
+       [
+        "Format",
+        "Huit lignes au plus"
+       ],
+       [
+        "Limite",
+        "Sans ajouter d'horaire de fin ni de salle"
+       ]
+      ],
+      "e": "Chaque élément évite une supposition de l'assistant."
+     },
+     "drills.1": {
+      "type": "tf",
+      "q": "« Fais un mail pour la réunion » suffit pour prévenir les participants d'un changement de date.",
+      "a": false,
+      "e": "Il manque les destinataires, la nouvelle date, la longueur et ce qu'il ne faut pas inventer."
+     }
+    }
+   }
   }
  },
  "spots": {

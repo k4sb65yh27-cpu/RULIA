@@ -66,12 +66,12 @@
     {
      "q": "Que doit contenir la demande pour un compte rendu ?",
      "o": [
-      "Les notes brutes et la structure attendue",
-      "L'enregistrement audio complet de la réunion, pour ne rien perdre",
+      "L'enregistrement audio de la réunion",
       "La liste des présents uniquement",
-      "Une formule de politesse"
+      "Une formule de politesse",
+      "Les notes brutes et la structure attendue"
      ],
-     "a": 0,
+     "a": 3,
      "e": "Notes et structure suffisent ; l'enregistrement d'une réunion confidentielle reste hors de l'outil."
     },
     {
@@ -99,23 +99,23 @@
     {
      "q": "Comment obtenir le ton de la maison sans le décrire longuement ?",
      "o": [
-      "Fournir un ancien courrier fictif comme modèle",
       "Demander un ton « professionnel et adapté au destinataire »",
-      "Écrire la consigne en majuscules",
+      "Fournir un ancien courrier fictif comme modèle",
+      "Écrire la consigne en majuscules, avec plusieurs adjectifs",
       "Changer d'assistant"
      ],
-     "a": 0,
+     "a": 1,
      "e": "Un exemple guide mieux qu'un adjectif."
     },
     {
      "q": "Avant l'envoi, la vérification prioritaire porte sur :",
      "o": [
-      "Le nombre de paragraphes",
+      "Dates, noms, montants, engagements",
+      "Le nombre de paragraphes et leur équilibre",
       "La présence d'une formule de politesse",
-      "Dates, noms, montants et engagements",
-      "La longueur des phrases"
+      "La longueur des phrases et la ponctuation"
      ],
-     "a": 2,
+     "a": 0,
      "e": "Ce sont les éléments qui engagent."
     }
    ],
@@ -172,6 +172,19 @@
      "q": "Préciser ce qui ne doit pas être dit fait partie d'une bonne consigne.",
      "a": true,
      "e": "Les limites évitent les formulations maladroites."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la phrase à corriger avant l'envoi.",
+     "ctx": "Vos notes : la réunion du comité passe du mardi 10 au jeudi 12 juin, à 14 h, même salle. Les documents seront envoyés la veille de la réunion.",
+     "seg": [
+      "La réunion du comité prévue le mardi 10 juin est reportée.",
+      "Elle aura lieu le jeudi 12 juin à 14 h.",
+      "La salle ne change pas.",
+      "Les documents vous seront envoyés le mardi 10 juin."
+     ],
+     "a": 3,
+     "e": "La veille du jeudi 12 est le mercredi 11. Quand une date change, celles qui en dépendent se recalculent aussi."
     }
    ],
    "bloc": "Métier : assistanat et support",
@@ -244,22 +257,22 @@
      "q": "Comment fiabiliser une formule proposée par l'assistant ?",
      "o": [
       "La copier dans tout le classeur",
+      "Lui demander si elle est juste",
       "La tester sur des lignes au résultat connu",
-      "Lui demander si elle est juste avant de la copier partout",
       "Choisir la plus longue"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Un test sur des cas connus révèle l'erreur."
     },
     {
      "q": "L'assistant annonce une hausse de 12 % calculée de tête. Que faire ?",
      "o": [
-      "La reprendre telle quelle",
-      "Recalculer dans le tableur",
-      "Arrondir à 10 %",
-      "Demander une seconde estimation"
+      "La reprendre, l'ordre de grandeur suffit",
+      "L'arrondir à 10 % par prudence",
+      "Demander une seconde estimation",
+      "Recalculer dans le tableur"
      ],
-     "a": 1,
+     "a": 3,
      "e": "Un calcul de tête peut être faux."
     },
     {
@@ -268,7 +281,7 @@
       "La paie du mois dernier",
       "Un tableau fictif ou des données publiques",
       "Le budget nominatif d'un projet",
-      "Les relevés bancaires de la société, sans les noms des tiers"
+      "Les relevés bancaires, sans les noms"
      ],
      "a": 1,
      "e": "Les données personnelles et financières internes restent hors de l'outil."
@@ -276,23 +289,23 @@
     {
      "q": "Un bon commentaire de tableau donne :",
      "o": [
-      "Tous les chiffres du tableau",
       "Le fait principal, l'écart notable, la question à poser",
+      "Tous les chiffres du tableau, repris dans l'ordre des colonnes",
       "Une conclusion générale, sans aucun chiffre pour ne pas alourdir",
       "Une prévision pour l'année suivante"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Trois phrases, chacune vérifiable."
     },
     {
      "q": "L'assistant signale une anomalie en ligne 7. Que faire ?",
      "o": [
       "La corriger directement, sans regarder le tableau",
+      "Supprimer la ligne pour ne pas fausser le total",
       "Vérifier la ligne 7 dans le tableau",
-      "Supprimer la ligne",
-      "Ignorer le signalement"
+      "Ignorer le signalement si le total est juste"
      ],
-     "a": 1,
+     "a": 2,
      "e": "L'assistant peut mal lire une colonne."
     }
    ],
@@ -349,6 +362,19 @@
      "q": "Demander la formule plutôt que le résultat rend le calcul vérifiable.",
      "a": true,
      "e": "Le tableur calcule ; vous contrôlez."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le constat à recalculer.",
+     "ctx": "Tableau fictif des dépenses de fournitures : janvier 400 €, février 500 €, mars 450 €.",
+     "seg": [
+      "De janvier à février, les dépenses augmentent de 20 %.",
+      "Février est le mois le plus élevé, avec 500 €.",
+      "Mars redescend à 450 €.",
+      "Le trimestre totalise 1 350 €."
+     ],
+     "a": 0,
+     "e": "Passer de 400 € à 500 €, c'est 100 € de plus sur 400 €, soit 25 %. L'assistant a divisé par le montant d'arrivée."
     }
    ],
    "bloc": "Métier : assistanat et support",
@@ -421,11 +447,11 @@
      "q": "Que fournir pour faire structurer une procédure ?",
      "o": [
       "Le titre seul",
-      "Étapes, acteurs et documents utilisés",
       "L'organigramme complet de l'entreprise",
-      "Une procédure d'une autre entreprise"
+      "La procédure d'une autre entreprise, à recopier",
+      "Étapes, acteurs et documents utilisés"
      ],
-     "a": 1,
+     "a": 3,
      "e": "L'assistant structure ce que vous lui donnez."
     },
     {
@@ -444,7 +470,7 @@
      "o": [
       "Résume ce document",
       "Quelles questions poserait un relecteur exigeant ?",
-      "Ce document est-il bon et prêt à être diffusé à tous ?",
+      "Ce document est-il prêt à être diffusé ?",
       "Traduis ce document"
      ],
      "a": 1,
@@ -526,6 +552,19 @@
      "q": "L'outil de comparaison du traitement de texte complète utilement la comparaison faite par l'assistant.",
      "a": true,
      "e": "Il voit chaque caractère modifié."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez l'étape qui ne suit pas vos notes.",
+     "ctx": "Vos notes : l'assistanat saisit la commande ; le responsable la valide ; elle part ensuite chez le fournisseur ; la facture est contrôlée à réception.",
+     "seg": [
+      "Objet : traiter une commande, de la saisie au contrôle de la facture.",
+      "Étape 1 : l'assistanat saisit la commande.",
+      "Étape 2 : la commande part chez le fournisseur, puis le responsable la valide.",
+      "Étape 3 : la facture est contrôlée à réception."
+     ],
+     "a": 2,
+     "e": "La validation vient avant l'envoi. Une procédure bien présentée peut inverser deux étapes : ceux qui la pratiquent la relisent."
     }
    ],
    "bloc": "Métier : assistanat et support",
@@ -596,36 +635,36 @@
    ],
    "quiz": [
     {
-     "q": "Que donner à l'assistant avant de demander une trame ?",
+     "q": "Vous préparez le support du conseil d'administration. Que préciser pour obtenir une trame utile ?",
      "o": [
-      "Le titre seulement",
-      "Public, décision attendue, durée et chiffres validés",
-      "Les comptes complets de l'entreprise, pour que rien ne manque",
+      "Le public, la décision à prendre, la durée et les chiffres validés",
+      "Le titre de la séance seulement",
+      "Tous les comptes de l'entreprise, pour que l'assistant fasse le tri lui-même",
       "Le support de l'an dernier en entier"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Le public et la décision attendue structurent tout le reste."
     },
     {
      "q": "D'où viennent les chiffres d'un support de conseil d'administration ?",
      "o": [
       "De l'assistant, qui les estime",
+      "D'un article de presse sur le secteur",
       "De vos tableaux validés",
-      "D'un article de presse",
       "De la mémoire de l'assistant"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Un chiffre proposé par l'assistant sans base est une invention."
     },
     {
      "q": "Quel titre de diapositive est le plus utile ?",
      "o": [
       "Budget",
-      "Le budget de l'année est tenu",
-      "Chiffres clés de l'année écoulée",
-      "Annexe 3"
+      "Chiffres de l'année",
+      "Annexe 3",
+      "Le budget de l'année est tenu"
      ],
-     "a": 1,
+     "a": 3,
      "e": "Un titre affirmatif porte le message."
     },
     {
@@ -640,12 +679,12 @@
      "e": "On les découvre à son bureau plutôt qu'en séance."
     },
     {
-     "q": "Où se fait la mise en forme finale ?",
+     "q": "Le contenu du support est relu. Où régler son apparence avant de l'envoyer aux administrateurs ?",
      "o": [
-      "Dans l'assistant, diapositive par diapositive",
-      "Dans l'outil de présentation de l'entreprise",
+      "Dans l'assistant lui-même",
+      "Dans le modèle de présentation de l'entreprise",
       "Dans un logiciel de dessin",
-      "Dans le courriel d'envoi"
+      "Dans le courriel de convocation"
      ],
      "a": 1,
      "e": "L'assistant prépare le fond et la trame."
@@ -704,6 +743,19 @@
      "q": "Les notes de l'orateur peuvent être préparées avec l'assistant.",
      "a": true,
      "e": "Elles se relisent comme le reste."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la ligne qui contredit vos chiffres.",
+     "ctx": "Tableau fictif pour le conseil : budget prévu 200 000 €, dépensé 190 000 €. Le conseil doit voter le budget de l'an prochain.",
+     "seg": [
+      "Titre : le budget de l'année est tenu.",
+      "Les dépenses dépassent la prévision de 10 000 €.",
+      "Prévu : 200 000 €. Dépensé : 190 000 €.",
+      "Décision attendue : le vote du budget de l'an prochain."
+     ],
+     "a": 1,
+     "e": "L'écart est bien de 10 000 €, mais dans l'autre sens : il reste de l'argent. Le signe d'un écart se vérifie comme le montant."
     }
    ],
    "bloc": "Métier : assistanat et support",
@@ -791,30 +843,30 @@
     {
      "q": "Quels documents placer dans les connaissances d'un projet ?",
      "o": [
-      "Les dossiers en cours, pour gagner du temps",
       "Des modèles publics ou validés pour cet usage",
+      "Les dossiers en cours, pour gagner du temps à chaque demande",
       "Les courriels reçus dans la semaine, triés par expéditeur",
       "Tous les fichiers du service sans tri"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Les connaissances sont lues à chaque échange et parfois partagées."
     },
     {
      "q": "Avant d'adopter un assistant personnalisé, il faut :",
      "o": [
       "Le partager tout de suite à toute l'équipe",
-      "Le tester sur trois cas fictifs différents",
-      "Lui donner un nom facile à retenir",
+      "Lui donner un nom facile à retenir par tous",
+      "Le tester sur trois cas fictifs",
       "Activer toutes les options disponibles"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Plusieurs cas révèlent les consignes ambiguës."
     },
     {
      "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
      "o": [
       "Pour remplir un tableau de bord",
-      "Parce que l'impression de gain peut tromper",
+      "Parce que l'impression de gain peut tromper, dans un sens comme dans l'autre",
       "Parce que l'outil le demande",
       "Pour choisir l'offre d'abonnement la moins chère du marché"
      ],
@@ -824,12 +876,12 @@
     {
      "q": "Quel format pour partager une méthode avec un collègue ?",
      "o": [
-      "Une capture d'écran de la conversation qui a bien marché",
-      "Une fiche : usage, consigne, limites, exemple",
+      "Une capture d'écran",
       "Un lien vers votre historique personnel",
-      "Une explication orale en réunion"
+      "Une explication orale en réunion",
+      "Une fiche : usage, consigne, limites, exemple"
      ],
-     "a": 1,
+     "a": 3,
      "e": "La fiche se réutilise sans son auteur."
     }
    ],
@@ -1063,5 +1115,141 @@
    "v": "Vérifiez la disponibilité réelle de chaque salle et intervenant."
   }
  ],
- "socle": {}
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant affirme qu'un justificatif de frais « se conserve exactement six ans » et cite un article. Vous rédigez la procédure de classement. Que faire ?",
+    "o": [
+     "Vérifier la règle sur un site officiel ou auprès de la comptabilité",
+     "L'écrire, puisque l'article est cité",
+     "Demander à l'assistant s'il en est certain",
+     "Écrire « environ six ans »"
+    ],
+    "a": 0,
+    "e": "Une durée et un article cités avec assurance peuvent être faux ; la source ou le service compétent tranche."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, comment présenter un courrier et quel est le tarif postal actuel d'un recommandé.",
+    "seg": [
+     "Placez l'objet avant la formule d'appel.",
+     "Terminez par une formule de politesse adaptée au destinataire.",
+     "Le recommandé coûte aujourd'hui exactement 6,45 euros.",
+     "Pour le tarif en vigueur, consultez le site de l'opérateur postal."
+    ],
+    "a": 2,
+    "e": "Sans recherche web, un tarif « actuel » au centime près vient de la mémoire du modèle et peut être périmé ou inventé."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant la date des jours fériés de l'année prochaine, puis comparez avec un site officiel.",
+    "c": "Chaque date est marquée exacte ou fausse, avec la page consultée."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Coordonnées et situations personnelles de collègues, arrêts de travail, régimes ou allergies, copies de pièces d'identité, coordonnées bancaires, agendas détaillés de la direction, contrats et devis en cours, mots de passe et codes d'accès : rien de cela ne se saisit dans un outil non validé par l'employeur."
+   ],
+   "notions.3": [
+    "L'agenda et la messagerie",
+    "Un assistant vous propose de lire la messagerie et l'agenda de la personne que vous assistez pour préparer ses journées. Ces boîtes contiennent des confidences et des données de tiers. Votre délégation ne vaut pas autorisation pour l'outil : demandez au service informatique (DSI ou RSSI) avant d'activer."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez faire mettre au propre le compte rendu d'un comité de direction, avec un outil non validé. Comment vous entraîner ?",
+    "o": [
+     "Coller le compte rendu sans les noms",
+     "Coller seulement la page des décisions",
+     "Écrire un compte rendu inventé, avec les mêmes rubriques",
+     "Coller le compte rendu en demandant de l'oublier ensuite"
+    ],
+    "a": 2,
+    "e": "Les décisions d'une direction restent confidentielles sans les noms ; un document inventé suffit pour apprendre."
+   },
+   "quiz.3": {
+    "q": "L'assistant propose : « Connectez la messagerie de votre direction, je trierai les courriels et répondrai aux invitations. » Que faire ?",
+    "o": [
+     "Accepter, puisque vous gérez déjà cette boîte",
+     "Accepter en limitant le tri à la semaine",
+     "Accepter et relire les réponses le soir",
+     "Refuser tant que le service informatique ne l'a pas validé"
+    ],
+    "a": 3,
+    "e": "La fonction lit un compte et agit seule : elle sort de la simple conversation."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Liste des participants avec leurs allergies",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Programme public d'un salon",
+      "Peut être collé tel quel"
+     ],
+     [
+      "Courrier interne à reformuler",
+      "Outil validé, ou version fictive"
+     ]
+    ],
+    "e": "La règle dépend de ce que le document contient."
+   },
+   "ex.1": {
+    "t": "Préparez cinq documents fictifs ou publics : une invitation inventée, des notes de réunion imaginaires, deux devis fictifs, un tableau de réservations, une page d'un site officiel.",
+    "c": "Cinq documents prêts, aucun tiré d'un dossier réel."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme une assistante de direction expérimentée » ou « comme le destinataire pressé qui lit sur son téléphone ») oriente le ton, l'ordre des informations et la longueur. Le rôle ne remplace pas le contexte : dites qui écrit, à qui et pour obtenir quoi."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Fais un mail pour la réunion. » Solide : « J'assiste une direction. Écris aux participants que la réunion fictive passe à vendredi 10 h, en huit lignes au plus, sans ajouter d'horaire de fin ni de salle. »"
+   ],
+   "quiz.0": {
+    "q": "Quelle demande sur deux devis fictifs est la plus exploitable ?",
+    "o": [
+     "« Compare ces devis. »",
+     "« Compare prix, livraison et annulation en tableau, avec le calcul. »",
+     "« Dis-moi lequel choisir, tu connais sûrement mieux que moi. »",
+     "« Tu es un acheteur expert, sois rigoureux. »"
+    ],
+    "a": 1,
+    "e": "Les critères, la forme et la preuve du calcul sont demandés ; le choix reste le vôtre."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "J'assiste une direction"
+     ],
+     [
+      "Tâche",
+      "Écris aux participants"
+     ],
+     [
+      "Format",
+      "Huit lignes au plus"
+     ],
+     [
+      "Limite",
+      "Sans ajouter d'horaire de fin ni de salle"
+     ]
+    ],
+    "e": "Chaque élément évite une supposition de l'assistant."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Fais un mail pour la réunion » suffit pour prévenir les participants d'un changement de date.",
+    "a": false,
+    "e": "Il manque les destinataires, la nouvelle date, la longueur et ce qu'il ne faut pas inventer."
+   }
+  }
+ }
 }

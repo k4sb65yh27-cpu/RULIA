@@ -266,7 +266,7 @@ SOCLE = [
    ["Mémoire", "Certains assistants retiennent des éléments d'une conversation à l'autre. Vérifiez ce qui est mémorisé, effacez ce qui ne doit pas l'être, et n'y laissez jamais d'information confidentielle."],
    ["Recherche approfondie", "Un mode qui enchaîne de nombreuses recherches web et rend un rapport sourcé en quelques minutes. Efficace pour un état des lieux ; les sources se vérifient comme toujours."],
    ["Création de documents", "Les assistants produisent aussi des tableaux, des pages, des schémas, des images ou des fichiers (Artifacts chez Claude, Canvas chez ChatGPT). Le résultat se relit comme tout livrable."],
-   ["Les skills", "Certains assistants acceptent des skills : un dossier d'instructions, parfois accompagné de scripts, qui apprend une méthode à l'assistant (par exemple les skills officiels d'Anthropic pour Word, Excel ou PowerPoint). À ce stade, les skills relèvent de l'utilisation sur projets personnels, et l'ajout d'un skill nécessite de demander l'aval du RSI ou du référent IA. La voie Expert y revient (E5)."]
+   ["Les skills", "Certains assistants acceptent des skills : un dossier d'instructions, parfois accompagné de scripts, qui apprend une méthode à l'assistant (par exemple les skills officiels d'Anthropic pour Word, Excel ou PowerPoint). À ce stade, les skills relèvent de l'utilisation sur projets personnels, et l'ajout d'un skill nécessite de demander l'aval du service informatique ou du référent IA. La voie Expert y revient (E5)."]
   ],
   "res": [["sk101", "Claude 101 (Anthropic Academy), en anglais."], ["oaiacad", "OpenAI Academy (en anglais)."]],
   "ex": [

@@ -92,7 +92,7 @@
      "q": "Que donner en priorité pour un courriel de prospection ?",
      "o": [
       "Offre, cible, fait vérifié et action attendue",
-      "La liste complète de votre fichier de prospects",
+      "La liste complète de votre fichier de prospects, pour qu'il choisisse",
       "Uniquement le nom de votre société",
       "Un modèle trouvé en ligne, à recopier sans le modifier"
      ],
@@ -100,15 +100,15 @@
      "e": "Ces quatre éléments suffisent à un message qui ne ressemble pas à un envoi en masse."
     },
     {
-     "q": "La réponse proposée dit « nous vous remboursons sous 48 heures ». Rien n'est décidé. Que faire ?",
+     "q": "La réponse proposée parle d'une commande de chaises. La réclamation porte sur des lampes.",
      "o": [
-      "La garder pour calmer le client",
-      "Remplacer 48 heures par une semaine",
-      "Retirer et dire la suite réelle",
-      "Ajouter « sauf exception » à la fin"
+      "Remplacer « chaises » par « lampes » et envoyer",
+      "Reprendre les faits du bon dossier et tout relire",
+      "Envoyer, puis corriger si le client le signale",
+      "Demander à l'assistant de quel dossier il s'agit"
      ],
-     "a": 2,
-     "e": "Un engagement écrit peut vous être opposé. N'annoncez que ce qui est acquis."
+     "a": 1,
+     "e": "Deux dossiers se sont mêlés : dates, références et suite annoncée peuvent être fausses aussi."
     },
     {
      "q": "Vous n'avez aucun fait sur le prospect. Que demander à l'assistant ?",
@@ -135,10 +135,10 @@
     {
      "q": "Quelle information retirer avant de coller une réclamation dans un outil non validé ?",
      "o": [
-      "La nature générale du problème signalé",
+      "La nature du problème signalé par le client",
       "La règle de traitement publique",
       "Nom, coordonnées et numéro de contrat",
-      "Le ton souhaité pour la réponse"
+      "Le ton souhaité"
      ],
      "a": 2,
      "e": "Ces éléments identifient la personne et n'aident pas à rédiger."
@@ -233,7 +233,7 @@
     ],
     [
      "Des notes au compte rendu",
-     "Collez vos notes anonymisées et imposez les rubriques : participants par fonction, besoins exprimés, objections, engagements de chaque côté, prochaine étape avec date. Demandez « non évoqué » pour les rubriques vides et la citation de vos notes pour chaque engagement."
+     "Collez vos notes anonymisées (dans un outil validé pour ces données, sinon avec des faits modifiés) et imposez les rubriques : participants par fonction, besoins exprimés, objections, engagements de chaque côté, prochaine étape avec date. Demandez « non évoqué » pour les rubriques vides et la citation de vos notes pour chaque engagement."
     ],
     [
      "Dit, compris ou supposé",
@@ -295,10 +295,10 @@
     {
      "q": "À quoi sert le jeu de rôle avec l'assistant ?",
      "o": [
-      "À prévoir exactement la réaction du client",
+      "À prévoir la réaction exacte du client",
       "À obtenir l'autorisation de négocier une remise plus forte",
       "À vous entraîner et repérer vos réponses faibles",
-      "À remplacer la connaissance du dossier"
+      "À vous dispenser de relire le dossier avant d'arriver au rendez-vous"
      ],
      "a": 2,
      "e": "C'est un entraînement, pas une prédiction."
@@ -385,12 +385,12 @@
      "q": "Touchez le passage qui n'est pas fondé.",
      "ctx": "Notes : le client trouve la maintenance actuelle lente. Il en parlera à sa direction. Il n'a donné ni budget ni date de décision. Vous enverrez une documentation.",
      "seg": [
+      "La commande sera signée le mois prochain.",
       "Le client juge la maintenance actuelle trop lente.",
       "Il doit en parler à sa direction.",
-      "La commande sera signée le mois prochain.",
       "Une documentation lui sera envoyée."
      ],
-     "a": 2,
+     "a": 0,
      "e": "Aucune commande ni date n'ont été évoquées."
     }
    ]
@@ -459,10 +459,10 @@
     {
      "q": "Quelle demande de recherche est la mieux cadrée ?",
      "o": [
-      "« Dis-moi tout sur ce marché »",
-      "Secteur, zone, période, usage prévu et liens",
-      "« Trouve-moi des clients faciles »",
-      "Le nom d'une personne pour tout savoir sur elle"
+      "« Dis-moi absolument tout ce que tu sais sur ce marché »",
+      "« Secteur, zone, période, usage, liens »",
+      "« Trouve-moi des clients faciles à convaincre »",
+      "Le nom d'une personne, pour tout savoir sur son parcours et ses goûts"
      ],
      "a": 1,
      "e": "Le cadrage écarte le remplissage."
@@ -593,7 +593,7 @@
    "notions": [
     [
      "Partir du besoin, pas du catalogue",
-     "Donnez le compte rendu anonymisé, les éléments autorisés de votre offre et les conditions validées. Demandez un plan : besoin reformulé, solution, périmètre et exclusions, calendrier, prix, prochaine étape. Corrigez le plan avant la rédaction."
+     "Dans un outil validé pour ces données, sinon avec des valeurs modifiées, donnez le compte rendu anonymisé, l'offre autorisée et les conditions validées. Demandez un plan : besoin reformulé, solution, périmètre et exclusions, calendrier, prix, prochaine étape. Corrigez le plan avant la rédaction."
     ],
     [
      "Une preuve pour chaque argument",
@@ -661,15 +661,15 @@
      "e": "24 fois 35 font 840 € par mois, soit 10 080 € sur 12 mois."
     },
     {
-     "q": "L'argumentaire affirme « zéro panne ». Que faire ?",
+     "q": "L'argumentaire reprend le tarif de l'an dernier, tiré d'un ancien document que vous aviez joint. Que faire ?",
      "o": [
-      "La retirer, dire ce qui est prévu",
-      "La garder en petits caractères",
-      "La remplacer par « presque zéro panne, sauf exception »",
-      "L'ajouter aux conditions de vente"
+      "Appliquer le tarif en vigueur et tout recalculer",
+      "Le garder, il reste proche",
+      "Ajouter « à partir de » devant l'ancien prix, partout",
+      "Demander à l'assistant d'estimer la hausse"
      ],
      "a": 0,
-     "e": "Aucune offre ne se promet sans limite ; décrivez le délai d'intervention prévu, s'il existe."
+     "e": "Une source périmée donne un prix faux : partez du document en vigueur."
     },
     {
      "q": "Comment repérer les engagements cachés dans un texte ?",
@@ -754,12 +754,12 @@
      "ctx": "Offre : maintenance de 24 postes à 35 € HT par poste et par mois, sur 12 mois. Intervention sous deux jours ouvrés.",
      "seg": [
       "Notre offre couvre la maintenance de vos 24 postes.",
+      "Sur douze mois, son total s'élève à 10 800 € HT.",
       "Elle est facturée 35 € HT par poste et par mois.",
-      "Le total annuel s'élève à 10 080 € HT.",
-      "Nous intervenons dans l'heure suivant votre appel."
+      "Nous intervenons sous deux jours ouvrés."
      ],
-     "a": 3,
-     "e": "L'offre prévoit deux jours ouvrés, pas une heure."
+     "a": 1,
+     "e": "24 postes à 35 € pendant 12 mois font 10 080 € HT, et non 10 800 €."
     }
    ]
   }
@@ -887,33 +887,33 @@
    "t": "Courriel de prospection",
    "u": "Pour un premier contact avec un prospect.",
    "cadre": 1,
-   "p": "Tu rédiges un courriel de prospection. Mon offre : {offre en trois lignes}. Destinataire fictif : {fonction et type d'entreprise}. Fait public vérifié qui motive le contact : {fait vérifié}. Action attendue : {action souhaitée}. 90 mots au plus, objet compris, ton direct et courtois, sans superlatif. N'invente ni référence client, ni chiffre, ni difficulté du destinataire. N'annonce aucun prix. Propose ensuite deux autres objets, et signale ce qui te manque pour personnaliser davantage.",
+   "p": "Tu rédiges un courriel de prospection. Mon offre : {offre en trois lignes}. Destinataire : {fonction et type d'entreprise}. Fait public vérifié qui motive le contact : {fait vérifié}. Action attendue : {action souhaitée}. 90 mots au plus, objet compris, ton direct et courtois, sans superlatif. N'invente ni référence client, ni chiffre, ni difficulté du destinataire. N'annonce aucun prix. Propose ensuite deux autres objets, et signale ce qui te manque pour personnaliser davantage.",
    "v": "Le fait cité est exact et le message n'affirme rien sur le prospect que vous ne sachiez."
   },
   {
    "t": "Réponse à une réclamation",
-   "u": "Quand un client signale un problème.",
+   "u": "Quand un client signale un problème. Outil non validé : noms génériques et faits modifiés.",
    "cadre": 1,
    "p": "Aide-moi à répondre à une réclamation. Faits établis : {faits établis}. Ce que notre procédure permet : {règle de traitement}. Points encore à vérifier : {points à vérifier}. Rédige une réponse de 120 mots au plus : reconnais le désagrément, dis ce qui est fait et quelle est la prochaine étape. Phrases courtes, aucune justification défensive. Ne reconnais aucune responsabilité, n'accorde aucun geste et ne donne aucun délai que je n'ai pas fournis. Liste ensuite les engagements contenus dans ta réponse.",
    "v": "Chaque engagement listé est autorisé et tenable."
   },
   {
    "t": "Préparer un rendez-vous",
-   "u": "La veille d'une visite ou d'un appel important.",
+   "u": "La veille d'une visite ou d'un appel important. Outil non validé : noms génériques et faits modifiés.",
    "cadre": 1,
    "p": "Je rencontre {type de client} pour {objectif du rendez-vous}. Ce que je sais : {éléments connus}. Prépare dix questions ouvertes classées par thème, trois objections probables avec une façon d'y répondre appuyée sur mes éléments, et les informations à obtenir avant de partir. Ne suppose ni budget, ni décideur, ni calendrier. Indique « à vérifier » pour toute affirmation sur le client qui ne vient pas de moi.",
    "v": "Les réponses aux objections reposent sur des éléments exacts de votre offre."
   },
   {
    "t": "Entretien en jeu de rôle",
-   "u": "Pour s'entraîner avant une négociation.",
+   "u": "Pour s'entraîner avant une négociation. Outil non validé : noms génériques et faits modifiés.",
    "cadre": 1,
-   "p": "Joue le rôle de {profil du client}, qui se montre {attitude}. Contexte : {contexte fictif}. Objet de l'entretien : {objectif}. Nous dialoguons réplique par réplique ; reste dans le rôle et n'accepte pas trop facilement. Quand j'écris « stop », sors du rôle et donne trois points réussis, trois points faibles avec une reformulation, et les questions que je n'ai pas posées. N'affirme pas que le vrai client réagira ainsi.",
+   "p": "Joue le rôle de {profil du client}, qui se montre {attitude}. Contexte : {contexte}. Objet de l'entretien : {objectif}. Nous dialoguons réplique par réplique ; reste dans le rôle et n'accepte pas trop facilement. Quand j'écris « stop », sors du rôle et donne trois points réussis, trois points faibles avec une reformulation, et les questions que je n'ai pas posées. N'affirme pas que le vrai client réagira ainsi.",
    "v": "Gardez seulement les reformulations que vous pourriez dire et tenir."
   },
   {
    "t": "Compte rendu de visite",
-   "u": "Juste après un rendez-vous, à partir de vos notes.",
+   "u": "Juste après un rendez-vous, à partir de vos notes. Outil non validé : noms génériques et faits modifiés.",
    "cadre": 1,
    "p": "Voici mes notes anonymisées : {notes}. Rédige un compte rendu destiné à {destinataire}. Rubriques : participants par fonction, besoins exprimés, objections, engagements de chaque côté, prochaine étape avec sa date. Écris « non évoqué » pour une rubrique vide. Sépare propos du client, interprétation et points à confirmer. Cite la ligne de mes notes pour chaque engagement. Aucun jugement sur les personnes, aucune information de santé ou de vie privée.",
    "v": "Comparez chaque engagement et chaque date avec vos notes et votre mémoire de l'échange."
@@ -922,22 +922,159 @@
    "t": "Fiche marché ou prospect",
    "u": "Avant d'approcher un nouveau secteur ou une entreprise.",
    "cadre": 1,
-   "p": "Cherche sur le web des informations publiques sur {secteur ou entreprise fictive} dans {zone géographique}, pour décider de {décision à prendre}. Présente trois parties : faits avec un lien et une date par ligne, déductions possibles, questions à poser. Écris « non trouvé » quand aucune source ne répond. Ne collecte rien sur la vie privée de personnes. Signale les informations anciennes ou issues de sources qui se recopient.",
+   "p": "Cherche sur le web des informations publiques sur {secteur ou entreprise} dans {zone géographique}, pour décider de {décision à prendre}. Présente trois parties : faits avec un lien et une date par ligne, déductions possibles, questions à poser. Écris « non trouvé » quand aucune source ne répond. Ne collecte rien sur la vie privée de personnes. Signale les informations anciennes ou issues de sources qui se recopient.",
    "v": "Ouvrez les sources des informations que vous comptez citer."
   },
   {
    "t": "Proposition commerciale",
-   "u": "Après un rendez-vous où le besoin a été exprimé.",
+   "u": "Après un rendez-vous où le besoin a été exprimé. Outil non validé : noms génériques et faits modifiés.",
    "cadre": 1,
    "p": "Bâtis une proposition à partir de ces éléments. Besoin exprimé : {besoin du client}. Offre autorisée : {contenu de l'offre}. Conditions validées : {prix et conditions}. Propose d'abord un plan et attends mon accord. Puis rédige : besoin reformulé, solution, ce qui est compris, exclusions, calendrier, prix avec le détail du calcul, prochaine étape. Aucune promesse, gratuité ou garantie absente des conditions. Écris « à compléter » où une information manque et liste les engagements à la fin.",
    "v": "Recalculez le prix et rapprochez chaque engagement des conditions de vente."
   },
   {
    "t": "Argumentaire avec preuves",
-   "u": "Pour préparer des réponses aux objections.",
+   "u": "Pour préparer des réponses aux objections. Outil non validé : noms génériques et faits modifiés.",
    "cadre": 1,
    "p": "Mon offre : {description de l'offre}. Preuves disponibles : {preuves disponibles}. Profil du client : {profil du client}. Objections entendues : {objections}. Construis un tableau : objection ou besoin, argument, preuve exacte tirée de mes éléments, limite à reconnaître. Marque « sans preuve » quand c'est le cas. Pas de comparaison avec un concurrent sans source fournie, pas de « toujours » ni de « garanti ». Termine par les trois arguments les plus solides et ce qu'il faudrait obtenir pour renforcer les autres.",
    "v": "Chaque preuve existe et dit bien ce que l'argument lui fait dire."
   }
- ]
+ ],
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant affirme que le marché de votre client pèse un montant précis, qu'il date de l'an dernier. Que faites-vous ?",
+    "o": [
+     "Vous le reprenez en écrivant « environ » devant",
+     "Vous lui demandez s'il est certain de son chiffre",
+     "Vous cherchez la source d'origine et son périmètre",
+     "Vous le gardez pour l'oral, sans le mettre par écrit"
+    ],
+    "a": 2,
+    "e": "Un chiffre sans source consultée ne se cite pas, ni à l'écrit ni à l'oral."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, comment préparer un rendez-vous avec un responsable des achats.",
+    "seg": [
+     "Préparez des questions ouvertes sur son besoin actuel.",
+     "Prévoyez les objections probables sur le prix et le délai.",
+     "Notez ce que vous savez déjà et ce qu'il reste à demander.",
+     "Sachez que 8 acheteurs sur 10 décident dès le premier entretien."
+    ],
+    "a": 3,
+    "e": "Cette statistique, sans source, vient de la mémoire du modèle ou de nulle part : elle se retrouve à la source ou se retire."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant de quel délai de rétractation dispose un particulier après un achat à distance, avec le texte. Vérifiez sur Légifrance ou Service-Public.",
+    "c": "Le carnet note la source ouverte et les exceptions que la réponse avait oubliées."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Noms et coordonnées de clients, historiques d'achats, détails d'un litige, remises et conditions négociées, prévisions de ventes et fichiers de prospects ne se saisissent pas dans un outil d'IA que l'entreprise n'a pas validé pour ces données. Un numéro de commande suffit à désigner un client."
+   ],
+   "notions.3": [
+    "Client en litige",
+    "Une réclamation qui tourne au litige contient des faits sensibles, parfois de santé ou d'argent, et chaque phrase peut engager l'entreprise. Entraînez-vous sur un cas inventé avec un autre produit, et faites valider la réponse réelle par la personne habilitée."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez faire reformuler votre compte rendu d'un rendez-vous avec un outil non validé. Quelle pratique est correcte ?",
+    "o": [
+     "Le coller après avoir ôté le nom du client",
+     "Le réécrire avec un client et des faits inventés",
+     "Le coller en demandant de ne rien conserver",
+     "Le coller, puis effacer la conversation"
+    ],
+    "a": 1,
+    "e": "Secteur, besoin et montants suffisent à reconnaître le client."
+   },
+   "quiz.3": {
+    "q": "Un litige avec un client s'envenime. Que pouvez-vous demander à un assistant grand public ?",
+    "o": [
+     "De juger qui a tort, à partir des courriels sans noms",
+     "De rédiger l'offre de geste, montant réel indiqué",
+     "De résumer l'historique du client, noms retirés",
+     "Une trame de réponse sur un différend inventé"
+    ],
+    "a": 3,
+    "e": "La trame s'apprend sur un cas inventé ; le dossier réel reste dans les outils validés."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Fichier de prospects",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Annonce publiée par une entreprise",
+      "Utilisable librement"
+     ],
+     [
+      "Réclamation à traiter",
+      "Version inventée pour s'exercer"
+     ]
+    ],
+    "e": "Les données de clients ne sortent pas des outils validés."
+   },
+   "ex.1": {
+    "t": "Constituez cinq documents fictifs ou publics : réclamation inventée, notes de rendez-vous fictives, fiche d'offre fictive, communiqué publié, page d'un site officiel.",
+    "c": "Aucun des cinq documents ne contient un client ou un prix négocié réels."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme un commercial qui écrit à un client fidèle ») oriente le ton et le vocabulaire. Il ne donne ni les faits, ni ce que vous avez le droit de promettre : ces deux points restent à écrire."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Écris une relance. » Solide : « Je suis commercial. Rédige à un prospect fictif une relance de devis de 70 mots, courtoise, qui rappelle la date de validité du 30 juin, sans remise ni pression. »"
+   ],
+   "quiz.0": {
+    "q": "Laquelle de ces demandes est la plus exploitable ?",
+    "o": [
+     "« Écris un message qui fasse vraiment signer ce client »",
+     "« Améliore mon courriel pour qu'il soit plus commercial »",
+     "« Relance de devis, 70 mots, date de validité, aucune remise »",
+     "« Agis en vendeur d'élite et trouve les bons arguments »"
+    ],
+    "a": 2,
+    "e": "Objet, longueur, fait à rappeler et limite sont donnés."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je suis commercial"
+     ],
+     [
+      "Tâche",
+      "Rédige une relance de devis"
+     ],
+     [
+      "Format",
+      "70 mots, ton courtois"
+     ],
+     [
+      "Limite",
+      "Ni remise ni pression"
+     ]
+    ],
+    "e": "Contexte, tâche, format et limite évitent à l'assistant de deviner."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Écris une relance » suffit pour obtenir un message prêt à envoyer au client.",
+    "a": false,
+    "e": "Sans destinataire, devis ni limite, l'assistant invente une situation et parfois une remise."
+   }
+  }
+ }
 }

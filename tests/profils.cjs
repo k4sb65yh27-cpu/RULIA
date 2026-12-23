@@ -64,9 +64,10 @@ const ok = (c, msg) => { if (!c) fails.push(msg); };
   await p.getByRole('radio', { name: 'Claude', exact: true }).click();
   await snap('p03_ouverture_assistant');
   await p.getByRole('button', { name: 'Continuer', exact: true }).click(); await p.waitForTimeout(400);
+  await p.getByRole('radio', { name: /Mon employeur a des règles/ }).click();
   ok(await p.getByRole('slider', { name: /Cadre professionnel/ }).count(), 'curseur du cadre absent');
-  await p.getByRole('button', { name: 'Je ne sais pas' }).click();
-  ok((await p.getByRole('slider', { name: /Cadre professionnel/ }).getAttribute('aria-valuetext')) === 'Cran 1, Converser', 'Je ne sais pas : cran 1 attendu');
+  await p.getByRole('radio', { name: /Je ne sais pas/ }).click();
+  ok(await p.getByText(/Réglé sur Converser/).count(), 'Je ne sais pas : cran 1 attendu');
   await snap('p03b_ouverture_cadre');
   await p.getByRole('button', { name: 'Commencer', exact: true }).click(); await p.waitForTimeout(700);
   ok(!(await p.getByRole('radiogroup', { name: 'Votre métier' }).count()), 'écran d’ouverture toujours affiché');
@@ -126,6 +127,7 @@ const ok = (c, msg) => { if (!c) fails.push(msg); };
 
   // 7. Changement de profil dans Profil : ingénieur brevet
   await p.getByRole('navigation').getByRole('button', { name: 'Profil' }).click(); await p.waitForTimeout(400);
+  if (await p.getByRole('button', { name: /Changer/ }).count()) await p.getByRole('button', { name: /Changer/ }).click();
   await choisirMetier(p, 'brevet'); await p.waitForTimeout(400);
   await p.getByRole('radiogroup', { name: 'Votre métier' }).scrollIntoViewIfNeeded(); await snap('p12_profil_metier');
   await p.getByRole('navigation').getByRole('button', { name: 'Parcours' }).click(); await p.waitForTimeout(500);

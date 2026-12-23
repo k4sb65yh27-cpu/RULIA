@@ -92,8 +92,8 @@
     {
      "q": "Un client vous envoie un brief de trois lignes. Que demander d'abord à l'assistant ?",
      "o": [
-      "Dix idées de visuels à présenter au plus vite au client",
-      "Les informations manquantes et les hypothèses à défaut",
+      "Dix idées de visuels à montrer au client",
+      "Les informations manquantes et les hypothèses qu'il ferait à défaut",
       "Un logo définitif à partir de ces trois lignes",
       "Une moyenne des tendances graphiques du secteur"
      ],
@@ -104,9 +104,9 @@
      "q": "Les cinq pistes obtenues se ressemblent. Que changer dans la demande ?",
      "o": [
       "Demander vingt pistes d'un coup au lieu de cinq, puis les trier à la main",
-      "Demander des idées « plus originales »",
-      "Relancer la même phrase plusieurs fois",
-      "Imposer à chaque piste un angle de départ différent"
+      "Demander des idées nettement plus originales et surprenantes",
+      "Relancer la même phrase dans une conversation neuve et vide",
+      "Imposer un angle à chaque piste"
      ],
      "a": 3,
      "e": "Des angles imposés forcent la divergence, un adjectif non."
@@ -136,10 +136,10 @@
     {
      "q": "Qu'apportent vos notes de visite chez le client ?",
      "o": [
-      "Elles rallongent la demande sans effet réel",
-      "Elles donnent un matériau que l'assistant ne peut pas deviner",
-      "Elles permettent de se passer de la validation du client sur la piste",
-      "Elles garantissent que l'idée est protégeable"
+      "Elles rallongent la demande sans effet réel sur les idées",
+      "Un matériau qu'il n'a pas",
+      "Elles permettent de se passer de la validation du client",
+      "Elles garantissent que l'idée retenue pourra être protégée"
      ],
      "a": 1,
      "e": "L'observation est votre apport ; l'assistant ne l'a pas."
@@ -312,9 +312,9 @@
      "q": "Une éditrice vous confie un roman inédit à relire. Que faites-vous ?",
      "o": [
       "Vous le collez chapitre par chapitre dans un outil grand public",
-      "Vous changez les prénoms puis vous collez tout le roman",
-      "Vous ne collez que les chapitres que vous jugez faibles",
-      "Vous vérifiez le contrat et demandez l'accord avant tout usage"
+      "Vous changez les prénoms puis vous collez tout",
+      "Vous ne collez que les chapitres jugés faibles",
+      "Vous lisez le contrat et demandez l'accord de l'éditrice avant tout usage"
      ],
      "a": 3,
      "e": "Changer des prénoms ne rend pas un manuscrit anonyme ni libre."
@@ -322,10 +322,10 @@
     {
      "q": "Un jeu de mots ne passe pas dans la langue d'arrivée. Que demander ?",
      "o": [
-      "De le traduire mot à mot sans commentaire",
-      "De le supprimer sans le dire",
-      "De signaler le problème et proposer deux solutions",
-      "De le remplacer par la blague de son choix, sans avoir à le mentionner"
+      "De le traduire mot à mot sans ajouter de commentaire",
+      "De signaler et proposer",
+      "De le supprimer pour garder la phrase fluide",
+      "De le remplacer par la plaisanterie de son choix, sans le mentionner"
      ],
      "a": 2,
      "e": "Le choix vous revient ; il doit rester visible."
@@ -464,10 +464,10 @@
     {
      "q": "L'assistant cite une phrase d'un architecte célèbre pour votre dossier. Que faites-vous ?",
      "o": [
-      "Vous la cherchez dans une publication d'origine",
-      "Vous la gardez, elle correspond bien à sa manière",
-      "Vous demandez à l'assistant s'il l'a bien citée",
-      "Vous retirez les guillemets et gardez la phrase"
+      "Vous la gardez, elle correspond bien à la manière de cet architecte",
+      "Vous la cherchez à la source",
+      "Vous demandez à l'assistant s'il a bien cité ses mots exacts",
+      "Vous retirez les guillemets et gardez la phrase telle quelle"
      ],
      "a": 0,
      "e": "Une citation plausible peut être entièrement fabriquée."
@@ -475,10 +475,10 @@
     {
      "q": "Vous trouvez une photo sans mention d'auteur sur un site. Peut-on l'utiliser ?",
      "o": [
-      "Oui, car une image publiée sans nom d'auteur est libre",
-      "Oui si vous la recadrez assez fortement",
-      "Non tant que l'auteur et la licence sont inconnus",
-      "Oui pour un client sans but commercial"
+      "Oui, une image sans nom d'auteur est libre",
+      "Oui, si vous la recadrez fortement",
+      "Non, tant que l'auteur et la licence restent inconnus",
+      "Oui, pour un client sans but commercial"
      ],
      "a": 2,
      "e": "L'absence de crédit ne donne aucun droit."
@@ -486,10 +486,10 @@
     {
      "q": "Avant d'utiliser l'IA sur une commande, que consultez-vous ?",
      "o": [
-      "Les avis que d'autres créatifs ont publiés sur les réseaux",
-      "La fiche commerciale de l'outil uniquement",
-      "Rien, si le résultat est retravaillé à la main",
-      "Le contrat, la charte ou le règlement applicable"
+      "Les avis que d'autres créatifs ont publiés sur les réseaux sociaux",
+      "La fiche commerciale de l'outil et ses conditions les plus récentes",
+      "Le contrat, la charte ou le règlement applicable",
+      "Rien, si le résultat est retravaillé à la main"
      ],
      "a": 3,
      "e": "Le cadre de la commande peut restreindre ou interdire cet usage."
@@ -602,7 +602,7 @@
     ],
     [
      "Un devis qui se lit",
-     "Fournissez vos prestations, vos quantités et vos prix. L'assistant les présente avec un libellé clair, le nombre d'allers-retours, les livrables, les droits cédés et ce qui n'est pas inclus. Il ne fixe pas vos tarifs. Recalculez chaque total dans un tableur et vérifiez les mentions obligatoires."
+     "Fournissez vos prestations, vos quantités et vos prix, dans un outil validé pour ces données ; sinon, avec des montants modifiés. L'assistant présente des libellés clairs, le nombre d'allers-retours, les livrables, les droits cédés et les exclusions. Il ne fixe pas vos tarifs. Recalculez chaque total dans un tableur et vérifiez les mentions obligatoires."
     ],
     [
      "Les droits en clair",
@@ -668,10 +668,10 @@
     {
      "q": "Qu'indiquer sur les droits dans un devis de création ?",
      "o": [
-      "Que le client pourra tout faire du visuel, sans aucune limite",
+      "Que le client pourra tout faire du visuel",
       "Seulement le prix global de la prestation",
-      "Les usages, supports, durée et territoire cédés",
-      "Que l'IA a conçu le visuel et n'a aucun droit"
+      "Les usages et supports cédés, la durée et le territoire",
+      "Que l'IA a participé, donc sans droits"
      ],
      "a": 2,
      "e": "Des usages désignés évitent les malentendus."
@@ -690,10 +690,10 @@
     {
      "q": "Dans un portfolio, l'assistant écrit « vos ventes ont doublé grâce à ce logo ». Que faire ?",
      "o": [
-      "Garder, cela valorise votre travail",
-      "Remplacer par « vos ventes ont beaucoup augmenté »",
-      "Déplacer la phrase en petits caractères",
-      "Retirer ou prouver avec l'accord du client"
+      "Garder la phrase, elle valorise bien votre travail",
+      "Retirer la phrase",
+      "Écrire plutôt que les ventes ont beaucoup augmenté",
+      "La déplacer en petits caractères au bas de la page"
      ],
      "a": 3,
      "e": "Un résultat non mesuré se retourne contre son auteur."
@@ -890,7 +890,7 @@
  "consignes": [
   {
    "t": "Questions sur un brief",
-   "u": "Quand un brief est trop court pour démarrer.",
+   "u": "Quand un brief est trop court. Un brief confidentiel ne va que dans un outil validé ; sinon, remplacez ses détails.",
    "cadre": 1,
    "p": "Je suis {métier exercé}. Voici le brief reçu, sans nom de personne : {brief}. Avant de proposer la moindre idée, liste les informations qui manquent, classées par importance, et formule pour chacune une question à poser au client. Pour les trois plus urgentes, dis quelle hypothèse tu ferais à défaut et ce qu'elle risque. N'invente aucun budget, délai, public ni contrainte.",
    "v": "Retirez les questions déjà tranchées et confirmez les hypothèses avec le client."
@@ -904,14 +904,14 @@
   },
   {
    "t": "Correction sans réécriture",
-   "u": "Pour corriger un texte en gardant la voix de son auteur.",
+   "u": "Pour corriger un texte en gardant la voix de son auteur. Le texte d'un tiers ne va que dans un outil validé et avec son accord.",
    "cadre": 1,
    "p": "Corrige uniquement l'orthographe, la grammaire, la typographie et la ponctuation du texte suivant : {texte}. Registre et genre : {genre du texte}. Ne reformule pas, ne raccourcis pas, ne change aucun terme. Présente d'abord le texte corrigé, puis un tableau : passage d'origine, correction, règle en une phrase. Signale à part, sans les modifier, les passages ambigus ou les faits qui te semblent à vérifier.",
    "v": "Lisez le tableau et comparez au hasard quelques passages non signalés."
   },
   {
    "t": "Traduction avec glossaire",
-   "u": "Pour traduire un texte destiné à un public précis.",
+   "u": "Pour traduire un texte destiné à un public précis. Texte non publié : outil validé et accord nécessaires.",
    "cadre": 1,
    "p": "Traduis ce texte en {langue d'arrivée} pour {public et pays}. Texte : {texte à traduire}. Termes imposés, à employer partout de la même façon : {glossaire}. Ne traduis pas les noms propres sauf usage établi. N'omets et n'ajoute aucune phrase. Après la traduction, liste les jeux de mots, expressions sans équivalent, unités, ambiguïtés et choix que tu as faits, avec une autre possibilité pour chacun.",
    "v": "Comparez paragraphe par paragraphe, surtout négations et chiffres, et faites relire par une personne compétente."
@@ -925,24 +925,161 @@
   },
   {
    "t": "Note d'intention",
-   "u": "Pour présenter une proposition à un client.",
+   "u": "Pour présenter une proposition à un client. Outil non validé : besoin reformulé sans détail du client.",
    "cadre": 1,
    "p": "Rédige une note d'une page présentant ma proposition à {type de client}. Besoin exprimé : {besoin}. Mes choix et mes raisons, en notes : {notes d'intention}. Structure : le besoin compris, la proposition, les raisons, les points à décider ensemble. Phrases courtes, vocabulaire accessible. N'ajoute aucune justification, référence ou résultat attendu que mes notes ne contiennent pas ; écris « à préciser » si un maillon manque.",
    "v": "Assurez-vous de pouvoir défendre chaque phrase à l'oral."
   },
   {
    "t": "Devis lisible",
-   "u": "Pour mettre en forme vos prestations et vos prix.",
+   "u": "Pour mettre en forme prestations et prix. Outil non validé pour vos tarifs : montants modifiés.",
    "cadre": 1,
    "p": "Présente sous forme de devis les éléments suivants, sans modifier un seul prix : {prestations et prix}. Ajoute une rubrique pour les livrables, le nombre d'allers-retours ({nombre d'allers-retours}), les droits cédés ({usages cédés}) et ce qui n'est pas inclus. Libellés compréhensibles par un non spécialiste. N'invente aucune mention légale, taux ni délai : liste à la fin ce que je dois vérifier ou ajouter.",
    "v": "Recalculez les totaux et contrôlez les mentions obligatoires dans le texte officiel."
   },
   {
    "t": "Trier les retours d'un client",
-   "u": "Après une présentation, quand les remarques s'accumulent.",
+   "u": "Après une présentation, quand les remarques s'accumulent. Outil non validé : retours reformulés sans détail du client.",
    "cadre": 1,
    "p": "Voici les retours d'un client, sans noms : {retours}. Périmètre prévu au devis : {périmètre}. Classe chaque retour : correction comprise, demande nouvelle, avis contradictoire, point à clarifier. Explique le classement en une ligne. Puis rédige une réponse courtoise qui confirme ce qui sera fait et pose les questions ouvertes. Ne promets aucune gratuité, aucun délai ni aucun prix que je n'ai pas indiqué.",
    "v": "Vérifiez le classement et décidez seul de ce que vous offrez."
   }
- ]
+ ],
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant donne l'année de création d'une police de caractères et le nom de la fonderie. Vous voulez le citer dans un dossier. Que faites-vous ?",
+    "o": [
+     "Vous consultez la page de la fonderie ou une source fiable",
+     "Vous le citez, ces détails sont trop précis pour être faux",
+     "Vous lui demandez s'il est certain",
+     "Vous gardez l'année et retirez le nom de la fonderie"
+    ],
+    "a": 0,
+    "e": "Un détail précis peut être inventé ; seule une source le confirme."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, ce qu'est une police à empattements et qui a réalisé l'affiche du salon fictif de votre ville.",
+    "seg": [
+     "Une police à empattements termine ses lettres par de petits traits.",
+     "On l'oppose aux polices dites sans empattements.",
+     "L'affiche de ce salon est signée par une illustratrice diplômée d'une école d'art de la région.",
+     "Pour le nom de l'auteur, demandez aux organisateurs."
+    ],
+    "a": 2,
+    "e": "L'assistant n'a aucun document sur ce salon : l'attribution est inventée."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant la durée de protection d'une œuvre par le droit d'auteur en France et le texte qui la fixe. Vérifiez sur un site officiel.",
+    "c": "Vous avez noté ce qui est confirmé, ce qui est faux et ce que vous n'avez pas retrouvé, avec la page consultée."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Manuscrits et entretiens non publiés, maquettes et campagnes sous embargo, briefs clients confidentiels, tarifs négociés, coordonnées de sources et de modèles : rien de cela ne se saisit dans un outil d'IA non validé. Une source à protéger ne se décrit pas non plus par son métier ou son quartier."
+   ],
+   "notions.3": [
+    "La source à protéger",
+    "Un entretien donné sous condition d'anonymat est le cas le plus délicat. Changer le nom ne suffit pas : une fonction, un lieu ou une tournure de phrase désignent la personne. Ne collez pas la transcription dans un outil non validé. Travaillez la structure de votre article sur un entretien inventé."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez essayer l'assistant sur la préparation d'un devis client, dans un outil non validé. Quelle pratique est correcte ?",
+    "o": [
+     "Coller le devis réel après avoir retiré le nom du client",
+     "Coller le devis en demandant de l'oublier ensuite",
+     "Envoyer d'abord le devis sur votre adresse personnelle",
+     "Inventer un devis de même structure, avec d'autres montants"
+    ],
+    "a": 3,
+    "e": "La forme se travaille sur un devis inventé ; vos tarifs et votre client restent protégés."
+   },
+   "quiz.3": {
+    "q": "Une personne interrogée a demandé l'anonymat. Que pouvez-vous coller dans un assistant grand public pour travailler votre plan ?",
+    "o": [
+     "La transcription, avec un prénom changé",
+     "Un entretien inventé sur un sujet voisin",
+     "Les passages où elle ne parle pas d'elle",
+     "La transcription, sans la date ni le lieu"
+    ],
+    "a": 1,
+    "e": "Le contenu lui-même peut identifier la personne : seul un matériau inventé ne l'expose pas."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Entretien donné sous anonymat",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Article déjà publié",
+      "Utilisable pour s'exercer"
+     ],
+     [
+      "Maquette client sous embargo",
+      "Version inventée de même structure"
+     ]
+    ],
+    "e": "Le publié peut servir ; ce qui est confié ou sous embargo reste protégé."
+   },
+   "ex.1": {
+    "t": "Constituez un dossier d'entraînement : un brief inventé, un article public, une page de texte que vous inventez avec des fautes, un devis fictif et un entretien imaginaire.",
+    "c": "Cinq documents prêts, aucun confié par un client ni par une source."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme secrétaire de rédaction d'un magazine local ») oriente le vocabulaire, l'angle et le niveau d'exigence. Le rôle ne remplace pas le contexte : il faut encore dire le support, le lecteur et ce que vous refusez."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Trouve un titre pour mon article. » Solide : « Je suis pigiste pour un magazine local. Propose cinq titres pour l'article fictif ci-dessous, destiné à des habitants du quartier, de dix mots au plus, sans rien affirmer qui ne soit dans le texte. »"
+   ],
+   "quiz.0": {
+    "q": "Laquelle de ces demandes est la plus exploitable ?",
+    "o": [
+     "« Donne-moi des idées »",
+     "« Tu es un directeur artistique mondialement reconnu : surprends-moi avec une identité forte »",
+     "« Propose quelque chose de créatif et de différent pour mon client, comme tu le sens »",
+     "« Trois pistes d'affiche pour une fête de quartier, public familial, deux couleurs »"
+    ],
+    "a": 3,
+    "e": "Le support, le public et la contrainte sont donnés : les pistes peuvent être jugées."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je suis pigiste pour un magazine local"
+     ],
+     [
+      "Tâche",
+      "Propose cinq titres"
+     ],
+     [
+      "Format",
+      "Dix mots au plus"
+     ],
+     [
+      "Limite",
+      "Sans rien affirmer qui ne soit dans le texte"
+     ]
+    ],
+    "e": "Contexte, tâche, matière, format et limites font une demande solide."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Trouve un titre pour mon article » suffit pour obtenir un titre adapté au magazine.",
+    "a": false,
+    "e": "Il manque l'article, le lecteur, la longueur et les limites."
+   }
+  }
+ }
 }

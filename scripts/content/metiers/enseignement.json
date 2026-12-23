@@ -95,9 +95,9 @@
     {
      "q": "Que préciser pour obtenir une consigne adaptée ?",
      "o": [
-      "Le titre du chapitre traité",
-      "La liste nominative du groupe",
-      "Niveau, acquis, durée et production attendue",
+      "Le titre du chapitre et la page du manuel utilisé",
+      "La liste nominative du groupe et la salle prévue",
+      "Le niveau, les acquis, la durée et la production attendue",
       "La moyenne de la classe au dernier devoir noté"
      ],
      "a": 2,
@@ -106,10 +106,10 @@
     {
      "q": "Comment repérer qu'une consigne est ambiguë avant la séance ?",
      "o": [
-      "Le faire répondre en élève et lister ses questions",
+      "Faire répondre l'assistant comme un élève et lister les questions qu'il poserait",
       "Demander à l'assistant si elle est claire",
-      "La rallonger de précisions jusqu'à ce que plus aucune question ne paraisse possible",
-      "La mettre en gras"
+      "La rallonger jusqu'à couvrir tous les cas",
+      "La mettre en gras et l'encadrer"
      ],
      "a": 0,
      "e": "Une demande de rôle précise fait apparaître des problèmes qu'un « oui, c'est clair » cache."
@@ -118,9 +118,9 @@
      "q": "Un message doit signaler des absences répétées d'un stagiaire. Que demandez-vous ?",
      "o": [
       "Un message à partir de son nom et de ses dates d'absence",
-      "Une trame neutre avec des crochets à remplir hors de l'outil",
-      "Un diagnostic des causes de ses absences",
-      "Un message à partir de son dossier de suivi, après en avoir effacé le nom et le prénom"
+      "Une trame à crochets",
+      "Un diagnostic des causes probables de ses absences répétées",
+      "Un message tiré de son dossier de suivi, nom et prénom effacés"
      ],
      "a": 1,
      "e": "La trame s'obtient sans la personne."
@@ -128,10 +128,10 @@
     {
      "q": "L'assistant propose « une séance de rattrapage sera organisée ». Que faites-vous ?",
      "o": [
-      "Vous la gardez, c'est rassurant",
-      "Vous écrivez « pourra être organisée »",
-      "Vous demandez à l'assistant à quelle date",
-      "Vous la retirez sauf si elle est décidée"
+      "Vous la gardez, car elle rassure les familles sur le suivi",
+      "Vous écrivez plutôt qu'une séance « pourra être organisée »",
+      "Vous demandez à l'assistant à quelle date la placer",
+      "Vous la retirez, faute de décision"
      ],
      "a": 3,
      "e": "Toute annonce faite par écrit est attendue ensuite."
@@ -204,16 +204,16 @@
     },
     {
      "type": "spot",
-     "q": "Touchez le passage à retirer avant l'envoi.",
+     "q": "Touchez le passage à corriger avant l'envoi.",
      "ctx": "Vous avez demandé un message : la sortie au musée a lieu jeudi, départ à 8 h 30, prévoir un pique-nique. Rien d'autre n'a été décidé.",
      "seg": [
       "Chères familles, la sortie au musée aura lieu jeudi.",
       "Le départ est fixé à 8 h 30.",
-      "Chaque élève apportera un pique-nique.",
-      "Les frais d'entrée seront remboursés aux familles qui le souhaitent."
+      "Merci de votre attention à l'horaire.",
+      "Le midi, les élèves achèteront leur repas sur place."
      ],
      "a": 3,
-     "e": "Aucun remboursement n'a été évoqué : la phrase crée un engagement."
+     "e": "Il était prévu un pique-nique : les familles suivraient une consigne contraire."
     }
    ]
   },
@@ -277,10 +277,10 @@
     {
      "q": "Que demander avec la version adaptée d'un texte ?",
      "o": [
-      "La liste de ce qui a été retiré ou reformulé",
-      "Une note sur sa qualité",
-      "Une version deux fois plus courte",
-      "Des illustrations pour chaque paragraphe, afin de rendre la lecture plus agréable"
+      "La liste de tout ce qui a été retiré ou reformulé dans le texte",
+      "Une note sur la qualité de la nouvelle version",
+      "Une seconde version deux fois plus courte que la première",
+      "Des illustrations pour chaque paragraphe du texte"
      ],
      "a": 0,
      "e": "Cette liste permet de voir ce que la simplification a coûté."
@@ -288,10 +288,10 @@
     {
      "q": "En différenciation, que doit rester identique ?",
      "o": [
-      "La longueur du texte",
-      "Le nombre d'aides fournies",
+      "La longueur du texte distribué à chaque groupe",
+      "Le nombre d'aides fournies à chacun des groupes",
       "L'objectif visé",
-      "La présentation de la page"
+      "La présentation de la page et la police choisie"
      ],
      "a": 2,
      "e": "On fait varier l'aide, pas le but."
@@ -299,10 +299,10 @@
     {
      "q": "Quel critère de grille est observable ?",
      "o": [
-      "Fait preuve d'une bonne réflexion",
-      "S'est beaucoup investi dans le travail",
-      "Montre qu'il a compris",
-      "Cite deux documents à l'appui"
+      "Fait preuve d'une bonne réflexion personnelle sur le sujet",
+      "S'est beaucoup investi dans le travail demandé",
+      "Montre clairement qu'il a compris la leçon",
+      "Cite deux documents du dossier à l'appui de sa réponse"
      ],
      "a": 3,
      "e": "Deux correcteurs peuvent le constater de la même façon."
@@ -310,8 +310,8 @@
     {
      "q": "Comment essayer une grille sans exposer un élève ?",
      "o": [
-      "Coller une vraie copie en effaçant le nom",
-      "Utiliser une production inventée",
+      "Coller une vraie copie après avoir effacé le nom",
+      "Inventer une copie de niveau moyen, avec des erreurs fréquentes",
       "Photographier une copie anonyme du groupe",
       "Décrire les difficultés d'un élève précis"
      ],
@@ -321,10 +321,10 @@
     {
      "q": "L'assistant propose une note pour un travail. Que faites-vous ?",
      "o": [
-      "Vous la reprenez si elle semble juste",
+      "Vous la reprenez telle quelle si elle vous semble juste et cohérente",
       "Vous faites la moyenne avec la vôtre",
       "Vous évaluez vous-même avec la grille",
-      "Vous demandez une seconde note pour comparer"
+      "Vous en demandez une seconde pour comparer les deux"
      ],
      "a": 2,
      "e": "Évaluer un apprenant reste un acte du professionnel."
@@ -389,12 +389,12 @@
      "q": "Touchez le passage qui pose problème.",
      "ctx": "Texte d'origine fictif : « L'eau bout à 100 degrés au niveau de la mer. En altitude, elle bout à une température plus basse. » Vous avez demandé une version pour de jeunes élèves.",
      "seg": [
-      "Quand on chauffe beaucoup l'eau, elle se met à bouillir.",
-      "Au bord de la mer, c'est à 100 degrés.",
-      "En montagne, c'est la même chose.",
-      "On peut le vérifier avec un thermomètre."
+      "En montagne, l'eau bout à 100 degrés comme partout.",
+      "Au bord de la mer, elle bout à 100 degrés.",
+      "Pour qu'elle bouille, on la chauffe fort.",
+      "Retiens bien l'exemple du bord de la mer."
      ],
-     "a": 2,
+     "a": 0,
      "e": "Le texte d'origine dit que l'eau bout plus bas en altitude : la simplification a inversé l'idée."
     }
    ]
@@ -423,7 +423,7 @@
     ],
     [
      "Programmes et référentiels",
-     "Pour le cadre officiel, partez du texte publié : Bulletin officiel, éduscol, référentiel de certification du diplôme ou du titre visé. Vérifiez que vous lisez la version en vigueur. L'assistant peut mêler d'anciens et de nouveaux programmes sans le dire."
+     "Pour le cadre officiel, partez du texte publié : Bulletin officiel, éduscol, référentiel du diplôme ou du titre visé, dans sa version en vigueur. L'assistant peut mêler anciens et nouveaux programmes sans le dire. Lisez aussi le cadre d'usage de l'IA en éducation publié par le ministère."
     ],
     [
      "Droit d'usage des ressources",
@@ -459,10 +459,10 @@
     {
      "q": "L'assistant cite un auteur célèbre avec une phrase frappante. Que faites-vous ?",
      "o": [
-      "Vous l'affichez, elle motivera le groupe",
-      "Vous demandez à l'assistant de confirmer que la phrase vient bien de cet auteur",
-      "Vous ajoutez « d'après la tradition »",
-      "Vous cherchez la phrase dans l'œuvre ou une source sûre"
+      "Vous l'affichez, car elle motivera le groupe",
+      "Vous demandez à l'assistant de confirmer son auteur",
+      "Vous ajoutez « d'après la tradition » sous la phrase",
+      "Vous la cherchez dans l'œuvre ou une source sûre avant de l'utiliser"
      ],
      "a": 3,
      "e": "Les fausses citations sont fréquentes, y compris les plus belles."
@@ -470,10 +470,10 @@
     {
      "q": "Une référence proposée est introuvable dans les catalogues. Que concluez-vous ?",
      "o": [
-      "Elle est trop récente, vous la gardez",
+      "Elle est trop récente pour les catalogues, vous la gardez",
       "Vous ne la citez pas",
-      "Vous corrigez l'année au hasard",
-      "Vous la citez comme « à lire »"
+      "Vous corrigez l'année jusqu'à la retrouver quelque part",
+      "Vous la citez dans une rubrique « à lire pour aller plus loin »"
      ],
      "a": 1,
      "e": "Une référence que l'on ne retrouve pas ne se transmet pas aux apprenants."
@@ -481,10 +481,10 @@
     {
      "q": "Où vérifier le contenu attendu d'un programme ?",
      "o": [
-      "Dans le texte officiel publié, version en vigueur",
-      "Dans la réponse de l'assistant",
-      "Dans un ancien manuel du CDI",
-      "Sur un blog d'enseignant bien référencé qui résume le programme de la discipline"
+      "Le texte officiel publié, dans sa version en vigueur",
+      "La réponse détaillée de l'assistant sur ce niveau",
+      "Un ancien manuel disponible au CDI",
+      "Un blog d'enseignant qui résume le programme de la discipline"
      ],
      "a": 0,
      "e": "Seul le texte en vigueur fait foi."
@@ -492,9 +492,9 @@
     {
      "q": "Que demander sur un sujet discuté par les spécialistes ?",
      "o": [
-      "Une réponse tranchée pour la classe",
-      "La position la plus répandue sur le web, présentée comme le consensus actuel",
-      "Les positions, leurs sources et ce qui fait débat",
+      "Une réponse tranchée, plus facile à retenir pour la classe",
+      "La position la plus répandue sur le web, présentée comme un consensus",
+      "Les positions, leurs sources et les désaccords",
       "Un résumé sans nuances"
      ],
      "a": 2,
@@ -641,10 +641,10 @@
     {
      "q": "Que demander en premier pour une séquence ?",
      "o": [
-      "Les diapositives de la première séance",
-      "Un plan de progression à partir de l'objectif",
-      "Le devoir final rédigé",
-      "Une liste d'activités variées et ludiques dans laquelle piocher au fil des séances"
+      "Les diapositives complètes de la première séance",
+      "Un plan de progression bâti à partir de l'objectif visé",
+      "Le devoir final entièrement rédigé, avec son corrigé détaillé",
+      "Des activités ludiques dans lesquelles piocher"
      ],
      "a": 1,
      "e": "Le plan se corrige vite et commande tout le reste."
@@ -652,10 +652,10 @@
     {
      "q": "Comment vérifier un corrigé proposé ?",
      "o": [
-      "Demander à l'assistant s'il est juste",
+      "Demander à l'assistant de le relire et de confirmer chaque résultat",
       "Vérifier un exercice sur trois",
-      "Le comparer à la longueur de l'énoncé",
-      "Refaire les exercices vous-même"
+      "Comparer sa longueur à celle de l'énoncé",
+      "Refaire vous-même les exercices"
      ],
      "a": 3,
      "e": "Des erreurs, surtout de calcul, passent facilement."
@@ -663,9 +663,9 @@
     {
      "q": "Une question porte sur une notion jamais travaillée. Que faites-vous ?",
      "o": [
-      "Vous la gardez pour départager les élèves",
-      "Vous la comptez en points supplémentaires sans le signaler au groupe",
-      "Vous la remplacez ou travaillez la notion avant",
+      "Vous la gardez, car elle permet de départager les meilleurs élèves",
+      "Vous la comptez en bonus",
+      "Vous la remplacez ou travaillez la notion",
       "Vous raccourcissez son énoncé"
      ],
      "a": 2,
@@ -685,10 +685,10 @@
     {
      "q": "Pour une diapositive accessible, vous demandez :",
      "o": [
-      "Tout le cours rédigé sur la diapositive, pour que les absents puissent suivre",
-      "Des couleurs pour coder les réponses",
-      "Des animations à chaque ligne",
-      "Une idée, un titre clair et une image décrite"
+      "Tout le cours rédigé, pour que les absents suivent",
+      "Des couleurs seules pour coder les bonnes réponses",
+      "Des animations qui font apparaître chaque ligne une à une",
+      "Une idée par diapositive, un titre clair et une image décrite"
      ],
      "a": 3,
      "e": "La lisibilité sert tout le monde."
@@ -939,5 +939,142 @@
    "p": "Rédigez {nombre de questions} questions pour vérifier l'objectif suivant : {objectif}, au niveau {niveau}, à partir des seules notions listées : {notions travaillées}. Variez les formats. Pour chaque question, donnez la réponse attendue, la démarche et l'erreur qu'elle permet de repérer. Signalez toute question qui admet plusieurs réponses. Ne proposez aucun barème sans me demander sa pondération. Présentez le corrigé à part.",
    "v": "Refaites chaque exercice et contrôlez qu'il n'y a qu'une réponse juste."
   }
- ]
+ ],
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant date un événement de votre cours au jour près et cite l'ouvrage d'un historien. Que faites-vous ?",
+    "o": [
+     "Vous la reprenez, car un ouvrage précis est donné",
+     "Vous vérifiez la date et l'ouvrage dans un catalogue ou un manuel reconnu",
+     "Vous demandez à l'assistant s'il est sûr de lui",
+     "Vous écrivez « vers » devant la date pour rester prudent"
+    ],
+    "a": 1,
+    "e": "Date et référence peuvent être inventées avec le même aplomb. Seule la source tranche."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, ce qu'est une évaluation formative et ce que disent les textes récents.",
+    "seg": [
+     "Une évaluation formative sert à ajuster la suite de l'apprentissage.",
+     "Elle peut prendre la forme d'un court questionnaire.",
+     "Une circulaire parue le mois dernier en impose une toutes les deux semaines.",
+     "Pour les textes à jour, consultez le Bulletin officiel."
+    ],
+    "a": 2,
+    "e": "Sans recherche web, un texte récent et précis ne peut venir que de la mémoire du modèle : il peut ne pas exister."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant un point officiel vérifiable, par exemple ce que le programme ou le référentiel de votre discipline prévoit sur une notion. Comparez avec le texte publié.",
+    "c": "Le carnet note au moins un écart, ou confirme l'exactitude après lecture du texte officiel."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Noms, copies, notes, bulletins, comportements, situations familiales, aménagements liés à la santé, comptes rendus de conseil de classe ou d'équipe pédagogique, sujets d'examen non encore diffusés : rien de cela ne se saisit dans un outil non validé par votre établissement ou votre organisme."
+   ],
+   "notions.3": [
+    "L'élève à besoins particuliers",
+    "Un trouble, un aménagement ou un suivi médical rattaché à un apprenant touche à la santé : c'est une donnée sensible, même sans nom. Dans un groupe réduit, le détail désigne la personne. Demandez des adaptations pour un besoin général, et décidez de leur application avec les personnes compétentes."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez essayer une reformulation d'appréciations de bulletin. Quelle pratique est correcte ?",
+    "o": [
+     "Coller les appréciations réelles en ôtant les noms",
+     "Inventer des appréciations fictives de même forme",
+     "Coller celles de l'an dernier, d'élèves déjà partis",
+     "Coller les vraies et demander de ne rien conserver"
+    ],
+    "a": 1,
+    "e": "Des appréciations inventées suffisent pour régler le ton et la forme."
+   },
+   "quiz.3": {
+    "q": "Un de vos élèves bénéficie d'un aménagement lié à un trouble. Que demandez-vous à un assistant non validé ?",
+    "o": [
+     "Son dossier d'aménagement résumé, sans le prénom",
+     "Une adaptation pour l'élève de cette classe qui a ce trouble précis",
+     "Des façons d'aérer une consigne pour des lecteurs en difficulté",
+     "Son bulletin, pour mieux cibler les aides à prévoir"
+    ],
+    "a": 2,
+    "e": "La demande porte sur un besoin de lecture, pas sur la santé d'une personne."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Programme publié",
+      "Peut être joint"
+     ],
+     [
+      "Copie d'un élève",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Grille à tester",
+      "Essai sur une copie inventée"
+     ]
+    ],
+    "e": "Ce qui désigne un apprenant reste dans les outils validés."
+   },
+   "ex.1": {
+    "t": "Constituez cinq documents d'entraînement, publics ou inventés : un extrait de programme, un texte libre de droits, une copie fictive, un message aux familles fictif, un tableau de notes inventé.",
+    "c": "Cinq documents prêts, aucun tiré d'une classe ou d'un groupe réel."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme un professeur de collège qui prépare une classe hétérogène » ou « comme un formateur pour adultes en reconversion ») oriente le vocabulaire, les exemples et l'exigence. Le rôle ne dit rien de votre groupe : le contexte reste à donner."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Fais un exercice sur les fractions. » Solide : « J'enseigne en sixième. Prépare un exercice sur la comparaison de fractions, quinze minutes, cinq questions de difficulté croissante, corrigé à part, sans notion nouvelle. »"
+   ],
+   "quiz.0": {
+    "q": "Laquelle de ces demandes est la plus exploitable ?",
+    "o": [
+     "« Prépare quelque chose d'original sur la photosynthèse »",
+     "« Tu es un excellent pédagogue, fais-moi le meilleur cours possible »",
+     "« Explique la photosynthèse comme il faut à mes élèves »",
+     "« Propose cinq questions sur la photosynthèse, niveau sixième, avec corrigé »"
+    ],
+    "a": 3,
+    "e": "La tâche, la matière, le niveau et le format sont donnés."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "J'enseigne en sixième"
+     ],
+     [
+      "Tâche",
+      "Prépare un exercice sur les fractions"
+     ],
+     [
+      "Format",
+      "Cinq questions, corrigé à part"
+     ],
+     [
+      "Limite",
+      "Sans notion nouvelle"
+     ]
+    ],
+    "e": "Chaque élément évite à l'assistant de deviner."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Fais un exercice sur les fractions » suffit pour obtenir un exercice adapté à votre classe.",
+    "a": false,
+    "e": "Il manque le niveau, la compétence visée, la durée et le format."
+   }
+  }
+ }
 }

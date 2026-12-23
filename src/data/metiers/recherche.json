@@ -21,7 +21,7 @@
     ],
     [
      "Partir de vos notes",
-     "Pour un courriel, collez vos notes en vrac et demandez la mise en ordre. Exemple : « À partir de ces notes, écris un courriel de 120 mots à la plateforme d'imagerie pour demander un créneau. Objet précis, contraintes du prélèvement, question finale claire. N'ajoute aucune date que je n'ai pas donnée. »"
+     "Pour un courriel, collez vos notes en vrac et demandez la mise en ordre, sans résultat non publié si l'outil n'est pas validé. Exemple : « À partir de ces notes, écris un courriel de 120 mots à la plateforme d'imagerie pour demander un créneau. Objet précis, contraintes du prélèvement, question finale claire. N'ajoute aucune date que je n'ai pas donnée. »"
     ],
     [
      "Vulgariser sans trahir",
@@ -65,10 +65,10 @@
     {
      "q": "Que préciser pour obtenir un résumé de vulgarisation utilisable ?",
      "o": [
-      "Le titre de l'article et rien d'autre",
-      "Le public, la longueur et ce qu'il doit retenir",
-      "Le nom de la revue et son facteur d'impact",
-      "La liste complète des auteurs et de leurs affiliations"
+      "Le titre de l'article, et l'assistant fera le reste",
+      "Le public, la longueur et l'idée à retenir",
+      "Le nom de la revue qui l'a publié et son facteur d'impact",
+      "La liste complète des auteurs avec leurs affiliations"
      ],
      "a": 1,
      "e": "Le public règle le vocabulaire, les exemples et ce qu'on peut omettre."
@@ -76,9 +76,9 @@
     {
      "q": "La version grand public écrit « ce composé soigne la maladie » pour une étude sur des cellules. Que faire ?",
      "o": [
-      "Garder, le public veut du concret",
-      "Ajouter « selon les auteurs de l'étude » à la fin de la phrase",
-      "Remplacer « soigne » par « guérit », plus courant",
+      "Garder la phrase telle quelle, car le grand public attend du concret",
+      "Ajouter « selon les auteurs » à la fin",
+      "Remplacer « soigne » par « guérit », un mot plus courant",
       "Rétablir le modèle étudié et le degré de certitude"
      ],
      "a": 3,
@@ -87,10 +87,10 @@
     {
      "q": "Vous voulez faire reformuler la description d'une invention pas encore déposée. Que faire ?",
      "o": [
-      "Ne pas la confier à un outil non validé",
+      "Ne pas la confier à un outil que l'établissement n'a pas validé",
       "La traduire d'abord en anglais",
       "La découper en plusieurs conversations",
-      "La coller en retirant seulement les noms"
+      "La coller en retirant les noms"
      ],
      "a": 0,
      "e": "Retirer les noms ne change rien : c'est le contenu technique qui doit rester protégé."
@@ -98,10 +98,10 @@
     {
      "q": "Avant de soumettre un texte préparé avec un assistant, que vérifier en premier ?",
      "o": [
-      "Que le texte passe un détecteur d'IA gratuit",
-      "Que l'assistant approuve la version finale",
+      "Qu'il passe un détecteur d'IA",
+      "Que l'assistant approuve la version finale que vous lui montrez",
       "Les règles de la revue sur l'usage de l'IA",
-      "Que la longueur dépasse le minimum demandé"
+      "Que la longueur dépasse le minimum demandé par la revue"
      ],
      "a": 2,
      "e": "Chaque revue fixe ses règles de déclaration ; elles priment sur l'habitude du laboratoire."
@@ -257,9 +257,9 @@
      "q": "Quelle demande donne le résultat le plus vérifiable ?",
      "o": [
       "« Résume-moi ces trois articles. »",
-      "« Dis-moi lequel des trois est le meilleur. »",
+      "« Dis-moi lequel des trois est le meilleur et justifie ton choix. »",
       "« Tableau avec citation exacte et page par ligne. »",
-      "« Explique ces trois articles comme à un débutant. »"
+      "« Explique ces trois articles comme à un étudiant qui découvre le sujet. »"
      ],
      "a": 2,
      "e": "La citation et la page permettent de contrôler chaque case en quelques secondes."
@@ -267,9 +267,9 @@
     {
      "q": "Une citation donnée par l'assistant est introuvable dans le PDF. Qu'en conclure ?",
      "o": [
-      "La ligne n'est pas fiable et se revérifie",
-      "Le PDF est sans doute une ancienne version",
-      "La citation est juste, à une nuance près",
+      "La ligne est à revérifier dans le texte",
+      "Le PDF téléchargé est sans doute une version antérieure de l'article",
+      "La citation est juste, à une nuance de formulation près",
       "Il suffit d'enlever les guillemets"
      ],
      "a": 0,
@@ -278,9 +278,9 @@
     {
      "q": "Deux articles donnent des concentrations dans des unités différentes. Que demander ?",
      "o": [
-      "De convertir sans le mentionner",
-      "De garder le chiffre le plus élevé",
-      "De supprimer la colonne pour éviter l'erreur",
+      "De tout convertir sans le mentionner",
+      "De garder le chiffre le plus élevé des deux",
+      "De supprimer la colonne concernée pour éviter toute erreur",
       "De signaler l'écart et montrer le calcul"
      ],
      "a": 3,
@@ -459,9 +459,9 @@
     {
      "q": "Une référence cite des auteurs connus dans une revue réelle. Est-ce une garantie ?",
      "o": [
-      "Oui, si l'année est récente",
+      "Oui, si l'année de publication est récente",
       "Oui, si le DOI a le bon format",
-      "Non, sauf si l'assistant la confirme deux fois de suite",
+      "Non, sauf si l'assistant la confirme une seconde fois",
       "Non, il faut la retrouver et l'ouvrir"
      ],
      "a": 3,
@@ -470,10 +470,10 @@
     {
      "q": "Le DOI fourni mène à un article sur un autre sujet. Que faire ?",
      "o": [
-      "Corriger seulement le DOI à la main",
+      "Corriger le DOI à la main",
       "Écarter la référence tant qu'elle n'est pas retrouvée",
-      "La garder en citant le titre sans DOI",
-      "Demander à l'assistant un autre DOI et le recopier tel qu'il le donne"
+      "La garder en citant le titre et la revue, sans indiquer de DOI",
+      "Demander à l'assistant un autre DOI et le recopier dans la liste"
      ],
      "a": 1,
      "e": "Un DOI discordant est un signe fréquent de référence composée."
@@ -492,10 +492,10 @@
     {
      "q": "La référence existe et ses métadonnées sont justes. Que reste-t-il à faire ?",
      "o": [
-      "Lire si elle soutient l'affirmation citée",
+      "Lire si elle soutient bien ce que vous lui faites dire",
       "Rien, elle peut être citée",
-      "Vérifier qu'elle est en anglais",
-      "Compter combien de fois elle est citée ailleurs"
+      "Vérifier qu'elle est rédigée en anglais",
+      "Regarder combien de fois d'autres travaux l'ont citée"
      ],
      "a": 0,
      "e": "Une référence réelle peut dire autre chose, voire le contraire."
@@ -651,9 +651,9 @@
      "q": "Que demander pour un poster qui se lit en deux minutes ?",
      "o": [
       "Un message principal et un nombre de mots par bloc",
-      "Reprendre tout l'article en petits caractères",
-      "Ajouter toutes les figures supplémentaires",
-      "Une introduction détaillée sur l'histoire du domaine"
+      "Une reprise de tout l'article en petits caractères",
+      "Toutes les figures, y compris les supplémentaires",
+      "Une introduction détaillée sur l'histoire du domaine depuis ses débuts"
      ],
      "a": 0,
      "e": "La limite de mots force le choix que le visiteur ne fera pas à votre place."
@@ -661,10 +661,10 @@
     {
      "q": "Une figure de votre article paraît peu lisible. Que demander à l'assistant ?",
      "o": [
-      "De la régénérer comme image à partir de sa description",
+      "De la régénérer comme une image à partir de la description que vous en faites",
       "D'estimer les points manquants pour lisser la courbe",
-      "Des conseils de présentation à appliquer dans votre logiciel",
-      "De retoucher le contraste et les couleurs de la photo d'origine du marquage"
+      "Des conseils à appliquer dans votre logiciel",
+      "De retoucher le contraste de la photo d'origine du marquage"
      ],
      "a": 2,
      "e": "Les données et les images expérimentales ne se recréent pas."
@@ -683,9 +683,9 @@
     {
      "q": "Le plan minuté totalise 16 minutes pour un créneau de 12. Que faire ?",
      "o": [
-      "Réduire la taille des caractères sur chaque diapositive",
+      "Réduire la taille des caractères",
       "Parler plus vite le jour de l'exposé",
-      "Faire confiance au total affiché par l'assistant",
+      "Faire confiance au total que l'assistant affiche en bas du plan",
       "Additionner soi-même et faire retirer des diapositives"
      ],
      "a": 3,
@@ -762,12 +762,12 @@
      "q": "Touchez le passage à corriger avant de l'afficher.",
      "ctx": "Article publié : essais sur 3 échantillons, gain de rendement de 8 % par rapport au protocole habituel, à confirmer sur d'autres matériaux.",
      "seg": [
-      "Nouveau protocole comparé au protocole habituel.",
-      "Essais menés sur 3 échantillons.",
-      "Rendement amélioré de 18 %.",
-      "Résultat à confirmer sur d'autres matériaux."
+      "Le nouveau protocole améliore le rendement de 18 %.",
+      "La comparaison porte sur le protocole habituel.",
+      "Les essais ont été menés sur 3 échantillons.",
+      "Le résultat reste à confirmer sur d'autres matériaux."
      ],
-     "a": 2,
+     "a": 0,
      "e": "L'article donne 8 % et non 18 %."
     }
    ],
@@ -853,7 +853,7 @@
      "q": "Quels documents placer dans les connaissances d'un projet ?",
      "o": [
       "Les dossiers en cours, pour gagner du temps",
-      "Des modèles publics ou validés pour cet usage",
+      "Des modèles publics ou validés",
       "Les courriels reçus dans la semaine, triés par expéditeur",
       "Tous les fichiers du service sans tri"
      ],
@@ -875,7 +875,7 @@
      "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
      "o": [
       "Pour remplir un tableau de bord",
-      "Parce que l'impression de gain peut tromper",
+      "Parce que l'impression de gain peut tromper, dans un sens comme dans l'autre",
       "Parce que l'outil le demande",
       "Pour choisir l'offre d'abonnement la moins chère du marché"
      ],
@@ -886,12 +886,12 @@
      "q": "Quel format pour partager une méthode avec un collègue ?",
      "o": [
       "Une capture d'écran de la conversation qui a bien marché",
-      "Une fiche : usage, consigne, limites, exemple",
+      "Une fiche d'une page",
       "Un lien vers votre historique personnel",
       "Une explication orale en réunion"
      ],
      "a": 1,
-     "e": "La fiche se réutilise sans son auteur."
+     "e": "Usage, consigne, limites, exemple : la fiche se réutilise sans son auteur."
     }
    ],
    "drills": [
@@ -1069,7 +1069,7 @@
  "consignes": [
   {
    "t": "Courriel à une plateforme",
-   "u": "Pour demander un créneau, un service ou un conseil technique.",
+   "u": "Pour demander un créneau, un service ou un conseil technique. Outil non validé : sans résultat non publié, valeurs modifiées.",
    "cadre": 1,
    "p": "Je travaille dans un laboratoire et j'écris à une plateforme ou à un service technique. À partir des notes suivantes : {notes en vrac}, rédige un courriel de {longueur} mots au plus adressé à {fonction du destinataire}. Donne un objet précis, les contraintes techniques utiles et une question finale claire. N'ajoute aucune date, quantité ou contrainte absente des notes. Liste à part les informations qui te semblent manquer.",
    "v": "Aucune date ni contrainte n'a été ajoutée à vos notes."
@@ -1118,11 +1118,147 @@
   },
   {
    "t": "Relecture selon une grille",
-   "u": "Pour tester un dossier fictif ou validé avant de le soumettre.",
+   "u": "Pour tester un dossier avant de le soumettre, dans un outil validé ; sinon, sur un projet modifié ou fictif.",
    "cadre": 1,
-   "p": "Tu relis un dossier de recherche comme un évaluateur exigeant mais juste. Texte : {texte fictif ou validé}. Grille d'évaluation : {critères}. Pour chaque critère, donne ce qui répond, ce qui est faible et ce qui manque, avec le passage concerné. Ne réécris pas le texte et ne donne pas de note globale. Termine par les trois questions les plus difficiles que poserait l'évaluateur.",
+   "p": "Tu relis un dossier de recherche comme un évaluateur exigeant mais juste. Texte : {texte du dossier}. Grille d'évaluation : {critères}. Pour chaque critère, donne ce qui répond, ce qui est faible et ce qui manque, avec le passage concerné. Ne réécris pas le texte et ne donne pas de note globale. Termine par les trois questions les plus difficiles que poserait l'évaluateur.",
    "v": "Vérifiez que chaque remarque correspond à un passage réel du texte."
   }
  ],
- "socle": {}
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "Sans recherche, l'assistant attribue à un protocole de votre domaine une concentration précise, « établie par une étude de référence » avec auteurs et année. Que faire ?",
+    "o": [
+     "La reprendre : une référence aussi détaillée ne s'invente pas",
+     "Retrouver l'article et lire la valeur à la source",
+     "Demander à l'assistant s'il est certain du chiffre",
+     "L'essayer directement à la paillasse"
+    ],
+    "a": 1,
+    "e": "Référence et valeur peuvent être composées de toutes pièces ; seul l'article retrouvé les établit."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, comment vulgariser vos travaux et combien de citations compte un article que vous avez publié.",
+    "seg": [
+     "Commencez par la question que se pose votre lecteur.",
+     "Remplacez les termes techniques par des mots courants, en gardant les réserves.",
+     "Votre article compte aujourd'hui 47 citations.",
+     "Vérifiez ce nombre dans une base bibliographique."
+    ],
+    "a": 2,
+    "e": "Sans recherche web, un compte de citations « à jour » ne peut pas venir d'une consultation."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant le titre, les auteurs et l'année d'un article connu sur une méthode de votre discipline, puis cherchez la notice dans une base ou sur doi.org.",
+    "c": "La référence est classée exacte, inexacte ou introuvable, avec le lien consulté."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Résultats non publiés, données brutes d'expériences, séquences, formules, codes d'analyse en cours, manuscrits reçus pour évaluation, données de participants à une étude, conditions d'un contrat avec un partenaire : rien de cela ne se saisit dans un outil non validé par votre établissement."
+   ],
+   "notions.3": [
+    "L'invention avant dépôt",
+    "Vous pensez tenir une invention. La décrire à un assistant grand public, même pour reformuler trois phrases, peut être analysé comme une communication à un tiers et fragiliser le brevet. Parlez-en d'abord au service de valorisation, avant tout poster, exposé ou saisie."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez vous entraîner à faire résumer un compte rendu d'expérience non publié. Que coller dans un outil non validé ?",
+    "o": [
+     "Le compte rendu, sans les noms des manipulateurs",
+     "Le compte rendu, avec la consigne de ne rien retenir",
+     "Un compte rendu inventé, de même structure",
+     "Les seuls tableaux de résultats"
+    ],
+    "a": 2,
+    "e": "Un document inventé permet d'apprendre le geste sans exposer les résultats."
+   },
+   "quiz.3": {
+    "q": "La veille d'un congrès, vous voulez faire améliorer le résumé d'un procédé non déposé. Que faire ?",
+    "o": [
+     "Ne pas le saisir et contacter le service de valorisation avant toute diffusion",
+     "Le saisir en anglais uniquement",
+     "Le saisir puis supprimer la conversation",
+     "Retirer le nom des molécules seulement"
+    ],
+    "a": 0,
+    "e": "La saisie comme l'exposé peuvent compromettre la nouveauté : la question se règle avant."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Résumé d'un article publié",
+      "Peut servir à s'exercer"
+     ],
+     [
+      "Manuscrit à évaluer",
+      "Confidentiel, sauf autorisation de la revue"
+     ],
+     [
+      "Données de participants",
+      "Seulement dans un outil validé pour elles"
+     ]
+    ],
+    "e": "La règle suit la nature du document et les engagements pris."
+   },
+   "ex.1": {
+    "t": "Constituez cinq documents d'entraînement publics ou fictifs : un résumé publié, la page d'un appel, un courriel inventé à une plateforme, un protocole imaginaire, un tableau de mesures inventées.",
+    "c": "Cinq documents prêts, aucun issu de vos travaux non publiés."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme un évaluateur de projet en biologie » ou « comme un journaliste scientifique ») oriente le vocabulaire, les objections et le niveau de détail. Le rôle ne remplace pas le contexte : précisez toujours la discipline, le destinataire et ce que vous voulez obtenir."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Vulgarise ce résumé. » Solide : « Je prépare la page web du laboratoire. Réécris le résumé publié ci-dessous pour des lycéens, en 120 mots au plus, sans ajouter de résultat ni transformer une hypothèse en certitude. »"
+   ],
+   "quiz.0": {
+    "q": "Quelle demande sur un article publié joint est la plus exploitable ?",
+    "o": [
+     "« Que vaut cet article ? »",
+     "« Analyse en profondeur et avec rigueur tout ce que contient ce texte. »",
+     "« Tu es un expert mondial, fais au mieux. »",
+     "« Relève effectif et témoin, avec la page, en tableau. »"
+    ],
+    "a": 3,
+    "e": "La tâche, les éléments attendus et le format sont nommés."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je prépare la page web du laboratoire"
+     ],
+     [
+      "Tâche",
+      "Réécris le résumé publié"
+     ],
+     [
+      "Format",
+      "120 mots au plus"
+     ],
+     [
+      "Limite",
+      "Sans transformer une hypothèse en certitude"
+     ]
+    ],
+    "e": "Chaque élément répond à une question différente du lecteur."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Vulgarise ce résumé » suffit pour obtenir un texte adapté à des lycéens.",
+    "a": false,
+    "e": "Il manque le public, la longueur et la consigne de garder les réserves."
+   }
+  }
+ }
 }

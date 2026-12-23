@@ -49,7 +49,7 @@
    "ex": [
     {
      "t": "Rédigez un avis fictif mécontent (attente, erreur de commande ou article abîmé), puis faites préparer une réponse publique de soixante mots.",
-     "c": "La réponse reste calme, ne promet rien que vous n'ayez décidé et ne donne aucun détail sur le client."
+     "c": "La réponse reste calme, propose une suite et ne donne aucun détail sur le client."
     },
     {
      "t": "Faites rédiger un message pour prévenir d'un retard de commande, puis demandez une version deux fois plus courte.",
@@ -65,10 +65,10 @@
     {
      "q": "Un avis dit : « Accueil glacial, je ne reviendrai pas. » Quelle demande donnera la meilleure réponse ?",
      "o": [
-      "« Réponds à cet avis de la façon la plus professionnelle possible »",
-      "« Réponse de 60 mots, calme, sans offre, avec un contact direct »",
-      "« Montre à ce client qu'il exagère, mais poliment et avec humour »",
-      "« Écris une longue réponse qui détaille toute notre démarche qualité »"
+      "« Réponds à cet avis de façon très professionnelle »",
+      "« Réponse de 60 mots, calme, sans geste commercial, avec un contact direct »",
+      "« Montre à ce client qu'il exagère, poliment et avec humour »",
+      "« Écris une réponse qui détaille toute notre démarche qualité »"
      ],
      "a": 1,
      "e": "Longueur, ton, limites et suite à donner évitent la réponse passe-partout."
@@ -87,10 +87,10 @@
     {
      "q": "Un client écrit qu'il a été malade après un repas chez vous. Que faites-vous avec l'assistant ?",
      "o": [
-      "Je lui fais rédiger une réponse qui explique que la cuisine n'y est pour rien",
-      "J'alerte le responsable ; une réponse sobre vient ensuite",
-      "Je colle la réservation complète pour qu'il retrouve ce qui a été servi",
-      "Je lui demande quelle maladie peut correspondre aux symptômes"
+      "Je lui fais écrire que la cuisine n'y est pour rien",
+      "J'alerte le responsable avant toute réponse, qui restera sobre",
+      "Je colle la réservation pour qu'il retrouve ce qui a été servi",
+      "Je lui demande quelle maladie correspond aux symptômes"
      ],
      "a": 1,
      "e": "Un soupçon d'intoxication se traite par la procédure interne. L'assistant ne conclut ni sur la cause ni sur la santé du client."
@@ -98,10 +98,10 @@
     {
      "q": "Que peut-on coller sans risque dans un assistant non validé par l'entreprise ?",
      "o": [
-      "La liste des clients fidèles avec leurs numéros",
+      "La liste des clients fidèles avec leurs numéros de téléphone",
       "La photo du cahier de réservations de la semaine",
       "Le texte d'un avis, sans le nom de son auteur",
-      "Le courriel d'une cliente avec son adresse de livraison"
+      "Le courriel d'une cliente avec son adresse"
      ],
      "a": 2,
      "e": "Retirez tout ce qui désigne la personne. Une photo de cahier contient autant de données qu'un fichier."
@@ -175,15 +175,15 @@
     {
      "type": "spot",
      "q": "Touchez le passage à retirer avant de publier.",
-     "ctx": "Avis : attente trop longue samedi soir. Vous voulez présenter des excuses et inviter à vous appeler. Aucun geste commercial prévu.",
+     "ctx": "Avis : attente trop longue samedi soir. Vous voulez présenter des excuses et inviter à vous appeler. Le cahier indique une table de six, venue pour un anniversaire.",
      "seg": [
-      "Bonjour et merci d'avoir pris le temps de nous écrire.",
+      "Merci pour votre message après cet anniversaire fêté à six chez nous.",
       "Nous sommes désolés pour l'attente de samedi soir.",
-      "Votre prochain repas vous sera offert pour nous faire pardonner.",
-      "Appelez-nous si vous souhaitez en parler de vive voix."
+      "Appelez-nous si vous souhaitez en parler de vive voix.",
+      "Bien à vous."
      ],
-     "a": 2,
-     "e": "Le repas offert n'a jamais été décidé : l'assistant l'a ajouté."
+     "a": 0,
+     "e": "La réponse est publique : l'anniversaire et le nombre de convives désignent le client, même sans son nom."
     }
    ],
    "bloc": "Métier : commerce et restauration",
@@ -216,7 +216,7 @@
     ],
     [
      "Inventaire et écarts",
-     "Collez pour chaque article le stock de départ, les réceptions, les ventes et le comptage. « Calcule le stock théorique (départ + réceptions - ventes), puis l'écart avec le comptage, dans un tableau avec la formule. » Un écart se vérifie en réserve avant toute explication."
+     "Dans un outil validé pour ces données (sinon, avec des quantités modifiées), donnez pour chaque article le départ, les réceptions, les ventes et le comptage : « Calcule le stock théorique (départ + réceptions - ventes), puis l'écart, dans un tableau avec la formule. » Un écart se vérifie en réserve avant toute explication."
     ],
     [
      "Marge et taux de marque",
@@ -289,10 +289,10 @@
     {
      "q": "L'assistant explique l'écart par un « vol probable ». Que faites-vous ?",
      "o": [
-      "Je le note tel quel dans le rapport d'inventaire",
-      "Je demande à l'assistant qui, dans l'équipe, travaillait ce jour-là",
-      "Je vérifie réserve, réceptions, casse et saisies",
-      "Je corrige le stock sans chercher, l'écart reste faible"
+      "Je le note tel quel dans le rapport",
+      "Je lui demande qui travaillait ce jour-là",
+      "Je vérifie la réserve, les réceptions, la casse et les saisies",
+      "Je corrige le stock, l'écart reste faible"
      ],
      "a": 2,
      "e": "Rien dans les chiffres ne dit la cause. Accuser sur cette base serait grave."
@@ -484,10 +484,10 @@
     {
      "q": "Deux sites trouvés par la recherche se contredisent sur une durée de conservation.",
      "o": [
-      "Je prends la durée la plus longue pour éviter le gaspillage",
+      "Je prends la durée la plus longue, pour moins jeter",
       "Je demande à l'assistant de faire la moyenne",
-      "Je m'en remets au plan sanitaire et aux fiches produit",
-      "Je retiens le site qui apparaît en premier dans la réponse"
+      "Je m'en remets au plan sanitaire de la maison et aux fiches produit",
+      "Je retiens le site cité en premier"
      ],
      "a": 2,
      "e": "La conservation se décide avec les documents d'hygiène de l'établissement et les indications du fabricant."
@@ -561,9 +561,9 @@
     {
      "type": "spot",
      "q": "Touchez le passage qui ne doit pas être dit au client.",
-     "ctx": "Fiche du jour : la tarte contient gluten, oeuf et lait. L'étiquette du fond de tarte indique « traces possibles de fruits à coque ».",
+     "ctx": "Fiche du jour : la tarte contient gluten, œuf et lait. L'étiquette du fond de tarte indique « traces possibles de fruits à coque ».",
      "seg": [
-      "La tarte contient du gluten, de l'oeuf et du lait.",
+      "La tarte contient du gluten, de l'œuf et du lait.",
       "Le fond de tarte porte une mention de traces possibles de fruits à coque.",
       "Vous pouvez donc la prendre sans crainte si vous êtes allergique aux fruits à coque.",
       "La cuisine peut vous montrer la fiche."
@@ -642,10 +642,10 @@
     {
      "q": "Quelle matière donne la meilleure fiche de poste ?",
      "o": [
-      "Le seul intitulé du poste, l'assistant connaît le métier",
-      "Une fiche trouvée sur internet pour une autre enseigne",
-      "Vos gestes dictés dans l'ordre, puis mis en forme",
-      "La liste complète des salariés et leurs horaires"
+      "Le seul intitulé du poste, il connaît le métier",
+      "Une fiche trouvée en ligne pour une autre enseigne",
+      "Vos gestes dictés dans l'ordre, à mettre ensuite en forme",
+      "La liste des salariés et leurs horaires"
      ],
      "a": 2,
      "e": "La valeur de la fiche vient de votre manière de faire."
@@ -845,7 +845,7 @@
      "q": "Quels documents placer dans les connaissances d'un projet ?",
      "o": [
       "Les dossiers en cours, pour gagner du temps",
-      "Des modèles publics ou validés pour cet usage",
+      "Des modèles publics ou validés",
       "Les courriels reçus dans la semaine, triés par expéditeur",
       "Tous les fichiers du service sans tri"
      ],
@@ -867,7 +867,7 @@
      "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
      "o": [
       "Pour remplir un tableau de bord",
-      "Parce que l'impression de gain peut tromper",
+      "Parce que l'impression de gain peut tromper, dans un sens comme dans l'autre",
       "Parce que l'outil le demande",
       "Pour choisir l'offre d'abonnement la moins chère du marché"
      ],
@@ -878,12 +878,12 @@
      "q": "Quel format pour partager une méthode avec un collègue ?",
      "o": [
       "Une capture d'écran de la conversation qui a bien marché",
-      "Une fiche : usage, consigne, limites, exemple",
+      "Une fiche d'une page",
       "Un lien vers votre historique personnel",
       "Une explication orale en réunion"
      ],
      "a": 1,
-     "e": "La fiche se réutilise sans son auteur."
+     "e": "Usage, consigne, limites, exemple : la fiche se réutilise sans son auteur."
     }
    ],
    "drills": [
@@ -1089,14 +1089,14 @@
   },
   {
    "t": "Écarts d'inventaire",
-   "u": "Après un comptage, pour voir ce qu'il faut recontrôler.",
+   "u": "Après un comptage, pour voir ce qu'il faut recontrôler. Outil non validé : quantités modifiées, articles repérés par des codes.",
    "cadre": 1,
    "p": "Voici un inventaire : pour chaque article, stock de départ, réceptions, ventes et quantité comptée. {données d'inventaire}. Calcule le stock théorique (départ plus réceptions moins ventes), puis l'écart avec le comptage. Présente un tableau avec la formule, classé par écart, pour la période {période}. Ne propose aucune cause comme certaine : indique seulement les vérifications à faire. Signale toute ligne incomplète au lieu de la compléter.",
    "v": "Deux ou trois lignes recalculées à la main."
   },
   {
    "t": "Adapter une recette",
-   "u": "Changer le nombre de couverts et connaître le coût par portion.",
+   "u": "Changer le nombre de couverts et connaître le coût par portion. Outil non validé pour vos prix d'achat : prix modifiés.",
    "cadre": 1,
    "p": "Voici une recette prévue pour {nombre initial de couverts} : {ingrédients et quantités}. Prix d'achat hors taxes : {prix des ingrédients}. Adapte-la pour {nombre voulu de couverts}. Montre le coefficient, un tableau des quantités et le coût matière par portion avec le détail du calcul. Indique les éléments qui ne se multiplient pas simplement (assaisonnement, levure, cuisson). Ne donne aucune liste d'allergènes : je la tiens de mes fiches.",
    "v": "Le coefficient, les unités et le coût par portion."
@@ -1116,5 +1116,141 @@
    "v": "Qu'aucune étape ni règle n'a été ajoutée."
   }
  ],
- "socle": {}
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant affirme que la loi vous oblige à reprendre tout article pendant un certain délai et cite un article. Que faire ?",
+    "o": [
+     "L'afficher en caisse, puisque l'article est cité",
+     "Lui demander s'il est certain de ce délai",
+     "Lire le texte sur un site officiel avant d'appliquer",
+     "L'appliquer et ajuster si un client le conteste"
+    ],
+    "a": 2,
+    "e": "Un délai et un numéro d'article peuvent être inventés ou mal appliqués. Seul le texte officiel tranche."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, comment préparer une commande de café pour un week-end chargé et quel est le tarif actuel de votre fournisseur.",
+    "seg": [
+     "Partez de vos ventes des week-ends comparables.",
+     "Comptez ce qui reste en réserve avant de commander.",
+     "Ajoutez une marge selon l'affluence attendue.",
+     "Votre fournisseur vend actuellement le kilo 14,50 euros hors taxes."
+    ],
+    "a": 3,
+    "e": "L'assistant n'a ni recherche web ni tarif sous les yeux : il ne peut pas connaître le prix actuel de votre fournisseur."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez les dates des prochains soldes d'hiver en France et les conditions à respecter, puis comparez avec un site officiel.",
+    "c": "Vous avez noté au moins un écart ou une condition oubliée, ou vérifié que la réponse était exacte."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Noms et numéros des clients, cahier de réservations, fichier de fidélité, plannings nominatifs, motifs d'absence, chiffre d'affaires, marges et prix d'achat : rien de cela ne se saisit dans un outil d'IA qui n'est pas validé pour ces données."
+   ],
+   "notions.3": [
+    "L'allergie à la réservation",
+    "Une allergie notée à côté d'un nom est une donnée de santé, donc sensible. Ne la saisissez pas avec le nom, la table ou le numéro. La réponse sur le plat vient de vos fiches et de la cuisine ; l'assistant peut seulement préparer une phrase d'accueil sans aucun client désigné."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez vous entraîner à transformer le cahier de réservations en plan de salle. Que faites-vous ?",
+    "o": [
+     "Photographier la page du soir et la joindre",
+     "Inventer des réservations avec les mêmes colonnes",
+     "Recopier la page en retirant seulement les numéros",
+     "La coller dans une conversation temporaire"
+    ],
+    "a": 1,
+    "e": "Des réservations inventées suffisent pour apprendre, sans exposer un seul client."
+   },
+   "quiz.3": {
+    "q": "Une réservation signale « allergie à l'arachide » à côté d'un nom. Comment utiliser l'assistant ?",
+    "o": [
+     "Coller la réservation pour qu'il prévienne la cuisine",
+     "Lui demander quels plats du jour en contiennent",
+     "Coller la ligne après avoir raccourci le nom",
+     "Demander une phrase type, sans aucun client désigné"
+    ],
+    "a": 3,
+    "e": "La donnée de santé reste chez vous, et les allergènes se lisent sur vos fiches."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Carte affichée en vitrine",
+      "Peut être collée"
+     ],
+     [
+      "Planning avec les prénoms",
+      "Remplacer par des lettres"
+     ],
+     [
+      "Allergie liée à un nom",
+      "Reste hors de l'assistant"
+     ]
+    ],
+    "e": "Ce qui est public circule ; ce qui désigne une personne se protège."
+   },
+   "ex.1": {
+    "t": "Préparez cinq documents d'entraînement fictifs ou publics : un avis inventé, une carte affichée, un planning en lettres, un inventaire imaginé, un message client fictif.",
+    "c": "Cinq documents prêts, sans aucun client, salarié ni montant réel."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Un rôle oriente la réponse : « Agis comme un responsable de salle qui forme un nouveau serveur » donne un vocabulaire concret et un niveau adapté. Le rôle ne dit pas comment on travaille chez vous : décrivez vos horaires, votre carte et vos habitudes."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Réponds à cet avis. » Solide : « Je tiens un restaurant. Un avis se plaint d'une longue attente samedi soir. Rédige une réponse publique de soixante mots, calme, avec une invitation à nous appeler, sans geste commercial ni détail sur le client. »"
+   ],
+   "quiz.0": {
+    "q": "Quelle demande donnera l'affichette la plus utilisable ?",
+    "o": [
+     "« Fais une belle affiche pour la boutique »",
+     "« Affiche pour notre fermeture de la semaine »",
+     "« Affiche : fermé lundi pour inventaire, réouverture mardi à 10 h, deux phrases »",
+     "« Tu es un grand publicitaire, étonne mes clients »"
+    ],
+    "a": 2,
+    "e": "Le fait, le jour, l'heure et la longueur sont donnés : rien à inventer."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je tiens un restaurant, un avis parle d'attente"
+     ],
+     [
+      "Tâche",
+      "Rédige une réponse publique"
+     ],
+     [
+      "Format",
+      "Soixante mots, ton calme"
+     ],
+     [
+      "Limite",
+      "Sans geste commercial"
+     ]
+    ],
+    "e": "Chaque élément retire une supposition à l'assistant."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Réponds à cet avis » suffit pour obtenir une réponse prête à publier.",
+    "a": false,
+    "e": "Sans les faits, la longueur ni les limites, l'assistant peut promettre un geste que vous n'offrez pas."
+   }
+  }
+ }
 }

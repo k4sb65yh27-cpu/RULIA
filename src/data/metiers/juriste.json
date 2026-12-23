@@ -66,23 +66,23 @@
     {
      "q": "Que doit contenir votre demande pour un courriel de relance ?",
      "o": [
+      "Destinataire, objectif, points à traiter et ton",
       "Uniquement l'adresse du destinataire",
-      "Destinataire, objectif, points et ton",
-      "Le dossier complet en pièce jointe, sans autre précision",
+      "Le dossier complet en pièce jointe",
       "Une liste de formules de politesse"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Avec ces quatre éléments, le premier jet est presque toujours utilisable."
     },
     {
      "q": "L'assistant ajoute « nous vous répondrons sous 48 h ». Que faire ?",
      "o": [
-      "Le laisser, c'est une formule usuelle",
-      "Le retirer sauf si ce délai est décidé",
+      "Le laisser, c'est une formule de politesse usuelle",
       "Le remplacer par une semaine",
-      "Demander à l'assistant de le justifier"
+      "Le retirer sauf si ce délai est décidé",
+      "Demander à l'assistant de justifier ce délai"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Tout engagement envoyé sous votre nom doit avoir été décidé."
     },
     {
@@ -99,23 +99,23 @@
     {
      "q": "Comment obtenir le ton d'un service sans le décrire longuement ?",
      "o": [
-      "Fournir un ancien courriel fictif comme modèle",
-      "Demander un ton professionnel adapté au service concerné",
+      "Demander un ton professionnel",
       "Écrire la consigne en majuscules",
-      "Changer d'assistant"
+      "Changer d'assistant",
+      "Fournir un ancien courriel fictif comme modèle"
      ],
-     "a": 0,
+     "a": 3,
      "e": "Un exemple de ton vaut souvent mieux qu'une description."
     },
     {
      "q": "Avant d'envoyer la réponse rédigée, la vérification prioritaire est :",
      "o": [
-      "Le nombre de paragraphes",
-      "La présence d'une formule de politesse",
+      "Le nombre de paragraphes et leur équilibre",
       "Dates, noms, montants et promesses",
-      "La longueur des phrases"
+      "La présence d'une formule de politesse",
+      "La longueur des phrases et le vocabulaire"
      ],
-     "a": 2,
+     "a": 1,
      "e": "Ce sont les éléments qui engagent et que l'assistant peut altérer."
     }
    ],
@@ -172,6 +172,19 @@
      "q": "Préciser ce qui ne doit pas être dit fait partie d'une bonne consigne de courriel.",
      "a": true,
      "e": "Les limites évitent les formulations maladroites ou les engagements implicites."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la phrase à retirer avant l'envoi.",
+     "ctx": "Vos notes : relancer le partenaire sur le projet d'avenant envoyé le 4 mars ; retour souhaité avant le 22 mars ; un point téléphonique est possible.",
+     "seg": [
+      "Bonjour, nous vous avons transmis un projet d'avenant le 4 mars.",
+      "Nous souhaiterions recevoir vos remarques avant le 22 mars.",
+      "Sans réponse à cette date, votre accord sera réputé acquis.",
+      "Nous restons disponibles pour un point téléphonique."
+     ],
+     "a": 2,
+     "e": "Vos notes demandent un retour, sans attacher d'effet au silence. L'assistant a créé une conséquence juridique que personne n'a décidée."
     }
    ],
    "bloc": "Métier : juriste PI",
@@ -243,23 +256,23 @@
     {
      "q": "Dans une pré-revue, quel est le rôle de l'assistant ?",
      "o": [
-      "Donner la position finale à tenir",
       "Localiser et extraire les clauses",
-      "Valider la conformité du contrat",
+      "Donner la position finale à tenir en négociation",
+      "Valider la conformité du contrat à la loi",
       "Signer à la place du juriste"
      ],
-     "a": 1,
+     "a": 0,
      "e": "L'appréciation et la décision restent humaines."
     },
     {
      "q": "Pourquoi exiger la citation exacte des clauses ?",
      "o": [
-      "Pour allonger le tableau",
-      "Pour vérifier vite contre le texte",
+      "Pour rendre le tableau plus long et plus complet",
       "Parce que l'assistant ne sait pas résumer",
-      "Pour éviter les droits d'auteur"
+      "Pour vérifier vite contre le texte",
+      "Pour respecter les droits d'auteur du rédacteur"
      ],
-     "a": 1,
+     "a": 2,
      "e": "La citation permet le contrôle ligne par ligne."
     },
     {
@@ -276,23 +289,23 @@
     {
      "q": "Quelle question fait apparaître ce que la lecture rapide manque ?",
      "o": [
-      "Résume ce contrat en cinq lignes, sans rien oublier",
-      "Quelles clauses habituelles sont absentes ?",
+      "Résume ce contrat en cinq lignes",
       "Ce contrat est-il bien rédigé ?",
-      "Traduis ce contrat en anglais"
+      "Traduis ce contrat en anglais",
+      "Quelles clauses habituelles sont absentes ?"
      ],
-     "a": 1,
+     "a": 3,
      "e": "Une absence ne se voit pas ; il faut la demander."
     },
     {
      "q": "Sur quel document s'entraîner à la pré-revue ?",
      "o": [
-      "Le dernier NDA reçu d'un partenaire",
-      "Un NDA réel dont le nom de la contrepartie est masqué",
+      "Le dernier NDA reçu d'un partenaire industriel",
       "Un modèle public ou un contrat fictif",
-      "Un contrat signé de plus de cinq ans"
+      "Un NDA réel dont le nom de la contrepartie est masqué",
+      "Un contrat signé il y a plus de cinq ans"
      ],
-     "a": 2,
+     "a": 1,
      "e": "Un contrat de dossier, même ancien ou masqué, ne va pas dans un outil non validé."
     }
    ],
@@ -349,6 +362,20 @@
      "q": "Une comparaison faite par l'assistant peut manquer une modification d'un seul mot.",
      "a": true,
      "e": "D'où le recoupement avec un outil de comparaison."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la ligne fausse dans ce relevé de différences.",
+     "ctx": "Contrat fictif. Version 1, article 8 : « La confidentialité dure cinq ans après la fin du contrat. » Version 2, article 8 : « La confidentialité dure cinq ans à compter de la signature. » L'article 9 est identique dans les deux versions.",
+     "seg": [
+      "L'article 8 a été modifié.",
+      "La durée de cinq ans figure dans les deux versions.",
+      "Son point de départ passe de la fin du contrat à la signature.",
+      "La protection dure donc plus longtemps dans la version 2.",
+      "L'article 9 n'a pas changé."
+     ],
+     "a": 3,
+     "e": "C'est l'inverse : comptés depuis la signature, les cinq ans courent déjà pendant le contrat et la protection s'arrête plus tôt."
     }
    ],
    "bloc": "Métier : juriste PI",
@@ -416,12 +443,12 @@
     {
      "q": "L'assistant donne une date récente sans lien. Que supposer ?",
      "o": [
-      "Qu'il a consulté une source officielle fiable",
       "Qu'il a peut-être répondu de mémoire",
-      "Que la date est forcément exacte",
+      "Qu'il a consulté une source officielle fiable",
+      "Que la date est exacte, puisqu'elle est précise",
       "Qu'il a lu le Journal officiel"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Sans source affichée, la réponse vient peut-être de ses données d'entraînement."
     },
     {
@@ -439,11 +466,11 @@
      "q": "Un lien cité existe bien. Est-ce suffisant ?",
      "o": [
       "Oui, le lien prouve l'affirmation",
-      "Non, la page doit dire ce qui est affirmé",
       "Oui, si le site est officiel",
-      "Non, il faut au moins trois liens concordants pour conclure"
+      "Non, la page doit dire ce qui est affirmé",
+      "Non, il faut au moins trois liens"
      ],
-     "a": 1,
+     "a": 2,
      "e": "L'existence du lien ne prouve pas le contenu attribué."
     },
     {
@@ -461,11 +488,11 @@
      "q": "Que doit préciser une consigne de veille réutilisable ?",
      "o": [
       "Le nom de l'assistant utilisé",
-      "Périmètre, sources, période et format",
-      "Le nombre de mots maximal seulement",
-      "La liste des destinataires de la veille"
+      "Le nombre de mots maximal pour chaque actualité",
+      "La liste complète des destinataires de la veille",
+      "Périmètre, sources, période et format"
      ],
-     "a": 1,
+     "a": 3,
      "e": "Ces quatre paramètres rendent la veille comparable d'une semaine à l'autre."
     }
    ],
@@ -522,6 +549,19 @@
      "q": "Une consigne de veille enregistrée se relance chaque semaine sans tout réécrire.",
      "a": true,
      "e": "C'est le principe de la bibliothèque de consignes."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez l'affirmation contredite par la source.",
+     "ctx": "La page officielle que vous avez ouverte indique : décret publié le 12 mai, entrée en vigueur le 1er septembre, applicable aux contrats conclus à partir de cette date.",
+     "seg": [
+      "Le nouveau décret s'applique aussi aux contrats déjà signés.",
+      "Il a été publié le 12 mai.",
+      "Il entre en vigueur le 1er septembre.",
+      "Ces dates viennent de la page officielle que vous avez ouverte."
+     ],
+     "a": 0,
+     "e": "La page réserve le décret aux contrats conclus à partir du 1er septembre. Le champ d'application se relit autant que les dates."
     }
    ],
    "bloc": "Métier : juriste PI",
@@ -627,10 +667,10 @@
     {
      "q": "Peut-on transcrire une réunion confidentielle avec un outil grand public ?",
      "o": [
-      "Oui, si le fichier est supprimé après",
+      "Oui, si le fichier est supprimé juste après la réunion",
       "Non, sauf outil validé par l'entreprise",
       "Oui, si personne n'est nommé",
-      "Oui, si la réunion dure moins d'une heure"
+      "Oui, si la réunion dure moins d'une heure et demie"
      ],
      "a": 1,
      "e": "Le contenu reste confidentiel quel que soit le format."
@@ -638,12 +678,12 @@
     {
      "q": "L'assistant produit un schéma des flux de droits. Que vérifier ?",
      "o": [
-      "Les couleurs",
-      "Le sens de chaque flèche et chaque partie",
-      "La police de caractères et la taille des libellés",
+      "Le sens de chaque flèche et le nom de chaque partie",
+      "Les couleurs et la légende",
+      "La police de caractères",
       "La taille de l'image"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Une erreur sur un schéma est une erreur de fond."
     }
    ],
@@ -700,6 +740,19 @@
      "q": "Les chiffres recopiés dans un tableau par l'assistant se vérifient.",
      "a": true,
      "e": "Une erreur de recopie est fréquente et peu visible."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la ligne du compte rendu qui trahit vos notes.",
+     "ctx": "Vos notes de réunion : la licence est retenue, sous réserve de l'accord du copropriétaire ; le service juridique rédige le projet pour le 15 ; la durée reste à discuter.",
+     "seg": [
+      "Compte rendu établi à partir de vos notes de réunion.",
+      "Décision : la licence est adoptée sans condition.",
+      "Action : le service juridique rédige le projet pour le 15.",
+      "Point ouvert : la durée de la licence."
+     ],
+     "a": 1,
+     "e": "La réserve sur l'accord du copropriétaire a disparu. Un résumé peut gommer une condition sans que la phrase paraisse fausse."
     }
    ],
    "bloc": "Métier : juriste PI",
@@ -788,22 +841,22 @@
      "q": "Quels documents placer dans les connaissances d'un projet ?",
      "o": [
       "Les contrats en cours",
-      "Documents publics ou validés pour cet usage",
       "Les courriels de la semaine",
-      "Tous les fichiers du service, pour gagner du temps"
+      "Documents publics ou validés pour cet usage",
+      "Tous les fichiers du service"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Les connaissances sont lues à chaque échange et parfois partagées."
     },
     {
      "q": "Avant d'adopter un assistant personnalisé, il faut :",
      "o": [
       "Le partager à tout le service pour avis",
-      "Le tester sur trois cas fictifs",
-      "Lui donner un nom précis",
-      "Activer toutes ses options"
+      "Lui donner un nom précis et une description",
+      "Activer toutes les options disponibles",
+      "Le tester sur trois cas fictifs"
      ],
-     "a": 1,
+     "a": 3,
      "e": "Un test sur plusieurs cas révèle les consignes ambiguës."
     },
     {
@@ -822,7 +875,7 @@
      "o": [
       "Une capture d'écran de la conversation qui a fonctionné",
       "Une fiche : usage, consigne, limites, exemple",
-      "Un lien vers votre historique",
+      "Un lien vers votre historique, ouvert à toute l'équipe",
       "Un message oral en réunion"
      ],
      "a": 1,
@@ -1004,23 +1057,23 @@
  "consignes": [
   {
    "t": "Grille de pré-revue",
-   "u": "Avant de lire un contrat fictif ou un modèle public.",
+   "u": "Première lecture d'un contrat. Outil non validé : modèle public ou contrat fictif seulement.",
    "cadre": 2,
-   "p": "Je suis juriste en valorisation de la recherche. Analyse le contrat joint, qui est un modèle public ou un document fictif, pour le compte de {partie représentée}. Dresse un tableau : clause, numéro d'article, citation exacte, point à discuter. Cherche en priorité : {clauses à examiner}. Ajoute la liste des clauses attendues pour un {type de contrat} et absentes du texte. Ne donne pas d'avis définitif sur le risque ; marque « non mentionné » quand l'information manque.",
+   "p": "Je suis juriste en valorisation de la recherche. Analyse le contrat joint pour le compte de {partie représentée}. Dresse un tableau : clause, numéro d'article, citation exacte, point à discuter. Cherche en priorité : {clauses à examiner}. Ajoute la liste des clauses attendues pour un {type de contrat} et absentes du texte. Ne donne pas d'avis définitif sur le risque ; marque « non mentionné » quand l'information manque.",
    "v": "Comparez chaque citation au texte et vérifiez les absences signalées."
   },
   {
    "t": "Rédactions de repli",
-   "u": "Pour préparer une négociation sur une clause délicate.",
+   "u": "Pour préparer une négociation. Outil non validé : clause réécrite sans rien du dossier.",
    "cadre": 1,
-   "p": "Voici une clause fictive : {texte de la clause}. Je représente {partie représentée} et la difficulté est la suivante : {difficulté}. Propose trois rédactions de repli, de la plus favorable à la plus conciliante. Pour chacune, indique ce qu'elle protège, ce qu'elle concède et l'objection probable de l'autre partie. N'invente aucune référence juridique ; si un point dépend d'un texte, écris « à vérifier dans le texte officiel ».",
+   "p": "Voici une clause : {texte de la clause}. Je représente {partie représentée} et la difficulté est la suivante : {difficulté}. Propose trois rédactions de repli, de la plus favorable à la plus conciliante. Pour chacune, indique ce qu'elle protège, ce qu'elle concède et l'objection probable de l'autre partie. N'invente aucune référence juridique ; si un point dépend d'un texte, écris « à vérifier dans le texte officiel ».",
    "v": "Confrontez chaque rédaction à votre politique de licence et aux autres engagements."
   },
   {
    "t": "Expliquer une clause à un chercheur",
    "u": "Quand un inventeur demande ce qu'une clause change pour lui.",
    "cadre": 1,
-   "p": "Explique à un chercheur non juriste la clause fictive ou anonyme suivante : {texte de la clause}. Sa question est : {question posée}. Réponds en dix lignes au plus, avec des phrases courtes et un exemple concret. Distingue ce que le texte dit clairement de ce qui reste ambigu. N'ajoute aucun droit ni aucune obligation absents de la clause, et termine par les points à confirmer avec le service juridique.",
+   "p": "Explique à un chercheur non juriste la clause suivante : {texte de la clause}. Sa question est : {question posée}. Réponds en dix lignes au plus, avec des phrases courtes et un exemple concret. Distingue ce que le texte dit clairement de ce qui reste ambigu. N'ajoute aucun droit ni aucune obligation absents de la clause, et termine par les points à confirmer avec le service juridique.",
    "v": "Relisez la réponse clause en main : un « vous pouvez » de trop engage."
   },
   {
@@ -1041,14 +1094,14 @@
    "t": "Chronologie des obligations",
    "u": "Pour ne pas manquer une échéance d'un contrat modèle ou fictif.",
    "cadre": 2,
-   "p": "À partir du document joint, fictif ou public, établis le tableau des obligations : partie tenue, action, échéance ou événement déclencheur, article, citation exacte. Concentre-toi sur {thème à suivre} et classe par ordre chronologique à partir de {événement de départ}. Quand une échéance n'est pas chiffrée, recopie la formule du texte sans la convertir en date. Liste à part les obligations sans échéance.",
+   "p": "À partir du document joint, établis le tableau des obligations : partie tenue, action, échéance ou événement déclencheur, article, citation exacte. Concentre-toi sur {thème à suivre} et classe par ordre chronologique à partir de {événement de départ}. Quand une échéance n'est pas chiffrée, recopie la formule du texte sans la convertir en date. Liste à part les obligations sans échéance.",
    "v": "Ouvrez les articles cités et recalculez vous-même les dates qui comptent."
   },
   {
    "t": "Contradicteur de clause",
    "u": "Avant d'envoyer votre proposition à l'autre partie.",
    "cadre": 1,
-   "p": "Tu représentes l'autre partie à un {type de contrat}. Voici ma rédaction, fictive ou anonyme : {texte proposé}. Attaque-la : ambiguïtés, situations non prévues, lectures contraires à mon intention, qui est la suivante : {intention}. Classe les trois faiblesses les plus sérieuses et propose pour chacune une correction minimale. Ne me rassure pas et ne cite aucune décision de justice sans la marquer « à vérifier ».",
+   "p": "Tu représentes l'autre partie à un {type de contrat}. Voici ma rédaction : {texte proposé}. Attaque-la : ambiguïtés, situations non prévues, lectures contraires à mon intention, qui est la suivante : {intention}. Classe les trois faiblesses les plus sérieuses et propose pour chacune une correction minimale. Ne me rassure pas et ne cite aucune décision de justice sans la marquer « à vérifier ».",
    "v": "Retenez les objections plausibles et testez la correction sur un cas concret."
   },
   {

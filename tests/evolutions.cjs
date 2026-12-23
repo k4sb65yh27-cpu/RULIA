@@ -109,7 +109,7 @@ const check = (name, ok) => { res[name] = ok; if (!ok) res.errs.push('échec : '
   await p.getByLabel('Rechercher', { exact: true }).last().fill('Skill');
   await p.getByRole('button', { name: /^Skill/ }).first().click();
   await p.waitForTimeout(300);
-  check('regle_skills_affichee', await p.getByText("l'aval du RSI ou du référent IA", { exact: false }).count() > 0);
+  check('regle_skills_affichee', await p.getByText("l'aval du service informatique ou du référent IA", { exact: false }).count() > 0);
   await p.screenshot({ path: `${out}/glossaire_skill_${cible}_${profil}_${theme}.png` });
   await p.getByRole('button', { name: /^Voir l'étape/ }).first().click();
   await p.waitForTimeout(600);

@@ -66,23 +66,23 @@
     {
      "q": "Sur quel document s'exercer à résumer avec l'assistant ?",
      "o": [
-      "Un projet de demande avant dépôt",
       "Un document publié, copié depuis une base officielle",
-      "La description reçue d'un inventeur, sans le nom des inventeurs",
+      "Un projet de demande avant dépôt",
+      "La description d'un inventeur, sans son nom",
       "Un rapport interne non publié"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Un document publié est public."
     },
     {
      "q": "Qu'est-ce qui change le plus un résumé produit par l'assistant ?",
      "o": [
-      "La police du document source",
-      "Le lecteur indiqué dans la consigne",
+      "La police du document source et sa mise en page",
       "La longueur et la langue du document source",
+      "Le lecteur indiqué dans la consigne",
       "L'heure de la demande"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Le lecteur décide de ce qui est retenu."
     },
     {
@@ -99,18 +99,18 @@
     {
      "q": "Pourquoi demander la citation de chaque phrase reformulée ?",
      "o": [
-      "Pour allonger le texte",
-      "Pour vérifier que le sens n'a pas changé",
+      "Pour allonger le texte et montrer le travail accompli",
       "Pour respecter la mise en page du document d'origine",
-      "Pour traduire plus vite"
+      "Pour traduire plus vite",
+      "Pour vérifier que le sens n'a pas changé"
      ],
-     "a": 1,
+     "a": 3,
      "e": "La citation rend la vérification rapide."
     },
     {
      "q": "Avant d'envoyer un résumé à la direction, la vérification prioritaire porte sur :",
      "o": [
-      "La présence d'une formule de politesse adaptée à la direction",
+      "La présence d'une formule de politesse",
       "La fidélité au document et l'absence d'avis ajouté",
       "La longueur des phrases",
       "Le nombre de paragraphes"
@@ -172,6 +172,19 @@
      "q": "Préciser « sans avis sur la validité » évite que l'assistant n'ajoute une appréciation.",
      "a": true,
      "e": "Il en ajoute volontiers sans consigne contraire."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la reformulation qui change le sens.",
+     "ctx": "Revendication 1 d'un brevet fictif : « Filtre comprenant une membrane poreuse et un cadre, la membrane étant fixée au cadre de manière amovible. »",
+     "seg": [
+      "Le filtre comprend une membrane et un cadre.",
+      "La membrane est poreuse.",
+      "Elle est fixée au cadre de façon définitive.",
+      "Cette reformulation porte sur la revendication 1."
+     ],
+     "a": 2,
+     "e": "« Amovible » veut dire que la membrane se retire. Un seul adjectif inversé change ce que couvre la revendication."
     }
    ],
    "bloc": "Métier : ingénieur brevet",
@@ -243,23 +256,23 @@
     {
      "q": "Pourquoi exiger la citation exacte dans un tableau d'extraction ?",
      "o": [
-      "Pour allonger le tableau",
       "Pour vérifier chaque ligne sur le texte",
-      "Parce que l'assistant ne sait pas résumer",
-      "Pour respecter la mise en page"
+      "Pour rendre le tableau plus long et plus complet",
+      "Parce que l'assistant ne sait pas bien résumer",
+      "Pour respecter la mise en page du document"
      ],
-     "a": 1,
+     "a": 0,
      "e": "La citation rend le contrôle rapide."
     },
     {
      "q": "Le document ne contient pas un des champs demandés. Que prévoir dans la consigne ?",
      "o": [
-      "Rien, l'assistant le verra",
-      "La valeur « non mentionné » si absent",
+      "Rien : l'assistant signalera l'absence de lui-même",
       "De le déduire du reste du texte, sans le signaler",
-      "De retirer ce champ du tableau"
+      "La valeur « non mentionné » si absent",
+      "De supprimer ce champ pour tous les documents"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Sinon l'assistant risque de deviner."
     },
     {
@@ -276,12 +289,12 @@
     {
      "q": "Comment contrôler un tableau de vingt lignes produit par l'assistant ?",
      "o": [
-      "Lui demander s'il est sûr de chaque ligne, une par une",
-      "Vérifier au moins trois lignes au hasard sur le texte",
+      "Lui demander s'il est sûr de chaque ligne",
       "Le relire sans ouvrir le document",
-      "Le faire refaire par un second assistant"
+      "Le faire refaire par un second assistant",
+      "Vérifier au moins trois lignes au hasard sur le texte"
      ],
-     "a": 1,
+     "a": 3,
      "e": "Le sondage révèle les erreurs systématiques."
     },
     {
@@ -289,7 +302,7 @@
      "o": [
       "L'assistant, qui a lu les deux documents en entier",
       "Vous, à partir du tableau vérifié",
-      "Un second modèle chargé de juger",
+      "Un second assistant, chargé de juger le premier",
       "Le destinataire du tableau"
      ],
      "a": 1,
@@ -349,6 +362,19 @@
      "q": "Remplacer un mot par un synonyme peut changer le sens d'une phrase technique.",
      "a": true,
      "e": "D'où la vérification sur le texte."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la ligne du tableau à corriger.",
+     "ctx": "Document A : température de 60 à 80 °C, aucune durée indiquée. Document B : température de 70 °C, durée de deux heures.",
+     "seg": [
+      "Durée, document A : deux heures.",
+      "Durée, document B : deux heures.",
+      "Température, document A : de 60 à 80 °C.",
+      "Température, document B : 70 °C."
+     ],
+     "a": 0,
+     "e": "Le document A n'indique aucune durée : la case devait porter « non mentionné ». L'assistant l'a remplie avec la valeur du document voisin."
     }
    ],
    "bloc": "Métier : ingénieur brevet",
@@ -427,12 +453,12 @@
     {
      "q": "Où l'assistant est-il le plus utile dans une recherche ?",
      "o": [
-      "Pour conclure sur ce qui existe déjà dans le domaine",
       "Pour préparer mots-clés, synonymes et traductions",
+      "Pour conclure sur ce qui existe déjà",
       "Pour remplacer la base de données",
       "Pour décider de la suite à donner"
      ],
-     "a": 1,
+     "a": 0,
      "e": "La recherche elle-même se fait dans la base."
     },
     {
@@ -450,22 +476,22 @@
      "q": "Sur quoi s'exercer à préparer une recherche ?",
      "o": [
       "L'invention qu'un laboratoire vient de déclarer",
+      "Un projet de demande à déposer",
       "Un objet banal ou un document déjà publié",
-      "Un projet de demande à déposer bientôt",
-      "Une description obtenue en réunion"
+      "Une description obtenue en réunion avec l'inventeur"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Une invention non déposée reste hors de l'outil."
     },
     {
      "q": "Un numéro donné par l'assistant est introuvable dans la base. C'est :",
      "o": [
       "Une erreur passagère de la base de données",
-      "Probablement une référence inventée",
-      "Un document confidentiel",
-      "Une traduction ratée"
+      "Un document confidentiel, retiré de la base",
+      "Une erreur de traduction dans le titre d'origine",
+      "Probablement une référence inventée"
      ],
-     "a": 1,
+     "a": 3,
      "e": "Un numéro introuvable est à traiter comme une hallucination."
     }
    ],
@@ -522,6 +548,20 @@
      "q": "Décrire une invention non déposée dans un outil grand public expose l'invention.",
      "a": true,
      "e": "On s'exerce sur un objet banal ou un document publié."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez l'affirmation sans fondement.",
+     "ctx": "Vous avez demandé des mots-clés sur un bouchon de bouteille refermable. Personne n'a encore interrogé de base de brevets, ni vous ni l'assistant.",
+     "seg": [
+      "Mots-clés à essayer : bouchon, capsule, obturateur.",
+      "En anglais : cap, closure, stopper.",
+      "Ajoutez « refermable » ou « resealable » pour resserrer.",
+      "Aucun brevet antérieur ne décrit ce type de bouchon.",
+      "La recherche dans la base reste à faire."
+     ],
+     "a": 3,
+     "e": "Sans recherche dans la base, rien ne permet de conclure à l'absence de document antérieur. L'assistant prépare la recherche, il n'en donne pas le résultat."
     }
    ],
    "bloc": "Métier : ingénieur brevet",
@@ -596,7 +636,7 @@
      "o": [
       "Le titre de la présentation seulement",
       "Public, message à retenir, durée et informations validées",
-      "Le dossier technique complet, pour que rien ne manque au récit",
+      "Le dossier technique complet, sans tri",
       "Une présentation d'un autre service"
      ],
      "a": 1,
@@ -605,12 +645,12 @@
     {
      "q": "L'assistant propose une analogie parlante. Que vérifier ?",
      "o": [
-      "Qu'elle est courte",
       "Qu'elle ne dit rien de faux",
+      "Qu'elle est courte et facile à retenir",
       "Qu'elle fait sourire le public",
-      "Qu'elle est originale"
+      "Qu'elle est originale et inattendue"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Une image inexacte se retient mieux que la réalité."
     },
     {
@@ -627,12 +667,12 @@
     {
      "q": "Pourquoi faire jouer le contradicteur à l'assistant ?",
      "o": [
-      "Pour allonger la présentation",
-      "Pour préparer les réponses aux questions",
+      "Pour allonger la présentation et occuper la séance",
       "Pour remplacer la relecture par un collègue",
+      "Pour préparer les réponses aux questions",
       "Pour choisir les couleurs"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Les objections se préparent à l'avance."
     },
     {
@@ -700,6 +740,19 @@
      "q": "Les notes de l'orateur peuvent être préparées avec l'assistant.",
      "a": true,
      "e": "Elles se relisent comme le reste."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la phrase qui simplifie trop.",
+     "ctx": "Note technique publiée : lors d'essais sur une ligne pilote, le procédé a réduit la consommation d'énergie de 12 %. Aucun essai industriel n'a eu lieu.",
+     "seg": [
+      "Le procédé a été essayé sur une ligne pilote.",
+      "En usine, il fera économiser 12 % d'énergie.",
+      "Le chiffre de 12 % a été mesuré pendant ces essais.",
+      "Aucun essai industriel n'a eu lieu à ce jour."
+     ],
+     "a": 1,
+     "e": "Le résultat vaut pour la ligne pilote. Le présenter comme acquis en usine transforme une mesure en promesse."
     }
    ],
    "bloc": "Métier : ingénieur brevet",
@@ -776,19 +829,19 @@
     {
      "q": "À quoi servent les instructions permanentes d'un projet ?",
      "o": [
-      "À stocker durablement les dossiers en cours du service",
-      "À appliquer les mêmes règles à chaque échange",
+      "À stocker les dossiers en cours",
       "À agrandir la fenêtre de contexte",
-      "À couper la recherche web"
+      "À couper la recherche web",
+      "À appliquer les mêmes règles à chaque nouvel échange"
      ],
-     "a": 1,
+     "a": 3,
      "e": "Elles évitent de répéter rôle, format et règles à chaque demande."
     },
     {
      "q": "Quels documents placer dans les connaissances d'un projet ?",
      "o": [
       "Les dossiers en cours, pour gagner du temps",
-      "Des modèles publics ou validés pour cet usage",
+      "Des modèles publics ou validés",
       "Les courriels reçus dans la semaine, triés par expéditeur",
       "Tous les fichiers du service sans tri"
      ],
@@ -799,8 +852,8 @@
      "q": "Avant d'adopter un assistant personnalisé, il faut :",
      "o": [
       "Le partager tout de suite à toute l'équipe",
-      "Le tester sur trois cas fictifs différents",
-      "Lui donner un nom facile à retenir",
+      "Le tester sur trois cas fictifs",
+      "Lui donner un nom facile à retenir par tous",
       "Activer toutes les options disponibles"
      ],
      "a": 1,
@@ -809,23 +862,23 @@
     {
      "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
      "o": [
-      "Pour remplir un tableau de bord",
       "Parce que l'impression de gain peut tromper",
-      "Parce que l'outil le demande",
+      "Pour remplir le tableau de bord demandé par la direction",
+      "Parce que l'outil le demande avant chaque renouvellement",
       "Pour choisir l'offre d'abonnement la moins chère du marché"
      ],
-     "a": 1,
+     "a": 0,
      "e": "La mesure tranche entre impression et réalité."
     },
     {
      "q": "Quel format pour partager une méthode avec un collègue ?",
      "o": [
       "Une capture d'écran de la conversation qui a bien marché",
-      "Une fiche : usage, consigne, limites, exemple",
       "Un lien vers votre historique personnel",
-      "Une explication orale en réunion"
+      "Une fiche : usage, consigne, limites, exemple",
+      "Une explication orale en réunion, avec démonstration"
      ],
-     "a": 1,
+     "a": 2,
      "e": "La fiche se réutilise sans son auteur."
     }
    ],
