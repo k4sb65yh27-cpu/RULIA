@@ -8,10 +8,13 @@
 - Une mise en situation de cinq décisions et huit consignes à compléter par métier, une mise en situation commune.
 - Exercices « repérer le passage fautif » dans le Socle.
 - Espaces insécables posées par build.py sur les textes affichés.
+- Premières étapes du Socle (S1 à S3) adaptées à chaque métier : clé `socle` des fichiers de métier. `reprises.json` porte les reprises des quatre métiers d'origine.
 
 ### Changements
 
 - « Fonctions support et direction » devient « Assistanat et fonctions support » (identifiant et progression conservés) ; la direction a son propre métier.
+- Leçon et examen n'ont plus de question commune au premier passage. À partir du deuxième, l'examen reprend les questions ratées et tire le reste dans toute l'étape ; l'attestation indique le nombre de passages.
+- Une étape est validée par l'examen ; les exercices pratiques restent proposés sans bloquer la suite.
 - Actualité : seule la dernière semaine arrive en révision sans avoir été commencée.
 
 ### Limites
