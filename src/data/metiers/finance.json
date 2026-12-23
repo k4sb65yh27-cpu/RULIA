@@ -63,7 +63,7 @@
    ],
    "quiz": [
     {
-     "q": "Que donner à l'assistant pour une relance de facture ?",
+     "q": "Que donner à l'assistant validé par votre entreprise pour une relance de facture ?",
      "o": [
       "Le nom complet du client, ses coordonnées et son relevé d'identité bancaire",
       "La référence, le montant, l'échéance, les relances faites et la suite décidée",
@@ -107,15 +107,15 @@
      "e": "N'annoncez que ce que l'entreprise fera. Une menace en l'air abîme la relation et votre crédibilité."
     },
     {
-     "q": "Quelle donnée remplacer avant de coller un tableau dans un outil non validé ?",
+     "q": "Vous voulez de l'aide sur un tableau d'encours, avec un outil non validé. Que lui donnez-vous ?",
      "o": [
-      "Les intitulés génériques des colonnes",
-      "Les noms des clients et leurs encours",
-      "La mention « budget » ou « réalisé »",
-      "Le format d'affichage des montants"
+      "Le tableau réel, sans les noms des clients",
+      "Un tableau inventé avec les mêmes colonnes",
+      "Le tableau réel, montants arrondis",
+      "Le tableau réel, historique désactivé"
      ],
      "a": 1,
-     "e": "Noms et encours identifient des tiers et la situation de l'entreprise."
+     "e": "Même masqués, les encours renseignent sur des tiers et sur l'entreprise. Un tableau inventé suffit pour obtenir la méthode."
     }
    ],
    "drills": [
@@ -491,7 +491,7 @@
       "« Es-tu certain de ta réponse ? »",
       "« Réponds en une seule phrase »",
       "« Reformule de façon plus affirmative »",
-      "« Quand cela changerait-il ? »"
+      "« Dans quels cas la réponse serait-elle différente ? »"
      ],
      "a": 3,
      "e": "La question oblige à exposer les conditions, là où « es-tu certain » invite à confirmer."
@@ -681,7 +681,7 @@
      "o": [
       "Le changement de tarif a fait chuter les ventes",
       "La baisse n'a aucun rapport avec le changement de tarif",
-      "Elle coïncide avec le tarif, lien à vérifier",
+      "La baisse coïncide avec le changement de tarif, lien à vérifier",
       "Supprimer l'information pour éviter le débat"
      ],
      "a": 2,

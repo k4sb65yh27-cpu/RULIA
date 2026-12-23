@@ -131,15 +131,15 @@
      "e": "Un soupçon d'intoxication se traite par la procédure interne. L'assistant ne conclut ni sur la cause ni sur la santé du client."
     },
     {
-     "q": "Que peut-on coller sans risque dans un assistant non validé par l'entreprise ?",
+     "q": "Que pouvez-vous coller dans un assistant non validé par l'entreprise ?",
      "o": [
       "La liste des clients fidèles avec leurs numéros de téléphone",
       "La photo du cahier de réservations de la semaine",
-      "Le texte d'un avis, sans le nom de son auteur",
+      "Un avis inventé, du même type que les vôtres",
       "Le courriel d'une cliente avec son adresse"
      ],
      "a": 2,
-     "e": "Retirez tout ce qui désigne la personne. Une photo de cahier contient autant de données qu'un fichier."
+     "e": "La date, la table ou un détail de santé désignent encore l'auteur d'un avis réel. Une photo de cahier contient autant de données qu'un fichier."
     },
     {
      "q": "Pour une affichette de fermeture exceptionnelle, qu'apportez-vous à l'assistant ?",
@@ -291,7 +291,7 @@
      "e": "4 € divisés par 12 € font environ 33 %. Les 50 % correspondent au taux calculé sur le prix d'achat."
     },
     {
-     "q": "Comment demander un planning ?",
+     "q": "Dans l'outil validé par l'entreprise, comment demander un planning ?",
      "o": [
       "« Fais le planning de la semaine pour mon équipe, au mieux »",
       "En collant la photo du planning affiché avec les noms et les numéros",
@@ -385,7 +385,7 @@
     },
     {
      "type": "tf",
-     "q": "Remplacer les prénoms de l'équipe par des lettres permet quand même d'obtenir un planning utilisable.",
+     "q": "Dans l'outil validé, remplacer les prénoms de l'équipe par des lettres permet quand même d'obtenir un planning utilisable.",
      "a": true,
      "e": "Les contraintes suffisent ; vous remettez les prénoms chez vous."
     },

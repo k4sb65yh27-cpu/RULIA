@@ -314,7 +314,7 @@
       "Vous le collez chapitre par chapitre dans un outil grand public",
       "Vous changez les prénoms puis vous collez tout",
       "Vous ne collez que les chapitres jugés faibles",
-      "Vous lisez le contrat et demandez l'accord de l'éditrice avant tout usage"
+      "Vous lisez le contrat et demandez l'accord de l'éditrice sur l'usage et sur l'outil"
      ],
      "a": 3,
      "e": "Changer des prénoms ne rend pas un manuscrit anonyme ni libre."
@@ -388,7 +388,7 @@
     {
      "type": "spot",
      "q": "Touchez la phrase traduite qui trahit l'original.",
-     "ctx": "Original : « Ne pas laver en machine. Séchage à plat. Le bois est issu de forêts locales. »",
+     "ctx": "Original : « Ne pas laver en machine. Séchage à plat. Le bois est issu de forêts locales. » La traduction de l'assistant, remise en français pour contrôle :",
      "seg": [
       "Laver en machine à basse température.",
       "Faire sécher à plat.",
@@ -577,7 +577,7 @@
      "ctx": "Dossier : la photo de couverture vient d'une banque d'images, licence limitée à la brochure papier. La police est fournie avec une licence pour un seul poste, et vous êtes l'unique personne à utiliser ce poste.",
      "seg": [
       "La photo de couverture figure dans la brochure imprimée.",
-      "Elle sera aussi publiée sur la boutique en ligne du client.",
+      "La photo de couverture sera aussi publiée sur la boutique en ligne du client.",
       "La police est utilisée sur votre poste de travail.",
       "La licence de chaque élément est notée dans le dossier."
      ],

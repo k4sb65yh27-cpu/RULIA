@@ -11,7 +11,7 @@ const oui = {
   "Date de naissance": ["date de naissance : 12/03/1985", "né(e) le 12/03/1985", "née le 3 mars 1980"],
   "Adresse postale": ["12B rue des Lilas", "4 bis avenue Foch", "15 RUE DU PORT", "45 Bd Haussmann"],
   "Adresse électronique": ["paul.martin@exemple.fr"],
-  "Âge": ["84 ans"], "Chambre ou dossier": ["chambre 212", "dossier n° 2024-118", "Dossier RG n° 24/01234", "commande n° 45872"], "Information de santé": ["diabétique", "diabète", "arrêt maladie"],
+  "Âge": ["84 ans"], "Chambre ou dossier": ["chambre 212", "dossier n° 2024-118", "Dossier RG n° 24/01234", "commande n° 45872"], "Information de santé": ["diabétique", "diabète", "arrêt maladie", "allergique aux arachides"], "Clé ou mot de passe": ["code alarme 4589"],
   "Plaque d'immatriculation": ["AB-123-CD"], "Appartenance syndicale": ["adhérent CGT"], "Nom possible": ["Kylian Traoré"],
 }
 for (const [type, l] of Object.entries(oui)) for (const x of l) {
@@ -20,7 +20,7 @@ for (const [type, l] of Object.entries(oui)) for (const x of l) {
   if (a.length !== 1 || a[0].extrait.replace(/[ ,]+$/, "") !== x) dit(`${type} « ${x} » : ${JSON.stringify(detecter(t).map((d) => [d.type, d.extrait]))}`)
 }
 /* Rien à signaler. */
-for (const x of ["3 cours en ligne", "15 place disponibles", "un token : une unité de texte", "AB12 CDEF GHIJ KLMN", "référence 000000000", "Réunion le 14 mars 2027 à 14 h, budget 12 500 euros", "Bonjour Madame, merci de votre retour.", "Le Code du travail et la Sécurité sociale", "Rédige un courriel. Voici les faits : la salle ferme lundi.", "Ouvrez Microsoft Word puis Excel", "Contrat à durée déterminée de 3 mois", "Me répondre avant jeudi", "M à J du tableau", "Pr éviter les erreurs", "Migration Active Directory", "le Tribunal Judiciaire de Lille", "le Règlement Général", "la Banque Centrale", "les Services Techniques", "Responsable Achats", "15 ans d'expérience", "un traitement par lots", "un marché de 125 000 000 euros", "Prix Total", "Salon Bleu", "garantie de 5 ans", "Madame la Directrice"])
+for (const x of ["3 cours en ligne", "15 place disponibles", "un token : une unité de texte", "AB12 CDEF GHIJ KLMN", "référence 000000000", "Réunion le 14 mars 2027 à 14 h, budget 12 500 euros", "Bonjour Madame, merci de votre retour.", "Le Code du travail et la Sécurité sociale", "Rédige un courriel. Voici les faits : la salle ferme lundi.", "Ouvrez Microsoft Word puis Excel", "Contrat à durée déterminée de 3 mois", "Me répondre avant jeudi", "M à J du tableau", "Pr éviter les erreurs", "Migration Active Directory", "le Tribunal Judiciaire de Lille", "le Règlement Général", "la Banque Centrale", "les Services Techniques", "Responsable Achats", "15 ans d'expérience", "un traitement par lots", "un marché de 125 000 000 euros", "Prix Total", "Salon Bleu", "Tarte Tatin", "un code postal 13009", "le code article 4589 du catalogue", "garantie de 5 ans", "Madame la Directrice"])
   if (detecter(x).length) dit(`faux positif « ${x} » : ${JSON.stringify(detecter(x).map((d) => [d.type, d.extrait]))}`)
 if (masquer("M. Dupont a vu Monsieur Dupont.") !== "[NOM DE PERSONNE 1] a vu [NOM DE PERSONNE 1].") dit("même personne, deux étiquettes : " + masquer("M. Dupont a vu Monsieur Dupont."))
 /* Espaces insécables de Word et des PDF. */
@@ -34,6 +34,7 @@ for (const c of [
   "Je tiens une boutique de vêtements. Écris une réponse à une cliente qui a laissé un avis 2 étoiles car sa robe a rétréci. Cinq lignes, ton calme, sans offrir de remise.",
   "Rédige un message pour mon équipe : la réunion de mardi passe à 14 h. Trois phrases, pas de reproche sur les retards.",
   "Je gère un salon de coiffure. Prépare un texte pour prévenir que nous fermons du 3 au 10 août. Pas plus de 50 mots, ton chaleureux.",
+  "J'aimerais une affichette pour la porte : fermé lundi prochain à cause de travaux dans la rue. Grandes lettres, trois lignes. Dis-moi s'il te manque une info.",
   "Aide-moi à répondre à un fournisseur qui a livré 12 cartons au lieu de 20 hier. Courriel court, ferme mais poli, pas de menace.",
 ]) if (analyser(c).n < 4) dit(`consigne courante sous-évaluée (${analyser(c).n}) : ${c} ${analyser(c).res.filter((r) => !r.ok).map((r) => r.id)}`)
 const long = masquer("Mme Lefèvre Jeanne, chambre 212, 84 ans, diabétique. Sa fille Sophie Martin appelle MME DURAND et M Bernard Petit.")

@@ -753,7 +753,7 @@
     },
     {
      "type": "tf",
-     "q": "Un projet non déposé mérite un outil validé avant d'être relu par un assistant.",
+     "q": "Un projet non déposé ne doit être soumis qu'à un outil validé par l'établissement.",
      "a": true,
      "e": "Il contient des idées et parfois des résultats non publiés."
     },

@@ -258,7 +258,7 @@
    ],
    "quiz": [
     {
-     "q": "Avant de coller un journal d'erreurs, que faites-vous ?",
+     "q": "Avant de coller un journal d'erreurs dans l'assistant validé par votre entreprise, que faites-vous ?",
      "o": [
       "Vous compressez le journal en un seul fichier avant de l'envoyer à l'assistant",
       "Vous supprimez les lignes d'erreur les plus longues",
@@ -370,7 +370,7 @@
     {
      "type": "spot",
      "q": "Touchez la ligne à masquer avant envoi.",
-     "ctx": "Extrait de configuration que vous vous apprêtez à coller dans un assistant non validé.",
+     "ctx": "Extrait de configuration fictif, à soumettre à l'assistant validé par votre entreprise. Une ligne ne doit pas partir telle quelle.",
      "seg": [
       "api_key = 7f3a9c2e41bd5e08a1",
       "port = 8080",
@@ -455,7 +455,7 @@
     {
      "q": "Quelle demande guide le mieux un diagnostic ?",
      "o": [
-      "« Classe les causes, avec un test »",
+      "« Classe les causes possibles et propose un test pour chacune »",
       "« Répare cette erreur le plus vite possible, sans détour »",
       "« Dis-moi quel composant est sûrement fautif »",
       "« Réécris tout le module de zéro pour repartir propre »"
@@ -662,7 +662,7 @@
      "q": "Les notes sont ambiguës sur l'annulation d'une réservation. Que demander ?",
      "o": [
       "De choisir la règle la plus courante du marché",
-      "De poser la question",
+      "De formuler la question à poser, sans trancher",
       "De permettre l'annulation dans tous les cas",
       "De retirer l'annulation de la spécification"
      ],

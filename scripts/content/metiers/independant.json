@@ -132,15 +132,15 @@
      "e": "Une affirmation fausse sur un site peut vous coûter un client, voire un litige."
     },
     {
-     "q": "Comment préparer une relance sans exposer votre client ?",
+     "q": "Comment obtenir une relance sans exposer votre client ?",
      "o": [
       "Coller la facture complète avec son adresse et son IBAN",
-      "Écrire « client A » et ajouter le nom après",
+      "Demander un modèle à crochets, à compléter chez vous",
       "Joindre tous les courriels échangés depuis un an",
       "Donner seulement son nom et son numéro de téléphone"
      ],
      "a": 1,
-     "e": "L'assistant n'a pas besoin de l'identité pour écrire une bonne relance."
+     "e": "L'assistant fournit la trame ; le nom, le numéro et le montant s'ajoutent ensuite, dans votre outil."
     }
    ],
    "drills": [
@@ -657,7 +657,7 @@
      "o": [
       "Je le garde et je trouverai le temps le soir",
       "Je réduis chaque action à la va-vite",
-      "Je redonne la contrainte et je fais choisir",
+      "Je rappelle mes quatre heures et je fais choisir les actions prioritaires",
       "Je demande un plan plus ambitieux pour rattraper"
      ],
      "a": 2,
@@ -680,7 +680,7 @@
       "Demander le plus de détails possible sur chaque point",
       "Exiger un ton littéraire pour se distinguer",
       "Coller une plaquette imprimée et ne rien changer",
-      "Imposer des phrases courtes et un ordre des questions"
+      "Imposer des phrases courtes et un plan qui suit les questions du visiteur"
      ],
      "a": 3,
      "e": "Le visiteur cherche une réponse et un contact, vite."

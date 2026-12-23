@@ -113,15 +113,15 @@
      "e": "Une date écrite devient un engagement aux yeux du client."
     },
     {
-     "q": "Comment faire expliquer un devis sans risque ?",
+     "q": "Comment faire expliquer un devis dans un outil que vous n'avez pas validé ?",
      "o": [
       "Faire réécrire le devis entier, prix compris, pour qu'il soit plus clair",
-      "Coller les lignes sans le client, prix modifiés si besoin",
+      "Coller des lignes inventées, semblables aux vôtres",
       "Lui demander les prix du marché et les mettre à la place des vôtres",
       "Coller tout le dossier client, photos comprises, pour qu'il comprenne"
      ],
      "a": 1,
-     "e": "On lui demande d'expliquer, pas de chiffrer. Vos vrais montants ne vont que dans un outil que vous avez vérifié pour ces données."
+     "e": "On lui demande d'expliquer, pas de chiffrer. Vos vraies lignes ne vont que dans un outil vérifié pour ces données."
     },
     {
      "q": "Avant de coller un échange avec un client dans l'outil validé par l'entreprise, que retirez-vous ?",
@@ -137,7 +137,7 @@
     {
      "q": "Un client menace d'un recours pour une infiltration. Le bon usage de l'assistant ?",
      "o": [
-      "Préparer un brouillon de faits, puis prendre conseil",
+      "Préparer un brouillon de faits dans un outil validé, puis prendre conseil",
       "Envoyer sa réponse tout de suite pour calmer",
       "Lui demander qui est responsable",
       "Lui faire écrire que vous reconnaissez le défaut et le réparez"
@@ -683,10 +683,10 @@
       "Celles du salon habité du client, car c'est bien plus parlant",
       "Celles de l'équipe au travail, sans les noms",
       "Celles qui montrent la plaque d'adresse",
-      "Aucune avec des personnes ou un logement"
+      "Aucune photo réelle de client ou de chantier"
      ],
      "a": 3,
-     "e": "Un visage ou un intérieur identifie des personnes, même sans nom."
+     "e": "Une photo réelle peut identifier une personne ou un lieu, même sans visage ni nom."
     },
     {
      "q": "Comment garder le plan de la note collé aux attentes ?",
@@ -703,7 +703,7 @@
    "drills": [
     {
      "type": "tf",
-     "q": "Un compte rendu peut désigner les participants par leur fonction dans l'assistant, les noms étant ajoutés ensuite.",
+     "q": "Dans l'outil validé par l'entreprise, un compte rendu peut désigner les participants par leur fonction, les noms étant ajoutés ensuite.",
      "a": true,
      "e": "La structure et le texte n'ont pas besoin des noms."
     },

@@ -299,7 +299,7 @@
     {
      "q": "Quel jalon permet de décider de poursuivre ?",
      "o": [
-      "Dérive sous le seuil fixé après 30 jours",
+      "Après 30 jours d'essai, une dérive sous le seuil fixé d'avance",
       "Les essais avancent bien selon le laboratoire",
       "Le capteur est prêt pour la suite du programme",
       "Le prototype donne satisfaction à toute l'équipe"
@@ -678,7 +678,7 @@
     {
      "q": "Comment vérifier qu'un dossier ne contient pas d'affirmation en l'air ?",
      "o": [
-      "Un tableau affirmation et pièce",
+      "Un tableau qui place chaque affirmation face à sa pièce",
       "Demander à l'assistant si le dossier paraît assez solide",
       "Relire une fois à voix haute",
       "Raccourcir le texte de moitié pour ne garder que le fort"

@@ -88,7 +88,7 @@
      "q": "Un message doit signaler des absences répétées d'un stagiaire. Que demandez-vous ?",
      "o": [
       "Un message à partir de son nom et de ses dates d'absence",
-      "Une trame à crochets",
+      "Une trame vierge, avec des champs entre crochets",
       "Un diagnostic des causes probables de ses absences répétées",
       "Un message tiré de son dossier de suivi, nom et prénom effacés"
      ],

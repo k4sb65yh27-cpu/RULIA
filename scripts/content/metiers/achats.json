@@ -644,7 +644,7 @@
      "q": "Qu'est-ce qu'un bon critère de réception dans un cahier des charges ?",
      "o": [
       "Un matériel de bonne qualité, adapté à l'usage quotidien de l'entrepôt",
-      "Une charge par niveau indiquée et vérifiable",
+      "Une charge minimale par étagère, chiffrée et vérifiable",
       "Un fournisseur réactif, sérieux et recommandé par la profession",
       "Une solution moderne et durable"
      ],
@@ -676,7 +676,7 @@
     {
      "q": "Comment utiliser l'assistant pour une tournée ?",
      "o": [
-      "Faire expliquer le plan de votre outil",
+      "Lui faire expliquer la tournée calculée par votre logiciel",
       "Lui confier le calcul du trajet le plus court",
       "Lui demander d'estimer le trafic de demain matin",
       "Lui laisser choisir les temps de pause des conducteurs"

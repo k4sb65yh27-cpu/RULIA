@@ -242,7 +242,10 @@ export function Session({
   }, [queue, hearts, useHearts, end])
 
   /* Chaque question s'ouvre sur son énoncé, même après un défilement. */
-  useEffect(() => { zone.current?.scrollTo(0, 0) }, [nonce])
+  useEffect(() => {
+    zone.current?.scrollTo(0, 0)
+    if (nonce) zone.current?.focus({ preventScroll: true })
+  }, [nonce])
 
   /* Sortie : pas de confirmation tant qu'aucune réponse n'a été donnée ni après la fin. */
   const dirty = () => !summaryRef.current && Object.keys(first.current).length > 0
@@ -284,6 +287,7 @@ export function Session({
       const n = parseInt(e.key, 10)
       if (!n || checked) return
       const btn = document.querySelector<HTMLButtonElement>(`[data-key="${n}"]`)
+      btn?.focus()
       btn?.click()
     }
     window.addEventListener("keydown", on)
@@ -364,7 +368,7 @@ export function Session({
         </button>
       </header>
 
-      <main ref={zone} className="flex-1 overflow-y-auto">
+      <main ref={zone} tabIndex={-1} className="flex-1 overflow-y-auto outline-none">
         {/* La mascotte reste en place d'une question à l'autre et « dit » la consigne. */}
         <div className="mx-auto flex w-full max-w-2xl items-end gap-3 px-4 pt-3">
           <Mascot size={60} mood={mood} nudge={nonce} greet />
@@ -654,27 +658,29 @@ export function Answers({ it, ui, setUi, checked }: { it: Item; ui: UI; setUi: (
               <button
                 key={`l${l}`}
                 type="button"
+                data-key={l + 1}
                 disabled={checked}
                 aria-pressed={ui.selL === l}
                 data-state={checked ? (lgood ? "good" : "bad") : ui.selL === l || lp ? "sel" : undefined}
                 onClick={() => clickL(l)}
-                className="tile text-[0.92rem]"
+                className="tile gap-1.5 px-2.5 text-[0.92rem] max-[360px]:flex-col max-[360px]:items-start"
                 style={!checked && lp && ui.selL !== l ? { opacity: 0.75 } : undefined}
               >
                 {lp && <span className="kbd kbd-fixe">{l + 1}</span>}
-                <span>{it.pairs[l][0]}</span>
+                <span className="min-w-0 hyphens-auto [overflow-wrap:anywhere]">{it.pairs[l][0]}</span>
               </button>,
               <button
                 key={`r${r}`}
                 type="button"
+                data-key={it.pairs.length + row + 1}
                 disabled={checked}
                 data-state={checked ? (rgood ? "good" : "bad") : rp ? "sel" : undefined}
                 onClick={() => clickR(r)}
-                className="tile text-[0.92rem] font-semibold"
+                className="tile gap-1.5 px-2.5 text-[0.92rem] font-semibold max-[360px]:flex-col max-[360px]:items-start"
                 style={!checked && rp ? { opacity: 0.75 } : undefined}
               >
                 {rp && <span className="kbd kbd-fixe">{inv[r] + 1}</span>}
-                <span>{it.pairs[r][1]}</span>
+                <span className="min-w-0 hyphens-auto [overflow-wrap:anywhere]">{it.pairs[r][1]}</span>
               </button>,
             ]
           })}

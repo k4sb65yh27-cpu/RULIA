@@ -208,6 +208,16 @@ function save() {
     /* navigation privée ou quota plein */
   }
 }
+/* Deux onglets ouverts : l'enregistrement de l'un est repris par l'autre, qui sinon l'écraserait au geste suivant. */
+if (typeof window !== "undefined")
+  window.addEventListener("storage", (e) => {
+    if (e.key !== KEY || !e.newValue) return
+    load()
+    applyProfil(R.state.settings.profil)
+    registerCoach()
+    emit()
+    void chargerContenu()
+  })
 function emit() {
   version++
   listeners.forEach((l) => l())
@@ -472,9 +482,10 @@ export const nbDefis = () => DEFIS.filter((d) => S().defis[d.id]).length
 /** S2 (règles et confidentialité) reste à suivre par tous : elle n'entre pas dans le test. */
 export const TEST_STEPS = MAIN.filter((s) => s.voie === "socle" && s.id !== "so2").map((s) => s.id)
 export const testIds = (id: string) => shuffle(BYID[id].quiz.map((_, i) => `q:${id}:${i}`)).slice(0, 2)
-export function appliquerTest(ids: string[]) {
+export function appliquerTest(ids: string[], fini = true) {
   for (const id of ids) if (!validated(BYID[id])) Object.assign(st(id), { acquis: true, val: true, date: today() })
-  S().defis["test:socle"] = today()
+  if (fini) S().defis["test:socle"] = today()
+  else S().defis["test:encours"] = today()
   commit()
 }
 

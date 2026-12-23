@@ -78,11 +78,11 @@
      "e": "Sans la réalité du poste, l'annonce est interchangeable et souvent trop exigeante."
     },
     {
-     "q": "L'assistant propose « vous êtes jeune diplômé et plein d'énergie ».",
+     "q": "L'assistant propose « vous êtes jeune diplômé et plein d'énergie ». Que faites-vous ?",
      "o": [
       "Vous gardez la formule, puisque l'annonce vise un premier emploi",
       "Vous ajoutez « ou junior dans l'âme »",
-      "Vous dites les compétences attendues",
+      "Vous la remplacez par les compétences attendues",
       "Vous précisez en fin d'annonce que tous les âges sont bienvenus"
      ],
      "a": 2,

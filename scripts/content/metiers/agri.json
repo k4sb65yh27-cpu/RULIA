@@ -286,7 +286,7 @@
      "o": [
       "« Suis-je éligible ? Réponds par oui ou non »",
       "« Combien vais-je toucher cette année ? »",
-      "« Tableau condition, passage, à vérifier »",
+      "« Tableau : condition, passage qui la fixe, point à vérifier »",
       "« Rédige directement la demande d'aide complète »"
      ],
      "a": 2,
@@ -501,7 +501,7 @@
      "e": "Une bonne information pour un autre contexte peut vous induire en erreur."
     },
     {
-     "q": "Plusieurs bêtes sont abattues ce matin. Premier geste ?",
+     "q": "Plusieurs bêtes sont apathiques ce matin. Premier geste ?",
      "o": [
       "Demander à l'assistant le traitement",
       "Appeler le vétérinaire",

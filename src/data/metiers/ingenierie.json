@@ -96,15 +96,15 @@
      "e": "La forme précise ce que la relève doit pouvoir faire sans vous appeler."
     },
     {
-     "q": "Que remplacez-vous avant de coller vos notes dans un outil non validé ?",
+     "q": "Vous voulez une trame de compte rendu avec un outil non validé. Que lui donnez-vous ?",
      "o": [
-      "Le mot « panne », remplacé par « incident »",
-      "Tous les verbes conjugués, remplacés par des infinitifs",
-      "Les abréviations, remplacées par leur forme longue",
-      "Les noms et les réglages"
+      "Vos notes, sans les noms",
+      "Vos notes, sans les noms ni les réglages de la machine",
+      "Vos notes, avec la mention « confidentiel »",
+      "Une intervention inventée, avec les rubriques attendues"
      ],
      "a": 3,
-     "e": "Les données personnelles et le savoir-faire de l'atelier restent hors de l'outil."
+     "e": "Les données personnelles et le savoir-faire de l'atelier restent hors de l'outil, même masqués."
     },
     {
      "q": "Pourquoi séparer constats et hypothèses ?",
@@ -457,7 +457,7 @@
      "o": [
       "La reporter telle quelle dans le rapport",
       "Lui demander un résumé de la norme et s'en tenir là",
-      "Vérifier à la source existence et version",
+      "Vérifier à la source qu'elle existe et qu'elle est en vigueur",
       "La citer en ajoutant « sous réserve »"
      ],
      "a": 2,

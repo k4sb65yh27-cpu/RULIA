@@ -38,12 +38,12 @@ export function PathView({ onGo, onSituation, onTest }: { onGo: Go; onSituation:
         ))}
       </nav>
       <Nouveautes />
-      {!root.state.defis["test:socle"] && !UNITS.some((u) => u.steps.some(validated)) && (
+      {!root.state.defis["test:socle"] && (root.state.defis["test:encours"] || !UNITS.some((u) => u.steps.some(validated))) && (
         <button type="button" onClick={onTest} className="tile mx-4 mt-4 !w-auto">
           <Compass className="size-7 shrink-0 text-teal" aria-hidden="true" />
           <span className="flex-1">
-            <span className="block font-black">Déjà à l'aise avec un assistant ?</span>
-            <span className="block text-sm font-semibold text-muted-foreground">Un test de 5 à 8 minutes vous évite les étapes déjà acquises.</span>
+            <span className="block font-black">{root.state.defis["test:encours"] ? "Reprendre le test" : "Déjà à l'aise avec un assistant ?"}</span>
+            <span className="block text-sm font-semibold text-muted-foreground">{root.state.defis["test:encours"] ? "Les étapes déjà réussies sont conservées." : "Un test de 5 à 8 minutes vous évite les étapes déjà acquises."}</span>
           </span>
           <ChevronRight className="size-5 shrink-0" aria-hidden="true" />
         </button>
@@ -248,7 +248,7 @@ function NodeSheet({ step, kind, onGo }: { step: Step; kind: NodeKind; onGo: Go 
   const cur = currentNode()
   const x = peek(step.id)
   const done = nodeDone(step, kind)
-  const nq = Math.min(10, step.quiz.length + step.drills.length)
+  const nq = step.drills.length
   const req = step.ex.filter((e) => !e.opt).length
   if (x.acquis && !x.passed)
     return (

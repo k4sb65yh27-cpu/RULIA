@@ -652,7 +652,7 @@
     ],
     [
      "Former les équipes",
-     "Une entreprise qui utilise des systèmes d'IA doit prendre des mesures pour aider le personnel à acquérir une maîtrise suffisante de l'IA (article 4 de l'AI Act, règlement (UE) 2024/1689, assoupli par l'omnibus entré en vigueur en juillet 2026). La loi n'impose ni examen ni diplôme : une formation adaptée au poste et des règles d'usage claires vont dans ce sens."
+     "Une entreprise qui utilise des systèmes d'IA doit prendre des mesures pour favoriser la maîtrise de l'IA par son personnel (article 4 de l'AI Act, règlement (UE) 2024/1689, assoupli par l'omnibus entré en vigueur en juillet 2026). La loi n'impose ni examen ni diplôme : une formation adaptée au poste et des règles d'usage claires vont dans ce sens."
     ],
     [
      "Trois questions avant d'activer",
@@ -763,7 +763,7 @@
     {
      "q": "Selon l'article 4 de l'AI Act, l'entreprise qui utilise l'IA doit :",
      "o": [
-      "Prendre des mesures pour aider son personnel à acquérir une maîtrise suffisante de l'IA",
+      "Prendre des mesures pour favoriser la maîtrise de l'IA par son personnel",
       "Interdire l'IA à tous les salariés qui n'en sont pas spécialistes",
       "Déclarer à la CNIL chaque usage de l'IA dans l'entreprise",
       "Faire passer à chaque salarié un examen national annuel"

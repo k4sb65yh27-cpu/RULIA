@@ -1,11 +1,11 @@
-import { useMemo, useState } from "react"
+import { useDeferredValue, useMemo, useState } from "react"
 import { Check, Copy, Minus, Plus, Save, ShieldAlert } from "lucide-react"
 import { toast } from "sonner"
 import { Overlay } from "@/components/Overlay"
 import { Textarea } from "@/components/ui/textarea"
 import { DEFAUT, PROFIL, consignesOf, profilOf } from "@/lib/content"
 import { XP, enregistrerPerso, fait, marquer, useStore } from "@/lib/store"
-import { analyser, detecter, masquer } from "@/lib/atelier"
+import { analyser, detecter, masquer, type Alerte } from "@/lib/atelier"
 import { copyText } from "@/lib/tutor"
 import { sfx } from "@/lib/sound"
 
@@ -104,7 +104,7 @@ function Missions() {
         <section className="mt-5" aria-live="polite">
           <h3 className="text-lg font-black">{reussi ? "Les cinq éléments y sont" : `${n} élément${n > 1 ? "s" : ""} repéré${n > 1 ? "s" : ""} sur 5`}</h3>
           {n === 5 && !a.redige && <p className="mt-2 font-semibold">Les mots attendus y sont, mais pas encore une consigne : écrivez deux phrases complètes au moins, sans répétition.</p>}
-          <Alertes texte={txt} />
+          <Alertes l={detecter(txt)} />
           <ul className="mt-3 grid gap-2.5">
             {a.res.map((c) => (
               <li key={c.id} className="flex gap-3 rounded-2xl border-2 border-line p-3">
@@ -165,8 +165,7 @@ function Missions() {
   )
 }
 
-function Alertes({ texte }: { texte: string }) {
-  const l = detecter(texte)
+function Alertes({ l }: { l: Alerte[] }) {
   if (!l.length) return null
   return (
     <div className="mt-3 rounded-2xl bg-ko-soft p-4" role="alert">
@@ -184,8 +183,10 @@ function Alertes({ texte }: { texte: string }) {
 function Nettoyer() {
   const [txt, setTxt] = useState("")
   const [relu, setRelu] = useState(false)
-  const l = useMemo(() => detecter(txt), [txt])
-  const propre = useMemo(() => masquer(txt), [txt])
+  /* Calcul différé : la saisie reste fluide sur un long texte. */
+  const lu = useDeferredValue(txt)
+  const l = useMemo(() => detecter(lu), [lu])
+  const propre = useMemo(() => masquer(lu, l), [lu, l])
   return (
     <>
       <p>
@@ -194,7 +195,7 @@ function Nettoyer() {
       <label htmlFor="texte" className="mt-4 mb-2 block font-black">Texte à vérifier</label>
       <Textarea id="texte" rows={8} value={txt} maxLength={20000} onChange={(e) => { setTxt(e.target.value); setRelu(false) }} className="min-h-44 rounded-2xl border-2 text-base font-semibold" />
       <div aria-live="polite">
-        <Alertes texte={txt} />
+        <Alertes l={l} />
         {txt.trim() && (
           <p className="mt-3 rounded-2xl bg-secondary p-4 font-semibold">
             <span className="font-extrabold">{l.length ? "Ce repérage est incomplet." : "Aucun motif connu repéré, ce qui ne prouve rien."}</span> Un prénom seul, un nom en minuscules, un numéro interne, un lieu, une fonction rare ou un détail d'histoire lui échappent. Relisez ligne par ligne.
@@ -209,7 +210,7 @@ function Nettoyer() {
             <input type="checkbox" checked={relu} onChange={(e) => setRelu(e.target.checked)} className="size-6 shrink-0 accent-[var(--teal)]" />
             J'ai relu : plus rien ne désigne une personne ou un dossier
           </label>
-          <button type="button" className="btn3d mt-3 w-full" disabled={!relu} onClick={() => copyText(propre, "Version masquée copiée.")}>
+          <button type="button" className="btn3d mt-3 w-full" disabled={!relu || lu !== txt} onClick={() => copyText(propre, "Version masquée copiée.")}>
             Copier la version masquée
           </button>
         </>

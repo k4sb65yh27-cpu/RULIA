@@ -256,13 +256,13 @@
     {
      "q": "Que faire avant de joindre un export d'avis clients ?",
      "o": [
-      "Traduire tous les avis en anglais pour obtenir de meilleurs résultats",
+      "Traduire tous les avis en anglais, langue dans laquelle l'assistant répond le mieux",
       "Trier les avis pour ne garder que les plus représentatifs",
-      "Retirer les colonnes et les mentions qui identifient les clients",
+      "Vérifier que l'outil est validé, puis retirer ce qui identifie les clients",
       "Ajouter la note moyenne en tête du fichier"
      ],
      "a": 2,
-     "e": "L'analyse des thèmes se passe des identités ; les commentaires libres en contiennent parfois."
+     "e": "Sans outil validé, on s'exerce sur des avis inventés. Les commentaires libres contiennent parfois des identités."
     },
     {
      "q": "Comment vérifier qu'un thème annoncé par l'assistant existe vraiment ?",

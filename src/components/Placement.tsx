@@ -42,7 +42,7 @@ export function Placement({ onClose }: { onClose: () => void }) {
     const r = { ...res, [etapes[k]]: bon && ok === ids.length }
     setRes(r)
     /* Enregistré étape par étape : ni un départ ni une page rechargée n'efface un acquis. */
-    if (r[etapes[k]]) appliquerTest([etapes[k]])
+    if (r[etapes[k]]) appliquerTest([etapes[k]], false)
     if (k + 1 >= etapes.length || Object.values(r).filter((x) => !x).length >= 3) {
       appliquerTest(Object.keys(r).filter((id) => r[id]))
       sfx.done()
@@ -62,6 +62,18 @@ export function Placement({ onClose }: { onClose: () => void }) {
     [],
   )
   const zone = useRef<HTMLDivElement>(null)
+  /* Chiffres affichés devant les réponses : ils les sélectionnent, comme dans une leçon. */
+  useEffect(() => {
+    const on = (e: KeyboardEvent) => {
+      const b = /^[1-9]$/.test(e.key) && zone.current?.querySelector<HTMLButtonElement>(`[data-key="${e.key}"]`)
+      if (b) {
+        b.focus()
+        b.click()
+      }
+    }
+    window.addEventListener("keydown", on)
+    return () => window.removeEventListener("keydown", on)
+  }, [])
   useEffect(() => {
     if (k >= 0) zone.current?.focus({ preventScroll: true })
   }, [k, j, fin])

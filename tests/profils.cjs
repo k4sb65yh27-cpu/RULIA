@@ -15,7 +15,7 @@ for (const s of content.STEPS) {
   }
 }
 items.unshift(...content.variantes('cdt'));
-const find = (q) => items.find((i) => i.q === q) || items.find((i) => i.type === 'cloze' && q.startsWith(i.q.split(/_{2,}/)[0].trim()));
+const find = (q, etape) => (etape && items.find((i) => i.q === q && i.step === etape)) || items.find((i) => i.q === q) || items.find((i) => i.type === 'cloze' && q.startsWith(i.q.split(/_{2,}/)[0].trim()));
 const S = 'div.z-40 main';
 const fails = [], errs = [];
 const ok = (c, msg) => { if (!c) fails.push(msg); };
@@ -35,7 +35,7 @@ const ok = (c, msg) => { if (!c) fails.push(msg); };
   const dialog = () => p.locator('[role=dialog]:not(.z-40)');
   const question = async () => (await p.locator(`${S} h2`).first().innerText()).trim();
   const answer = async (good) => {
-    const it = find(await question());
+    const it = find(await question(), 'mt1');
     if (!it) { fails.push('question introuvable : ' + (await question())); return null; }
     const btn = (t) => p.locator(`${S} button`, { hasText: t }).first();
     if (it.type === 'tf') await btn((it.a === good) ? 'Vrai' : 'Faux').click();
@@ -121,7 +121,7 @@ const ok = (c, msg) => { if (!c) fails.push(msg); };
   ok(/Chargé de transfert/.test(await h.innerText()), 'titre de la voie Métier : ' + (await h.innerText()));
   await h.scrollIntoViewIfNeeded(); await p.mouse.wheel(0, -60); await snap('p10_voie_metier_cdt');
   await startLesson(p.locator('section[aria-label="Bloc Métier\u00a0: chargé de transfert"]'));
-  const it = find(await question());
+  const it = find(await question(), 'mt1');
   ok(it && it.step === 'mt1', 'leçon M1 : question hors mt1 (' + (it && it.step) + ')');
   await snap('p11_lecon_metier_cdt');
   await p.getByRole('button', { name: 'Quitter la séance' }).click(); await p.waitForTimeout(400);

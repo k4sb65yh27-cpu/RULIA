@@ -16,6 +16,7 @@ export function Situation({ id, onClose }: { id: string; onClose: () => void }) 
   const [i, setI] = useState(-1)
   const [choix, setChoix] = useState<number | null>(null)
   const [pts, setPts] = useState<number[]>([])
+  const [choisis, setChoisis] = useState<string[]>([])
   const [gain, setGain] = useState(0)
   const [tour, setTour] = useState(0)
   const haut = useRef<HTMLDivElement>(null)
@@ -80,6 +81,7 @@ export function Situation({ id, onClose }: { id: string; onClose: () => void }) 
                       onClick={() => {
                         setChoix(k)
                         setPts([...pts, c.p])
+                        setChoisis([...choisis, c.t])
                         c.p === 2 ? sfx.ok() : c.p === 0 ? sfx.ko() : sfx.tap()
                       }}
                     >
@@ -118,8 +120,8 @@ export function Situation({ id, onClose }: { id: string; onClose: () => void }) 
                     const c = x.c.find((y) => y.p === 2)
                     return pts[k] < 2 && c ? (
                       <li key={k} className="rounded-2xl border-2 border-line p-3">
-                        <span className="block text-sm text-muted-foreground">Scène {k + 1} · {x.q}</span>
-                        <span className="block font-extrabold">{c.t}</span>
+                        <span className="block text-sm text-muted-foreground">Scène {k + 1} · votre choix : {choisis[k]}</span>
+                        <span className="mt-1 block font-extrabold">Bonne décision : {c.t}</span>
                       </li>
                     ) : null
                   })}
@@ -135,6 +137,7 @@ export function Situation({ id, onClose }: { id: string; onClose: () => void }) 
               className="mt-2 min-h-11 w-full font-extrabold text-teal"
               onClick={() => {
                 setPts([])
+                setChoisis([])
                 setI(-1)
                 setGain(0)
                 setTour(tour + 1)
