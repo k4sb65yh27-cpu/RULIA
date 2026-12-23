@@ -8,7 +8,7 @@ import { norm } from "@/lib/atelier"
 import { profilSuggere, setCran, setProfil, setSetting, useStore } from "@/lib/store"
 import { sfx } from "@/lib/sound"
 
-export const OUTILS = ["Claude", "ChatGPT", "Copilot", "Vibe (Mistral)", "Gemini", "Autre"]
+export const OUTILS = ["Claude", "ChatGPT", "Copilot", "Vibe (Mistral)", "Gemini", "Autre", "Aucun pour l'instant"]
 
 /* Une icône par métier, même famille et même trait (lucide). */
 export const PROFIL_ICON: Record<string, typeof Scale> = {

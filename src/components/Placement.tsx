@@ -41,6 +41,8 @@ export function Placement({ onClose }: { onClose: () => void }) {
     }
     const r = { ...res, [etapes[k]]: bon && ok === ids.length }
     setRes(r)
+    /* Enregistré étape par étape : ni un départ ni une page rechargée n'efface un acquis. */
+    if (r[etapes[k]]) appliquerTest([etapes[k]])
     if (k + 1 >= etapes.length || Object.values(r).filter((x) => !x).length >= 3) {
       appliquerTest(Object.keys(r).filter((id) => r[id]))
       sfx.done()
@@ -54,7 +56,6 @@ export function Placement({ onClose }: { onClose: () => void }) {
     () => () => {
       const l = Object.keys(enCours.current).filter((id) => enCours.current[id])
       if (l.length) {
-        appliquerTest(l)
         toast(`Test interrompu : ${l.length} étape${l.length > 1 ? "s" : ""} acquise${l.length > 1 ? "s" : ""}, conservée${l.length > 1 ? "s" : ""}.`)
       }
     },

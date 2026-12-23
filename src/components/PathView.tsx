@@ -313,6 +313,10 @@ function NodeSheet({ step, kind, onGo }: { step: Step; kind: NodeKind; onGo: Go 
 }
 
 function locked(s: Step) {
+  if (s.voie === "metier") {
+    const m = ["so2", "so4"].map((id) => BYID[id]).filter((x) => x && !validated(x))
+    if (m.length) return `S'ouvre après ${m.length > 1 ? "les étapes S2 et S4" : `l'étape ${m[0].cote}`}. Le mode libre du profil ouvre tout.`
+  }
   if (!voieOpen(s.voie)) return `${VOIES.find((v) => v.id === s.voie)?.open ?? ""} Le mode libre du profil ouvre tout.`
   return "Validez l'étape précédente de cette voie pour ouvrir celle-ci, ou activez le mode libre dans le profil."
 }

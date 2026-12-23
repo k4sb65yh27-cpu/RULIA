@@ -462,7 +462,7 @@
      "q": "Quelle demande de recherche est la plus utile ?",
      "o": [
       "« Donne-moi la liste des meilleurs fournisseurs du marché, avec leurs tarifs »",
-      "« Produit, volume, zone, exclusions, liens »",
+      "« Fabricants de caisses carton, petites séries, Occitanie, un lien par information »",
       "« Trouve un fournisseur pas cher et fiable »",
       "Une liste de noms de mémoire, à compléter avec leurs adresses"
      ],
@@ -855,7 +855,7 @@
      },
      {
       "t": "Demander par retour de courriel si le compte est exact",
-      "p": 1,
+      "p": 0,
       "r": "La précaution ne protège pas : la réponse peut venir du fraudeur lui-même."
      }
     ]

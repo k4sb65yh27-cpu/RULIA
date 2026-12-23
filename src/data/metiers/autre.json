@@ -368,7 +368,7 @@
      "q": "Touchez la phrase qui ne vient pas de la note.",
      "ctx": "Note : à compter du 1er mars, les badges se retirent à l'accueil, de 8 h à 10 h, sur présentation d'une pièce d'identité.",
      "seg": [
-      "Les nouveaux badges se retirent à l'accueil.",
+      "À compter du 1er mars, les badges se retirent à l'accueil.",
       "Le retrait se fait de 8 h à 10 h.",
       "Une pièce d'identité est demandée.",
       "Sans badge, l'accès sera refusé dès le 2 mars."
@@ -482,14 +482,14 @@
      "e": "Pays, secteur et type de contrat changent la réponse."
     },
     {
-     "q": "La page citée date de plusieurs années et parle d'un autre pays.",
+     "q": "La page citée date de plusieurs années et parle d'un autre pays. Qu'en faites-vous ?",
      "o": [
-      "Je la retiens, le principe reste le même partout",
-      "Je l'écarte",
-      "Je la retiens en retirant la mention du pays",
-      "Je demande à l'assistant de la mettre à jour"
+      "Vous la retenez, le principe reste le même partout",
+      "Vous l'écartez et cherchez une source adaptée",
+      "Vous la retenez en retirant la mention du pays",
+      "Vous demandez à l'assistant de la mettre à jour"
      ],
-     "a": 0,
+     "a": 1,
      "e": "Une source doit correspondre à votre cas et rester valable."
     },
     {

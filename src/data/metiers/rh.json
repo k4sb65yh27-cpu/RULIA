@@ -1148,9 +1148,9 @@
    "drills.5": {
     "type": "spot",
     "q": "Touchez le passage à vérifier avant de vous en servir.",
-    "ctx": "Vous avez demandé, sans recherche web ni document, à quoi sert un entretien professionnel et ce qui a changé récemment.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, à quoi sert un entretien de parcours professionnel et ce qui a changé récemment.",
     "seg": [
-     "Un entretien professionnel porte sur le parcours et les perspectives de la personne.",
+     "Un entretien de parcours professionnel porte sur le parcours et les perspectives de la personne.",
      "Il se distingue d'un entretien d'évaluation.",
      "Depuis mars dernier, il doit avoir lieu tous les quinze mois.",
      "Pour les règles à jour, consultez le texte officiel."

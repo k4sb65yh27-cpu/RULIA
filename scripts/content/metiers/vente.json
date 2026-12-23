@@ -133,15 +133,15 @@
      "e": "Le changement de point de vue fait ressortir les tournures qui heurtent."
     },
     {
-     "q": "Quelle information retirer avant de coller une réclamation dans un outil non validé ?",
+     "q": "Vous voulez de l'aide sur une réclamation avec un outil non validé. Que lui donnez-vous ?",
      "o": [
-      "La nature du problème signalé par le client",
-      "La règle de traitement publique",
-      "Nom, coordonnées et numéro de contrat",
-      "Le ton souhaité"
+      "La réclamation, sans le nom du client",
+      "La réclamation, avec la mention « confidentiel »",
+      "Un cas inventé du même type et la règle à suivre",
+      "Le numéro de commande, pour retrouver le dossier"
      ],
      "a": 2,
-     "e": "Ces éléments identifient la personne et n'aident pas à rédiger."
+     "e": "Sans le nom, les faits et les dates désignent encore le client. Un cas inventé suffit pour obtenir la trame."
     }
    ],
    "drills": [
@@ -460,7 +460,7 @@
      "q": "Quelle demande de recherche est la mieux cadrée ?",
      "o": [
       "« Dis-moi absolument tout ce que tu sais sur ce marché »",
-      "« Secteur, zone, période, usage, liens »",
+      "« Restauration collective, ma région, dix établissements à contacter, avec liens »",
       "« Trouve-moi des clients faciles à convaincre »",
       "Le nom d'une personne, pour tout savoir sur son parcours et ses goûts"
      ],

@@ -110,6 +110,22 @@ export function Situation({ id, onClose }: { id: string; onClose: () => void }) 
               {pts.filter((p) => p === 2).length} bonne{pts.filter((p) => p === 2).length > 1 ? "s" : ""} décision{pts.filter((p) => p === 2).length > 1 ? "s" : ""} sur {n}
             </h2>
             {gain > 0 && <p className="mt-1 font-black text-teal">+{gain} XP</p>}
+            {pts.some((p) => p < 2) && (
+              <section className="mt-5 text-left">
+                <h3 className="font-black">À revoir</h3>
+                <ul className="mt-2 grid gap-2">
+                  {sc.scenes.map((x, k) => {
+                    const c = x.c.find((y) => y.p === 2)
+                    return pts[k] < 2 && c ? (
+                      <li key={k} className="rounded-2xl border-2 border-line p-3">
+                        <span className="block text-sm text-muted-foreground">Scène {k + 1} · {x.q}</span>
+                        <span className="block font-extrabold">{c.t}</span>
+                      </li>
+                    ) : null
+                  })}
+                </ul>
+              </section>
+            )}
             <p className="mt-5 text-left font-serif text-[1.1rem] leading-relaxed">{sc.bilan}</p>
             <button type="button" className="btn3d mt-6 w-full" onClick={onClose}>
               Terminer

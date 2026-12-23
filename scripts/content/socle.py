@@ -108,7 +108,7 @@ SOCLE = [
   "notions": [
    ["Itérer", "La première réponse est un brouillon. Dites précisément ce qui ne va pas : « trop long, garde trois paragraphes », « ton trop familier », « tu as oublié la clause 7 ». Une correction ciblée vaut mieux qu'une nouvelle demande vague."],
    ["Faire questionner", "Pour une tâche complexe, demandez : « Avant de rédiger, pose-moi les questions dont tu as besoin. » L'assistant révèle les informations qui lui manquent au lieu de les inventer."],
-   ["Proposer plusieurs versions", "Demander trois variantes (plus courte, plus ferme, plus diplomatique) aide à choisir et à comprendre les leviers de style."],
+   ["Proposer plusieurs versions", "Demander trois variantes (plus courte, plus ferme, plus diplomatique) aide à choisir et à comprendre les choix de style."],
    ["Nouvelle conversation", "Changez de conversation quand le sujet change, quand l'échange devient très long ou quand l'assistant s'enferre dans une erreur. Reprenez alors l'essentiel en quelques lignes."],
    ["Faire critiquer", "Demandez à l'assistant de relire sa propre réponse selon des critères donnés (exactitude, ton, oubli), puis de la corriger. C'est utile, mais ne remplace pas votre relecture."]
   ],
@@ -121,7 +121,7 @@ SOCLE = [
    mcq("La réponse est trop longue et trop familière. Le meilleur réflexe :", ["Recommencer la demande depuis le début", "Demander « fais mieux »", "Dire « trois paragraphes, ton professionnel »", "Changer d'assistant"], 2, "Une correction précise s'applique au brouillon existant."),
    mcq("Pourquoi faire poser des questions à l'assistant avant une tâche complexe ?", ["Pour gagner du temps de saisie", "Pour qu'il révèle ce qui lui manque", "Pour tester ses connaissances", "Pour allonger sa réponse"], 1, "Il identifie les informations manquantes au lieu de les inventer."),
    mcq("Quand ouvrir une nouvelle conversation ?", ["À chaque nouvelle question, sans exception", "Quand le sujet change ou que l'échange s'enlise", "Jamais : l'historique aide toujours", "Seulement en fin de journée"], 1, "Un historique long ou erroné pèse sur les réponses suivantes."),
-   mcq("Demander trois variantes d'un courriel sert surtout à :", ["Comparer et choisir le bon ton", "Contourner une limite de l'outil", "Obtenir une réponse sans erreur", "Remplir la fenêtre de contexte"], 0, "La comparaison montre les leviers de style."),
+   mcq("Demander trois variantes d'un courriel sert surtout à :", ["Comparer et choisir le bon ton", "Contourner une limite de l'outil", "Obtenir une réponse sans erreur", "Remplir la fenêtre de contexte"], 0, "La comparaison montre les choix de style."),
    mcq("L'auto-relecture par l'assistant :", ["Remplace votre relecture", "Aide, sans remplacer votre relecture", "Est inutile sur un texte court", "Garantit l'absence d'erreur"], 1, "Elle améliore souvent le texte, mais la responsabilité reste la vôtre.")
   ],
   "drills": [

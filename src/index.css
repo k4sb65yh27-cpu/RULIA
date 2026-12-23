@@ -292,7 +292,7 @@
 
 /* Raccourcis clavier inutiles sur écran tactile. */
 @media (hover: none) {
-  .kbd {
+  .kbd:not(.kbd-fixe) {
     display: none;
   }
 }

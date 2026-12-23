@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react"
-import { Check, Copy, Plus, Save, ShieldAlert, X } from "lucide-react"
+import { Check, Copy, Minus, Plus, Save, ShieldAlert } from "lucide-react"
 import { toast } from "sonner"
 import { Overlay } from "@/components/Overlay"
 import { Textarea } from "@/components/ui/textarea"
@@ -44,11 +44,15 @@ function Missions() {
   }
   const [vu, setVu] = useState(false)
   const [modele, setModele] = useState(false)
+  /* Éléments que la personne confirme : les règles ne reconnaissent pas toutes les tournures. */
+  const [dits, setDits] = useState<string[]>([])
   const m = liste[i]
   const a = useMemo(() => analyser(txt), [txt])
   if (!m) return <p className="text-muted-foreground">Les missions de votre métier se chargent. Si rien n'apparaît, vérifiez la connexion puis rouvrez l'atelier.</p>
   const cle = `at:${pid}:${i}`
-  const reussi = a.n === 5 && a.redige && !a.alertes.length
+  const la = (c: { id: string; ok: boolean }) => c.ok || dits.includes(c.id)
+  const n = a.res.filter(la).length
+  const reussi = n === 5 && a.redige && !a.alertes.length
   const changer = (k: number) => {
     sfx.tap()
     const j = (k + liste.length) % liste.length
@@ -56,6 +60,7 @@ function Missions() {
     setT(BROUILLONS[`${pid}:${j}`] ?? "")
     setVu(false)
     setModele(false)
+    setDits([])
   }
   return (
     <>
@@ -97,30 +102,35 @@ function Missions() {
       </button>
       {vu && (
         <section className="mt-5" aria-live="polite">
-          <h3 className="text-lg font-black">{reussi ? "Les cinq éléments y sont" : `${a.n} élément${a.n > 1 ? "s" : ""} sur 5`}</h3>
-          {a.n === 5 && !a.redige && <p className="mt-2 font-semibold">Les mots attendus y sont, mais pas encore une consigne : écrivez deux phrases complètes au moins, sans répétition.</p>}
+          <h3 className="text-lg font-black">{reussi ? "Les cinq éléments y sont" : `${n} élément${n > 1 ? "s" : ""} repéré${n > 1 ? "s" : ""} sur 5`}</h3>
+          {n === 5 && !a.redige && <p className="mt-2 font-semibold">Les mots attendus y sont, mais pas encore une consigne : écrivez deux phrases complètes au moins, sans répétition.</p>}
           <Alertes texte={txt} />
           <ul className="mt-3 grid gap-2.5">
             {a.res.map((c) => (
               <li key={c.id} className="flex gap-3 rounded-2xl border-2 border-line p-3">
-                <span className={`grid size-7 shrink-0 place-items-center rounded-full ${c.ok ? "bg-teal text-on-teal" : "bg-ko text-on-ko"}`}>
-                  {c.ok ? <Check className="size-4" strokeWidth={3.5} /> : <X className="size-4" strokeWidth={3.5} />}
-                  <span className="sr-only">{c.ok ? "Présent" : "À ajouter"}</span>
+                <span className={`grid size-7 shrink-0 place-items-center rounded-full ${la(c) ? "bg-teal text-on-teal" : "bg-secondary text-foreground"}`}>
+                  {la(c) ? <Check className="size-4" strokeWidth={3.5} /> : <Minus className="size-4" strokeWidth={3.5} />}
+                  <span className="sr-only">{la(c) ? "Présent" : "Non repéré"}</span>
                 </span>
                 <span className="min-w-0 flex-1">
-                  <span className="block font-extrabold">{c.nom}</span>
+                  <span className="block font-extrabold">{c.nom}{!la(c) && <span className="font-semibold text-muted-foreground"> · non repéré</span>}</span>
                   <span className="block text-sm">{c.aide}</span>
-                  {!c.ok && (
+                  {!la(c) && (
+                    <span className="flex flex-wrap gap-x-5">
+                    <button type="button" className="mt-1 flex min-h-11 items-center gap-1.5 text-left text-sm font-extrabold text-teal" onClick={() => { sfx.tap(); setDits([...dits, c.id]) }}>
+                      <Check className="size-4 shrink-0" strokeWidth={3} aria-hidden="true" /> C'est déjà dit
+                    </button>
                     <button type="button" className="mt-1 flex min-h-11 items-center gap-1.5 text-left text-sm font-extrabold text-teal" onClick={() => { sfx.tap(); setTxt(c.id === "tache" ? c.ajout + txt.charAt(0).toLowerCase() + txt.slice(1) : txt.trimEnd() + c.ajout); setVu(false); document.getElementById("consigne")?.focus() }}>
                       <Plus className="size-4 shrink-0" strokeWidth={3} aria-hidden="true" /> Insérer une amorce à compléter
                     </button>
+                    </span>
                   )}
                 </span>
               </li>
             ))}
           </ul>
           <p className="mt-3 text-sm text-muted-foreground">
-            Contrôle automatique par règles, fait sur votre appareil, sans IA : il repère si les éléments sont présents, pas s'ils sont justes. À vous de juger le fond en comparant avec le modèle.
+            Contrôle automatique par règles, fait sur votre appareil, sans IA : il repère des tournures courantes et peut en manquer. Il ne dit pas si le contenu est juste. À vous de juger le fond en comparant avec le modèle.
           </p>
           <div className="mt-3 grid grid-cols-2 gap-2">
             <button type="button" className="tile justify-center" onClick={() => copyText(txt, "Consigne copiée.")}>
@@ -160,7 +170,7 @@ function Alertes({ texte }: { texte: string }) {
   if (!l.length) return null
   return (
     <div className="mt-3 rounded-2xl bg-ko-soft p-4" role="alert">
-      <p className="flex items-center gap-2 font-black"><ShieldAlert className="size-5 text-ko" aria-hidden="true" /> {l.length} donnée{l.length > 1 ? "s" : ""} à retirer</p>
+      <p className="flex items-center gap-2 font-black"><ShieldAlert className="size-5 text-ko" aria-hidden="true" /> {l.length} donnée{l.length > 1 ? "s" : ""} à retirer ou à vérifier</p>
       <ul className="mt-2 grid gap-1 text-sm">
         {l.slice(0, 12).map((a) => (
           <li key={a.debut} className="break-words"><span className="font-extrabold">{a.type} :</span> {a.extrait}</li>
@@ -187,7 +197,7 @@ function Nettoyer() {
         <Alertes texte={txt} />
         {txt.trim() && (
           <p className="mt-3 rounded-2xl bg-secondary p-4 font-semibold">
-            <span className="font-extrabold">{l.length ? "Ce repérage est incomplet." : "Aucun motif connu repéré, ce qui ne prouve rien."}</span> Un prénom seul, un nom en minuscules, un lieu, une fonction rare ou un détail d'histoire lui échappent. Relisez ligne par ligne.
+            <span className="font-extrabold">{l.length ? "Ce repérage est incomplet." : "Aucun motif connu repéré, ce qui ne prouve rien."}</span> Un prénom seul, un nom en minuscules, un numéro interne, un lieu, une fonction rare ou un détail d'histoire lui échappent. Relisez ligne par ligne.
           </p>
         )}
       </div>

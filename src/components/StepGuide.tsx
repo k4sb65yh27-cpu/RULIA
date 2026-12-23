@@ -36,7 +36,7 @@ function Rich({ text }: { text: string }) {
   )
 }
 
-export function StepGuide({ step, tab = "objectifs", onBack }: { step: Step; tab?: string; onBack: () => void }) {
+export function StepGuide({ step, tab = "objectifs", notion, onBack }: { step: Step; tab?: string; notion?: string; onBack: () => void }) {
   const root = useStore()
   const ecran = useRef<HTMLDivElement>(null)
   useFocusEcran(ecran)
@@ -46,6 +46,10 @@ export function StepGuide({ step, tab = "objectifs", onBack }: { step: Step; tab
   const req = step.ex.filter((e) => !e.opt).length
   const doneReq = step.ex.filter((e, i) => !e.opt && x.ex[i]).length
   useEchap(onBack)
+  /* Ouvert depuis la recherche : aller à la notion trouvée. */
+  useEffect(() => {
+    if (notion) setTimeout(() => document.querySelector(`[data-notion="${CSS.escape(notion)}"]`)?.scrollIntoView({ block: "start" }), 60)
+  }, [notion])
 
   return (
     <div ref={ecran} role="dialog" aria-modal="true" aria-label={`Guide de l'étape ${step.cote}`} tabIndex={-1} className="fixed inset-0 z-30 flex flex-col overflow-y-auto bg-background outline-none safe-t">
@@ -97,7 +101,7 @@ export function StepGuide({ step, tab = "objectifs", onBack }: { step: Step; tab
           <h2 className="mt-7 mb-3 text-lg font-black">Notions de l'étape</h2>
           <dl className="grid gap-4">
             {step.notions.map(([t, d]) => (
-              <div key={t} className="rounded-2xl border-2 border-line p-4">
+              <div key={t} data-notion={t} className="scroll-mt-20 rounded-2xl border-2 border-line p-4">
                 <dt className="mb-1 font-black">
                   {t}
                   {!!step.nc?.[t] && beyondCadre({ cadre: step.nc[t] }) && (
@@ -247,6 +251,8 @@ export function NotionsReader({ step, onClose }: { step: Step; onClose: () => vo
     window.addEventListener("keydown", on)
     return () => window.removeEventListener("keydown", on)
   })
+  const zone = useRef<HTMLElement>(null)
+  useEffect(() => { zone.current?.scrollTo(0, 0) }, [i])
   const [t, d] = step.notions[i]
   return (
     <div ref={ecran} role="dialog" aria-modal="true" aria-label={`Notions de l'étape ${step.cote}`} tabIndex={-1} className="fixed inset-0 z-40 flex flex-col bg-background outline-none safe-t">
@@ -260,7 +266,7 @@ export function NotionsReader({ step, onClose }: { step: Step; onClose: () => vo
           ))}
         </div>
       </header>
-      <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col overflow-y-auto px-4 pt-6">
+      <main ref={zone} className="mx-auto flex w-full max-w-2xl flex-1 flex-col overflow-y-auto px-4 pt-6">
         <div className="flex items-center justify-between gap-3">
           <p className="text-sm font-extrabold tracking-wide text-muted-foreground uppercase">
             Étape {step.cote} · notion {i + 1} sur {n}

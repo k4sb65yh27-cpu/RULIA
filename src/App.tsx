@@ -21,7 +21,7 @@ import { NAME_NODE, currentNode, dailyIds, dailyXp, dueIds, examIds, lessonIds, 
 type Tab = "path" | "review" | "gloss" | "board" | "profile"
 type Overlay =
   | { t: "session"; mode: Mode; stepId?: string; ids: string[]; label: string; key: number }
-  | { t: "guide"; step: Step; tab?: string }
+  | { t: "guide"; step: Step; tab?: string; notion?: string }
   | { t: "notions"; step: Step }
   | { t: "situation"; id: string }
   | { t: "atelier"; onglet: OngletAtelier }
@@ -77,6 +77,11 @@ export default function App() {
   const root = useStore()
   const accueil = !root.state.settings.profil || !root.state.settings.echelle
   const desk = useMedia("(min-width: 1024px)")
+
+  /* Page rechargée avec un écran ouvert : l'entrée d'historique restante ne doit pas absorber un appui sur retour. */
+  useEffect(() => {
+    if (history.state?.ov) history.replaceState(null, "")
+  }, [])
 
   /* Le bouton retour d'Android ferme l'écran ouvert au lieu de quitter l'application. */
   useEffect(() => {
@@ -145,7 +150,7 @@ export default function App() {
   })
   const [cible, setCible] = useState<{ vue: "consignes" | "glossaire"; q: string; key: number }>({ vue: "consignes", q: "", key: 0 })
   const trouver = (c: Cible) => {
-    if (c.t === "etape") return setOv({ t: "guide", step: c.step })
+    if (c.t === "etape") return setOv({ t: "guide", step: c.step, notion: c.notion })
     setCible({ vue: c.t === "gloss" ? "glossaire" : "consignes", q: c.q, key: Date.now() })
     pickTab("gloss", true)
     close()
@@ -198,7 +203,7 @@ export default function App() {
       <BottomNav tab={tab} setTab={pickTab} />
     </div>
 
-      {ov?.t === "guide" && <StepGuide key={ov.step.id} step={ov.step} tab={ov.tab} onBack={close} />}
+      {ov?.t === "guide" && <StepGuide key={ov.step.id} step={ov.step} tab={ov.tab} notion={ov.notion} onBack={close} />}
       {ov?.t === "notions" && <NotionsReader step={ov.step} onClose={close} />}
       {ov?.t === "session" && <Session key={ov.key} mode={ov.mode} stepId={ov.stepId} ids={ov.ids} label={ov.label} onClose={close} onErreurs={(ids) => start("review", ids, "Mes erreurs")} onRelancer={() => go({ kind: ov.mode === "exam" ? "exam" : "lecon", step: BYID[ov.stepId!] })} onExercices={() => setOv({ t: "guide", step: BYID[ov.stepId!], tab: "exercices" })} />}
       {ov?.t === "situation" && <Situation id={ov.id} onClose={close} />}

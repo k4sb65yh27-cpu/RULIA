@@ -119,6 +119,7 @@ export function Session({
   const ecran = useRef<HTMLDivElement>(null)
   useFocusEcran(ecran)
   const reduce = useReducedMotion()
+  const zone = useRef<HTMLElement>(null)
   const [queue, setQueue] = useState<string[]>(() => ids.slice(1))
   const [cur, setCur] = useState<Item>(() => ITEMS[ids[0]])
   const [ui, setUi] = useState<UI>(() => prepare(ITEMS[ids[0]]))
@@ -240,6 +241,9 @@ export function Session({
     setNonce((n) => n + 1)
   }, [queue, hearts, useHearts, end])
 
+  /* Chaque question s'ouvre sur son énoncé, même après un défilement. */
+  useEffect(() => { zone.current?.scrollTo(0, 0) }, [nonce])
+
   /* Sortie : pas de confirmation tant qu'aucune réponse n'a été donnée ni après la fin. */
   const dirty = () => !summaryRef.current && Object.keys(first.current).length > 0
   const requestClose = useCallback(() => {
@@ -269,6 +273,9 @@ export function Session({
     const on = (e: KeyboardEvent) => {
       if (summary || confirmRef.current) return
       if (e.key === "Enter") {
+        /* Un bouton qui a le focus garde son action ; une réponse déjà choisie laisse Entrée vérifier. */
+        const b = (e.target as HTMLElement).closest?.("button")
+        if (b && !(b.dataset.state === "sel" && !checked)) return
         e.preventDefault()
         checked ? next() : check()
         return
@@ -357,7 +364,7 @@ export function Session({
         </button>
       </header>
 
-      <main className="flex-1 overflow-y-auto">
+      <main ref={zone} className="flex-1 overflow-y-auto">
         {/* La mascotte reste en place d'une question à l'autre et « dit » la consigne. */}
         <div className="mx-auto flex w-full max-w-2xl items-end gap-3 px-4 pt-3">
           <Mascot size={60} mood={mood} nudge={nonce} greet />
@@ -654,7 +661,7 @@ export function Answers({ it, ui, setUi, checked }: { it: Item; ui: UI; setUi: (
                 className="tile text-[0.92rem]"
                 style={!checked && lp && ui.selL !== l ? { opacity: 0.75 } : undefined}
               >
-                {lp && <span className="kbd">{l + 1}</span>}
+                {lp && <span className="kbd kbd-fixe">{l + 1}</span>}
                 <span>{it.pairs[l][0]}</span>
               </button>,
               <button
@@ -666,7 +673,7 @@ export function Answers({ it, ui, setUi, checked }: { it: Item; ui: UI; setUi: (
                 className="tile text-[0.92rem] font-semibold"
                 style={!checked && rp ? { opacity: 0.75 } : undefined}
               >
-                {rp && <span className="kbd">{inv[r] + 1}</span>}
+                {rp && <span className="kbd kbd-fixe">{inv[r] + 1}</span>}
                 <span>{it.pairs[r][1]}</span>
               </button>,
             ]

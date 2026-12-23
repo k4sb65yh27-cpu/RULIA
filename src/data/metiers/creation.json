@@ -17,7 +17,7 @@
    "notions": [
     [
      "Le brief avant les idées",
-     "Collez le brief, anonymisé, et demandez d'abord ce qui manque : public, usage, format, contraintes, ce que le client a déjà refusé. « Avant toute idée, liste les questions à poser au client et les hypothèses que tu ferais à défaut. » Une question posée le premier jour évite une version entière à refaire."
+     "Dans un outil validé, collez le brief ; sinon, inventez un brief de même forme. Demandez d'abord ce qui manque : public, usage, format, contraintes, ce que le client a déjà refusé. « Avant toute idée, liste les questions à poser au client et les hypothèses que tu ferais à défaut. » Une question posée le premier jour évite une version entière à refaire."
     ],
     [
      "Des pistes qui divergent",
@@ -110,7 +110,7 @@
      "q": "Qu'apportent vos notes de visite chez le client ?",
      "o": [
       "Elles rallongent la demande sans effet réel sur les idées",
-      "Un matériau qu'il n'a pas",
+      "Un matériau que l'assistant n'a pas",
       "Elles permettent de se passer de la validation du client",
       "Elles garantissent que l'idée retenue pourra être protégée"
      ],
@@ -305,11 +305,11 @@
      "q": "Un jeu de mots ne passe pas dans la langue d'arrivée. Que demander ?",
      "o": [
       "De le traduire mot à mot sans ajouter de commentaire",
-      "De signaler et proposer",
+      "De signaler le passage et de proposer deux solutions",
       "De le supprimer pour garder la phrase fluide",
       "De le remplacer par la plaisanterie de son choix, sans le mentionner"
      ],
-     "a": 2,
+     "a": 1,
      "e": "Le choix vous revient ; il doit rester visible."
     }
    ],
@@ -460,11 +460,11 @@
      "q": "L'assistant cite une phrase d'un architecte célèbre pour votre dossier. Que faites-vous ?",
      "o": [
       "Vous la gardez, elle correspond bien à la manière de cet architecte",
-      "Vous la cherchez à la source",
+      "Vous la cherchez dans une publication d'origine",
       "Vous demandez à l'assistant s'il a bien cité ses mots exacts",
       "Vous retirez les guillemets et gardez la phrase telle quelle"
      ],
-     "a": 0,
+     "a": 1,
      "e": "Une citation plausible peut être entièrement fabriquée."
     },
     {
@@ -486,7 +486,7 @@
       "Le contrat, la charte ou le règlement applicable",
       "Rien, si le résultat est retravaillé à la main"
      ],
-     "a": 3,
+     "a": 2,
      "e": "Le cadre de la commande peut restreindre ou interdire cet usage."
     },
     {
@@ -618,7 +618,7 @@
     ],
     [
      "Répondre aux retours",
-     "Collez les remarques, anonymisées, et demandez à les trier : corrections, demandes nouvelles hors devis, avis contradictoires. Puis faites rédiger une réponse courtoise qui reprend le périmètre convenu. Vous décidez de ce qui est offert et de ce qui fait l'objet d'un devis complémentaire."
+     "Dans un outil validé, collez les remarques ; sinon, reformulez-les sur un cas inventé. Demandez à les trier : corrections, demandes nouvelles hors devis, avis contradictoires. Puis faites rédiger une réponse courtoise qui reprend le périmètre convenu. Vous décidez de ce qui est offert et de ce qui fait l'objet d'un devis complémentaire."
     ]
    ],
    "res": [
@@ -695,11 +695,11 @@
      "q": "Dans un portfolio, l'assistant écrit « vos ventes ont doublé grâce à ce logo ». Que faire ?",
      "o": [
       "Garder la phrase, elle valorise bien votre travail",
-      "Retirer la phrase",
+      "Retirer la phrase, faute de mesure",
       "Écrire plutôt que les ventes ont beaucoup augmenté",
       "La déplacer en petits caractères au bas de la page"
      ],
-     "a": 3,
+     "a": 1,
      "e": "Un résultat non mesuré se retourne contre son auteur."
     }
    ],
@@ -1037,7 +1037,7 @@
      },
      {
       "t": "Lui écrire et livrer en attendant sa réponse",
-      "p": 1,
+      "p": 0,
       "r": "Le contact est le bon réflexe, mais livrer avant l'accord vous expose."
      }
     ]
@@ -1097,7 +1097,7 @@
   },
   {
    "t": "Liste de vérification des faits",
-   "u": "Avant de remettre un article, un cartel ou une légende.",
+   "u": "Avant de remettre un article, un cartel ou une légende. Texte non publié : outil validé seulement.",
    "cadre": 1,
    "p": "Voici un texte destiné à {support} : {texte}. Relève chaque affirmation qu'un lecteur pourrait contester ou vérifier : dates, chiffres, noms, titres, citations, faits. Présente un tableau : passage exact, type, source à consulter, niveau de risque si l'information est fausse. Ne confirme aucune affirmation de mémoire et ne complète aucune citation. Signale les formulations qui présentent une opinion comme un fait.",
    "v": "Confirmez chaque ligne à la source et retirez ce qui reste introuvable."

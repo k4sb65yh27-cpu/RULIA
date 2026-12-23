@@ -315,15 +315,15 @@
      "e": "Les bons sont la référence, le tableur fait le calcul."
     },
     {
-     "q": "Avant de joindre un relevé dans un outil grand public, que faites-vous ?",
+     "q": "Vous voulez faire trier un relevé de livraisons dans un outil grand public. Que faites-vous ?",
      "o": [
       "Vous le joignez tel quel, ce sont des tonnages",
-      "Vous masquez nom, références et parcelles",
+      "Vous préparez un relevé inventé, avec les mêmes colonnes",
       "Vous le photographiez plutôt que de le joindre",
-      "Vous retirez seulement la date"
+      "Vous le joignez en retirant le nom et la date"
      ],
      "a": 1,
-     "e": "Une photo contient les mêmes informations que le fichier."
+     "e": "Masquer le nom ne suffit pas : tonnages, dates et parcelles désignent encore l'exploitation. Une photo contient les mêmes informations que le fichier."
     }
    ],
    "drills": [

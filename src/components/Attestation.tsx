@@ -30,7 +30,7 @@ export function Attestation({ onClose }: { onClose: () => void }) {
         <button type="button" className="btn3d mt-3 mb-6 w-full" disabled={!faites.length} onClick={() => window.print()}>Imprimer ou enregistrer en PDF</button>
 
       </div>
-      {faites.length > 0 && <article className="attestation rounded-2xl border-2 border-line p-6">
+      {faites.length > 0 && <article className="attestation rounded-2xl border-2 border-line p-4 sm:p-6">
         <header className="flex items-center justify-between gap-4 border-b-2 border-line pb-4">
           <div>
             <p className="font-black">RULIA</p>
@@ -50,9 +50,9 @@ export function Attestation({ onClose }: { onClose: () => void }) {
               const x = peek(s.id)
               return (
                 <tr key={s.id} className="border-b border-line align-top">
-                  <td className="py-1.5 pr-2">{s.cote} · {s.titre}</td>
-                  <td className="py-1.5 pr-2">{x.passed ? `Examen, ${Math.round(x.best * 100)} %` : "Test de positionnement"}</td>
-                  <td className="py-1.5 text-right whitespace-nowrap tabular-nums">{jma(x.date)}</td>
+                  <td className="py-1.5 pr-2 break-words hyphens-auto">{s.cote} · {s.titre}</td>
+                  <td className="py-1.5 pr-2">{x.passed ? `Examen, ${Math.round(x.best * 100)} %${(x.essais ?? 1) > 1 ? ` (${x.essais} passages)` : ""}` : "Test de positionnement"}</td>
+                  <td className="py-1.5 pl-1 text-right tabular-nums sm:whitespace-nowrap">{jma(x.date)}</td>
                 </tr>
               )
             })}

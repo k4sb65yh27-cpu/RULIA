@@ -306,7 +306,7 @@
      "o": [
       "Un résumé de la version la plus récente",
       "Une note sur la qualité rédactionnelle du texte",
-      "Les passages supprimés ou restés muets",
+      "Les passages supprimés d'une version à l'autre",
       "La traduction du document en anglais"
      ],
      "a": 2,
@@ -731,10 +731,10 @@
      "items": [
       "Observer le geste au poste",
       "Faire mettre en étapes",
-      "Faire essayer au poste",
+      "Faire relire les points de sécurité, puis essayer au poste",
       "Faire valider et diffuser"
      ],
-     "e": "On essaie avant de valider."
+     "e": "La sécurité se relit avant l'essai ; la validation finale tient compte de l'essai."
     },
     {
      "type": "match",
@@ -766,7 +766,7 @@
      "q": "Touchez le passage à retirer de la fiche.",
      "ctx": "Récit fictif : de l'huile au sol près de la fraiseuse, une personne a glissé sans se blesser. Aucune enquête sur les causes n'a encore eu lieu.",
      "seg": [
-      "Hier, de l'huile s'est trouvée au sol près de la fraiseuse.",
+      "De l'huile s'est trouvée au sol près de la fraiseuse.",
       "Une personne a glissé, sans blessure.",
       "L'accident vient de la négligence de cette personne.",
       "Question à l'équipe : d'où peut venir cette huile ?"

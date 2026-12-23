@@ -456,19 +456,19 @@
      "q": "Quelle demande de veille donne un résultat contrôlable ?",
      "o": [
       "« Quelles sont les grandes tendances du moment dans mon secteur d'activité ? »",
-      "« Des faits récents, avec lien et date »",
+      "« Des faits récents, chacun avec son lien et sa date, sinon écris que tu n'as pas trouvé »",
       "« Résume tout ce que tu sais sur mes principaux concurrents »",
       "« Donne-moi des chiffres marquants pour ma présentation »"
      ],
-     "a": 0,
-     "e": "Le lien et la date permettent de vérifier, et « non trouvé » évite le remplissage."
+     "a": 1,
+     "e": "Le lien et la date permettent de vérifier, et « pas trouvé » évite le remplissage."
     },
     {
      "q": "Un chiffre séduisant n'apparaît que sur des blogs qui se citent entre eux. Que faites-vous ?",
      "o": [
       "Vous le publiez en précisant qu'il vient des experts du secteur",
       "Vous le publiez avec le lien du blog le mieux présenté",
-      "Vous l'écartez",
+      "Vous l'écartez, faute de mesure d'origine",
       "Vous demandez à l'assistant de confirmer que le chiffre est exact"
      ],
      "a": 2,
@@ -956,7 +956,7 @@
  ],
  "scenario": {
   "titre": "Lancement d'un atelier en magasin",
-  "intro": "Vous vous occupez de la communication d'une enseigne locale de jardinage. L'atelier « potager de balcon » a lieu dans dix jours et les inscriptions n'ont pas commencé. Avant ce soir, il faut l'annonce, les publications et un premier point à votre responsable, avec les enseignements du dernier atelier.",
+  "intro": "Vous vous occupez de la communication d'une enseigne locale de jardinage. L'atelier « potager de balcon » a lieu dans dix jours et les inscriptions n'ont pas commencé. Avant ce soir, il faut l'annonce, les publications et un premier point à votre responsable, avec les enseignements du dernier atelier. L'assistant utilisé est validé par l'enseigne pour ses documents internes.",
   "scenes": [
    {
     "t": "9 h. Votre responsable vous transmet quelques notes jetées à la main : date, horaire, seize places, participation de 15 euros. L'annonce doit paraître sur la lettre clients, le réseau d'images et en magasin. Vous ouvrez l'assistant.",
@@ -1076,7 +1076,7 @@
   },
   {
    "t": "Publication au ton de la marque",
-   "u": "Pour écrire un nouveau contenu dans la voix habituelle de la structure.",
+   "u": "Pour écrire un nouveau contenu dans la voix habituelle de la structure. Information non publiée : outil validé seulement.",
    "cadre": 1,
    "p": "Voici deux publications qui représentent notre ton : {exemples de publications}. Ce que nous ne faisons jamais : {interdits de la marque}. Rédige une publication sur {sujet} pour {canal}, à partir de ces seuls éléments : {faits à annoncer}. Propose trois accroches de formes différentes, puis le corps du texte, sans mot-dièse ni superlatif. Signale à part toute affirmation que tu aurais ajoutée ou supposée, pour que je la vérifie.",
    "v": "Vérifiez que l'accroche retenue ne promet rien de plus que les faits donnés."

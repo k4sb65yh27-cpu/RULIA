@@ -1357,7 +1357,7 @@
     ],
     [
      "Proposer plusieurs versions",
-     "Demander trois variantes (plus courte, plus ferme, plus diplomatique) aide à choisir et à comprendre les leviers de style."
+     "Demander trois variantes (plus courte, plus ferme, plus diplomatique) aide à choisir et à comprendre les choix de style."
     ],
     [
      "Nouvelle conversation",
@@ -1431,7 +1431,7 @@
       "Remplir la fenêtre de contexte"
      ],
      "a": 0,
-     "e": "La comparaison montre les leviers de style."
+     "e": "La comparaison montre les choix de style."
     },
     {
      "q": "L'auto-relecture par l'assistant :",
@@ -7335,7 +7335,7 @@
    "id": "metier",
    "nom": "Métier",
    "desc": "Cinq étapes pour utiliser l'IA dans les tâches courantes de votre métier, selon le profil choisi.",
-   "open": "S'ouvre après l'étape S4."
+   "open": "S'ouvre après les étapes S2 et S4."
   },
   {
    "id": "expert",

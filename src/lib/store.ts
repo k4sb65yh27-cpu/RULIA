@@ -26,6 +26,8 @@ export type StepState = {
   perfect: boolean
   val: boolean
   notions: boolean
+  /** Passages d'examen jusqu'à la réussite. */
+  essais?: number
   /** Étape acquise par le test de positionnement. */
   acquis?: boolean
 }
@@ -47,6 +49,8 @@ export type State = {
   steps: Record<string, StepState>
   srs: Record<string, Srs>
   free: boolean
+  /** Date de la dernière remise à zéro. */
+  raz?: number
   settings: Settings
   defis: Record<string, string>
 }
@@ -113,9 +117,10 @@ export function normState(o: unknown): State {
         lessons: +x.lessons || 0,
         xpEx: dict(x.xpEx),
         perfect: !!x.perfect,
-        val: !!x.val,
+        val: !!x.val || !!x.passed || !!x.acquis,
         notions: !!x.notions,
         ...(x.acquis ? { acquis: true } : {}),
+        ...(+x.essais > 0 ? { essais: +x.essais } : {}),
       }
     }
   if (isObj(o.srs))
@@ -125,6 +130,7 @@ export function normState(o: unknown): State {
       b.srs[k] = { box: Math.min(5, Math.max(1, +e.box || 1)), due: String(e.due || today()), seen: +e.seen || 0, ok: +e.ok || 0, ko: +e.ko || 0 }
     }
   b.free = !!o.free
+  if (+o.raz > 0) b.raz = +o.raz
   if (isObj(o.settings))
     b.settings = {
       sound: o.settings.sound !== false,
@@ -289,6 +295,8 @@ export function compLevel(id: string) {
   const defis = DEFIS.filter((d) => d.comp === id && S().defis[d.id]).length
   if (!started && !val.length && !defis) return 0
   if (!val.length) return 1
+  /* Les règles sur les données s'apprennent en S2 : sans elle, « Protéger » reste au premier niveau. */
+  if (id === "proteger" && BYID.so2 && !validated(BYID.so2)) return 1
   if (!base.every(validated)) return 2
   return val.some((s) => s.voie === "expert") || defis >= 3 ? 4 : 3
 }
@@ -318,14 +326,13 @@ export function rankIndex(xp = S().xp) {
   return r
 }
 /** Jours manqués entre la dernière activité et aujourd'hui (week-ends exclus si la série suit les jours ouvrés). */
-function manques() {
-  const { lastDay } = S().streak
-  if (!lastDay) return Infinity
-  const t = today()
+const manques = () => (S().streak.lastDay ? joursEntre(S().streak.lastDay, today(), !!S().settings.ouvres) : Infinity)
+/** Jours sans activité strictement entre deux dates ; au-delà de deux, aucune protection ne suffit. */
+export function joursEntre(a: string, b: string, ouvres: boolean) {
   let n = 0
-  for (let d = addDays(lastDay, 1); d < t; d = addDays(d, 1)) {
+  for (let d = addDays(a, 1); d < b; d = addDays(d, 1)) {
     const j = new Date(d + "T12:00").getDay()
-    if (!(S().settings.ouvres && (j === 0 || j === 6))) n++
+    if (!(ouvres && (j === 0 || j === 6))) n++
     if (n > 2) return Infinity
   }
   return n
@@ -434,8 +441,14 @@ export function markNotions(s: Step) {
 }
 export function setNote(id: string, text: string) {
   R.notes[id] = text
+  dater(id)
+  commit()
+}
+/** Date de chaque note : la fusion entre deux appareils garde la plus récente, note par note. */
+function dater(id: string) {
   R.notes.updatedAt = Date.now()
-  save()
+  const maj: any = R.notes.maj
+  ;(R.notes as any).maj = { ...(isObj(maj) ? (maj as object) : {}), [id]: Date.now() }
 }
 /** Note de travail suivie par la synchronisation (favoris, consignes personnelles). */
 export function setNoteSync(id: string, v: string) {
@@ -479,7 +492,7 @@ export const favoris = (): string[] => lireListe("consignes:fav").filter((x) => 
 export const persos = (): Perso[] => lireListe("consignes:perso").filter((x) => isObj(x) && typeof x.t === "string" && typeof x.p === "string")
 export function basculerFavori(cle: string) {
   const l = favoris()
-  marquerRetrait(cle, l.includes(cle))
+  dater(`fav:${cle}`)
   setNoteSync("consignes:fav", JSON.stringify(l.includes(cle) ? l.filter((x) => x !== cle) : [...l, cle]))
 }
 export function enregistrerPerso(t: string, p: string) {
@@ -581,12 +594,16 @@ export function dueIds() {
     .sort((a, b) => (S().srs[a].due < S().srs[b].due ? -1 : S().srs[a].due > S().srs[b].due ? 1 : S().srs[a].box - S().srs[b].box))
   return out.concat(rest)
 }
-export function lessonIds(s: Step) {
-  const d = shuffle(s.drills.map((_, i) => `d:${s.id}:${i}`))
-  const q = shuffle(s.quiz.map((_, i) => `q:${s.id}:${i}`))
-  return shuffle(d.concat(q).slice(0, 10))
+/** Leçon : les exercices courts. Les questions du quiz sont réservées à l'examen, pour qu'il mesure autre chose que la mémoire de la leçon. */
+export const lessonIds = (s: Step) => shuffle(s.drills.map((_, i) => `d:${s.id}:${i}`))
+/** Examen : le quiz au premier passage ; ensuite, les questions ratées puis un tirage dans toute l'étape. */
+export function examIds(s: Step) {
+  const quiz = s.quiz.map((_, i) => `q:${s.id}:${i}`)
+  if (!peek(s.id).essais) return shuffle(quiz)
+  const rates = shuffle(quiz.filter((id) => S().srs[id]?.box === 1)).slice(0, 3)
+  const reste = shuffle([...quiz, ...lessonIds(s)].filter((id) => !rates.includes(id)))
+  return shuffle([...rates, ...reste].slice(0, quiz.length))
 }
-export const examIds = (s: Step) => shuffle(s.quiz.map((_, i) => `q:${s.id}:${i}`))
 /**
  * Entraînement du jour. Sans question due, on reprend les plus fragiles ;
  * sans aucun historique, on part des exercices courts de l'étape en cours
@@ -620,6 +637,7 @@ export function finishExam(s: Step, score: number) {
   const x = st(s.id)
   let passedNow = false
   if (score > x.best) x.best = score
+  if (!x.passed) x.essais = (x.essais || 0) + 1
   commit()
   if (score >= 0.8 && !x.passed) {
     x.passed = true
@@ -648,7 +666,9 @@ export function importJson(text: string): string | null {
     return "Fichier illisible : ce n'est pas un JSON valide. Rien n'a été modifié."
   }
   if (!isObj(o) || !isObj(o.state) || !isObj(o.state.steps)) return "Ce fichier ne contient pas de sauvegarde du parcours. Rien n'a été modifié."
+  const raz = Math.max(R.state.raz || 0, +o.state.raz || 0)
   R.state = normState(o.state)
+  if (raz) R.state.raz = raz
   applyProfil(R.state.settings.profil)
   if (isObj(o.notes)) R.notes = o.notes
   if (isObj(o.answers)) R.answers = normAnswers(o.answers)
@@ -661,7 +681,8 @@ export function importJson(text: string): string | null {
   return null
 }
 export function resetAll() {
-  R = { state: blankState(), notes: {}, answers: {}, plan: null, journal: null, tutor: null }
+  /* La date de remise à zéro empêche une synchronisation de ramener l'ancienne progression. */
+  R = { state: { ...blankState(), raz: Date.now() }, notes: {}, answers: {}, plan: null, journal: null, tutor: null }
   applyProfil("")
   registerCoach()
   commit()
