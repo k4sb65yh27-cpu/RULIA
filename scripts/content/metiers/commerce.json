@@ -925,7 +925,7 @@
   },
   {
    "t": "Adapter une recette",
-   "u": "Changer le nombre de couverts et connaître le coût par portion. Outil non validé pour vos prix d'achat : prix modifiés.",
+   "u": "Changer le nombre de couverts et connaître le coût par portion. Outil non validé pour vos prix d'achat : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Voici une recette prévue pour {nombre initial de couverts} : {ingrédients et quantités}. Prix d'achat hors taxes : {prix des ingrédients}. Adapte-la pour {nombre voulu de couverts}. Montre le coefficient, un tableau des quantités et le coût matière par portion avec le détail du calcul. Indique les éléments qui ne se multiplient pas simplement (assaisonnement, levure, cuisson). Ne donne aucune liste d'allergènes : je la tiens de mes fiches.",
    "v": "Le coefficient, les unités et le coût par portion."

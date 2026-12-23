@@ -898,14 +898,14 @@
   },
   {
    "t": "Expliquer un devis",
-   "u": "Quand un particulier ne comprend pas les lignes. Outil non vérifié pour ces données : prix et quantités modifiés, à rétablir sur votre devis.",
+   "u": "Quand un particulier ne comprend pas les lignes. Outil non vérifié pour ces données : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Voici les lignes d'un devis de {métier}, sans les coordonnées du client : {lignes du devis}. Explique chaque ligne à un particulier en une ou deux phrases : à quoi elle sert et pourquoi elle est nécessaire d'après ce que j'indique ici : {contraintes du chantier}. Ne change aucun prix, quantité ou total, n'ajoute aucune prestation. Signale les lignes que tu ne comprends pas.",
    "v": "Contrôlez que les chiffres sont identiques et que chaque explication est vraie pour ce chantier."
   },
   {
    "t": "Comparer deux devis fournisseurs",
-   "u": "Avant de commander du matériel. Outil non vérifié pour ces données : prix modifiés et coordonnées masquées.",
+   "u": "Avant de commander du matériel. Outil non vérifié pour ces données : cas inventé, de même structure.",
    "cadre": 2,
    "p": "Compare les deux devis joints pour {fourniture} et une quantité de {quantité nécessaire}. Tableau : désignation, référence, unité, quantité, prix hors taxes, livraison, délai, validité, total pour la même quantité avec le détail du calcul. Ramène à la même unité. Écris « non précisé » quand un devis est muet et liste les questions à poser à chaque fournisseur. Ne recommande pas, présente les écarts.",
    "v": "Refaites les totaux à la calculatrice et vérifiez les références."

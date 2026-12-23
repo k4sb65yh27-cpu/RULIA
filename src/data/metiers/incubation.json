@@ -1082,7 +1082,7 @@
   },
   {
    "t": "Trésorerie mois par mois",
-   "u": "Pour montrer où l'argent manquera. Outil non validé : hypothèses et montants modifiés.",
+   "u": "Pour montrer où l'argent manquera. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "À partir de ces hypothèses : {hypothèses}, avec une trésorerie de départ de {montant de départ}, construis un tableau de trésorerie sur {nombre de mois} mois : encaissements, décaissements, solde. Donne les formules. Tiens compte des délais de paiement indiqués et écris « hypothèse manquante » quand il en faut une. Ne complète rien sans le signaler. Indique le mois au solde le plus bas.",
    "v": "Refaites les soldes au tableur."
@@ -1103,7 +1103,7 @@
   },
   {
    "t": "Trame de pitch minutée",
-   "u": "Pour structurer la présentation devant un jury. Outil non validé : projet et chiffres modifiés.",
+   "u": "Pour structurer la présentation devant un jury. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Propose une trame de pitch de {durée en minutes} minutes devant {type de jury}, pour obtenir {demande}. Faits validés : {faits validés}. Parties : problème, client, solution, preuves, modèle économique, équipe, demande. Pour chacune : message en une phrase, durée en secondes, visuel suggéré. Sépare preuves obtenues et objectifs. N'ajoute aucun chiffre ni client. Vérifie et affiche la somme des durées.",
    "v": "Additionnez les durées et chronométrez à voix haute."

@@ -93,11 +93,11 @@ export type Critere = { id: string; nom: string; aide: string; ajout: string; te
 export const CRITERES: Critere[] = [
   {
     id: "tache", nom: "La tâche", aide: "Un verbe d'action dit ce que l'assistant doit faire.", ajout: "Rédige ",
-    test: (t) => w("rédige[rz]?|écri(?:s|vez|re)|résume[rz]?|compare[rz]?|explique[rz]?|list(?:e|er|ez)|propose[rz]?|transforme[rz]?|tradui(?:s|sez|re)|relis(?:ez)?|relire|corrige[rz]?|reformule[rz]?|extrai(?:s|re|yez)|classe[rz]?|prépare[rz]?|analyse[rz]?|structure[rz]?|génère[rz]?|crée[rz]?|donne[rz]?|fai(?:s|tes|re)|trouve[rz]?|identifie[rz]?|repère[rz]?|cherche[rz]?|aide[rz]?|calcule[rz]?|adapte[rz]?|simplifie[rz]?|pose[rz]?|présente[rz]?|décri(?:s|vez|re)|imagine[rz]?|joue[rz]?|vérifie[rz]?|complète[rz]?|(?:j'aimerais|je voudrais|je veux|il me faut|j'ai besoin d(?:e|'un|'une)|peux-tu|pouvez-vous)").test(t),
+    test: (t) => w("rédige[rz]?|construi(?:s|re|sez)|dresse[rz]?|rends|trie[rz]?|écri(?:s|vez|re)|résume[rz]?|compare[rz]?|explique[rz]?|list(?:e|er|ez)|propose[rz]?|transforme[rz]?|tradui(?:s|sez|re)|relis(?:ez)?|relire|corrige[rz]?|reformule[rz]?|extrai(?:s|re|yez)|classe[rz]?|prépare[rz]?|analyse[rz]?|structure[rz]?|génère[rz]?|crée[rz]?|donne[rz]?|fai(?:s|tes|re)|trouve[rz]?|identifie[rz]?|repère[rz]?|cherche[rz]?|aide[rz]?|calcule[rz]?|adapte[rz]?|simplifie[rz]?|pose[rz]?|présente[rz]?|décri(?:s|vez|re)|imagine[rz]?|joue[rz]?|vérifie[rz]?|complète[rz]?|(?:j'aimerais|je voudrais|je veux|il me faut|j'ai besoin d(?:e|'un|'une)|peux-tu|pouvez-vous)").test(t),
   },
   {
     id: "contexte", nom: "Le contexte", aide: "Qui vous êtes, à qui s'adresse le résultat, dans quel but.", ajout: "\nContexte : je suis {fonction}, je m'adresse à {destinataire}, l'objectif est {objectif}.",
-    test: (t) => mots(t) >= 12 && (w("je suis|nous sommes|contexte|situation|destinataires?|objectif|but|afin de|lecteurs?|public|s'adresse|je (?:tiens|gère|dirige|travaille|m'occupe|prépare|dois)|j'ai|nous avons|notre|pour (?:une?|mon|ma|mes|nos|les?|la|des)|client(?:e|s|es)?|collègues?|équipe|responsable|direction|usagers?|patients?|élèves?|fournisseurs?|partenaires?|salariés?").test(t)),
+    test: (t) => mots(t) >= 12 && (w("besoin|lecteurs?|auditoire|utilisateurs?|niveau|secteur|métier|activité|registre|type de|mon|ma|mes|chez nous|terrain|offre|poste|nous sommes|contexte|situation|destinataires?|objectif|but|afin de|lecteurs?|public|s'adresse|je (?:tiens|gère|dirige|travaille|m'occupe|prépare|dois)|j'ai|nous avons|notre|pour (?:une?|mon|ma|mes|nos|les?|la|des)|client(?:e|s|es)?|collègues?|équipe|responsable|direction|usagers?|patients?|élèves?|fournisseurs?|partenaires?|salariés?").test(t)),
   },
   {
     id: "matiere", nom: "La matière", aide: "Les faits, le texte ou les données sur lesquels travailler.", ajout: "\nVoici les éléments à utiliser : {faits ou texte fictif}.",
@@ -105,11 +105,11 @@ export const CRITERES: Critere[] = [
   },
   {
     id: "format", nom: "Le format", aide: "La forme attendue : longueur, tableau, liste, plan, ton.", ajout: "\nFormat : {tableau, liste ou paragraphes}, {longueur} au plus.",
-    test: (t) => w("format|tableau|liste|puces|colonnes?|lignes?|paragraphes?|plan|étapes|titres?|\\d+\\s*(?:mots|lignes|points|phrases|idées|questions|options|pages?)|(?:cent|deux cents|trois|quatre|cinq|six|dix)\\s+(?:mots|lignes|points|phrases|idées|questions|options)|courte?s?|bref|brève|ton|registre").test(t),
+    test: (t) => w("format|en une phrase|(?:une|d'une|deux) pages?|dans l'ordre|rubriques?|pour chaque|pour chacune?|classe[rz]?|réponses? attendues?|une ligne par|langage|tableau|liste|puces|colonnes?|lignes?|paragraphes?|plan|étapes|titres?|\\d+\\s*(?:mots|lignes|points|phrases|idées|questions|options|pages?)|(?:cent|deux cents|trois|quatre|cinq|six|dix)\\s+(?:mots|lignes|points|phrases|idées|questions|options)|courte?s?|bref|brève|ton|registre").test(t),
   },
   {
     id: "limites", nom: "Les limites", aide: "Ce que l'assistant ne doit pas faire, et comment il signale un doute.", ajout: "\nN'invente rien : si une information manque, écris [à compléter] et signale-le.",
-    test: (t) => w("n'invente[rz]?|n'ajoute[rz]?|ne [\\p{L}' -]{2,25} (?:pas|rien|aucune?|jamais)|sans \\p{L}+|pas (?:de|d'|plus)|jamais|au (?:plus|maximum)|signale[rz]?|dis-moi s|dites-moi s|si tu n'es pas sûre?|si vous n'êtes pas sûre?|s'il (?:te|vous) manque|si (?:tu ne sais pas|vous ne savez pas|une? .{3,30} manque)|cite[rz]?|à compléter|uniquement|seulement|évite[rz]?|non mentionné").test(t),
+    test: (t) => w("n'invente[rz]?|n'ajoute[rz]?|ne [\\p{L}' -]{2,25} (?:pas|rien|aucune?|jamais)|sans \\p{L}+|pas (?:de|d'|plus)|jamais|au (?:plus|maximum)|signale[rz]?|plutôt que|absente?s?|hors de|sépare[rz]?|distingue[rz]?|hypothèses?|non trouvé|sans preuve|reste[rz]? dans|n'\\p{L}+ (?:pas|aucune?|ni|jamais)|dis-moi s|dites-moi s|si tu n'es pas sûre?|si vous n'êtes pas sûre?|s'il (?:te|vous) manque|si (?:tu ne sais pas|vous ne savez pas|une? .{3,30} manque)|cite[rz]?|à compléter|uniquement|seulement|évite[rz]?|non mentionné").test(t),
   },
 ]
 export function analyser(t: string) {

@@ -1083,7 +1083,7 @@
   },
   {
    "t": "Message d'incident",
-   "u": "Pour informer les utilisateurs pendant une panne. Outil non validé : noms de sites et d'applications modifiés.",
+   "u": "Pour informer les utilisateurs pendant une panne. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Rédige un message aux utilisateurs d'après ces faits confirmés uniquement : {faits confirmés}. Personnes touchées : {public touché}. Solution de contournement : {contournement}. Prochain point d'information : {heure du prochain point}. 80 mots au plus, sans jargon, ton calme. N'annonce ni cause, ni délai de rétablissement, ni responsabilité si je ne les ai pas fournis. Propose aussi un objet de courriel clair.",
    "v": "Confirmez chaque fait avec l'équipe avant l'envoi."

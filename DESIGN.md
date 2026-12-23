@@ -102,7 +102,7 @@ Domaine retenu pour la recherche : applications d'apprentissage gamifié et de p
 
 Référence : Duolingo pour la grammaire (chemin de nœuds, boutons en relief, bandeau de correction, vies, série), sans mascotte ni palette d'origine.
 
-- Couleurs : sarcelle #0F8F7E (action, foncé #0A6C5F), ambre #F2A516 (récompense, foncé #C98200), corail #C9442A (erreur), gris de ligne #E3E6EA. Blocs en rotation : sarcelle, bleu #2F6FB0, terre cuite #C2612B, olive #5F7F2A. Thème sombre défini avec les mêmes rôles.
+- Couleurs : sarcelle #0B7A6B (action, foncé #075A4F), ambre #F2A516 (récompense, foncé #C98200), corail #C9442A (erreur), gris de ligne #E3E6EA. Blocs en rotation : sarcelle, bleu #2F6FB0, terre cuite #A9511F, olive #527022 (teintes assombries le 23 décembre 2026 pour un contraste AA). Thème sombre défini avec les mêmes rôles.
 - Polices : Nunito 600 à 900 pour l'interface ; Source Serif 4 (600, sans italique) pour les énoncés des questions, qui se lisent comme un texte juridique.
 - Relief : bordure inférieure de 4 px (boutons, tuiles) ou 7 px (nœuds), écrasée au toucher. Aucune ombre colorée ni halo.
 - Rayons : 16 px pour boutons et tuiles, cercle pour les nœuds.

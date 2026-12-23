@@ -42,7 +42,7 @@
    "notions": [
     [
      "Donner vos chiffres, pas les demander",
-     "L'assistant ignore vos tarifs, vos délais et vos conditions. Donnez la prestation, les quantités, les prix hors taxes, l'acompte et la validité ; dans un outil non vérifié pour ces données, avec des prix modifiés. Il rédige le descriptif et l'ordre des lignes ; les montants et les mentions obligatoires, vous les contrôlez dans votre outil de facturation."
+     "L'assistant ignore vos tarifs, vos délais et vos conditions. Donnez la prestation, les quantités, les prix hors taxes, l'acompte et la validité ; dans un outil non vérifié pour ces données, inventez une prestation et des prix comparables. Il rédige le descriptif et l'ordre des lignes ; les montants et les mentions obligatoires, vous les contrôlez dans votre outil de facturation."
     ],
     [
      "Un descriptif qui évite les litiges",
@@ -888,14 +888,14 @@
  "consignes": [
   {
    "t": "Périmètre d'un devis",
-   "u": "Avant d'établir un devis dans votre outil de facturation. Outil non vérifié pour vos tarifs : prix modifiés.",
+   "u": "Avant d'établir un devis dans votre outil de facturation. Outil non vérifié pour vos tarifs : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Je suis {activité exercée}. Un client souhaite {besoin décrit sans nom}. Voici mes prestations, quantités, prix hors taxes et conditions : {tarifs et conditions}. Rédige le texte du devis : objet, lignes, inclus, non inclus, à fournir par le client, acompte et validité. N'ajoute aucune prestation, aucun prix ni délai. Indique ce qui manque et les mentions que je dois vérifier avant envoi.",
    "v": "Les montants, le total et les mentions obligatoires dans votre outil."
   },
   {
    "t": "Relance graduée",
-   "u": "Facture échue et non réglée. Outil non vérifié pour ces données : référence et montant modifiés, à rétablir avant envoi.",
+   "u": "Facture échue et non réglée. Outil non vérifié pour ces données : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Rédige trois relances pour la facture {référence de facture} de {montant}, échue le {date d'échéance}, adressées à un client désigné « client A » : rappel aimable, relance avec nouvelle date de paiement souhaitée, dernier avis avant démarche. Chacune tient en 80 mots, reste courtoise et invite à signaler un désaccord. N'ajoute ni pénalité, ni frais, ni référence juridique que je n'ai pas fournis. Liste ce que je dois vérifier dans mes conditions.",
    "v": "Que le paiement n'est pas arrivé et qu'aucune pénalité n'a été ajoutée."
@@ -923,7 +923,7 @@
   },
   {
    "t": "Trésorerie sur trois mois",
-   "u": "Anticiper un creux avant qu'il arrive. Outil non vérifié pour vos comptes : montants modifiés.",
+   "u": "Anticiper un creux avant qu'il arrive. Outil non vérifié pour vos comptes : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Solde de départ : {solde}. Encaissements attendus par mois, avec leur degré de certitude : {encaissements}. Dépenses prévues par mois : {dépenses}. Présente un tableau mois par mois avec solde de début, entrées, sorties et solde de fin, formules visibles. Ajoute un scénario sans les encaissements incertains. Signale les dépenses fréquemment oubliées à vérifier, sans les chiffrer à ma place.",
    "v": "Chaque solde de fin et les échéances de cotisations et d'impôts."

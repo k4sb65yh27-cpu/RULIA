@@ -65,6 +65,13 @@ export function Placement({ onClose }: { onClose: () => void }) {
   /* Chiffres affichés devant les réponses : ils les sélectionnent, comme dans une leçon. */
   useEffect(() => {
     const on = (e: KeyboardEvent) => {
+      /* Entrée sur la réponse déjà choisie : valider, au lieu de la choisir à nouveau. */
+      const cible = e.target as HTMLElement
+      if (e.key === "Enter" && cible.dataset?.key && cible.dataset.state === "sel") {
+        e.preventDefault()
+        zone.current?.querySelector<HTMLButtonElement>("[data-valider]")?.click()
+        return
+      }
       const b = /^[1-9]$/.test(e.key) && zone.current?.querySelector<HTMLButtonElement>(`[data-key="${e.key}"]`)
       if (b) {
         b.focus()
@@ -114,7 +121,7 @@ export function Placement({ onClose }: { onClose: () => void }) {
           <div key={it.id} ref={zone} tabIndex={-1} className="outline-none">
             <Question it={it} ui={ui} checked={false} />
             <Answers it={it} ui={ui} setUi={setUi} checked={false} />
-            <button type="button" className="btn3d mt-6 w-full" disabled={!ready(it, ui)} onClick={() => suivant(isCorrect(it, ui))}>Valider</button>
+            <button type="button" className="btn3d mt-6 w-full" data-valider disabled={!ready(it, ui)} onClick={() => suivant(isCorrect(it, ui))}>Valider</button>
             <button type="button" className="mt-2 min-h-11 w-full font-extrabold text-muted-foreground" onClick={() => suivant(false)}>Je ne sais pas</button>
           </div>
         )

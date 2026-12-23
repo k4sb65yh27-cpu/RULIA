@@ -45,7 +45,7 @@
    "notions": [
     [
      "Des faits, pas seulement une demande",
-     "Pour une relance, donnez le repère de la facture, son montant TTC, son échéance, les relances déjà faites et la suite décidée. Sans ces faits, l'assistant comble les vides par des inventions. Entre professionnels, des pénalités de retard sont prévues par la loi : reprenez celles de vos conditions, jamais un taux proposé. Outil non validé : chiffres modifiés."
+     "Pour une relance, donnez le repère de la facture, son montant TTC, son échéance, les relances déjà faites et la suite décidée. Sans ces faits, l'assistant comble les vides par des inventions. Entre professionnels, des pénalités de retard sont prévues par la loi : reprenez celles de vos conditions, jamais un taux proposé. Outil non validé : travaillez sur une facture inventée."
     ],
     [
      "Graduer le ton",
@@ -61,7 +61,7 @@
     ],
     [
      "Données fictives dans un outil non validé",
-     "Nom de client, coordonnées bancaires, salaires et résultats non publiés restent hors d'un outil que l'entreprise n'a pas validé. Remplacez par « Client A », des montants arrondis ou modifiés, et gardez la structure : la méthode apprise reste la même."
+     "Nom de client, coordonnées bancaires, salaires et résultats non publiés restent hors d'un outil que l'entreprise n'a pas validé. Travaillez sur un tableau inventé, avec « Client A » et les mêmes colonnes : la méthode apprise reste la même."
     ]
    ],
    "res": [
@@ -883,14 +883,14 @@
  "consignes": [
   {
    "t": "Relance de facture",
-   "u": "Quand une facture est échue et qu'il faut écrire au client. Outil non validé : chiffres modifiés.",
+   "u": "Quand une facture est échue et qu'il faut écrire au client. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Tu m'aides à relancer un client. Facture {repère de la facture}, montant {montant TTC}, échue depuis {nombre de jours} jours. Niveau de relance : {première, deuxième ou dernière}. Suite prévue par notre procédure : {suite prévue}. Rédige un courriel courtois et ferme de 100 mots au plus, avec un objet. Demande une date de règlement et prévois le cas où le paiement est déjà parti. N'ajoute ni pénalité, ni délai, ni menace que je n'ai pas donnés. S'il te manque une information, liste-la à la fin.",
    "v": "Le montant, l'ancienneté du retard et la suite annoncée correspondent à la facture et à la procédure."
   },
   {
    "t": "Commentaire d'écarts",
-   "u": "Pour commenter un tableau budget et réalisé en clôture. Outil non validé : chiffres modifiés.",
+   "u": "Pour commenter un tableau budget et réalisé en clôture. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Voici un tableau budget et réalisé : {tableau}. Causes connues : {causes connues}. Lecteur : {destinataire}. Rédige un commentaire de 150 mots au plus. Pour chaque écart significatif, au-delà de {seuil}, indique le montant, le pourcentage du budget et le sens, favorable ou défavorable, selon qu'il s'agit d'un produit ou d'une charge. Utilise seulement les causes listées ; sinon écris « cause à confirmer ». Présente tes calculs dans un tableau séparé pour que je les contrôle. N'invente aucune prévision.",
    "v": "Recalculez les écarts dans le tableur et vérifiez que chaque cause citée vient de votre liste."
@@ -904,7 +904,7 @@
   },
   {
    "t": "Contrôles avant clôture",
-   "u": "Pour dresser la liste des vérifications d'un classeur. Outil non validé : chiffres modifiés.",
+   "u": "Pour dresser la liste des vérifications d'un classeur. Outil non validé : cas inventé, de même structure.",
    "cadre": 2,
    "p": "Je joins un classeur : {contenu du classeur}. Il sert à {usage du classeur}. Propose une liste de contrôles de cohérence : totaux, doublons, montants au format texte, dates hors période, signes incohérents. Pour chaque contrôle, donne la formule ou le filtre à utiliser et ce qu'un résultat anormal signifierait. Signale les anomalies que tu repères en citant l'onglet et la cellule. Ne modifie aucune valeur et ne présente comme certain que ce que tu as lu.",
    "v": "Retrouvez chaque anomalie signalée dans la cellule citée avant de la corriger."
@@ -918,21 +918,21 @@
   },
   {
    "t": "Synthèse pour la direction",
-   "u": "Pour transformer un tableau de résultats en messages. Outil non validé : chiffres modifiés.",
+   "u": "Pour transformer un tableau de résultats en messages. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Voici des résultats : {tableau des résultats}. Lecteur : {destinataire}. Décision attendue : {décision attendue}. Propose trois messages classés par importance, chacun en une phrase, suivi des chiffres qui le prouvent. Sépare constat, cause et proposition. Une cause que je n'ai pas fournie doit être présentée comme une hypothèse à vérifier. Garde une seule unité et une seule règle d'arrondi. Termine par la liste des informations qui manquent pour décider.",
    "v": "Chaque chiffre se retrouve dans le tableau source avec la bonne unité."
   },
   {
    "t": "Plan de présentation",
-   "u": "Pour préparer un point de résultats en réunion. Outil non validé : chiffres modifiés.",
+   "u": "Pour préparer un point de résultats en réunion. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Je présente {sujet} à {public} en {durée} minutes. Voici mes messages et mes chiffres : {messages et chiffres}. Propose un plan diapositive par diapositive, avec pour chacune un titre qui affirme le message, trois éléments au plus, le graphique ou tableau conseillé et deux phrases de commentaire oral. N'ajoute aucun chiffre ni aucune cause. Signale les titres que les chiffres fournis ne suffisent pas à démontrer, et ce qu'il faudrait pour les appuyer.",
    "v": "Chaque titre est démontré par sa diapositive et le temps annoncé est tenable."
   },
   {
    "t": "Questions difficiles",
-   "u": "La veille d'une réunion de résultats. Outil non validé : chiffres modifiés.",
+   "u": "La veille d'une réunion de résultats. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Tu joues un membre de la direction exigeant, attentif à la trésorerie et aux écarts. Voici ma synthèse : {synthèse}. La réunion porte sur {objet de la réunion}. Pose les cinq questions les plus gênantes, une par une, et attends ma réponse avant la suivante. Après chaque réponse, dis en deux phrases ce qui reste faible et quel document la renforcerait. N'invente pas de chiffre pour m'aider ; si ma réponse n'est pas prouvée, dis-le.",
    "v": "Vérifiez dans vos documents les réponses que vous comptez donner en séance."

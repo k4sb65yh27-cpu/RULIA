@@ -33,7 +33,7 @@
     ],
     [
      "Ce qui reste hors de l'outil",
-     "Prix négociés, remises, conditions d'un contrat en cours, coordonnées de chauffeurs et noms de fournisseurs réels n'entrent pas dans un outil non validé. Travaillez avec « Fournisseur A » et des montants modifiés ; la structure de la consigne ne change pas."
+     "Prix négociés, remises, conditions d'un contrat en cours, coordonnées de chauffeurs et noms de fournisseurs réels n'entrent pas dans un outil non validé. Travaillez sur un cas inventé, avec « Fournisseur A » et des montants fictifs ; la structure de la consigne ne change pas."
     ]
    ],
    "res": [
@@ -109,7 +109,7 @@
     {
      "q": "Que mettre à la place des vraies données dans un outil non validé ?",
      "o": [
-      "Des montants modifiés et des noms génériques",
+      "Un cas inventé, noms et montants compris",
       "Les vraies données, avec les noms des fournisseurs abrégés",
       "Les vraies données, puis effacer la conversation juste après",
       "Rien : sans les vraies données, toute consigne devient impossible à écrire"
@@ -1061,21 +1061,21 @@
  "consignes": [
   {
    "t": "Demande de prix",
-   "u": "Pour consulter plusieurs fournisseurs sur la même base. Outil non validé : noms génériques et montants modifiés.",
+   "u": "Pour consulter plusieurs fournisseurs sur la même base. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Tu prépares une demande de prix. Besoin : {désignation et caractéristiques}. Quantité : {quantité}. Livraison : {lieu et délai souhaité}. Réponse attendue avant : {date limite}. Commence par lister les informations qui manquent pour que les offres soient comparables, puis attends ma réponse. Rédige ensuite un courriel de 150 mots au plus demandant prix unitaire hors taxes, minimum de commande, frais de port, délai, validité de l'offre et conditions de paiement. N'ajoute ni volume futur ni engagement.",
    "v": "Quantités, unités, lieu et date limite sont exacts et rien ne vaut commande."
   },
   {
    "t": "Relance fournisseur",
-   "u": "Quand une livraison ou une réponse se fait attendre. Outil non validé : noms génériques et montants modifiés.",
+   "u": "Quand une livraison ou une réponse se fait attendre. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Rédige une relance à un fournisseur. Situation : {état du dossier}. Attendu à l'origine : {date ou délai prévu}. Conséquence réelle pour nous : {conséquence}. Ce que je veux obtenir : {réponse attendue}. Ton courtois et ferme, 90 mots au plus, avec un objet clair. N'annule rien, n'évoque ni pénalité ni autre fournisseur, et n'invente aucune date. Si la situation est ambiguë, pose-moi la question avant de rédiger.",
    "v": "La relance demande exactement ce que vous voulez et n'annonce aucune décision non prise."
   },
   {
    "t": "Comparer des offres",
-   "u": "Quand vous avez plusieurs offres sous des formes différentes. Outil non validé : noms génériques et montants modifiés.",
+   "u": "Quand vous avez plusieurs offres sous des formes différentes. Outil non validé : cas inventé, de même structure.",
    "cadre": 2,
    "p": "Je joins {nombre d'offres} offres pour {objet de l'achat}. Critères à comparer : {critères}. Quantité envisagée : {quantité}. Construis un tableau avec, dans chaque case, la valeur et la page ou la phrase source. Écris « non précisé » quand une offre ne dit rien. Signale les différences d'unité, de taxes, de transport et de périmètre avant tout classement. Donne la formule du coût total pour ma quantité sans désigner de gagnant, puis les questions à renvoyer à chaque fournisseur.",
    "v": "Retrouvez chaque case dans l'offre concernée et recalculez les totaux dans le tableur."
@@ -1089,28 +1089,28 @@
   },
   {
    "t": "Consigne de livraison",
-   "u": "Pour informer un chauffeur ou un réceptionnaire. Outil non validé : noms génériques et montants modifiés.",
+   "u": "Pour informer un chauffeur ou un réceptionnaire. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Transforme ces notes en consigne de livraison : {notes}. Lecteur : {chauffeur ou réceptionnaire}. Format : lignes courtes, une information par ligne, contraintes d'accès en premier, puis créneau, contact par fonction, marchandise, matériel de déchargement et conduite à tenir en cas d'imprévu. 120 mots au plus. N'ajoute aucun horaire, aucune règle et aucun contact absents des notes. Liste à part ce qui manque.",
    "v": "Créneau, adresse et matériel sont confirmés par le site de réception."
   },
   {
    "t": "Cahier des charges",
-   "u": "Pour passer de notes à une consultation structurée. Outil non validé : noms génériques et montants modifiés.",
+   "u": "Pour passer de notes à une consultation structurée. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Aide-moi à écrire le cahier des charges de {objet}. Usage prévu : {usage}. Volumes et contraintes : {volumes et contraintes}. Problèmes actuels : {problèmes actuels}. Propose d'abord un plan et les questions à me poser. Après mes réponses, rédige les exigences, chacune avec un critère de réception mesurable et son caractère obligatoire ou souhaité. Ne cite aucune norme sans me dire de la vérifier, et n'oriente pas la rédaction vers un fournisseur.",
    "v": "Chaque exigence correspond à un besoin réel et se contrôle à la réception."
   },
   {
    "t": "Procédure d'entrepôt",
-   "u": "Pour mettre par écrit une opération répétée. Outil non validé : noms génériques et montants modifiés.",
+   "u": "Pour mettre par écrit une opération répétée. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Rédige la procédure de {opération} à partir de ce que fait l'équipe : {description du travail réel}. Public : {personnel concerné}. Étapes numérotées, un verbe d'action par ligne, responsable désigné par sa fonction, matériel nécessaire et conduite à tenir en cas d'écart. Une page au plus. N'invente aucune règle de sécurité : marque « à valider par le responsable sécurité » partout où le risque touche des personnes. Liste les points obscurs de ma description.",
    "v": "Faites valider la sécurité et testez la procédure avec une personne qui découvre le poste."
   },
   {
    "t": "Expliquer une tournée",
-   "u": "Quand le plan sorti de votre outil doit être compris et contrôlé. Outil non validé : adresses et noms modifiés.",
+   "u": "Quand le plan sorti de votre outil doit être compris et contrôlé. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Voici un plan de tournée issu de notre outil : {plan de tournée}. Contraintes : {créneaux et contraintes}. Résume-le pour le conducteur, arrêt par arrêt, avec heure prévue, créneau du client et point d'attention. Puis signale chaque incompatibilité entre le plan et les contraintes, en citant les deux valeurs. Ne recalcule pas l'itinéraire, n'estime aucun temps de trajet et ne modifie aucun arrêt ; propose seulement les questions à poser à l'exploitant.",
    "v": "Contrôlez chaque créneau et les temps de conduite avec votre outil et votre responsable d'exploitation."

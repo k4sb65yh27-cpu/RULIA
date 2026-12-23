@@ -59,7 +59,7 @@
     ],
     [
      "Données des clients",
-     "Nom, coordonnées, historique d'achats et détail d'un litige sont des données personnelles ou confidentielles. Dans un outil non validé, remplacez-les par « Madame X », « commande C » et des faits modifiés. Une information sur la santé n'a rien à faire dans la consigne."
+     "Nom, coordonnées, historique d'achats et détail d'un litige sont des données personnelles ou confidentielles. Dans un outil non validé, partez d'un cas inventé : « Madame X », « commande C », des faits du même type. Une information sur la santé n'a rien à faire dans la consigne."
     ]
    ],
    "res": [
@@ -892,28 +892,28 @@
   },
   {
    "t": "Réponse à une réclamation",
-   "u": "Quand un client signale un problème. Outil non validé : noms génériques et faits modifiés.",
+   "u": "Quand un client signale un problème. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Aide-moi à répondre à une réclamation. Faits établis : {faits établis}. Ce que notre procédure permet : {règle de traitement}. Points encore à vérifier : {points à vérifier}. Rédige une réponse de 120 mots au plus : reconnais le désagrément, dis ce qui est fait et quelle est la prochaine étape. Phrases courtes, aucune justification défensive. Ne reconnais aucune responsabilité, n'accorde aucun geste et ne donne aucun délai que je n'ai pas fournis. Liste ensuite les engagements contenus dans ta réponse.",
    "v": "Chaque engagement listé est autorisé et tenable."
   },
   {
    "t": "Préparer un rendez-vous",
-   "u": "La veille d'une visite ou d'un appel important. Outil non validé : noms génériques et faits modifiés.",
+   "u": "La veille d'une visite ou d'un appel important. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Je rencontre {type de client} pour {objectif du rendez-vous}. Ce que je sais : {éléments connus}. Prépare dix questions ouvertes classées par thème, trois objections probables avec une façon d'y répondre appuyée sur mes éléments, et les informations à obtenir avant de partir. Ne suppose ni budget, ni décideur, ni calendrier. Indique « à vérifier » pour toute affirmation sur le client qui ne vient pas de moi.",
    "v": "Les réponses aux objections reposent sur des éléments exacts de votre offre."
   },
   {
    "t": "Entretien en jeu de rôle",
-   "u": "Pour s'entraîner avant une négociation. Outil non validé : noms génériques et faits modifiés.",
+   "u": "Pour s'entraîner avant une négociation. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Joue le rôle de {profil du client}, qui se montre {attitude}. Contexte : {contexte}. Objet de l'entretien : {objectif}. Nous dialoguons réplique par réplique ; reste dans le rôle et n'accepte pas trop facilement. Quand j'écris « stop », sors du rôle et donne trois points réussis, trois points faibles avec une reformulation, et les questions que je n'ai pas posées. N'affirme pas que le vrai client réagira ainsi.",
    "v": "Gardez seulement les reformulations que vous pourriez dire et tenir."
   },
   {
    "t": "Compte rendu de visite",
-   "u": "Juste après un rendez-vous, à partir de vos notes. Outil non validé : noms génériques et faits modifiés.",
+   "u": "Juste après un rendez-vous, à partir de vos notes. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Voici mes notes anonymisées : {notes}. Rédige un compte rendu destiné à {destinataire}. Rubriques : participants par fonction, besoins exprimés, objections, engagements de chaque côté, prochaine étape avec sa date. Écris « non évoqué » pour une rubrique vide. Sépare propos du client, interprétation et points à confirmer. Cite la ligne de mes notes pour chaque engagement. Aucun jugement sur les personnes, aucune information de santé ou de vie privée.",
    "v": "Comparez chaque engagement et chaque date avec vos notes et votre mémoire de l'échange."
@@ -927,14 +927,14 @@
   },
   {
    "t": "Proposition commerciale",
-   "u": "Après un rendez-vous où le besoin a été exprimé. Outil non validé : noms génériques et faits modifiés.",
+   "u": "Après un rendez-vous où le besoin a été exprimé. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Bâtis une proposition à partir de ces éléments. Besoin exprimé : {besoin du client}. Offre autorisée : {contenu de l'offre}. Conditions validées : {prix et conditions}. Propose d'abord un plan et attends mon accord. Puis rédige : besoin reformulé, solution, ce qui est compris, exclusions, calendrier, prix avec le détail du calcul, prochaine étape. Aucune promesse, gratuité ou garantie absente des conditions. Écris « à compléter » où une information manque et liste les engagements à la fin.",
    "v": "Recalculez le prix et rapprochez chaque engagement des conditions de vente."
   },
   {
    "t": "Argumentaire avec preuves",
-   "u": "Pour préparer des réponses aux objections. Outil non validé : noms génériques et faits modifiés.",
+   "u": "Pour préparer des réponses aux objections. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Mon offre : {description de l'offre}. Preuves disponibles : {preuves disponibles}. Profil du client : {profil du client}. Objections entendues : {objections}. Construis un tableau : objection ou besoin, argument, preuve exacte tirée de mes éléments, limite à reconnaître. Marque « sans preuve » quand c'est le cas. Pas de comparaison avec un concurrent sans source fournie, pas de « toujours » ni de « garanti ». Termine par les trois arguments les plus solides et ce qu'il faudrait obtenir pour renforcer les autres.",
    "v": "Chaque preuve existe et dit bien ce que l'argument lui fait dire."

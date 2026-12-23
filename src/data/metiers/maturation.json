@@ -208,7 +208,7 @@
    "notions": [
     [
      "Donner le plan en tableau",
-     "Collez lots, tâches, mois, livrables, jalons et coûts, dans un outil validé pour ces données ; sinon, avec un projet et des montants modifiés. Demandez une liste d'incohérences, pas une réécriture : « Repère les tâches qui démarrent avant le livrable dont elles dépendent et les lots sans budget ou sans livrable. »"
+     "Collez lots, tâches, mois, livrables, jalons et coûts, dans un outil validé pour ces données ; sinon, sur un projet inventé de même forme. Demandez une liste d'incohérences, pas une réécriture : « Repère les tâches qui démarrent avant le livrable dont elles dépendent et les lots sans budget ou sans livrable. »"
     ],
     [
      "Recalculer, toujours",
@@ -1079,7 +1079,7 @@
   },
   {
    "t": "Contrôle de cohérence du plan",
-   "u": "Avant d'envoyer un plan et son budget. Outil non validé : projet et montants modifiés.",
+   "u": "Avant d'envoyer un plan et son budget. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Voici un plan de travail avec lots, tâches, calendrier, livrables, jalons et budget : {plan de travail et budget}. Durée prévue : {durée du projet}. Sans le réécrire, liste les incohérences : dépendances non respectées, lots sans livrable ou sans budget, jalons hors calendrier, écarts entre le texte et le tableau, montants qui ne s'additionnent pas. Pour chaque total, montre le calcul. Signale ce qui manque pour conclure.",
    "v": "Recalculez chaque total dans le tableur."
@@ -1107,7 +1107,7 @@
   },
   {
    "t": "Trame de présentation au comité",
-   "u": "Pour préparer l'oral. Outil non validé : contenu et montants modifiés.",
+   "u": "Pour préparer l'oral. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Prépare la trame d'une présentation de {durée en minutes} minutes à un comité d'investissement. Décision demandée : {décision attendue}. Synthèse du dossier : {synthèse du dossier}. Une diapositive par idée : titre en forme de phrase, trois points au plus, visuel suggéré, durée, notes d'orateur. La somme des durées respecte le temps. N'ajoute aucun chiffre ni argument absent du contenu. Présente la réponse de façon courte et facile à contrôler.",
    "v": "Additionnez les durées et contrôlez titres et chiffres."

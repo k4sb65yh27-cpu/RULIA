@@ -1111,7 +1111,7 @@
   },
   {
    "t": "Plan d'un dossier",
-   "u": "Pour une demande d'aide, un appel à projets ou une étude. Outil non vérifié pour ces données : surfaces et montants modifiés.",
+   "u": "Pour une demande d'aide, un appel à projets ou une étude. Outil non vérifié pour ces données : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Aide-moi à monter un dossier pour {objet du projet}, destiné à {type de destinataire}. Rubriques demandées : {rubriques}. Mes éléments : {éléments disponibles}. Propose un plan qui suit les rubriques et indique pour chacune ce que j'ai, ce qui manque et la pièce à fournir. N'invente aucun chiffre ni bénéfice environnemental : mets [à compléter]. Attends mon accord avant de rédiger.",
    "v": "Comparez le plan aux rubriques officielles et recalculez tous les totaux."

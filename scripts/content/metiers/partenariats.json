@@ -912,7 +912,7 @@
   },
   {
    "t": "Liste de contrôle d'éligibilité",
-   "u": "Pour vérifier qu'un consortium peut déposer. Outil non validé : profils modifiés.",
+   "u": "Pour vérifier qu'un consortium peut déposer. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Voici les conditions d'éligibilité citées d'un appel : {conditions citées}. Voici le consortium envisagé, sans noms : {profil des partenaires}, pour une durée de {durée du projet}. Fais un tableau : condition, situation du consortium, oui, non ou à vérifier, pièce qui le prouve. Ne déclare rien conforme sans information. Termine par les questions à poser au financeur. Présente la réponse de façon courte et facile à contrôler.",
    "v": "Relisez chaque « oui » avec la pièce correspondante."

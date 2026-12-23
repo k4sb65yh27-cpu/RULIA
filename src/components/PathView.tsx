@@ -1,3 +1,4 @@
+import { toast } from "sonner"
 import { Mascot } from "@/components/Mascot"
 import { useEffect, useRef, useState } from "react"
 import { WifiOff } from "lucide-react"
@@ -96,6 +97,7 @@ export function PathView({ onGo, onSituation, onTest }: { onGo: Go; onSituation:
                         big={k === "exam"}
                         onClick={() => {
                           sfx.tap()
+                          toast.dismiss()
                           setOpen({ step: s, kind: k })
                         }}
                       />

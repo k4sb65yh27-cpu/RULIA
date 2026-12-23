@@ -606,7 +606,7 @@
     ],
     [
      "Un devis qui se lit",
-     "Fournissez vos prestations, vos quantités et vos prix, dans un outil validé pour ces données ; sinon, avec des montants modifiés. L'assistant présente des libellés clairs, le nombre d'allers-retours, les livrables, les droits cédés et les exclusions. Il ne fixe pas vos tarifs. Recalculez chaque total dans un tableur et vérifiez les mentions obligatoires."
+     "Fournissez vos prestations, vos quantités et vos prix, dans un outil validé pour ces données ; sinon, inventez un devis comparable. L'assistant présente des libellés clairs, le nombre d'allers-retours, les livrables, les droits cédés et les exclusions. Il ne fixe pas vos tarifs. Recalculez chaque total dans un tableur et vérifiez les mentions obligatoires."
     ],
     [
      "Les droits en clair",
@@ -1111,7 +1111,7 @@
   },
   {
    "t": "Devis lisible",
-   "u": "Pour mettre en forme prestations et prix. Outil non validé pour vos tarifs : montants modifiés.",
+   "u": "Pour mettre en forme prestations et prix. Outil non validé pour vos tarifs : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Présente sous forme de devis les éléments suivants, sans modifier un seul prix : {prestations et prix}. Ajoute une rubrique pour les livrables, le nombre d'allers-retours ({nombre d'allers-retours}), les droits cédés ({usages cédés}) et ce qui n'est pas inclus. Libellés compréhensibles par un non spécialiste. N'invente aucune mention légale, taux ni délai : liste à la fin ce que je dois vérifier ou ajouter.",
    "v": "Recalculez les totaux et contrôlez les mentions obligatoires dans le texte officiel."

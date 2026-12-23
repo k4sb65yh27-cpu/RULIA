@@ -1069,14 +1069,14 @@
  "consignes": [
   {
    "t": "Compte rendu d'intervention",
-   "u": "Juste après un dépannage, à partir de vos notes. Outil non validé : repères et réglages modifiés.",
+   "u": "Juste après un dépannage, à partir de vos notes. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Tu m'aides à rédiger un compte rendu de maintenance. Équipement : {repère de l'équipement}. Voici mes notes brutes : {notes d'intervention}. Abréviations : {abréviations utilisées}. Présente sous les rubriques : symptôme, constats, hypothèses, actions réalisées, pièces remplacées, état à la remise en service, reste à faire. Phrases courtes. N'ajoute aucun fait, essai, valeur ou conclusion absent de mes notes. Quand une rubrique est vide, écris « à compléter ».",
    "v": "Comparez chaque ligne à vos notes, surtout les heures, les repères et les essais."
   },
   {
    "t": "Consigne pour la relève",
-   "u": "En fin de poste, pour transmettre un point à surveiller. Outil non validé : repères et réglages modifiés.",
+   "u": "En fin de poste, pour transmettre un point à surveiller. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Rédige une consigne pour l'équipe suivante à partir de ce compte rendu : {compte rendu}. Destinataires : {fonction des destinataires}. Une demi-page au plus, dans cet ordre : état actuel de la machine, à surveiller, conduite à tenir si le défaut revient, qui prévenir par sa fonction. Une action par ligne. N'ajoute aucune valeur ni aucune autorisation d'intervenir. Signale ce qui manque pour que la consigne soit applicable.",
    "v": "Vérifiez que la conduite à tenir est celle que vous donneriez de vive voix."
@@ -1097,7 +1097,7 @@
   },
   {
    "t": "Causes possibles d'un défaut",
-   "u": "Au début d'une analyse, pour ne rien oublier. Outil non validé : repères et mesures modifiés.",
+   "u": "Au début d'une analyse, pour ne rien oublier. Outil non validé : cas inventé, de même structure.",
    "cadre": 1,
    "p": "Aide-moi à préparer une analyse de causes. Défaut : {description du défaut}. Faits observés, datés : {faits observés}. Changements récents : {changements récents}. Ce qui n'est pas touché : {périmètre non touché}. Propose des causes possibles classées selon les 5M et, pour chacune, le contrôle qui la confirmerait ou l'écarterait. Ne désigne pas de cause. Ne donne aucune valeur de réglage ni aucune référence de norme. Pose-moi les questions dont les réponses manquent.",
    "v": "Écartez les pistes impossibles sur votre machine et menez les contrôles avant de conclure."
