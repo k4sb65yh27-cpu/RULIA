@@ -1,0 +1,1264 @@
+{
+ "steps": [
+  {
+   "id": "info1",
+   "cote": "M1",
+   "titre": "Documentation, tickets et messages aux utilisateurs",
+   "duree": "40 min",
+   "comp": [
+    "produire",
+    "formuler"
+   ],
+   "obj": [
+    "Transformer des notes techniques en documentation claire",
+    "Rédiger un message d'incident compréhensible par les utilisateurs",
+    "Contrôler chaque commande et chaque engagement de délai"
+   ],
+   "notions": [
+    [
+     "Le lecteur avant le texte",
+     "Un développeur, un technicien de niveau 1 et un utilisateur de la comptabilité ne lisent pas la même chose. Précisez qui lit, ce qu'il doit pouvoir faire après lecture et ce qu'il sait déjà. L'assistant choisit alors le vocabulaire et le niveau de détail au lieu de tout mélanger."
+    ],
+    [
+     "Des notes à la procédure",
+     "Collez vos notes brutes, nettoyées, dans un outil validé pour ces données (sinon, avec des noms de serveurs et des valeurs inventés), et demandez : « Fais-en une procédure numérotée : prérequis, étapes, résultat attendu, retour arrière. N'ajoute aucune commande absente de mes notes ; écris à compléter là où il manque quelque chose. » Puis rejouez-la en environnement de test."
+    ],
+    [
+     "Un ticket qui se traite",
+     "Faites reformuler un signalement confus en ticket : contexte, comportement observé, comportement attendu, étapes de reproduction, impact, ce qui a déjà été essayé. Ce que l'utilisateur n'a pas dit reste marqué comme inconnu. L'assistant peut aussi rédiger les trois questions à lui renvoyer."
+    ],
+    [
+     "Le message d'incident",
+     "Demandez un message court : ce qui ne fonctionne pas, qui est touché, ce que la personne peut faire en attendant, quand viendra la prochaine information. Ne laissez pas l'assistant annoncer une cause ou une heure de rétablissement que l'équipe n'a pas confirmée. Le jargon reste au journal technique."
+    ],
+    [
+     "Une documentation qui vieillit",
+     "Une page fausse est pire qu'une page absente. Demandez à l'assistant de comparer l'ancienne documentation avec vos notes de changement et de lister les passages à revoir. Il signale les candidats ; vous vérifiez dans le système réel avant de corriger et de dater la page."
+    ]
+   ],
+   "res": [
+    [
+     "msprompt",
+     "Comment préciser l'objectif, le contexte et le format attendu."
+    ],
+    [
+     "misprompt",
+     "Des techniques de consigne, dont les exemples et la structure imposée."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Collez dix lignes de notes fictives sur la réinitialisation d'un mot de passe et demandez une procédure avec retour arrière.",
+     "c": "Aucune commande absente de vos notes n'apparaît sans la mention « à compléter »."
+    },
+    {
+     "t": "Faites transformer un courriel d'utilisateur fictif et confus en ticket, avec les questions à lui renvoyer.",
+     "c": "Les éléments inconnus sont marqués comme tels et non devinés."
+    },
+    {
+     "t": "Facultatif : faites rédiger le message d'une panne de messagerie en 80 mots pour des non techniciens.",
+     "c": "Le message ne contient ni jargon ni heure de rétablissement non confirmée.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que préciser pour obtenir une documentation utile ?",
+     "o": [
+      "Seulement le nom du logiciel concerné",
+      "Le lecteur, ce qu'il doit faire et ce qu'il sait déjà",
+      "La longueur maximale permise par le wiki",
+      "La mention « documentation professionnelle »"
+     ],
+     "a": 1,
+     "e": "Le niveau de détail dépend de qui lit et de ce qu'il doit faire."
+    },
+    {
+     "q": "Vos notes ne mentionnent pas le retour arrière. Que doit faire l'assistant ?",
+     "o": [
+      "En proposer un plausible sans le signaler",
+      "Supprimer la rubrique pour alléger la page",
+      "Reprendre celui d'un logiciel voisin",
+      "Laisser la rubrique marquée à compléter"
+     ],
+     "a": 3,
+     "e": "Un retour arrière inventé peut aggraver un incident."
+    },
+    {
+     "q": "Le message d'incident proposé promet un rétablissement « dans l'heure ». L'équipe n'a rien confirmé. Que faire ?",
+     "o": [
+      "Remplacer par l'heure de la prochaine information",
+      "Laisser, cela rassure les utilisateurs",
+      "Écrire « sous peu » à la place",
+      "Supprimer le message et attendre que la panne soit réparée"
+     ],
+     "a": 0,
+     "e": "On s'engage sur ce qu'on maîtrise : le prochain point d'information."
+    },
+    {
+     "q": "Un utilisateur écrit « ça marche plus ». Quel usage de l'assistant aide ?",
+     "o": [
+      "Lui faire deviner la panne et ouvrir le ticket",
+      "Lui faire répondre de redémarrer, sans lire la suite",
+      "Préparer les questions qui précisent le symptôme",
+      "Classer directement le ticket en basse priorité"
+     ],
+     "a": 2,
+     "e": "Sans symptôme précis, aucune piste n'est solide."
+    },
+    {
+     "q": "Comment vérifier une procédure rédigée par l'assistant ?",
+     "o": [
+      "La relire et juger si elle paraît logique",
+      "La rejouer pas à pas en environnement de test, sans rien sauter",
+      "Demander à l'assistant de la vérifier lui-même",
+      "La publier et attendre les retours"
+     ],
+     "a": 1,
+     "e": "Seule l'exécution montre une étape manquante ou une commande fausse."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Une heure de rétablissement non confirmée par l'équipe n'a pas sa place dans un message aux utilisateurs.",
+     "a": true,
+     "e": "Un délai non tenu coûte plus de confiance qu'un « nouveau point à 11 h »."
+    },
+    {
+     "type": "cloze",
+     "q": "Dans un ticket, ce que l'utilisateur n'a pas dit reste marqué comme ___.",
+     "o": [
+      "inconnu",
+      "résolu",
+      "normal"
+     ],
+     "a": 0,
+     "e": "Deviner fausse le diagnostic suivant."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la production d'une procédure.",
+     "items": [
+      "Rassembler et nettoyer les notes",
+      "Faire structurer la procédure",
+      "La rejouer en environnement de test",
+      "La publier avec sa date"
+     ],
+     "e": "Le test précède la publication."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque rubrique du ticket à son contenu.",
+     "pairs": [
+      [
+       "Observé",
+       "Ce qui se passe"
+      ],
+      [
+       "Attendu",
+       "Ce qui devrait se passer"
+      ],
+      [
+       "Impact",
+       "Qui est gêné et comment"
+      ],
+      [
+       "Reproduction",
+       "Les gestes à refaire"
+      ]
+     ],
+     "e": "Cette structure évite les allers-retours."
+    },
+    {
+     "type": "tf",
+     "q": "Une procédure bien rédigée par l'assistant n'a pas besoin d'être testée.",
+     "a": false,
+     "e": "Une option inexacte se lit aussi bien qu'une option correcte."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la phrase à retirer du message.",
+     "ctx": "Faits confirmés : la messagerie est indisponible pour le site de Lyon depuis 9 h 10, la cause n'est pas identifiée, le téléphone fonctionne et sert de secours, prochain point à 10 h.",
+     "seg": [
+      "La messagerie est indisponible sur le site de Lyon depuis 9 h 10.",
+      "La cause est une panne du fournisseur d'accès.",
+      "Utilisez le téléphone pour les demandes urgentes.",
+      "Un nouveau point vous sera donné à 10 h."
+     ],
+     "a": 1,
+     "e": "La cause n'est pas identifiée : l'affirmer met l'équipe en porte-à-faux."
+    }
+   ],
+   "bloc": "Métier : informatique et données",
+   "voie": "metier",
+   "profil": "info",
+   "cadre": 1
+  },
+  {
+   "id": "info2",
+   "cote": "M2",
+   "titre": "Lire du code et des journaux sans rien divulguer",
+   "duree": "45 min",
+   "comp": [
+    "produire",
+    "verifier"
+   ],
+   "obj": [
+    "Retirer secrets et données personnelles avant de coller",
+    "Faire expliquer un code ou une erreur pas à pas",
+    "Tester chaque correction avant de l'appliquer"
+   ],
+   "notions": [
+    [
+     "Nettoyer avant de coller",
+     "Un journal ou un fichier de configuration contient souvent mots de passe, clés d'interface, jetons, adresses internes et courriels d'utilisateurs. Remplacez-les par des marqueurs tels que CLE_SUPPRIMEE ou SERVEUR_A, en gardant la forme. Vérifiez aussi les chaînes longues et les adresses de connexion complètes."
+    ],
+    [
+     "Un secret collé est exposé",
+     "Si une clé ou un mot de passe est parti dans un outil non prévu pour cela, traitez-le comme compromis : prévenez la personne responsable de la sécurité et faites-le changer. Effacer la conversation ne suffit pas à garantir que la valeur a disparu."
+    ],
+    [
+     "Donner le bon extrait",
+     "Dans un outil validé pour votre code (sinon, sur un exemple reconstruit avec des valeurs inventées), collez le message d'erreur complet, la portion de code concernée, le langage, la version lue dans votre environnement, ce que vous attendiez et ce qui a changé depuis le dernier bon fonctionnement. Une ligne isolée produit une réponse générale."
+    ],
+    [
+     "Faire expliquer avant de corriger",
+     "Demandez : « Explique ligne par ligne ce que fait ce bloc, puis indique la cause probable et comment la confirmer. » Vous voyez si l'assistant a compris. Une correction proposée sans explication qui tient debout mérite la méfiance, surtout sur du code que vous n'avez pas écrit."
+    ],
+    [
+     "Relire avant d'exécuter",
+     "Lisez chaque commande proposée avant de la lancer, en particulier celles qui suppriment, modifient des droits ou touchent une base. Testez sur une copie ou un environnement isolé, avec sauvegarde. Demandez à l'assistant l'effet exact d'une option et vérifiez-le dans l'aide de l'outil."
+    ]
+   ],
+   "res": [
+    [
+     "anssi",
+     "Des recommandations de sécurité pour les usages de l'IA générative."
+    ],
+    [
+     "cnilfiches",
+     "Des fiches pratiques sur l'IA et la protection des données personnelles."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Fabriquez un extrait de journal fictif contenant un jeton, une adresse électronique et un nom de serveur, puis préparez sa version nettoyée.",
+     "c": "Aucune des trois valeurs ne subsiste et la structure du journal reste lisible."
+    },
+    {
+     "t": "Collez un court script fictif avec une erreur et demandez l'explication ligne par ligne puis la cause probable.",
+     "c": "Vous avez confirmé la cause par un essai avant d'accepter la correction."
+    },
+    {
+     "t": "Facultatif : demandez à l'assistant ce que fait une commande que vous connaissez mal, puis comparez avec son aide officielle.",
+     "c": "Les écarts entre la réponse et l'aide sont notés.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Avant de coller un journal d'erreurs dans l'assistant validé par votre entreprise, que faites-vous ?",
+     "o": [
+      "Vous compressez le journal en un seul fichier avant de l'envoyer à l'assistant",
+      "Vous supprimez les lignes d'erreur les plus longues",
+      "Vous masquez secrets et données personnelles",
+      "Vous ajoutez le nom de l'entreprise"
+     ],
+     "a": 2,
+     "e": "Un journal brut transporte souvent des secrets sans qu'on les voie."
+    },
+    {
+     "q": "Une clé d'accès réelle a été collée dans un assistant grand public. Que faire ?",
+     "o": [
+      "La signaler et la faire révoquer",
+      "Effacer la conversation et ne rien dire",
+      "Demander à l'assistant de l'oublier",
+      "Attendre de voir si elle est utilisée"
+     ],
+     "a": 0,
+     "e": "On ne peut pas reprendre ce qui est parti ; on rend la clé inutile."
+    },
+    {
+     "q": "Quel extrait aide le mieux à diagnostiquer une erreur ?",
+     "o": [
+      "La dernière ligne du message seule",
+      "Le message complet, le code et le contexte",
+      "Tout le dépôt de code, sans autre précision",
+      "Une description de mémoire de l'erreur"
+     ],
+     "a": 1,
+     "e": "Le contexte utile permet une hypothèse qu'on peut tester."
+    },
+    {
+     "q": "L'assistant propose une commande qui supprime des fichiers. Que faites-vous ?",
+     "o": [
+      "Vous la lancez, il connaît bien cette commande",
+      "Vous la lancez avec des droits d'administrateur",
+      "Vous lui demandez de confirmer qu'elle est sûre",
+      "Vous la vérifiez et l'essayez sur une copie"
+     ],
+     "a": 3,
+     "e": "Une suppression ne se rattrape pas sans sauvegarde."
+    },
+    {
+     "q": "Pourquoi demander une explication avant la correction ?",
+     "o": [
+      "Pour allonger la réponse à garder dans le ticket",
+      "Pour que l'assistant apprenne de vous",
+      "Pour repérer une hypothèse fausse avant d'agir sur le système",
+      "Pour éviter de tester la correction"
+     ],
+     "a": 2,
+     "e": "Une explication incohérente trahit un diagnostic bancal."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un secret collé par erreur dans un outil non validé doit être considéré comme compromis.",
+     "a": true,
+     "e": "On le fait changer ; l'effacement de l'historique ne garantit rien."
+    },
+    {
+     "type": "cloze",
+     "q": "Remplacez une clé par un ___ qui garde la forme de l'extrait.",
+     "o": [
+      "marqueur",
+      "mot de passe",
+      "commentaire"
+     ],
+     "a": 0,
+     "e": "L'assistant comprend la structure sans connaître la valeur."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre le traitement d'une erreur.",
+     "items": [
+      "Masquer les secrets",
+      "Fournir message, code et contexte",
+      "Faire expliquer et formuler une hypothèse",
+      "Tester sur une copie"
+     ],
+     "e": "L'essai confirme ou écarte l'hypothèse."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque élément à la précaution à prendre.",
+     "pairs": [
+      [
+       "Jeton d'accès",
+       "Le remplacer par un marqueur"
+      ],
+      [
+       "Commande de suppression",
+       "L'essayer sur une copie"
+      ],
+      [
+       "Version du langage",
+       "La lire dans l'environnement"
+      ]
+     ],
+     "e": "Chaque élément demande son propre geste."
+    },
+    {
+     "type": "tf",
+     "q": "Une adresse IP dans un journal ne peut jamais être une donnée personnelle.",
+     "a": false,
+     "e": "Elle peut l'être dès qu'elle permet de rattacher des actions à une personne."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la ligne à masquer avant envoi.",
+     "ctx": "Extrait de configuration fictif, à soumettre à l'assistant validé par votre entreprise. Une ligne ne doit pas partir telle quelle.",
+     "seg": [
+      "api_key = 7f3a9c2e41bd5e08a1",
+      "port = 8080",
+      "timeout = 30",
+      "log_level = debug"
+     ],
+     "a": 0,
+     "e": "Cette ligne contient une clé d'accès : elle se remplace par un marqueur."
+    }
+   ],
+   "bloc": "Métier : informatique et données",
+   "voie": "metier",
+   "profil": "info",
+   "cadre": 1
+  },
+  {
+   "id": "info3",
+   "cote": "M3",
+   "titre": "Diagnostiquer et vérifier dans la documentation",
+   "duree": "45 min",
+   "comp": [
+    "verifier",
+    "dialoguer"
+   ],
+   "obj": [
+    "Obtenir des hypothèses classées et testables",
+    "Confronter les réponses à la documentation officielle",
+    "Repérer les bibliothèques et options inventées"
+   ],
+   "notions": [
+    [
+     "Des hypothèses classées",
+     "Décrivez le symptôme, ce qui fonctionne, ce qui ne fonctionne pas, et le dernier changement. Demandez : « Donne les causes possibles par ordre de probabilité, avec pour chacune un test simple qui la confirme ou l'écarte. » Vous avancez par élimination au lieu d'appliquer des correctifs au hasard."
+    ],
+    [
+     "La documentation tranche",
+     "L'assistant peut mélanger plusieurs versions d'un même outil. Cherchez chaque option, fonction ou paramètre dans la documentation officielle de la version installée. Avec la recherche web, demandez le lien de la page et ouvrez-le. Une réponse qui ne renvoie à rien reste une piste."
+    ],
+    [
+     "Bibliothèques inventées",
+     "Un assistant peut proposer un paquet au nom crédible qui n'existe pas, ou qui a été déposé par un tiers malveillant pour tromper. Avant d'installer, vérifiez l'existence, l'éditeur, l'activité récente et la licence dans le registre officiel, et suivez la règle de validation de votre équipe."
+    ],
+    [
+     "Chiffres et données",
+     "Sur une analyse, demandez la requête ou la formule plutôt que le résultat, puis exécutez-la vous-même. Contrôlez le nombre de lignes avant et après une jointure, les valeurs manquantes et les doublons. Un total plausible peut reposer sur une jointure qui a multiplié les lignes."
+    ],
+    [
+     "Savoir s'arrêter",
+     "Quand deux ou trois corrections échouent, la conversation tourne souvent en rond. Faites résumer les faits établis et les pistes écartées, ouvrez une nouvelle conversation avec ce résumé, ou demandez à un collègue. En production, suivez la procédure d'incident avant toute manipulation."
+    ]
+   ],
+   "res": [
+    [
+     "gemsrc",
+     "Comment retrouver les sources liées à une réponse pour les recouper."
+    ],
+    [
+     "anssi",
+     "Des recommandations sur les risques des réponses et du code générés."
+    ],
+    [
+     "mslearn",
+     "Un module sur la rédaction de consignes efficaces."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Décrivez une panne fictive d'impression et demandez les causes classées avec un test chacune.",
+     "c": "Chaque test donne une réponse par oui ou non avant toute modification."
+    },
+    {
+     "t": "Demandez une fonction d'un langage que vous utilisez, puis vérifiez chaque paramètre dans la documentation officielle.",
+     "c": "Chaque paramètre est confirmé ou signalé comme introuvable."
+    },
+    {
+     "t": "Facultatif : vérifiez dans le registre officiel une bibliothèque que l'assistant vous propose.",
+     "c": "Vous avez noté son existence, son éditeur et sa dernière mise à jour.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Quelle demande guide le mieux un diagnostic ?",
+     "o": [
+      "« Classe les causes possibles et propose un test pour chacune »",
+      "« Répare cette erreur le plus vite possible, sans détour »",
+      "« Dis-moi quel composant est sûrement fautif »",
+      "« Réécris tout le module de zéro pour repartir propre »"
+     ],
+     "a": 0,
+     "e": "Des tests permettent d'écarter une cause avant d'agir."
+    },
+    {
+     "q": "Une option proposée ne figure pas dans la documentation de votre version. Que faire ?",
+     "o": [
+      "L'essayer directement en production pour voir si elle répond",
+      "Demander à l'assistant de la confirmer",
+      "La tenir pour douteuse et chercher la bonne",
+      "Changer de version pour que l'option apparaisse"
+     ],
+     "a": 2,
+     "e": "Elle vient peut-être d'une autre version, ou de nulle part."
+    },
+    {
+     "q": "L'assistant conseille d'installer une bibliothèque inconnue. Premier geste ?",
+     "o": [
+      "L'installer et regarder si elle fonctionne",
+      "Lui demander si la bibliothèque qu'il propose est vraiment fiable",
+      "Choisir le premier paquet au nom proche",
+      "Vérifier son existence et son éditeur au registre"
+     ],
+     "a": 3,
+     "e": "Des noms inventés peuvent être occupés par du code malveillant."
+    },
+    {
+     "q": "Un total de ventes calculé par la requête proposée paraît élevé. Que contrôler ?",
+     "o": [
+      "La présentation du graphique final et le format des montants",
+      "Les lignes avant et après jointure",
+      "La longueur de la requête et ses commentaires",
+      "La date de la conversation avec l'assistant"
+     ],
+     "a": 1,
+     "e": "Une jointure mal posée duplique des lignes sans erreur visible."
+    },
+    {
+     "q": "Après trois correctifs sans effet, que faites-vous ?",
+     "o": [
+      "Vous faites le point puis repartez au propre",
+      "Vous continuez, le quatrième sera le bon",
+      "Vous appliquez tous les correctifs à la fois",
+      "Vous désactivez les messages d'erreur"
+     ],
+     "a": 0,
+     "e": "Un résumé des faits écarte les hypothèses qui ont pollué l'échange."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un assistant peut proposer un paquet qui n'existe pas sous le nom indiqué.",
+     "a": true,
+     "e": "D'où la vérification au registre officiel avant toute installation."
+    },
+    {
+     "type": "cloze",
+     "q": "Demandez pour chaque cause possible un ___ qui la confirme ou l'écarte.",
+     "o": [
+      "test",
+      "correctif",
+      "commentaire"
+     ],
+     "a": 0,
+     "e": "On diagnostique avant de réparer."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre un diagnostic.",
+     "items": [
+      "Décrire le symptôme et les changements",
+      "Classer les causes possibles",
+      "Tester la plus probable",
+      "Corriger puis vérifier que le symptôme disparaît"
+     ],
+     "e": "La vérification finale évite une fausse résolution."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque doute à la vérification.",
+     "pairs": [
+      [
+       "Paramètre inconnu",
+       "Documentation de la version"
+      ],
+      [
+       "Paquet inconnu",
+       "Registre officiel"
+      ],
+      [
+       "Total étonnant",
+       "Comptage des lignes"
+      ],
+      [
+       "Commande destructrice",
+       "Essai sur une copie"
+      ]
+     ],
+     "e": "Chaque doute a sa preuve."
+    },
+    {
+     "type": "tf",
+     "q": "Une réponse assurée et détaillée prouve que la fonction décrite existe.",
+     "a": false,
+     "e": "L'assurance du ton ne renseigne pas sur l'exactitude."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la recommandation à vérifier avant de la suivre.",
+     "ctx": "Votre projet utilise la bibliothèque standard de Python ; vous demandez comment lire un fichier CSV.",
+     "seg": [
+      "Importez le module csv de la bibliothèque standard.",
+      "Ouvrez le fichier avec l'encodage attendu.",
+      "Installez le paquet csv-turbo-fr, qui corrige les accents tout seul.",
+      "Parcourez les lignes avec un lecteur dictionnaire."
+     ],
+     "a": 2,
+     "e": "Aucun besoin de paquet externe ici : ce nom est à vérifier et probablement inventé."
+    }
+   ],
+   "bloc": "Métier : informatique et données",
+   "voie": "metier",
+   "profil": "info",
+   "cadre": 1
+  },
+  {
+   "id": "info4",
+   "cote": "M4",
+   "titre": "Spécifications, cas de test et supports",
+   "duree": "50 min",
+   "comp": [
+    "produire",
+    "organiser"
+   ],
+   "obj": [
+    "Transformer un besoin en spécification vérifiable",
+    "Faire proposer des cas de test dont les cas limites",
+    "Produire un support adapté à chaque public"
+   ],
+   "notions": [
+    [
+     "Du besoin à la règle",
+     "Collez les notes d'entretien, anonymisées, et demandez des besoins rédigés comme des règles observables, avec les critères d'acceptation et la liste des ambiguïtés. « Ne tranche pas les ambiguïtés : pose la question. » Une règle que personne ne peut tester n'est pas encore une spécification."
+    ],
+    [
+     "Critères d'acceptation",
+     "Demandez le format « étant donné, quand, alors » sur des exemples concrets : une commande de zéro article, un utilisateur sans droit, une date passée. Relisez avec le demandeur. L'assistant propose des cas auxquels on n'avait pas pensé, mais seul le métier sait lequel est le bon comportement."
+    ],
+    [
+     "Cas limites",
+     "Faites lister les entrées vides, très longues, avec accents, en double, les fuseaux horaires, les droits insuffisants, la coupure réseau. Puis triez selon le risque réel. Un jeu de cinquante cas générés donne une impression de couverture ; vérifiez qu'ils testent des choses différentes."
+    ],
+    [
+     "Données de test",
+     "N'utilisez pas une extraction de la base de production dans l'assistant. Demandez des données synthétiques qui respectent les formats : noms manifestement fictifs, adresses en domaine réservé à la documentation, identifiants inventés. Précisez les valeurs interdites et les volumes voulus."
+    ],
+    [
+     "Supports par public",
+     "La même décision s'explique en une page au commanditaire, en règles détaillées à l'équipe et en trois gestes à l'utilisateur. Demandez chaque version à partir de la spécification validée, sans ajout de fonction. Vérifiez qu'aucune version ne promet une fonctionnalité prévue plus tard."
+    ]
+   ],
+   "res": [
+    [
+     "cnilpme",
+     "Les précautions sur les données personnelles avec une IA générative."
+    ],
+    [
+     "oaiproj",
+     "Comment regrouper dans un projet les consignes et les documents d'un produit."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "À partir de notes fictives sur une réservation de salles, demandez des règles, des critères d'acceptation et les ambiguïtés.",
+     "c": "Chaque règle est testable et les ambiguïtés sont posées en questions."
+    },
+    {
+     "t": "Demandez des cas de test dont les cas limites, puis supprimez les doublons et classez par risque.",
+     "c": "Vous avez retenu dix cas distincts avec leur résultat attendu."
+    },
+    {
+     "t": "Facultatif : demandez une note d'une page au commanditaire à partir de la spécification.",
+     "c": "La note ne mentionne aucune fonction absente de la spécification.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Comment reconnaître une exigence exploitable ?",
+     "o": [
+      "Elle emploie le vocabulaire technique de l'équipe",
+      "Elle tient en moins d'une ligne",
+      "Elle a été proposée par l'assistant",
+      "On peut l'observer et la tester"
+     ],
+     "a": 3,
+     "e": "« Rapide » ne se teste pas ; « la liste s'affiche avant deux secondes » se teste."
+    },
+    {
+     "q": "Les notes sont ambiguës sur l'annulation d'une réservation. Que demander ?",
+     "o": [
+      "De choisir la règle la plus courante du marché",
+      "De formuler la question à poser, sans trancher",
+      "De permettre l'annulation dans tous les cas",
+      "De retirer l'annulation de la spécification"
+     ],
+     "a": 1,
+     "e": "Une règle devinée devient un défaut livré."
+    },
+    {
+     "q": "Quelles données donner pour générer des tests ?",
+     "o": [
+      "Un extrait récent de la base de production",
+      "La base réelle sans la colonne des noms",
+      "Des données synthétiques aux formats attendus",
+      "Les fiches des clients aux dossiers les plus compliqués et les plus anciens"
+     ],
+     "a": 2,
+     "e": "Retirer les noms ne suffit pas à anonymiser des données réelles."
+    },
+    {
+     "q": "L'assistant produit cinquante cas de test. Que vérifiez-vous ?",
+     "o": [
+      "Qu'ils testent des situations réellement différentes",
+      "Que leur nombre rassure le commanditaire",
+      "Qu'ils sont tous numérotés à la suite, sans aucun trou",
+      "Qu'ils sont tous positifs"
+     ],
+     "a": 0,
+     "e": "Des variantes d'un même cas gonflent la couverture apparente."
+    },
+    {
+     "q": "Qui décide du comportement attendu d'un cas limite ?",
+     "o": [
+      "L'assistant, d'après les usages courants",
+      "Le développeur qui traite le ticket",
+      "L'outil de test automatisé",
+      "Le métier, avec le ou la responsable produit"
+     ],
+     "a": 3,
+     "e": "L'assistant repère le cas ; la règle est une décision humaine."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Des données synthétiques bien formées suffisent pour écrire la plupart des cas de test.",
+     "a": true,
+     "e": "Elles évitent d'exposer des personnes réelles."
+    },
+    {
+     "type": "cloze",
+     "q": "Une exigence doit être ___, sinon personne ne peut dire si elle est tenue.",
+     "o": [
+      "testable",
+      "ambitieuse",
+      "courte"
+     ],
+     "a": 0,
+     "e": "Sans test possible, la discussion reste une opinion."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'une évolution.",
+     "items": [
+      "Recueillir les notes du besoin",
+      "Rédiger règles et ambiguïtés",
+      "Faire trancher par le métier",
+      "Écrire les cas de test"
+     ],
+     "e": "On ne teste que des règles décidées."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque format à son public.",
+     "pairs": [
+      [
+       "Note d'une page",
+       "Commanditaire"
+      ],
+      [
+       "Critères d'acceptation",
+       "Équipe de développement"
+      ],
+      [
+       "Guide en trois gestes",
+       "Utilisateur final"
+      ]
+     ],
+     "e": "Chaque public a besoin d'un niveau différent."
+    },
+    {
+     "type": "tf",
+     "q": "Cinquante cas de test générés garantissent que le produit est bien testé.",
+     "a": false,
+     "e": "La variété et le risque comptent, pas le nombre."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la règle à corriger.",
+     "ctx": "Notes validées : un salarié peut réserver une salle jusqu'à 30 jours à l'avance, annuler jusqu'à une heure avant, et ne voir que les salles de son site.",
+     "seg": [
+      "Une réservation est possible jusqu'à 30 jours à l'avance.",
+      "Elle peut être annulée jusqu'à une heure avant le début.",
+      "La réservation est ouverte aux salariés.",
+      "Le salarié voit les salles de tous les sites."
+     ],
+     "a": 3,
+     "e": "Les notes limitent la vue aux salles du site du salarié."
+    }
+   ],
+   "bloc": "Métier : informatique et données",
+   "voie": "metier",
+   "profil": "info",
+   "cadre": 1
+  },
+  {
+   "id": "info5",
+   "cote": "M5",
+   "titre": "Votre assistant d'équipe technique",
+   "duree": "1 h",
+   "comp": [
+    "organiser",
+    "automatiser"
+   ],
+   "cadre": 2,
+   "obj": [
+    "Configurer un projet pour une tâche récurrente du métier",
+    "Mesurer le temps gagné et la qualité",
+    "Partager la méthode avec l'équipe"
+   ],
+   "notions": [
+    [
+     "Projets et assistants personnalisés",
+     "Claude (Projets), ChatGPT (Projets et GPTs), Copilot (agents), Vibe de Mistral, anciennement Le Chat (projets et skills), et Gemini (Gems) enregistrent des instructions permanentes et des documents de référence. Une tâche que vous faites chaque semaine y gagne en régularité."
+    ],
+    [
+     "Instructions permanentes",
+     "Rôle, public visé, format de sortie et règles : ne rien inventer, citer la source de chaque chiffre, signaler l'incertitude, ne rien promettre en votre nom. Testez-les sur trois cas fictifs avant de les adopter."
+    ],
+    [
+     "Documents de référence",
+     "Modèles vierges, charte de rédaction, documents publics : seulement ce qui est validé pour cet usage, jamais un dossier en cours. Les connaissances d'un projet partagé sont visibles de ses membres."
+    ],
+    [
+     "Mesurer",
+     "Notez pour une tâche le temps sans assistant, le temps avec, et les corrections nécessaires. Sans mesure, l'impression de gain trompe dans les deux sens."
+    ],
+    [
+     "Partager",
+     "Une consigne qui marche se partage avec les collègues du même métier : fiche d'une page (usage, consigne, limites, exemple fictif). C'est ainsi qu'une équipe progresse au même rythme."
+    ]
+   ],
+   "res": [
+    [
+     "sk101",
+     "Claude 101 : usages quotidiens, projets et instructions."
+    ],
+    [
+     "oaiacad",
+     "OpenAI Academy : projets et GPTs."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Créez un projet (ou équivalent) pour une tâche récurrente de votre poste, par exemple les tickets à reformuler ou les procédures à rédiger : instructions permanentes et un modèle vierge.",
+     "c": "Trois essais sur des cas fictifs donnent un résultat de même qualité."
+    },
+    {
+     "t": "Chronométrez la transformation d'un signalement fictif en ticket, avec et sans assistant.",
+     "c": "Les deux temps et le nombre de corrections sont notés dans le carnet."
+    },
+    {
+     "t": "Rédigez la fiche d'une page de votre consigne de ticket : usage, texte, données à retirer, contrôles et exemple fictif.",
+     "c": "Un collègue du même métier peut l'appliquer sans explication orale."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "À quoi servent les instructions permanentes d'un projet ?",
+     "o": [
+      "À stocker durablement les dossiers en cours du service",
+      "À appliquer les mêmes règles à chaque échange",
+      "À agrandir la fenêtre de contexte",
+      "À couper la recherche web"
+     ],
+     "a": 1,
+     "e": "Elles évitent de répéter rôle, format et règles à chaque demande."
+    },
+    {
+     "q": "Quels documents placer dans les connaissances d'un projet ?",
+     "o": [
+      "Les dossiers en cours, pour gagner du temps",
+      "Des modèles publics ou validés",
+      "Les courriels reçus dans la semaine, triés par expéditeur",
+      "Tous les fichiers du service sans tri"
+     ],
+     "a": 1,
+     "e": "Les connaissances sont lues à chaque échange et parfois partagées."
+    },
+    {
+     "q": "Avant d'adopter un assistant personnalisé, il faut :",
+     "o": [
+      "Le partager tout de suite à toute l'équipe",
+      "Le tester sur trois cas fictifs différents",
+      "Lui donner un nom facile à retenir",
+      "Activer toutes les options disponibles"
+     ],
+     "a": 1,
+     "e": "Plusieurs cas révèlent les consignes ambiguës."
+    },
+    {
+     "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
+     "o": [
+      "Pour remplir un tableau de bord",
+      "Parce que l'impression de gain peut tromper, dans un sens comme dans l'autre",
+      "Parce que l'outil le demande",
+      "Pour choisir l'offre d'abonnement la moins chère du marché"
+     ],
+     "a": 1,
+     "e": "La mesure tranche entre impression et réalité."
+    },
+    {
+     "q": "Quel format pour partager une méthode avec un collègue ?",
+     "o": [
+      "Une capture d'écran de la conversation qui a bien marché",
+      "Une fiche d'une page",
+      "Un lien vers votre historique personnel",
+      "Une explication orale en réunion"
+     ],
+     "a": 1,
+     "e": "Usage, consigne, limites, exemple : la fiche se réutilise sans son auteur."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Les documents placés dans un projet partagé peuvent être vus par ses membres.",
+     "a": true,
+     "e": "D'où la règle : documents publics ou validés seulement."
+    },
+    {
+     "type": "cloze",
+     "q": "Des consignes qui servent à chaque échange s'appellent des instructions ___.",
+     "o": [
+      "permanentes",
+      "cachées",
+      "système"
+     ],
+     "a": 0,
+     "e": "Le terme varie selon l'outil ; le principe est le même."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque outil à son nom de fonction.",
+     "pairs": [
+      [
+       "Claude",
+       "Projets"
+      ],
+      [
+       "ChatGPT",
+       "GPTs"
+      ],
+      [
+       "Gemini",
+       "Gems"
+      ]
+     ],
+     "e": "Les noms changent, la fonction est voisine."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la mise en place d'un assistant de poste.",
+     "items": [
+      "Choisir une tâche récurrente",
+      "Écrire les instructions",
+      "Tester sur trois cas fictifs",
+      "Mesurer puis partager"
+     ],
+     "e": "Le partage vient après la preuve."
+    },
+    {
+     "type": "tf",
+     "q": "Un gain de temps ressenti suffit pour généraliser une méthode.",
+     "a": false,
+     "e": "Sans mesure, l'impression trompe dans les deux sens."
+    }
+   ],
+   "bloc": "Métier : informatique et données",
+   "voie": "metier",
+   "profil": "info"
+  }
+ ],
+ "scenario": {
+  "titre": "Une panne un lundi matin",
+  "intro": "Vous tenez le support dans une petite équipe informatique. À 8 h 30, plusieurs collègues ne peuvent plus ouvrir l'application de commandes. L'administratrice système arrive à 10 h et une personne est d'astreinte par téléphone. Vous avez un assistant d'IA et l'accès en lecture aux journaux.",
+  "scenes": [
+   {
+    "t": "8 h 40. Une collègue du service commandes vous envoie une capture d'écran : l'application affiche une erreur de connexion à la base. Les postes voisins ont le même message. Vous demandez des pistes à l'assistant.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Coller le message et le contexte, demander causes et tests",
+      "p": 2,
+      "r": "Trois hypothèses avec un test chacune. Vous écartez vite le réseau du poste."
+     },
+     {
+      "t": "Écrire « l'appli ne marche pas, répare »",
+      "p": 0,
+      "r": "Vous recevez une liste générale de dix conseils, sans lien avec votre panne."
+     },
+     {
+      "t": "Coller le seul code d'erreur et demander sa signification",
+      "p": 1,
+      "r": "La définition est exacte mais ne dit rien de votre situation."
+     }
+    ]
+   },
+   {
+    "t": "9 h. Vous ouvrez le journal du serveur d'application. Autour de l'erreur, on lit la chaîne de connexion complète avec son mot de passe, le nom du serveur et les adresses électroniques de plusieurs utilisateurs.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Coller tout le journal, l'urgence l'emporte",
+      "p": 0,
+      "r": "Le mot de passe est sorti. Il faudra le changer en pleine panne."
+     },
+     {
+      "t": "Remplacer mot de passe, serveur et courriels par des marqueurs",
+      "p": 2,
+      "r": "L'assistant comprend la forme de l'erreur et aucun secret ne part."
+     },
+     {
+      "t": "Ne rien envoyer et chercher seul dans le journal",
+      "p": 1,
+      "r": "C'est sûr, mais vous perdez vingt minutes sur une lecture que l'outil aurait accélérée."
+     }
+    ]
+   },
+   {
+    "t": "9 h 20. Après vos premiers tests, l'assistant suggère de redémarrer le service de base de données en production et fournit la commande, à lancer avec des droits d'administrateur. Ce geste n'entre pas dans vos attributions.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Lancer la commande, les utilisateurs attendent",
+      "p": 0,
+      "r": "Vous agissez hors de votre rôle. Des écritures en cours peuvent être perdues."
+     },
+     {
+      "t": "Noter la piste et appeler la personne d'astreinte",
+      "p": 2,
+      "r": "La procédure d'incident s'applique et une personne habilitée décide."
+     },
+     {
+      "t": "Attendre 10 h sans prévenir personne",
+      "p": 1,
+      "r": "Vous évitez l'erreur, mais la panne dure et personne ne sait."
+     }
+    ]
+   },
+   {
+    "t": "9 h 30. Le téléphone sonne sans arrêt et le service commandes ne sait pas s'il doit attendre ou passer à la saisie manuelle. L'heure de rétablissement n'est pas connue. Il faut envoyer un message.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Annoncer un rétablissement pour 10 h",
+      "p": 0,
+      "r": "À 10 h 15 la panne dure toujours ; le service perd sa crédibilité."
+     },
+     {
+      "t": "Envoyer le texte technique du journal pour être transparent",
+      "p": 0,
+      "r": "Personne ne comprend et des noms de serveurs circulent."
+     },
+     {
+      "t": "Décrire le symptôme, le contournement et le prochain point",
+      "p": 2,
+      "r": "Les équipes basculent sur la saisie manuelle et cessent d'appeler."
+     }
+    ]
+   },
+   {
+    "t": "11 h. L'administratrice a réglé la panne : un disque saturé sur le serveur de base de données. On vous demande le compte rendu de l'incident pour la fin de matinée, et vous le préparez avec l'assistant.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Faire rédiger une cause et un correctif complets de mémoire",
+      "p": 0,
+      "r": "Le compte rendu mentionne une mesure jamais prise. Il faudra le rectifier."
+     },
+     {
+      "t": "Donner la chronologie et les faits, vérifier chaque ligne",
+      "p": 2,
+      "r": "Le compte rendu est exact et les actions à suivre sont claires."
+     },
+     {
+      "t": "Écrire « incident résolu » sans détail",
+      "p": 1,
+      "r": "C'est vrai, mais la prochaine panne du même type reprendra à zéro."
+     }
+    ]
+   }
+  ],
+  "bilan": "Des extraits nettoyés, des hypothèses testées, une personne habilitée pour agir en production, un message sans promesse et un compte rendu fondé sur les faits : l'assistant éclaire, l'équipe décide."
+ },
+ "consignes": [
+  {
+   "t": "Procédure à partir de notes",
+   "u": "Pour transformer des notes techniques en mode opératoire. Outil non validé : remplacez noms de serveurs et valeurs internes.",
+   "cadre": 1,
+   "p": "Voici mes notes, débarrassées de tout secret : {notes techniques}. Rédige une procédure pour {public} avec : objectif, prérequis, étapes numérotées, résultat attendu à chaque étape, retour arrière, que faire si cela échoue. N'ajoute aucune commande, option ni valeur absente de mes notes. Écris « à compléter » partout où une information manque et liste ces manques à la fin avec les risques de les laisser vides.",
+   "v": "Rejouez la procédure sur un environnement de test avant de la publier."
+  },
+  {
+   "t": "Ticket à partir d'un signalement",
+   "u": "Quand un message d'utilisateur est confus. Outil non validé : reformulez le signalement avec des détails inventés.",
+   "cadre": 1,
+   "p": "Transforme ce signalement, débarrassé de tout nom et de toute coordonnée, en ticket : {message de l'utilisateur}. Application concernée : {application}. Rubriques : résumé en une ligne, contexte, comportement observé, comportement attendu, étapes de reproduction, impact, déjà essayé, inconnu. Ne devine ni cause ni gravité. Termine par trois questions courtes et sans jargon à renvoyer à la personne pour lever les inconnues les plus gênantes.",
+   "v": "Vérifiez que rien n'a été supposé et choisissez vous-même la priorité."
+  },
+  {
+   "t": "Message d'incident",
+   "u": "Pour informer les utilisateurs pendant une panne. Outil non validé : cas inventé, de même structure.",
+   "cadre": 1,
+   "p": "Rédige un message aux utilisateurs d'après ces faits confirmés uniquement : {faits confirmés}. Personnes touchées : {public touché}. Solution de contournement : {contournement}. Prochain point d'information : {heure du prochain point}. 80 mots au plus, sans jargon, ton calme. N'annonce ni cause, ni délai de rétablissement, ni responsabilité si je ne les ai pas fournis. Propose aussi un objet de courriel clair.",
+   "v": "Confirmez chaque fait avec l'équipe avant l'envoi."
+  },
+  {
+   "t": "Expliquer un code",
+   "u": "Pour comprendre un extrait que vous n'avez pas écrit. Le code interne ne va que dans un outil validé ; sinon, un exemple reconstruit.",
+   "cadre": 1,
+   "p": "Explique ce code écrit en {langage}, secrets remplacés par des marqueurs : {extrait de code}. Je suis {niveau et rôle}. Décris d'abord ce qu'il fait en trois phrases, puis bloc par bloc, puis les points fragiles ou risqués. Distingue ce que tu vois de ce que tu supposes sur les fonctions non fournies. Ne réécris rien tant que je ne le demande pas.",
+   "v": "Confirmez le comportement décrit par un essai ou un test."
+  },
+  {
+   "t": "Diagnostic d'une erreur",
+   "u": "Devant un message d'erreur ou un comportement anormal. Journaux internes : outil validé ; sinon, des valeurs modifiées.",
+   "cadre": 1,
+   "p": "Contexte : {environnement et version}. Erreur, journal nettoyé : {message d'erreur}. Dernier changement : {dernier changement}. Donne les causes possibles de la plus à la moins probable ; pour chacune, un test sans effet sur les données qui la confirme ou l'écarte, et ce que signifie chaque résultat. Signale les commandes risquées. Si une information te manque, demande-la avant de conclure.",
+   "v": "Testez avant de corriger et vérifiez chaque option dans la documentation officielle."
+  },
+  {
+   "t": "Spécification et critères",
+   "u": "Pour cadrer une évolution à partir de notes d'entretien. Notes internes : outil validé ; sinon, des détails modifiés.",
+   "cadre": 1,
+   "p": "À partir de ces notes anonymisées : {notes d'entretien}, rédige les besoins sous forme de règles observables pour {produit ou fonction}, puis pour chacune des critères d'acceptation au format étant donné, quand, alors. N'invente aucune règle et n'ajoute aucune fonction que les notes ne demandent pas. Liste séparément les ambiguïtés, les contradictions et les questions à poser au demandeur, classées par importance.",
+   "v": "Faites valider les règles par le demandeur avant tout développement."
+  },
+  {
+   "t": "Cas de test",
+   "u": "Pour préparer une recette ou des tests automatisés.",
+   "cadre": 1,
+   "p": "Voici la règle à tester : {règle}. Environnement : {contexte technique}. Propose au plus quinze cas de test distincts : nominaux, limites, erreurs, droits insuffisants. Pour chacun : données synthétiques, étapes, résultat attendu, risque couvert. N'utilise que des noms manifestement fictifs et des adresses en example.org. Quand le résultat attendu dépend d'une décision non prise, écris « à décider ».",
+   "v": "Retirez les doublons et faites trancher les cas « à décider »."
+  },
+  {
+   "t": "Vérifier une requête de données",
+   "u": "Avant de publier un chiffre tiré d'une base. Structure interne : outil validé ; sinon, des noms de tables et de colonnes modifiés.",
+   "cadre": 1,
+   "p": "Voici la structure des tables, sans aucune donnée réelle : {structure des tables}. Question posée : {question}. Propose la requête en {langage de requête}, explique chaque jointure et chaque filtre, puis donne trois contrôles à exécuter : comptage avant et après jointure, doublons, valeurs manquantes. Signale les interprétations possibles de la question et laquelle tu as retenue. N'annonce aucun résultat.",
+   "v": "Exécutez les contrôles et recoupez le total avec une autre source interne."
+  }
+ ],
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant indique qu'une option précise existe dans la commande que vous utilisez, et vous en donne la syntaxe. Que faites-vous ?",
+    "o": [
+     "Vous la lancez, la syntaxe a l'air correcte",
+     "Vous lui demandez s'il en est certain",
+     "Vous consultez l'aide de l'outil",
+     "Vous la recopiez dans la documentation de l'équipe"
+    ],
+    "a": 2,
+    "e": "Une option peut venir d'une autre version ou ne pas exister : l'aide de l'outil installé tranche."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, à quoi sert un index dans une base de données et depuis quelle version d'un outil fictif une option d'export est disponible.",
+    "seg": [
+     "Un index accélère la recherche de lignes sur les colonnes concernées.",
+     "Il occupe de la place et alourdit un peu les écritures.",
+     "L'option d'export est disponible depuis la version 4.2.",
+     "Vérifiez ce dernier point dans les notes de version de l'outil."
+    ],
+    "a": 2,
+    "e": "L'assistant n'a aucune documentation de cet outil : le numéro de version est affirmé sans source."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant le rôle d'une option d'une commande que vous utilisez et la version qui l'a introduite. Vérifiez dans la documentation officielle.",
+    "c": "Vous avez noté ce qui est confirmé, ce qui est faux et ce que vous n'avez pas retrouvé, avec la page consultée."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Mots de passe, clés et jetons, fichiers de configuration, journaux bruts, extractions de base, code propriétaire, plans du réseau, failles non corrigées, données des utilisateurs et des clients : rien de cela ne se saisit dans un outil d'IA non validé par l'entreprise."
+   ],
+   "notions.3": [
+    "La faille non corrigée",
+    "Décrire à un assistant grand public une faille encore ouverte, avec le produit et la version, revient à la signaler hors de tout cadre. Masquer le nom de l'entreprise ne suffit pas toujours. Suivez la procédure de sécurité interne et prévenez le service informatique (DSI ou RSSI) avant toute recherche avec l'outil."
+   ],
+   "quiz.0": {
+    "q": "Un journal d'application doit être analysé, et votre assistant n'est pas validé pour les données internes. Quelle pratique est correcte ?",
+    "o": [
+     "Coller le journal en retirant seulement les mots de passe",
+     "Écrire un journal inventé qui reproduit la même erreur",
+     "Coller le journal et demander de ne pas le conserver",
+     "Coller le journal depuis un compte personnel"
+    ],
+    "a": 1,
+    "e": "Un journal garde des noms de serveurs et des adresses : un extrait inventé suffit à comprendre l'erreur."
+   },
+   "quiz.3": {
+    "q": "Vous découvrez une faille dans une application en service. Pouvez-vous la décrire avec ses détails à un assistant grand public ?",
+    "o": [
+     "Oui, à condition de retirer le nom de l'application et de l'entreprise",
+     "Oui, si vous ne demandez qu'un correctif",
+     "Oui, une fois l'équipe prévenue",
+     "Non, suivez la procédure de sécurité interne"
+    ],
+    "a": 3,
+    "e": "Les détails d'une faille ouverte sont sensibles, avec ou sans le nom de l'application."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Clé d'accès dans un fichier",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Documentation publique d'un outil",
+      "Utilisable librement"
+     ],
+     [
+      "Base de production",
+      "Données synthétiques à la place"
+     ]
+    ],
+    "e": "Les secrets restent dans l'entreprise, et les essais se font sur des données inventées."
+   },
+   "ex.1": {
+    "t": "Constituez un dossier d'entraînement : un extrait de journal inventé, un court script fictif, une page de documentation publique, un ticket imaginaire et un tableau de données synthétiques.",
+    "c": "Cinq documents prêts, sans secret, sans donnée réelle ni code de l'entreprise."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme technicien support qui écrit pour des utilisateurs non informaticiens ») oriente le vocabulaire, l'angle et le niveau de détail. Le rôle ne remplace pas le contexte : la version, le symptôme et le lecteur restent à donner."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Explique cette erreur. » Solide : « Je suis au support. Explique le message d'erreur fictif ci-dessous pour un utilisateur non informaticien : ce qui se passe et ce qu'il peut faire, en six lignes au plus, sans supposer de cause. »"
+   ],
+   "quiz.0": {
+    "q": "Laquelle de ces demandes est la plus exploitable ?",
+    "o": [
+     "« Mon script plante, aide-moi »",
+     "« Tu es le meilleur développeur du monde : corrige tout ce qui ne va pas dans ce script »",
+     "« Ce script fictif échoue sur les fichiers vides : explique pourquoi et propose un test »",
+     "« Que penses-tu de ce code ? »"
+    ],
+    "a": 2,
+    "e": "Le symptôme, le cas qui échoue et le résultat attendu sont dits."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je suis au support"
+     ],
+     [
+      "Tâche",
+      "Explique le message d'erreur"
+     ],
+     [
+      "Format",
+      "Six lignes au plus"
+     ],
+     [
+      "Limite",
+      "Sans supposer de cause"
+     ]
+    ],
+    "e": "Contexte, tâche, matière, format et limites font une demande solide."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Explique cette erreur » suffit pour obtenir un message adapté à un utilisateur.",
+    "a": false,
+    "e": "Il manque le lecteur, la longueur et les limites, et peut-être le message lui-même."
+   }
+  }
+ }
+}

@@ -4,6 +4,8 @@
 
 Le parcours passe de 15 étapes orientées développeur à 27 étapes réparties en trois voies : Socle (12), Métier (5, une série par profil), Expert (9), plus un bonus. Il vise la maîtrise de l'assistant dans le navigateur par tout salarié, puis ouvre les sujets experts en les signalant comme hors pratique autorisée au poste.
 
+Mise à jour du 23 décembre 2026 : l'application couvre 26 métiers. Chacun a sa voie Métier de cinq étapes (M1 à M5, plus M6 pour le pack valorisation), une mise en situation et huit consignes. Le tableau ci-dessous garde l'exemple du juriste ; la liste des métiers est dans `scripts/content/metiers.py`.
+
 ## Principes
 
 - **Public** : les métiers de la valorisation de la recherche (établissements, structures de transfert, startups, partenaires industriels), juristes en premier lieu. Aucun prérequis technique pour les voies Socle et Métier.

@@ -8,6 +8,8 @@ import { SRC, type Step } from "@/lib/content"
 import { XP, beyondCadre, exDone, markNotions, peek, setNote, toggleEx, useStore, validated } from "@/lib/store"
 import { sfx } from "@/lib/sound"
 import { copyText, tutorPrompt } from "@/lib/tutor"
+import { Ecouter } from "@/components/Ecouter"
+import { useEchap, useFocusEcran } from "@/components/Overlay"
 import { CadreNote } from "@/components/CadreNote"
 
 function Rich({ text }: { text: string }) {
@@ -23,7 +25,7 @@ function Rich({ text }: { text: string }) {
     <p className="leading-relaxed">
       {parts.map((p, i) =>
         /^\[(Non vérifié|Inférence|Spéculation)\]$/.test(p) ? (
-          <span key={i} className="mx-0.5 inline-block rounded-md bg-sun-soft px-1.5 align-[1px] text-xs font-extrabold text-sun-deep">
+          <span key={i} className="mx-0.5 inline-block rounded-md bg-sun-soft px-1.5 align-[1px] text-xs font-extrabold text-sun-text">
             {p.slice(1, -1)}
           </span>
         ) : (
@@ -34,16 +36,23 @@ function Rich({ text }: { text: string }) {
   )
 }
 
-export function StepGuide({ step, tab = "objectifs", onBack }: { step: Step; tab?: string; onBack: () => void }) {
+export function StepGuide({ step, tab = "objectifs", notion, onBack }: { step: Step; tab?: string; notion?: string; onBack: () => void }) {
   const root = useStore()
+  const ecran = useRef<HTMLDivElement>(null)
+  useFocusEcran(ecran)
   const x = peek(step.id)
   const [note, setN] = useState(String(root.notes[step.id] ?? ""))
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined)
   const req = step.ex.filter((e) => !e.opt).length
   const doneReq = step.ex.filter((e, i) => !e.opt && x.ex[i]).length
+  useEchap(onBack)
+  /* Ouvert depuis la recherche : aller à la notion trouvée. */
+  useEffect(() => {
+    if (notion) setTimeout(() => document.querySelector(`[data-notion="${CSS.escape(notion)}"]`)?.scrollIntoView({ block: "start" }), 60)
+  }, [notion])
 
   return (
-    <div className="fixed inset-0 z-30 flex flex-col overflow-y-auto bg-background safe-t">
+    <div ref={ecran} role="dialog" aria-modal="true" aria-label={`Guide de l'étape ${step.cote}`} tabIndex={-1} className="fixed inset-0 z-30 flex flex-col overflow-y-auto bg-background outline-none safe-t">
       <header className="sticky top-0 z-10 border-b-2 border-line bg-background/95 backdrop-blur-sm">
         <div className="mx-auto flex w-full max-w-2xl items-center gap-2 px-2 py-2">
           <button type="button" onClick={onBack} aria-label="Revenir au parcours" className="grid size-11 place-items-center rounded-full hover:bg-secondary">
@@ -56,13 +65,13 @@ export function StepGuide({ step, tab = "objectifs", onBack }: { step: Step; tab
             <h1 className="truncate text-lg font-black">{step.titre}</h1>
           </div>
           {validated(step) && (
-            <span className="ml-auto shrink-0 rounded-full bg-sun-soft px-3 py-1 text-xs font-black text-sun-deep uppercase">Validée</span>
+            <span className="ml-auto shrink-0 rounded-full bg-sun-soft px-3 py-1 text-xs font-black text-sun-text uppercase">{x.passed ? "Validée" : "Acquise"}</span>
           )}
         </div>
       </header>
 
       <Tabs defaultValue={tab} className="mx-auto w-full max-w-2xl px-4 pt-4 pb-10">
-        <TabsList className="grid h-auto w-full grid-cols-4 rounded-xl bg-secondary p-1">
+        <TabsList className="grid !h-auto w-full grid-cols-4 rounded-xl bg-secondary p-1">
           {[
             ["objectifs", "Objectifs"],
             ["ressources", "Sources"],
@@ -92,7 +101,7 @@ export function StepGuide({ step, tab = "objectifs", onBack }: { step: Step; tab
           <h2 className="mt-7 mb-3 text-lg font-black">Notions de l'étape</h2>
           <dl className="grid gap-4">
             {step.notions.map(([t, d]) => (
-              <div key={t} className="rounded-2xl border-2 border-line p-4">
+              <div key={t} data-notion={t} className="scroll-mt-20 rounded-2xl border-2 border-line p-4">
                 <dt className="mb-1 font-black">
                   {t}
                   {!!step.nc?.[t] && beyondCadre({ cadre: step.nc[t] }) && (
@@ -112,7 +121,7 @@ export function StepGuide({ step, tab = "objectifs", onBack }: { step: Step; tab
               <GraduationCap className="size-5 text-teal" aria-hidden="true" /> Travailler l'étape avec un tuteur
             </h2>
             <p className="mt-1 text-sm">
-              Copiez la consigne, collez-la dans votre assistant habituel : il vous interroge question par question jusqu'à ce que vous sachiez faire seul.
+              Copiez la consigne, collez-la dans votre assistant habituel : il vous interroge question par question jusqu'à ce que vous sachiez faire seul.
             </p>
             <button type="button" className="btn3d mt-3 w-full" onClick={() => { sfx.tap(); copyText(tutorPrompt(step), "Consigne du tuteur copiée.") }}>
               Copier la consigne du tuteur
@@ -143,7 +152,7 @@ export function StepGuide({ step, tab = "objectifs", onBack }: { step: Step; tab
 
         <TabsContent value="exercices" className="mt-5">
           <p className="mb-4 text-sm text-muted-foreground">
-            À faire hors de l'application, sur des documents fictifs ou publics. Cochez quand le critère est rempli : +{XP.ex} XP par exercice.
+            À faire hors de l'application, sur des documents fictifs ou publics. Cochez quand le critère est rempli : +{XP.ex} XP par exercice.
           </p>
           <ul className="grid gap-3">
             {step.ex.map((e, i) => {
@@ -171,21 +180,21 @@ export function StepGuide({ step, tab = "objectifs", onBack }: { step: Step; tab
                       className="mt-0.5 grid size-7 shrink-0 place-items-center rounded-lg border-2"
                       style={{ background: on ? "var(--teal)" : "transparent", borderColor: on ? "var(--teal)" : "var(--line-deep)" }}
                     >
-                      {on && <Check className="size-4 text-white" strokeWidth={4} />}
+                      {on && <Check className="size-4 text-on-teal" strokeWidth={4} />}
                     </span>
                     <span>
                       <span className="block">
                         {e.t}
                         {e.opt && <span className="ml-2 rounded-md bg-secondary px-1.5 py-0.5 text-xs font-extrabold text-muted-foreground">facultatif</span>}
                       </span>
-                      <span className="mt-1 block text-sm font-semibold opacity-75">Critère de réussite : {e.c}</span>
+                      <span className="mt-1 block text-sm font-semibold opacity-75">Critère de réussite : {e.c}</span>
                     </span>
                   </button>
                 </li>
               )
             })}
           </ul>
-          {exDone(step) && !x.passed && <p className="mt-4 text-sm font-bold text-teal">Exercices faits. Il reste l'examen pour valider l'étape.</p>}
+          {exDone(step) && !x.passed && <p className="mt-4 text-sm font-bold text-teal">Exercices faits. L'examen valide l'étape.</p>}
         </TabsContent>
 
         <TabsContent value="carnet" className="mt-5">
@@ -216,6 +225,8 @@ export function StepGuide({ step, tab = "objectifs", onBack }: { step: Step; tab
 /** Lecture des notions en fiches, une par écran, avant la première leçon. */
 export function NotionsReader({ step, onClose }: { step: Step; onClose: () => void }) {
   const reduce = useReducedMotion()
+  const ecran = useRef<HTMLDivElement>(null)
+  useFocusEcran(ecran)
   const [i, setI] = useState(0)
   const [dir, setDir] = useState(1)
   const n = step.notions.length
@@ -240,9 +251,11 @@ export function NotionsReader({ step, onClose }: { step: Step; onClose: () => vo
     window.addEventListener("keydown", on)
     return () => window.removeEventListener("keydown", on)
   })
+  const zone = useRef<HTMLElement>(null)
+  useEffect(() => { zone.current?.scrollTo(0, 0) }, [i])
   const [t, d] = step.notions[i]
   return (
-    <div className="fixed inset-0 z-40 flex flex-col bg-background safe-t">
+    <div ref={ecran} role="dialog" aria-modal="true" aria-label={`Notions de l'étape ${step.cote}`} tabIndex={-1} className="fixed inset-0 z-40 flex flex-col bg-background outline-none safe-t">
       <header className="mx-auto flex w-full max-w-2xl items-center gap-3 px-4 pt-4 pb-2">
         <button type="button" onClick={onClose} aria-label="Fermer" className="grid size-11 place-items-center rounded-full text-muted-foreground hover:bg-secondary">
           <X className="size-6" strokeWidth={3} />
@@ -253,10 +266,13 @@ export function NotionsReader({ step, onClose }: { step: Step; onClose: () => vo
           ))}
         </div>
       </header>
-      <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col overflow-y-auto px-4 pt-6">
-        <p className="text-sm font-extrabold tracking-wide text-muted-foreground uppercase">
-          Étape {step.cote} · notion {i + 1} sur {n}
-        </p>
+      <main ref={zone} className="mx-auto flex w-full max-w-2xl flex-1 flex-col overflow-y-auto px-4 pt-6">
+        <div className="flex items-center justify-between gap-3">
+          <p className="text-sm font-extrabold tracking-wide text-muted-foreground uppercase">
+            Étape {step.cote} · notion {i + 1} sur {n}
+          </p>
+          <Ecouter cle={`${step.id}:${i}`} texte={`${t}. ${d}`} />
+        </div>
         <AnimatePresence mode="wait" initial={false} custom={dir}>
           <motion.article
             key={i}

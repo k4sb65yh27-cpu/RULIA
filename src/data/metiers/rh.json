@@ -1,0 +1,1272 @@
+{
+ "steps": [
+  {
+   "id": "rh1",
+   "cote": "M1",
+   "titre": "Annonces et fiches de poste sans biais",
+   "duree": "40 min",
+   "comp": [
+    "produire",
+    "formuler"
+   ],
+   "obj": [
+    "Produire une fiche de poste fondée sur les missions et les compétences",
+    "Repérer les formulations qui écartent des candidatures",
+    "Écrire une annonce sans promesse ni exigence inventée"
+   ],
+   "notions": [
+    [
+     "Partir du travail réel",
+     "Avant de demander une annonce, donnez les missions, les conditions d'exercice, les compétences observables et ce qui peut s'apprendre après l'embauche, recueillis auprès du manager. Sans cette matière, l'assistant recopie une annonce moyenne, avec des exigences que le poste ne demande pas."
+    ],
+    [
+     "Faire chasser les biais",
+     "Une consigne prête à copier : « Relève dans cette annonce les formulations liées à l'âge, au sexe, à l'origine, à la santé ou à la situation de famille, et les exigences sans lien avec les missions. Pour chacune, explique et propose une variante. » Décidez ensuite vous-même."
+    ],
+    [
+     "Les mots qui filtrent",
+     "« Jeune et dynamique », « langue maternelle française » ou « excellente présentation » écartent des candidats pour des raisons étrangères au travail. Préférez des compétences vérifiables, par exemple « rédige des courriers clients en français sans relecture ». Les critères de discrimination se vérifient dans le texte officiel."
+    ],
+    [
+     "Indispensable ou souhaité",
+     "Demandez deux listes distinctes et justifiez chaque exigence par une mission. L'assistant ajoute souvent un diplôme ou un nombre d'années d'expérience par habitude. Une exigence que personne ne sait défendre réduit le vivier et peut pénaliser certains profils."
+    ],
+    [
+     "Ce que l'annonce promet",
+     "Télétravail, prime, évolution rapide, horaires souples : l'assistant embellit pour rendre le poste attractif. Relisez chaque avantage avec le manager et la paie, et retirez ce qui n'est pas acquis. Un candidat retenu vous opposera le texte publié."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Décrire la tâche et le public, puis évaluer la réponse."
+    ],
+    [
+     "legi",
+     "Les textes sur la non-discrimination à l'embauche, à lire à la source."
+    ],
+    [
+     "cnilaff",
+     "Les réflexes de protection des données avec l'IA générative."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Décrivez un poste fictif (missions, conditions, compétences) et faites rédiger la fiche puis l'annonce.",
+     "c": "Chaque exigence de l'annonce se rattache à une mission de la fiche."
+    },
+    {
+     "t": "Faites analyser une annonce fictive contenant trois formulations biaisées que vous avez glissées.",
+     "c": "Les trois sont repérées, ou vous savez lesquelles ont échappé à l'assistant."
+    },
+    {
+     "t": "Facultatif : demandez une version courte pour un site d'emploi.",
+     "c": "Aucune exigence ni aucun avantage n'est apparu dans la version courte.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Un manager vous demande « une annonce pour un comptable, vite ». Que donnez-vous à l'assistant ?",
+     "o": [
+      "L'intitulé et le secteur, puisqu'il connaît le métier",
+      "Les missions, les conditions, les compétences et ce qui peut s'apprendre",
+      "La fiche de paie de la personne qui quitte le poste, sans son nom",
+      "Les CV des dernières personnes recrutées, pour qu'il en déduise le profil"
+     ],
+     "a": 1,
+     "e": "Sans la réalité du poste, l'annonce est interchangeable et souvent trop exigeante."
+    },
+    {
+     "q": "L'assistant propose « vous êtes jeune diplômé et plein d'énergie ». Que faites-vous ?",
+     "o": [
+      "Vous gardez la formule, puisque l'annonce vise un premier emploi",
+      "Vous ajoutez « ou junior dans l'âme »",
+      "Vous la remplacez par les compétences attendues",
+      "Vous précisez en fin d'annonce que tous les âges sont bienvenus"
+     ],
+     "a": 2,
+     "e": "La formule vise un âge. Le besoin réel se dit en compétences."
+    },
+    {
+     "q": "Pourquoi séparer l'indispensable du souhaité ?",
+     "o": [
+      "Pour ne pas écarter des profils capables d'apprendre le reste",
+      "Pour que l'annonce soit plus longue et mieux référencée par les sites d'emploi",
+      "Pour que l'assistant puisse attribuer une note à chaque candidature reçue",
+      "Pour justifier une rémunération d'entrée plus basse au moment de l'offre"
+     ],
+     "a": 0,
+     "e": "Une liste d'exigences trop longue dissuade des candidats compétents."
+    },
+    {
+     "q": "L'annonce générée mentionne « deux jours de télétravail ». Rien n'a été dit à ce sujet.",
+     "o": [
+      "Vous gardez la mention, devenue courante dans ce type de métier",
+      "Vous écrivez « télétravail possible » par prudence",
+      "Vous la retirez et vérifiez auprès du manager ce qui est prévu",
+      "Vous attendez la réaction du manager après publication"
+     ],
+     "a": 2,
+     "e": "Un avantage annoncé sans décision devient un litige à l'entretien."
+    },
+    {
+     "q": "Après la relecture des biais par l'assistant, que reste-t-il à faire ?",
+     "o": [
+      "Rien, l'annonce est désormais certifiée",
+      "La relire vous-même et vérifier les règles",
+      "Demander à un second assistant de confirmer qu'elle est conforme",
+      "La publier, puis corriger selon les retours des candidats"
+     ],
+     "a": 1,
+     "e": "L'assistant signale des formulations ; il ne garantit pas la conformité."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Une annonce relue par l'assistant est garantie sans discrimination.",
+     "a": false,
+     "e": "Il en repère une partie ; la responsabilité reste la vôtre."
+    },
+    {
+     "type": "cloze",
+     "q": "Chaque exigence d'une fiche de poste doit se rattacher à une ___.",
+     "o": [
+      "mission",
+      "mode",
+      "préférence"
+     ],
+     "a": 0,
+     "e": "Une exigence sans mission est un filtre sans raison."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la création d'une annonce.",
+     "items": [
+      "Recueillir les missions auprès du manager",
+      "Faire rédiger la fiche de poste",
+      "Tirer l'annonce de la fiche validée",
+      "Vérifier biais et avantages avant publication"
+     ],
+     "e": "La fiche précède l'annonce."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque formulation à son problème.",
+     "pairs": [
+      [
+       "« Jeune équipe, jeunes talents »",
+       "Vise un âge"
+      ],
+      [
+       "« Langue maternelle française »",
+       "Vise une origine"
+      ],
+      [
+       "« Dix ans exigés » sans raison",
+       "Exigence sans lien avec le poste"
+      ]
+     ],
+     "e": "Chaque filtre se remplace par une compétence observable."
+    },
+    {
+     "type": "tf",
+     "q": "Demander à l'assistant d'expliquer chaque formulation signalée aide à juger sa remarque.",
+     "a": true,
+     "e": "L'explication permet de garder ou d'écarter en connaissance de cause."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à corriger avant publication.",
+     "ctx": "Vous avez donné : assistant de gestion, saisie des commandes et accueil téléphonique, temps plein, horaires fixes, aucune prime prévue, formation au logiciel sur place.",
+     "seg": [
+      "Rejoignez-nous à temps partiel, avec des horaires fixes.",
+      "Vous saisissez les commandes.",
+      "Vous assurez aussi l'accueil téléphonique.",
+      "La formation au logiciel se fait sur place."
+     ],
+     "a": 0,
+     "e": "Le poste est à temps plein : l'annonce attirerait des candidats sur une information fausse."
+    }
+   ],
+   "bloc": "Métier : ressources humaines",
+   "voie": "metier",
+   "profil": "rh",
+   "cadre": 1
+  },
+  {
+   "id": "rh2",
+   "cote": "M2",
+   "titre": "Comparer grilles, documents et plans de formation",
+   "duree": "45 min",
+   "comp": [
+    "produire",
+    "verifier"
+   ],
+   "obj": [
+    "Faire comparer deux versions d'un document RH avec les passages",
+    "Construire un plan de formation à partir de besoins agrégés",
+    "Tenir les données des candidats et des salariés hors de l'outil"
+   ],
+   "notions": [
+    [
+     "Comparer avec les passages",
+     "Joignez deux versions fictives ou publiques d'un accord, d'un règlement ou d'une grille et demandez un tableau : article, ancien texte, nouveau texte, nature du changement. La citation exacte permet de contrôler chaque ligne. Demandez aussi les articles supprimés, qui passent facilement inaperçus."
+    ],
+    [
+     "Pas de tri de candidatures",
+     "On ne demande pas à l'assistant de classer, noter ou écarter des personnes. L'AI Act classe à haut risque les systèmes d'IA utilisés pour recruter ou évaluer, avec des obligations dont l'application est échelonnée : vérifiez le calendrier. Le RGPD et l'interdiction de discriminer s'appliquent déjà. La décision reste humaine."
+    ],
+    [
+     "Des données personnelles partout",
+     "Un CV, un compte rendu d'entretien, un bulletin de paie ou un tableau d'absences sont des données personnelles, parfois sensibles. Dans un outil non validé pour cet usage, on travaille sur des profils inventés. Retirer le nom ne suffit pas quand le parcours désigne la personne."
+    ],
+    [
+     "Préparer une grille d'entretien",
+     "L'assistant aide à concevoir la grille avant de voir qui que ce soit. Exemple : « Pour ce poste, propose cinq compétences, deux questions chacune et des repères observables de réponse, identiques pour tous. » Vous la validez avec le manager, puis l'évaluation se fait sans l'outil."
+    ],
+    [
+     "Plan de formation à partir de totaux",
+     "Donnez des besoins agrégés par métier ou par service et des priorités, sans liste nominative. Le budget et les effectifs internes ne se saisissent que dans un outil validé pour ces données ; sinon, avec des valeurs modifiées. Demandez un calendrier et un tableau par action, puis vérifiez les additions et les obligations auprès d'une source officielle."
+    ]
+   ],
+   "res": [
+    [
+     "cnil",
+     "Les recommandations de la CNIL sur l'IA et les données personnelles."
+    ],
+    [
+     "aiact",
+     "Le texte du règlement, notamment les usages classés à haut risque."
+    ],
+    [
+     "mslearn",
+     "Affiner une demande de comparaison (en anglais)."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Joignez deux versions fictives d'un règlement de formation d'une page, avec une suppression volontaire, et demandez le tableau des changements.",
+     "c": "La suppression apparaît et cinq citations ont été retrouvées mot pour mot."
+    },
+    {
+     "t": "Faites préparer une grille d'entretien pour un poste fictif.",
+     "c": "Les questions portent toutes sur une compétence du poste et les repères sont observables."
+    },
+    {
+     "t": "Facultatif : faites bâtir un plan de formation à partir d'effectifs fictifs par service.",
+     "c": "Les totaux ont été recalculés et aucun nom ne figure.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Vous avez quarante CV pour un poste. Que demandez-vous à l'assistant ?",
+     "o": [
+      "De classer les CV du meilleur au moins bon selon le poste",
+      "D'écarter les parcours qui comportent des interruptions",
+      "De retenir les dix premiers après anonymisation des noms",
+      "De bâtir la grille de critères"
+     ],
+     "a": 3,
+     "e": "L'outil aide à construire la méthode ; la lecture et la décision restent les vôtres."
+    },
+    {
+     "q": "Comment comparer deux versions d'un accord d'entreprise fictif ?",
+     "o": [
+      "Un tableau article par article, avec les deux passages cités",
+      "Demander « qu'est-ce qui a changé ? » et reprendre le résumé",
+      "Comparer la longueur des deux fichiers",
+      "Demander quelle version est la meilleure"
+     ],
+     "a": 0,
+     "e": "Les passages cités rendent chaque ligne vérifiable."
+    },
+    {
+     "q": "Un tableau d'absences sans les noms, pour une équipe de quatre personnes :",
+     "o": [
+      "Il est anonyme et peut être joint à n'importe quel outil sans précaution",
+      "Il suffit de mélanger les lignes avant de le joindre",
+      "Il permet encore de reconnaître les personnes",
+      "Il n'est personnel que si les motifs d'absence sont détaillés"
+     ],
+     "a": 2,
+     "e": "Dans un petit groupe, les dates et les durées suffisent à identifier quelqu'un."
+    },
+    {
+     "q": "Qu'est-ce qui rend une grille d'entretien utilisable ?",
+     "o": [
+      "Une note globale calculée par l'assistant",
+      "Des repères observables, les mêmes pour chaque candidat rencontré",
+      "Des questions adaptées à l'impression laissée par le CV",
+      "Le plus grand nombre de critères possible"
+     ],
+     "a": 1,
+     "e": "Des repères communs permettent de comparer équitablement."
+    },
+    {
+     "q": "L'assistant produit un plan de formation avec un total de 186 jours.",
+     "o": [
+      "Vous le présentez tel quel, puisqu'il vient d'un calcul automatique",
+      "Vous demandez à l'assistant de confirmer le total annoncé",
+      "Vous refaites vous-même dans le tableur la somme des jours de chaque action",
+      "Vous arrondissez à 190 pour garder une petite marge de sécurité"
+     ],
+     "a": 2,
+     "e": "Les erreurs d'addition sont fréquentes et discrètes."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "On peut confier à un assistant grand public le classement des candidatures si l'on relit ensuite.",
+     "a": false,
+     "e": "Données personnelles, outil non prévu pour cela et usage à haut risque : on ne le fait pas."
+    },
+    {
+     "type": "cloze",
+     "q": "Les critères d'évaluation se fixent ___ de lire les candidatures.",
+     "o": [
+      "avant",
+      "après",
+      "au lieu"
+     ],
+     "a": 0,
+     "e": "Sinon les critères s'ajustent au candidat préféré."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'un recrutement avec l'assistant.",
+     "items": [
+      "Définir le poste",
+      "Construire la grille de critères",
+      "Faire valider la grille par le manager",
+      "Évaluer les candidats soi-même"
+     ],
+     "e": "L'assistant intervient sur la méthode, pas sur les personnes."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque demande à son intérêt.",
+     "pairs": [
+      [
+       "Passages cités",
+       "Contrôle ligne par ligne"
+      ],
+      [
+       "Articles supprimés",
+       "Disparitions repérées"
+      ],
+      [
+       "Totaux par formule",
+       "Calcul vérifiable"
+      ]
+     ],
+     "e": "Trois demandes, trois erreurs évitées."
+    },
+    {
+     "type": "tf",
+     "q": "Des besoins de formation totalisés par service suffisent pour préparer un premier plan.",
+     "a": true,
+     "e": "Le détail nominatif reste dans vos outils."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez l'erreur de comparaison.",
+     "ctx": "Deux versions fictives. Ancienne : « La demande de formation est déposée deux mois avant la session. Le refus est motivé par écrit. » Nouvelle : « La demande de formation est déposée un mois avant la session. »",
+     "seg": [
+      "Le délai de dépôt passe de deux mois à un mois avant la session.",
+      "La demande reste liée à la date de la session.",
+      "Le refus doit toujours être motivé par écrit.",
+      "Ces points pourront être présentés à la prochaine réunion."
+     ],
+     "a": 2,
+     "e": "La phrase sur le refus motivé a disparu de la nouvelle version."
+    }
+   ],
+   "bloc": "Métier : ressources humaines",
+   "voie": "metier",
+   "profil": "rh",
+   "cadre": 2
+  },
+  {
+   "id": "rh3",
+   "cote": "M3",
+   "titre": "Chercher une règle sociale et la vérifier",
+   "duree": "50 min",
+   "comp": [
+    "verifier",
+    "dialoguer"
+   ],
+   "obj": [
+    "Poser une question de droit social avec le contexte utile",
+    "Vérifier chaque règle citée dans le texte en vigueur",
+    "Savoir quand passer la main à un juriste ou à un expert de la paie"
+   ],
+   "notions": [
+    [
+     "Donner le cadre de la question",
+     "Précisez le pays, le type de contrat, le statut, la convention collective applicable et la date des faits, sans rien qui identifie la personne. La même question change de réponse d'une convention à l'autre, et l'assistant choisit sinon le cas le plus courant sans le signaler."
+    ],
+    [
+     "Une réponse à vérifier, pas une référence",
+     "L'assistant peut citer un article abrogé, un ancien seuil ou une décision qui n'existe pas, avec la même assurance. Exemple de consigne : « Indique pour chaque règle le texte à consulter et signale ce que tu n'es pas certain d'avoir à jour. » Puis ouvrez le texte."
+    ],
+    [
+     "Trois étages à contrôler",
+     "La loi, la convention collective et les accords ou usages de l'entreprise se combinent. Une réponse fondée sur la seule loi peut être fausse chez vous. Cherchez le texte de la loi sur Légifrance, puis la convention dans sa version à jour et vos accords internes."
+    ],
+    [
+     "La paie ne se calcule pas dans la conversation",
+     "Taux, plafonds et exonérations changent souvent et l'assistant calcule mal de tête. Il peut expliquer le principe d'une rubrique ou préparer la liste des points à contrôler. Le bulletin se calcule dans le logiciel de paie, tenu à jour, et se vérifie avec lui."
+    ],
+    [
+     "Quand passer la main",
+     "Licenciement, sanction, inaptitude, harcèlement, représentants du personnel : l'erreur coûte cher et la situation compte dans ses détails. Servez-vous de l'assistant pour préparer vos questions et la chronologie sur un cas rendu fictif, puis consultez un juriste ou un avocat."
+    ]
+   ],
+   "res": [
+    [
+     "scese",
+     "Arguments pour et contre sur l'IA, le travail et l'emploi, avec des points de vigilance sur le dialogue social, la formation, la santé au travail, la protection des données et l'accès des TPE et PME."
+    ],
+    [
+     "sdgafp",
+     "Fiche de la DGAFP sur l'intégration de l'IA en gestion des ressources humaines publiques : association des agents, équipe dédiée, cartographie des risques, charte d'utilisation, formation et expérimentation par fonctions socles."
+    ],
+    [
+     "legi",
+     "Code du travail et conventions collectives, en version à jour."
+    ],
+    [
+     "judilibre",
+     "Les décisions de la Cour de cassation, pour vérifier qu'un arrêt existe."
+    ],
+    [
+     "gemsrc",
+     "Afficher les sources d'une réponse de Gemini et les ouvrir."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Posez une question générale sur la période d'essai, sans puis avec la convention collective d'un secteur, et comparez.",
+     "c": "Vous savez citer ce qui change et ce que l'assistant avait supposé."
+    },
+    {
+     "t": "Vérifiez sur Légifrance les références données dans la seconde réponse.",
+     "c": "Chaque référence est marquée exacte, inexacte ou introuvable."
+    },
+    {
+     "t": "Facultatif : faites préparer les questions à poser à un juriste sur un cas fictif de rupture.",
+     "c": "La liste tient sur une page et ne contient aucune donnée identifiante.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Quelle question donne une réponse exploitable sur un préavis ?",
+     "o": [
+      "« Quelle est la durée du préavis ? »",
+      "« Préavis de démission d'un cadre en CDI en France, telle convention : quels textes ? »",
+      "« Combien de temps faut-il rester avant de partir d'une entreprise ? »",
+      "« Donne-moi la règle générale du préavis pour toutes les entreprises et tous les statuts, exceptions comprises »"
+     ],
+     "a": 1,
+     "e": "Statut, contrat et convention changent la réponse."
+    },
+    {
+     "q": "L'assistant cite un arrêt avec sa date et son numéro.",
+     "o": [
+      "La précision de la référence garantit son existence",
+      "Vous demandez à l'assistant de confirmer",
+      "Vous le recherchez dans Judilibre",
+      "Vous le citez au conditionnel, en précisant qu'il vient d'un assistant"
+     ],
+     "a": 2,
+     "e": "Des références complètes et inventées se produisent régulièrement."
+    },
+    {
+     "q": "La réponse correspond au Code du travail. Est-elle applicable chez vous ?",
+     "o": [
+      "Il reste à voir la convention collective et les accords",
+      "Oui, car la loi l'emporte toujours sur les conventions et les accords",
+      "Oui, si l'assistant l'a confirmé une seconde fois",
+      "Non, un assistant se trompe forcément"
+     ],
+     "a": 0,
+     "e": "Plusieurs sources se combinent et peuvent prévoir autre chose."
+    },
+    {
+     "q": "Un salarié conteste une retenue sur son bulletin. Que demandez-vous à l'assistant ?",
+     "o": [
+      "De recalculer le bulletin que vous collez dans la conversation",
+      "De trancher qui, du salarié ou de la paie, a raison",
+      "De refaire la retenue avec les taux qu'il connaît",
+      "La liste des points à contrôler pour ce type de retenue sur un bulletin"
+     ],
+     "a": 3,
+     "e": "Il aide à raisonner ; le calcul se vérifie dans le logiciel de paie et les textes."
+    },
+    {
+     "q": "Pour une situation de harcèlement signalée, quel usage reste raisonnable ?",
+     "o": [
+      "Coller les témoignages pour qu'il évalue la gravité des faits rapportés",
+      "Préparer les questions à poser au juriste, sans élément identifiant",
+      "Lui demander la sanction adaptée",
+      "Faire rédiger la conclusion de l'enquête à partir d'un résumé sans noms"
+     ],
+     "a": 1,
+     "e": "Les faits et la qualification ne se confient pas à l'outil."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Une référence d'article très précise prouve que la règle est à jour.",
+     "a": false,
+     "e": "Le numéro peut être exact et le contenu dépassé, ou l'inverse."
+    },
+    {
+     "type": "cloze",
+     "q": "Avant d'appliquer une règle, ouvrez le texte dans sa version ___.",
+     "o": [
+      "en vigueur",
+      "résumée",
+      "traduite"
+     ],
+     "a": 0,
+     "e": "Les règles sociales changent souvent."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la recherche d'une règle sociale.",
+     "items": [
+      "Décrire le cadre sans identifier la personne",
+      "Demander les textes à consulter",
+      "Lire les textes en vigueur",
+      "Appliquer au cas avec un juriste si nécessaire"
+     ],
+     "e": "La réponse de l'assistant n'est qu'un point de départ."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque source à ce qu'on y vérifie.",
+     "pairs": [
+      [
+       "Code du travail",
+       "La règle légale"
+      ],
+      [
+       "Convention collective",
+       "La règle de la branche"
+      ],
+      [
+       "Accords d'entreprise",
+       "La règle propre à la maison"
+      ]
+     ],
+     "e": "Les trois niveaux se lisent ensemble."
+    },
+    {
+     "type": "tf",
+     "q": "Préciser la convention collective réduit le risque de réponse hors sujet.",
+     "a": true,
+     "e": "Sans elle, l'assistant suppose un cas général."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez l'affirmation sans fondement.",
+     "ctx": "Vous avez donné : salarié non cadre, convention collective non précisée, question sur la durée de la période d'essai.",
+     "seg": [
+      "La durée de la période d'essai dépend notamment du contrat et de la catégorie.",
+      "La convention collective applicable peut ajouter des conditions.",
+      "Vérifiez le contrat de travail et les textes en vigueur avant de répondre.",
+      "Ici, votre convention prévoit une période d'essai de deux mois."
+     ],
+     "a": 3,
+     "e": "La convention n'a pas été donnée : l'assistant ne peut pas savoir ce qu'elle prévoit."
+    }
+   ],
+   "bloc": "Métier : ressources humaines",
+   "voie": "metier",
+   "profil": "rh",
+   "cadre": 1
+  },
+  {
+   "id": "rh4",
+   "cote": "M4",
+   "titre": "Livrets d'accueil et supports de formation",
+   "duree": "50 min",
+   "comp": [
+    "produire",
+    "organiser"
+   ],
+   "obj": [
+    "Transformer des règles internes validées en livret lisible",
+    "Construire une séquence de formation avec ses activités",
+    "Vérifier qu'aucune règle n'a été ajoutée ou adoucie"
+   ],
+   "notions": [
+    [
+     "Partir des textes validés",
+     "Fournissez les règles à expliquer : horaires, congés, sécurité, interlocuteurs, sans données de salariés, dans un outil validé pour ces documents internes ; sinon, avec des valeurs modifiées. Demandez à l'assistant de s'y tenir et de signaler les rubriques manquantes. S'il comble lui-même, le nouvel arrivant apprendra une règle qui n'existe pas chez vous."
+    ],
+    [
+     "Écrire pour celui qui arrive",
+     "Demandez un ordre qui suit les besoins réels : le premier jour, la première semaine, le premier mois. Précisez le public et le niveau de langue. Exemple : « Réécris ces règles pour un opérateur qui débute, phrases courtes, chaque sigle expliqué, sans changer le sens. »"
+    ],
+    [
+     "Une formation, c'est aussi une activité",
+     "Ne demandez pas seulement des diapositives. Donnez la durée, l'objectif observable et le nombre de participants, puis demandez un déroulé avec mises en situation, questions de vérification et corrigé. Faites vous-même l'exercice avant de le proposer : certains corrigés sont faux."
+    ],
+    [
+     "Contrôler les glissements de sens",
+     "En simplifiant, « doit » devient « peut », une exception disparaît, un délai s'arrondit. Demandez un tableau qui met chaque phrase du livret en face du passage source. Lisez en priorité les obligations, les interdictions, les délais et les contacts d'urgence."
+    ],
+    [
+     "Faire relire et dater en interne",
+     "Le livret engage l'entreprise. Faites valider la partie sécurité par la personne compétente et la partie sociale par les RH ou le juriste. Indiquez qui le tient à jour. Un support généré vite et jamais revu diffuse longtemps des règles périmées."
+    ]
+   ],
+   "res": [
+    [
+     "msgenfr",
+     "Rédaction et synthèse avec l'IA générative, en français."
+    ],
+    [
+     "gemgems",
+     "Créer un Gem qui garde vos règles de rédaction."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "À partir de dix règles fictives d'accueil, faites rédiger un livret de deux pages avec les rubriques manquantes à part.",
+     "c": "Aucune règle du livret n'est absente de votre liste."
+    },
+    {
+     "t": "Demandez un déroulé de formation de trente minutes avec une mise en situation et cinq questions corrigées.",
+     "c": "Vous avez fait l'exercice vous-même et corrigé au moins le barème ou une question ambiguë, ou constaté qu'il n'y en avait pas."
+    },
+    {
+     "t": "Facultatif : faites produire le tableau de correspondance entre le livret et les règles.",
+     "c": "Toutes les obligations et tous les délais ont été contrôlés.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que fournissez-vous pour un livret d'accueil ?",
+     "o": [
+      "Le nom du secteur d'activité, pour obtenir un livret type",
+      "Les règles validées et le public",
+      "Le livret d'une autre entreprise à reformuler",
+      "Les dossiers des derniers arrivants, pour repérer leurs difficultés"
+     ],
+     "a": 1,
+     "e": "Le livret décrit vos règles, pas celles d'ailleurs."
+    },
+    {
+     "q": "La règle dit « les chaussures de sécurité sont obligatoires ». Le livret écrit « sont recommandées ».",
+     "o": [
+      "Vous gardez la formule, car le ton est plus accueillant",
+      "Vous ajoutez « fortement » devant le mot « recommandées »",
+      "Vous rétablissez l'obligation et contrôlez les autres formulations du livret",
+      "Vous gardez et renvoyez au règlement intérieur"
+     ],
+     "a": 2,
+     "e": "Une obligation adoucie peut mettre quelqu'un en danger."
+    },
+    {
+     "q": "Quelle demande donne une formation plus utile ?",
+     "o": [
+      "Vingt diapositives détaillant tout le règlement intérieur de l'entreprise",
+      "Un texte à lire à voix haute devant les nouveaux arrivants",
+      "Un quiz de mémoire sur l'ensemble des articles",
+      "Un objectif, une durée et des mises en situation"
+     ],
+     "a": 3,
+     "e": "On apprend en faisant, sur des cas proches du poste."
+    },
+    {
+     "q": "Qui valide la partie sécurité du livret ?",
+     "o": [
+      "La personne compétente en sécurité",
+      "L'assistant, en relisant son propre texte",
+      "Le premier nouvel arrivant qui le lit, avec ses remarques",
+      "Personne, dès lors que le texte est clair"
+     ],
+     "a": 0,
+     "e": "La compétence ne se délègue pas à l'outil."
+    },
+    {
+     "q": "Comment repérer une règle ajoutée par l'assistant ?",
+     "o": [
+      "En relisant le livret une seconde fois à tête reposée",
+      "En demandant en face de chaque phrase le passage source",
+      "En comparant le nombre de pages du livret et celui des règles",
+      "En demandant à l'assistant s'il a inventé quelque chose"
+     ],
+     "a": 1,
+     "e": "Une phrase sans source saute aux yeux dans un tableau."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Simplifier un texte ne peut pas en changer le sens.",
+     "a": false,
+     "e": "Une obligation ou une exception disparaît facilement à la réécriture."
+    },
+    {
+     "type": "cloze",
+     "q": "Dans un livret, une rubrique sans règle validée doit être signalée « ___ ».",
+     "o": [
+      "à compléter",
+      "sans objet",
+      "acquise"
+     ],
+     "a": 0,
+     "e": "On ne comble pas un vide par du plausible."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la production d'un livret.",
+     "items": [
+      "Rassembler les règles validées",
+      "Faire rédiger pour le public visé",
+      "Comparer phrases et sources",
+      "Faire valider puis diffuser"
+     ],
+     "e": "La validation précède la diffusion."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque support à sa fonction.",
+     "pairs": [
+      [
+       "Livret",
+       "Retrouver les règles"
+      ],
+      [
+       "Mise en situation",
+       "S'exercer"
+      ],
+      [
+       "Questions corrigées",
+       "Vérifier la compréhension"
+      ]
+     ],
+     "e": "Ces supports se complètent."
+    },
+    {
+     "type": "tf",
+     "q": "Il faut essayer soi-même un exercice généré avant de le proposer en formation.",
+     "a": true,
+     "e": "Énoncés ambigus et corrigés faux ne se voient qu'à l'usage."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à vérifier avant l'envoi.",
+     "ctx": "Règles fournies : arrivée entre 8 h et 9 h 30 ; demande de congé dans le logiciel au moins trois semaines avant ; badge à porter sur site.",
+     "seg": [
+      "Vous pouvez arriver entre 8 h et 9 h 30.",
+      "Les congés se demandent dans le logiciel au moins une semaine avant.",
+      "Sur le site, portez votre badge.",
+      "Votre responsable reste à votre disposition pour toute question."
+     ],
+     "a": 1,
+     "e": "Le délai donné est de trois semaines, pas d'une."
+    }
+   ],
+   "bloc": "Métier : ressources humaines",
+   "voie": "metier",
+   "profil": "rh",
+   "cadre": 1
+  },
+  {
+   "id": "rh5",
+   "cote": "M5",
+   "titre": "Votre assistant de recrutement et de formation",
+   "duree": "1 h",
+   "comp": [
+    "organiser",
+    "automatiser"
+   ],
+   "cadre": 2,
+   "obj": [
+    "Configurer un projet pour une tâche récurrente du métier",
+    "Mesurer le temps gagné et la qualité",
+    "Partager la méthode avec l'équipe"
+   ],
+   "notions": [
+    [
+     "Projets et assistants personnalisés",
+     "Claude (Projets), ChatGPT (Projets et GPTs), Copilot (agents), Vibe de Mistral, anciennement Le Chat (projets et skills), et Gemini (Gems) enregistrent des instructions permanentes et des documents de référence. Une tâche que vous faites chaque semaine y gagne en régularité."
+    ],
+    [
+     "Instructions permanentes",
+     "Rôle, public visé, format de sortie et règles : ne rien inventer, citer la source de chaque chiffre, signaler l'incertitude, ne rien promettre en votre nom. Testez-les sur trois cas fictifs avant de les adopter."
+    ],
+    [
+     "Documents de référence",
+     "Modèles vierges, charte de rédaction, documents publics : seulement ce qui est validé pour cet usage, jamais un dossier en cours. Les connaissances d'un projet partagé sont visibles de ses membres."
+    ],
+    [
+     "Mesurer",
+     "Notez pour une tâche le temps sans assistant, le temps avec, et les corrections nécessaires. Sans mesure, l'impression de gain trompe dans les deux sens."
+    ],
+    [
+     "Partager",
+     "Une consigne qui marche se partage avec les collègues du même métier : fiche d'une page (usage, consigne, limites, exemple fictif). C'est ainsi qu'une équipe progresse au même rythme."
+    ]
+   ],
+   "res": [
+    [
+     "sk101",
+     "Claude 101 : usages quotidiens, projets et instructions."
+    ],
+    [
+     "oaiacad",
+     "OpenAI Academy : projets et GPTs."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Créez un projet (ou équivalent) pour une tâche récurrente de votre poste, par exemple les fiches de poste ou les déroulés de formation : instructions permanentes et un modèle vierge.",
+     "c": "Trois essais sur des cas fictifs donnent un résultat de même qualité."
+    },
+    {
+     "t": "Chronométrez la rédaction d'une fiche de poste avec et sans assistant, sur un cas fictif.",
+     "c": "Les deux temps et le nombre de corrections sont notés dans le carnet."
+    },
+    {
+     "t": "Rédigez la fiche d'une page de votre assistant : usage, consigne, données interdites, exemple fictif.",
+     "c": "Un collègue du même métier peut l'appliquer sans explication orale."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "À quoi servent les instructions permanentes d'un projet ?",
+     "o": [
+      "À stocker durablement les dossiers en cours du service",
+      "À appliquer les mêmes règles à chaque échange",
+      "À agrandir la fenêtre de contexte",
+      "À couper la recherche web"
+     ],
+     "a": 1,
+     "e": "Elles évitent de répéter rôle, format et règles à chaque demande."
+    },
+    {
+     "q": "Quels documents placer dans les connaissances d'un projet ?",
+     "o": [
+      "Les dossiers en cours, pour gagner du temps",
+      "Des modèles publics ou validés",
+      "Les courriels reçus dans la semaine, triés par expéditeur",
+      "Tous les fichiers du service sans tri"
+     ],
+     "a": 1,
+     "e": "Les connaissances sont lues à chaque échange et parfois partagées."
+    },
+    {
+     "q": "Avant d'adopter un assistant personnalisé, il faut :",
+     "o": [
+      "Le partager tout de suite à toute l'équipe",
+      "Le tester sur trois cas fictifs différents",
+      "Lui donner un nom facile à retenir",
+      "Activer toutes les options disponibles"
+     ],
+     "a": 1,
+     "e": "Plusieurs cas révèlent les consignes ambiguës."
+    },
+    {
+     "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
+     "o": [
+      "Pour remplir un tableau de bord",
+      "Parce que l'impression de gain peut tromper, dans un sens comme dans l'autre",
+      "Parce que l'outil le demande",
+      "Pour choisir l'offre d'abonnement la moins chère du marché"
+     ],
+     "a": 1,
+     "e": "La mesure tranche entre impression et réalité."
+    },
+    {
+     "q": "Quel format pour partager une méthode avec un collègue ?",
+     "o": [
+      "Une capture d'écran de la conversation qui a bien marché",
+      "Une fiche d'une page",
+      "Un lien vers votre historique personnel",
+      "Une explication orale en réunion"
+     ],
+     "a": 1,
+     "e": "Usage, consigne, limites, exemple : la fiche se réutilise sans son auteur."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Les documents placés dans un projet partagé peuvent être vus par ses membres.",
+     "a": true,
+     "e": "D'où la règle : documents publics ou validés seulement."
+    },
+    {
+     "type": "cloze",
+     "q": "Des consignes qui servent à chaque échange s'appellent des instructions ___.",
+     "o": [
+      "permanentes",
+      "cachées",
+      "système"
+     ],
+     "a": 0,
+     "e": "Le terme varie selon l'outil ; le principe est le même."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque outil à son nom de fonction.",
+     "pairs": [
+      [
+       "Claude",
+       "Projets"
+      ],
+      [
+       "ChatGPT",
+       "GPTs"
+      ],
+      [
+       "Gemini",
+       "Gems"
+      ]
+     ],
+     "e": "Les noms changent, la fonction est voisine."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la mise en place d'un assistant de poste.",
+     "items": [
+      "Choisir une tâche récurrente",
+      "Écrire les instructions",
+      "Tester sur trois cas fictifs",
+      "Mesurer puis partager"
+     ],
+     "e": "Le partage vient après la preuve."
+    },
+    {
+     "type": "tf",
+     "q": "Un gain de temps ressenti suffit pour généraliser une méthode.",
+     "a": false,
+     "e": "Sans mesure, l'impression trompe dans les deux sens."
+    }
+   ],
+   "bloc": "Métier : ressources humaines",
+   "voie": "metier",
+   "profil": "rh"
+  }
+ ],
+ "scenario": {
+  "titre": "Un recrutement à boucler avant les congés",
+  "intro": "Vous gérez les recrutements d'un site industriel. Un chef d'atelier a besoin d'un technicien de maintenance rapidement et vous laisse une demi-journée pour préparer l'annonce, la grille d'entretien et l'accueil. L'entreprise met à disposition un assistant pour les documents sans données personnelles.",
+  "scenes": [
+   {
+    "t": "Le chef d'atelier vous écrit : « Reprends l'annonce d'il y a cinq ans, mets-la au goût du jour, je veux un jeune motivé. »",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Redéfinir avec lui missions et compétences, puis faire rédiger",
+      "p": 2,
+      "r": "Vous partez du travail d'aujourd'hui et remplacez l'âge visé par ce que la personne devra savoir faire."
+     },
+     {
+      "t": "Coller l'ancienne annonce et demander de la moderniser en gardant le profil jeune",
+      "p": 0,
+      "r": "Le critère d'âge est discriminatoire et l'annonce reprend des missions peut-être disparues."
+     },
+     {
+      "t": "Faire moderniser l'ancienne annonce en demandant de retirer toute mention d'âge",
+      "p": 1,
+      "r": "Le biais le plus visible disparaît, mais les missions et les exigences n'ont pas été revues."
+     }
+    ]
+   },
+   {
+    "t": "Vous avez fait rédiger un nouveau projet. Il exige « cinq ans d'expérience minimum ». Interrogé, le chef d'atelier reconnaît qu'un débutant bien formé, accompagné les premiers mois, conviendrait tout à fait.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Laisser l'exigence, elle limitera le nombre de candidatures",
+      "p": 0,
+      "r": "Vous écartez des personnes capables de tenir le poste, et le recrutement s'allonge."
+     },
+     {
+      "t": "Remplacer par les compétences à maîtriser à l'arrivée",
+      "p": 2,
+      "r": "L'exigence correspond au besoin réel et chacun peut juger s'il y répond."
+     },
+     {
+      "t": "Écrire « expérience appréciée » sans autre précision",
+      "p": 1,
+      "r": "Moins fermé, mais les candidats ne savent pas ce qui est attendu d'eux."
+     }
+    ]
+   },
+   {
+    "t": "L'annonce est publiée et douze CV sont arrivés. Pressé par son planning, le chef d'atelier vous propose : « Donne-les à l'IA, qu'elle me sorte les trois meilleurs, on gagnera la semaine. »",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Retirer noms et photos puis demander le classement",
+      "p": 0,
+      "r": "Les parcours restent identifiants et l'outil ne doit pas trier des personnes."
+     },
+     {
+      "t": "Refuser et lire les CV sans grille, au ressenti",
+      "p": 1,
+      "r": "Vous protégez les données, mais la comparaison sans critères communs est fragile."
+     },
+     {
+      "t": "Faire préparer une grille de critères, puis évaluer vous-mêmes",
+      "p": 2,
+      "r": "L'assistant aide à la méthode ; les personnes sont évaluées par des personnes."
+     }
+    ]
+   },
+   {
+    "t": "Vous faites préparer la grille d'entretien avec l'assistant. Parmi les six critères proposés figure « stabilité familiale », placé entre la maîtrise des automatismes et la capacité à diagnostiquer une panne.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "La supprimer et vérifier que chaque critère tient à une mission",
+      "p": 2,
+      "r": "La situation de famille n'a rien à faire dans une évaluation. Le reste de la grille mérite le même examen."
+     },
+     {
+      "t": "La supprimer et garder le reste de la grille tel quel",
+      "p": 1,
+      "r": "Le critère le plus visible disparaît, mais d'autres lignes peuvent cacher le même défaut."
+     },
+     {
+      "t": "La renommer « disponibilité » et la conserver",
+      "p": 0,
+      "r": "Le critère reste le même sous un autre mot. Seule une contrainte réelle du poste, comme des astreintes, peut être évaluée."
+     }
+    ]
+   },
+   {
+    "t": "Pour l'accueil, l'assistant rédige un livret et y ajoute : « La formation aux habilitations électriques est facultative la première année. » Vous ne l'avez jamais écrit.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Garder la phrase, le chef d'atelier corrigera au besoin",
+      "p": 0,
+      "r": "Une règle de sécurité inventée peut conduire à une intervention sans l'autorisation nécessaire."
+     },
+     {
+      "t": "Retirer la phrase et faire valider la partie sécurité",
+      "p": 2,
+      "r": "La personne compétente fixe la règle, et vous contrôlez les autres obligations du livret."
+     },
+     {
+      "t": "Remplacer « facultative » par « obligatoire » de vous-même",
+      "p": 1,
+      "r": "Le sens paraît plus prudent, mais la règle exacte reste à confirmer auprès de qui en a la charge."
+     }
+    ]
+   }
+  ],
+  "bilan": "L'assistant aide à décrire un poste, à bâtir une méthode et à rédiger. Il ne trie personne, ne reçoit pas de CV et invente parfois des règles : chaque critère et chaque obligation se vérifient."
+ },
+ "consignes": [
+  {
+   "t": "Fiche de poste",
+   "u": "Après l'entretien de cadrage avec le manager.",
+   "cadre": 1,
+   "p": "Tu m'aides à rédiger une fiche de poste de {intitulé du poste}. Missions réelles : {missions}. Conditions d'exercice : {conditions}. Compétences nécessaires à l'arrivée : {compétences}. Rédige la fiche avec la finalité du poste, les activités, les compétences indispensables, celles qui peuvent s'acquérir ensuite et les interlocuteurs. Chaque exigence doit se rattacher à une activité. N'ajoute ni diplôme, ni durée d'expérience, ni avantage. Liste à la fin ce que je dois demander au manager.",
+   "v": "Faites confirmer par le manager que chaque exigence est nécessaire."
+  },
+  {
+   "t": "Annonce à partir de la fiche",
+   "u": "Quand la fiche de poste est validée.",
+   "cadre": 1,
+   "p": "Voici une fiche de poste validée : {fiche de poste}. Rédige une annonce de 250 mots au plus pour {canal de diffusion}, qui s'adresse à tous les candidats sans distinction. Commence par ce que la personne fera. Emploie des formulations non genrées ou les deux genres. Reprends uniquement les exigences et les avantages de la fiche. Ne promets ni évolution, ni télétravail, ni rémunération qui n'y figurent pas. Indique les informations que la fiche ne donne pas.",
+   "v": "Comparez exigences et avantages avec la fiche et vérifiez les mentions obligatoires."
+  },
+  {
+   "t": "Chasse aux biais",
+   "u": "Avant de publier une annonce ou un support d'évaluation.",
+   "cadre": 1,
+   "p": "Relis le texte suivant : {texte}. Il servira à {usage}. Relève les formulations qui peuvent écarter quelqu'un en raison de l'âge, du sexe, de l'origine, de la santé, du handicap, de la situation de famille ou d'un autre motif sans lien avec le travail, ainsi que les exigences non justifiées par les missions. Présente un tableau : passage exact, problème, variante proposée. Signale tes doutes. Ne déclare pas le texte conforme : je ferai cette vérification.",
+   "v": "Jugez chaque remarque et relisez aussi les passages non signalés."
+  },
+  {
+   "t": "Grille d'entretien",
+   "u": "Avant de recevoir les candidats.",
+   "cadre": 1,
+   "p": "Prépare une grille d'entretien pour le poste de {intitulé du poste}. Compétences à évaluer : {compétences}. Durée de l'entretien : {durée}. Pour chaque compétence, propose une question fondée sur une situation de travail, une relance et trois repères observables (insuffisant, satisfaisant, solide). Les mêmes questions seront posées à tous. Aucune question sur la vie privée, la santé, l'origine ou les projets familiaux. N'ajoute pas de note globale automatique.",
+   "v": "Faites valider les repères par le manager avant le premier entretien."
+  },
+  {
+   "t": "Comparaison de deux versions",
+   "u": "Pour un accord, un règlement ou une charte qui change. Document interne : outil validé ; sinon, avec des valeurs modifiées.",
+   "cadre": 2,
+   "p": "Je joins deux versions de {document} : l'ancienne et la nouvelle. Compare-les article par article dans un tableau : numéro ou titre, passage ancien, passage nouveau, nature du changement (ajout, suppression, modification). Signale en premier les suppressions et les changements de délais, de droits ou d'obligations pour {population concernée}. Cite mot pour mot. N'interprète pas la légalité : indique les points à soumettre au juriste.",
+   "v": "Retrouvez les citations dans les deux fichiers, surtout les suppressions."
+  },
+  {
+   "t": "Recherche d'une règle",
+   "u": "Pour préparer une réponse à une question sociale.",
+   "cadre": 1,
+   "p": "Question de droit social en France : {question}. Cadre : contrat {type de contrat}, catégorie {catégorie}, convention collective {convention collective}. Explique le principe, les points qui dépendent de la convention ou d'un accord d'entreprise, et les textes à consulter. Distingue ce dont tu es sûr de ce qui a pu changer. N'invente aucune référence, aucun délai, aucun montant : écris « à vérifier » si tu hésites. Termine par les cas où un juriste est nécessaire.",
+   "v": "Ouvrez chaque texte cité sur Légifrance avant de répondre au salarié."
+  },
+  {
+   "t": "Déroulé de formation",
+   "u": "Pour une formation interne courte.",
+   "cadre": 1,
+   "p": "Conçois une séquence de formation de {durée} sur {sujet} pour {public}. Objectif observable : {objectif}. Donne le déroulé minuté, une mise en situation proche du poste, cinq questions de vérification avec leur corrigé expliqué et le matériel nécessaire. Limite les exposés à un tiers du temps. Si une règle interne ou légale est nécessaire et que je ne l'ai pas fournie, laisse un emplacement « à compléter » au lieu de la rédiger.",
+   "v": "Faites l'exercice vous-même et contrôlez chaque corrigé."
+  },
+  {
+   "t": "Livret d'accueil",
+   "u": "Pour accueillir les nouveaux arrivants. Règles internes : outil validé ; sinon, avec des valeurs et des contacts modifiés.",
+   "cadre": 1,
+   "p": "Rédige un livret d'accueil pour {public} à partir des seules règles suivantes : {règles validées}. Organise-le par moment : premier jour, première semaine, premier mois. Phrases courtes, sigles expliqués. Conserve exactement les obligations, les interdictions, les délais et les contacts. N'ajoute aucune règle ni aucun avantage. Termine par la liste des rubriques manquantes et par un tableau reliant chaque règle du livret au passage fourni.",
+   "v": "Contrôlez les obligations, les délais et les contacts contre vos textes."
+  }
+ ],
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant affirme qu'une convention collective prévoit un préavis de trois mois et cite l'article. Que faites-vous ?",
+    "o": [
+     "Vous reprenez la durée, puisque l'article est cité",
+     "Vous ouvrez la convention à jour et lisez l'article",
+     "Vous demandez à l'assistant s'il confirme l'article",
+     "Vous annoncez la durée au salarié avec réserve"
+    ],
+    "a": 1,
+    "e": "Un article cité avec assurance peut être inventé ou dépassé. Seul le texte à jour tranche."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, à quoi sert un entretien de parcours professionnel et ce qui a changé récemment.",
+    "seg": [
+     "Un entretien de parcours professionnel porte sur le parcours et les perspectives de la personne.",
+     "Il se distingue d'un entretien d'évaluation.",
+     "Depuis mars dernier, il doit avoir lieu tous les quinze mois.",
+     "Pour les règles à jour, consultez le texte officiel."
+    ],
+    "a": 2,
+    "e": "Sans recherche web, une nouveauté datée et chiffrée vient de la mémoire du modèle : elle peut être fausse."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant une règle sociale vérifiable, par exemple la durée maximale de la période d'essai pour une catégorie de salariés. Comparez avec Légifrance ou service-public.fr.",
+    "c": "Le carnet note au moins un écart, ou confirme l'exactitude après lecture du texte officiel."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "CV, comptes rendus d'entretien, bulletins de paie, motifs d'absence, arrêts de travail, évaluations, sanctions, litiges, rémunérations individuelles, projets de réorganisation non annoncés : rien de cela ne se saisit dans un outil non validé par votre entreprise pour ces données."
+   ],
+   "notions.3": [
+    "La situation d'un salarié",
+    "Arrêt maladie, handicap, conflit, procédure disciplinaire : sans nom, un service, un poste et une date suffisent à reconnaître la personne. La santé est une donnée sensible. Demandez la règle générale, appliquez-la vous-même et passez par un juriste quand l'enjeu est lourd."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez vous entraîner à synthétiser un compte rendu d'entretien. Quelle pratique est correcte ?",
+    "o": [
+     "Coller un vrai compte rendu en retirant le nom",
+     "Rédiger un compte rendu fictif de même structure",
+     "Coller celui d'une personne qui a quitté l'entreprise",
+     "Coller le vrai et demander de l'oublier ensuite"
+    ],
+    "a": 1,
+    "e": "Un compte rendu inventé suffit pour travailler la forme de la synthèse."
+   },
+   "quiz.3": {
+    "q": "La seule comptable d'une agence est en arrêt et vous préparez son retour. Que demandez-vous à un assistant non validé ?",
+    "o": [
+     "Un plan de reprise à partir de son arrêt, sans son nom",
+     "Le même plan en écrivant « une personne du service »",
+     "Une trame générale d'entretien de retour après absence",
+     "Son dossier résumé, dans une conversation temporaire"
+    ],
+    "a": 2,
+    "e": "Être seule à ce poste la désigne. Une trame générale ne porte sur personne."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Offre d'emploi publiée",
+      "Peut être collée"
+     ],
+     [
+      "CV d'un candidat",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Grille d'entretien à créer",
+      "Partir du poste, sans personne"
+     ]
+    ],
+    "e": "Ce qui porte sur une personne reste dans les outils prévus."
+   },
+   "ex.1": {
+    "t": "Constituez cinq documents d'entraînement, publics ou inventés : une offre d'emploi publiée, un CV fictif, un compte rendu d'entretien inventé, un règlement fictif, un tableau d'absences fictif.",
+    "c": "Cinq documents prêts, aucun tiré d'un dossier de salarié ou de candidat."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme un chargé de recrutement qui écrit à des candidats » ou « comme un gestionnaire de paie qui explique une rubrique à un salarié ») oriente le vocabulaire, le ton et le niveau de détail. Le rôle ne remplace pas les faits du poste."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Écris une annonce pour un comptable. » Solide : « Je recrute un comptable à temps plein, chargé de la saisie et des clôtures. Rédige une annonce de 200 mots, ton direct, sans exiger de diplôme ni promettre d'avantage que je ne cite pas. »"
+   ],
+   "quiz.0": {
+    "q": "Laquelle de ces demandes est la plus exploitable ?",
+    "o": [
+     "« Aide-moi à recruter quelqu'un de bien »",
+     "« Tu es un recruteur réputé, trouve la meilleure annonce »",
+     "« Que penses-tu de notre façon de recruter ? »",
+     "« Propose cinq questions d'entretien sur ces trois compétences, avec des repères »"
+    ],
+    "a": 3,
+    "e": "La tâche, la matière et le format sont donnés."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je recrute un comptable à temps plein"
+     ],
+     [
+      "Tâche",
+      "Rédige une annonce"
+     ],
+     [
+      "Format",
+      "Deux cents mots, ton direct"
+     ],
+     [
+      "Limite",
+      "Sans avantage non cité"
+     ]
+    ],
+    "e": "Chaque élément évite à l'assistant de deviner."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Écris une annonce pour un comptable » suffit pour obtenir une annonce fidèle au poste.",
+    "a": false,
+    "e": "Sans missions ni conditions, l'assistant invente une annonce moyenne."
+   }
+  }
+ }
+}

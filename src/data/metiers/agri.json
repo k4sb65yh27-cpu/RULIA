@@ -1,0 +1,1264 @@
+{
+ "steps": [
+  {
+   "id": "agri1",
+   "cote": "M1",
+   "titre": "Courriers, vente directe et messages",
+   "duree": "40 min",
+   "comp": [
+    "produire",
+    "formuler"
+   ],
+   "obj": [
+    "Rédiger un courrier à une administration à partir de faits datés",
+    "Écrire des messages de vente directe justes et lisibles",
+    "Protéger les données des clients et de l'exploitation"
+   ],
+   "notions": [
+    [
+     "Les faits d'abord",
+     "Pour un courrier à une administration, une coopérative ou un propriétaire, donnez les faits datés, ce que vous demandez, les pièces jointes et la référence du dossier, remplacée par un repère. Demandez un objet clair, une demande dès les premières lignes et un ton ferme et courtois."
+    ],
+    [
+     "Vente directe",
+     "Donnez la liste du jour, les prix, les quantités, le lieu et l'heure de retrait : « Rédige le message du panier de la semaine à partir de cette liste seulement, en huit lignes, sans ajouter de qualité ni de label. » Relisez chaque prix, car le client commande sur ce qu'il lit."
+    ],
+    [
+     "Mentions et allégations",
+     "« Bio », « sans traitement », « élevé en plein air », une appellation ou un label ont des conditions précises. L'assistant les ajoute pour faire joli. N'écrivez que ce que votre certification ou vos documents permettent de dire, et vérifiez dans le cahier des charges en cas de doute."
+    ],
+    [
+     "Clients et voisins",
+     "Noms, adresses de livraison, téléphones et habitudes d'achat sont des données personnelles. Gardez-les hors d'un outil non validé, et envoyez un message collectif en copie cachée ou par un outil d'envoi prévu pour cela, avec la possibilité de se désinscrire."
+    ],
+    [
+     "Relire avant d'envoyer",
+     "Contrôlez les dates, les surfaces, les montants, le nom de la parcelle et tout engagement. L'assistant peut écrire « la totalité des travaux est terminée » parce que la phrase sonne bien. Un courrier à une administration reste dans un dossier et pourra être relu lors d'un contrôle."
+    ]
+   ],
+   "res": [
+    [
+     "cnilpme",
+     "Les réflexes à avoir avant de confier des informations à un assistant dans une petite structure."
+    ],
+    [
+     "msgenfr",
+     "Cours d'IA générative en français, dont la rédaction avec un assistant."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Rédigez une demande de délai fictive à une administration à partir de quatre faits datés.",
+     "c": "La demande figure dans les premières lignes et aucun fait n'a été ajouté."
+    },
+    {
+     "t": "Faites écrire le message hebdomadaire d'un panier fictif à partir d'une liste avec prix.",
+     "c": "Les prix sont identiques à la liste et aucune mention non prouvée n'apparaît."
+    },
+    {
+     "t": "Facultatif : demandez une version pour une affiche au marché.",
+     "c": "Elle se lit en quelques secondes et garde les mêmes informations.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que donner pour un courrier à une administration ?",
+     "o": [
+      "Le seul sujet, il connaît la procédure",
+      "Les faits datés, la demande, les pièces et un repère de dossier",
+      "Le dossier complet de l'exploitation, comptes compris",
+      "Un modèle trouvé en ligne, à adapter"
+     ],
+     "a": 1,
+     "e": "Des faits datés et une demande claire suffisent à un premier jet solide."
+    },
+    {
+     "q": "Le message de vente ajoute « cultivé sans aucun traitement ». Que faire ?",
+     "o": [
+      "Garder, c'est ce que les clients attendent",
+      "Remplacer par « 100 % naturel »",
+      "La retirer, faute de preuve",
+      "Mettre la phrase au conditionnel"
+     ],
+     "a": 2,
+     "e": "Une allégation engage le vendeur, même écrite par un assistant."
+    },
+    {
+     "q": "Comment écrire à quarante clients du panier ?",
+     "o": [
+      "Envoi en copie cachée ou par un outil prévu",
+      "Tous les destinataires en clair pour créer du lien",
+      "Coller leurs adresses dans l'assistant pour qu'il les trie",
+      "Un message à chacun avec sa commande dictée à l'assistant"
+     ],
+     "a": 0,
+     "e": "Les adresses des uns ne doivent pas être montrées aux autres."
+    },
+    {
+     "q": "Que vérifier en priorité sur le message du panier ?",
+     "o": [
+      "La longueur des phrases du message",
+      "La formule de politesse de la fin",
+      "La variété du vocabulaire employé",
+      "Les prix, les quantités, le jour et le lieu de retrait"
+     ],
+     "a": 3,
+     "e": "Ce sont les informations sur lesquelles le client agit."
+    },
+    {
+     "q": "Une liste de clients avec leurs commandes : que faites-vous avec un assistant non validé ?",
+     "o": [
+      "Vous la collez, ce ne sont que des légumes",
+      "Vous ne la collez pas : ces personnes sont nommées",
+      "Vous la collez après avoir retiré tous les prix et les totaux",
+      "Vous la collez dans une conversation temporaire"
+     ],
+     "a": 1,
+     "e": "Le mode temporaire ne change pas la nature des données transmises."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "L'assistant peut ajouter de lui-même une mention de qualité qu'il faudra vérifier.",
+     "a": true,
+     "e": "Interdisez-le dans la consigne, puis contrôlez quand même."
+    },
+    {
+     "type": "cloze",
+     "q": "Pour un envoi collectif, les adresses des clients se mettent en copie ___.",
+     "o": [
+      "cachée",
+      "visible",
+      "certifiée"
+     ],
+     "a": 0,
+     "e": "Chacun reçoit le message sans voir les autres."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre l'annonce du panier hebdomadaire.",
+     "items": [
+      "Noter les produits et les prix",
+      "Demander le message",
+      "Contrôler prix et mentions",
+      "Envoyer aux inscrits"
+     ],
+     "e": "On contrôle avant d'envoyer, pas après la première réclamation."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque demande à son effet.",
+     "pairs": [
+      [
+       "« Huit lignes au plus »",
+       "Lisible sur téléphone"
+      ],
+      [
+       "« Cette liste seulement »",
+       "Pas de produit inventé"
+      ],
+      [
+       "« Sans label ajouté »",
+       "Pas d'allégation douteuse"
+      ]
+     ],
+     "e": "Chaque limite répond à un défaut courant."
+    },
+    {
+     "type": "tf",
+     "q": "Un courrier à une administration peut annoncer des travaux terminés si cela arrange la phrase.",
+     "a": false,
+     "e": "Il n'annonce que ce qui est fait et vérifiable."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à corriger avant l'envoi.",
+     "ctx": "Panier de la semaine : carottes, poireaux et six œufs, 18 €, retrait vendredi de 17 h à 19 h à la ferme.",
+     "seg": [
+      "Votre panier vous attend samedi à la ferme.",
+      "Dedans : des carottes, des poireaux et six œufs.",
+      "Il est à 18 €.",
+      "Venez le chercher entre 17 h et 19 h."
+     ],
+     "a": 0,
+     "e": "Le retrait a lieu vendredi. Un jour faux fait venir les clients pour rien et laisse les paniers sur place."
+    }
+   ],
+   "bloc": "Métier : agri et environnement",
+   "voie": "metier",
+   "profil": "agri",
+   "cadre": 1
+  },
+  {
+   "id": "agri2",
+   "cote": "M2",
+   "titre": "Règlements d'aide, cahiers des charges et relevés",
+   "duree": "50 min",
+   "comp": [
+    "produire",
+    "verifier"
+   ],
+   "obj": [
+    "Extraire d'un règlement les conditions, les dates et les pièces",
+    "Confronter son projet à un cahier des charges",
+    "Contrôler les totaux et les unités d'un relevé"
+   ],
+   "notions": [
+    [
+     "Lire un règlement d'aide",
+     "Joignez le texte officiel de l'année concernée et demandez : « Liste les conditions d'éligibilité, les dates limites, les pièces à fournir, les dépenses exclues et les engagements après versement, avec la page et la phrase. » Les points marqués « non trouvé » sont à poser au service instructeur."
+    ],
+    [
+     "Se situer sans conclure",
+     "Donnez ensuite les caractéristiques de votre projet, sans identifiants, et demandez un tableau : condition, passage, ce que vous avez indiqué, à vérifier. L'assistant peut signaler un écart. Il ne dit pas que vous êtes éligible : seul l'organisme instructeur décide, sur dossier complet."
+    ],
+    [
+     "La bonne version",
+     "Les aides et les cahiers des charges changent d'une campagne à l'autre. Vérifiez l'année, la version et la zone avant de joindre. Une réponse tirée de la mémoire de l'assistant peut décrire un dispositif fermé ou d'une autre région, avec le même aplomb."
+    ],
+    [
+     "Relevés et tableaux",
+     "Pour un relevé de livraison, d'analyse ou de chantier forestier, dans un outil validé pour ces données ou avec des valeurs modifiées, faites recopier les lignes avec leurs unités et détailler les totaux. Trois livraisons de 8,2 t, 7,9 t et 8,4 t font 24,5 t. Recalculez au tableur et comparez à vos bons."
+    ],
+    [
+     "Ce qu'on peut joindre",
+     "Un règlement publié se partage sans difficulté. Un relevé, une analyse ou un dossier d'aide contient votre nom, des références d'exploitation, des montants ou des parcelles localisables. Masquez ces éléments dans une copie, ou travaillez dans un outil autorisé pour ces données."
+    ]
+   ],
+   "res": [
+    [
+     "gemsrc",
+     "Comment contrôler les sources d'une réponse, exemple avec Gemini."
+    ],
+    [
+     "legi",
+     "Les textes de droit français en vigueur, pour vérifier un renvoi d'un règlement."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Sur un règlement d'aide fictif de trois pages, faites extraire conditions, dates et pièces avec la page.",
+     "c": "Chaque ligne a été retrouvée ; une rubrique absente est marquée non trouvée."
+    },
+    {
+     "t": "Comparez un projet fictif à ce règlement dans un tableau sans verdict d'éligibilité.",
+     "c": "Chaque écart renvoie à un passage et les points à confirmer sont listés."
+    },
+    {
+     "t": "Facultatif : faites totaliser un relevé fictif de cinq livraisons.",
+     "c": "Le total du tableur concorde et les unités sont les mêmes partout.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Quel document joindre pour connaître les conditions d'une aide ?",
+     "o": [
+      "Le texte officiel de la campagne concernée",
+      "Un article de presse de l'an dernier",
+      "La réponse de l'assistant sur la même aide",
+      "La notice d'un dispositif voisin"
+     ],
+     "a": 0,
+     "e": "Seul le texte de l'année et de la zone concernées fait foi."
+    },
+    {
+     "q": "Que demander pour comparer votre projet au règlement ?",
+     "o": [
+      "« Suis-je éligible ? Réponds par oui ou non »",
+      "« Combien vais-je toucher cette année ? »",
+      "« Tableau : condition, passage qui la fixe, point à vérifier »",
+      "« Rédige directement la demande d'aide complète »"
+     ],
+     "a": 2,
+     "e": "Le tableau montre les points à confirmer sans décider à la place de l'instructeur."
+    },
+    {
+     "q": "L'assistant annonce une date limite sans avoir de document. Que faire ?",
+     "o": [
+      "La noter tout de suite dans l'agenda",
+      "La chercher dans le texte officiel de la campagne",
+      "La garder avec une semaine de marge",
+      "Lui demander s'il est certain"
+     ],
+     "a": 1,
+     "e": "Une date de mémoire peut être celle d'une campagne passée."
+    },
+    {
+     "q": "Comment contrôler un total de livraisons ?",
+     "o": [
+      "Demander à l'assistant de recompter",
+      "Juger l'ordre de grandeur à vue d'œil",
+      "Comparer avec la réponse d'un autre outil",
+      "Le refaire à partir des bons"
+     ],
+     "a": 3,
+     "e": "Les bons sont la référence, le tableur fait le calcul."
+    },
+    {
+     "q": "Vous voulez faire trier un relevé de livraisons dans un outil grand public. Que faites-vous ?",
+     "o": [
+      "Vous le joignez tel quel, ce sont des tonnages",
+      "Vous préparez un relevé inventé, avec les mêmes colonnes",
+      "Vous le photographiez plutôt que de le joindre",
+      "Vous le joignez en retirant le nom et la date"
+     ],
+     "a": 1,
+     "e": "Masquer le nom ne suffit pas : tonnages, dates et parcelles désignent encore l'exploitation. Une photo contient les mêmes informations que le fichier."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un assistant peut signaler qu'une condition du règlement ne semble pas remplie.",
+     "a": true,
+     "e": "C'est un signal à vérifier auprès de l'organisme, pas un verdict."
+    },
+    {
+     "type": "cloze",
+     "q": "Une information absente du règlement doit être marquée « non ___ » et non devinée.",
+     "o": [
+      "trouvé",
+      "important",
+      "traduit"
+     ],
+     "a": 0,
+     "e": "Elle devient une question à poser au service instructeur."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre l'étude d'une aide.",
+     "items": [
+      "Récupérer le texte de la campagne",
+      "Faire extraire conditions et dates",
+      "Comparer avec son projet",
+      "Confirmer auprès de l'instructeur"
+     ],
+     "e": "On confirme une fois les écarts identifiés."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque rubrique à son usage.",
+     "pairs": [
+      [
+       "Conditions",
+       "Savoir si le projet peut entrer"
+      ],
+      [
+       "Date limite",
+       "Planifier le dépôt"
+      ],
+      [
+       "Pièces",
+       "Constituer le dossier"
+      ],
+      [
+       "Engagements",
+       "Mesurer les obligations ensuite"
+      ]
+     ],
+     "e": "Les engagements se lisent avant de déposer, pas après."
+    },
+    {
+     "type": "tf",
+     "q": "Un règlement de l'an dernier suffit puisque les aides changent peu.",
+     "a": false,
+     "e": "Plafonds, dates et conditions peuvent changer d'une campagne à l'autre."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la phrase à retirer de la synthèse.",
+     "ctx": "Règlement fictif : dépôt avant le 30 avril, devis joint, matériel neuf seulement. Votre projet : achat d'un semoir neuf, devis obtenu.",
+     "seg": [
+      "Le dépôt doit avoir lieu avant le 30 avril.",
+      "Un devis est à joindre au dossier.",
+      "Seul le matériel neuf est retenu.",
+      "Votre dossier est donc accepté d'avance."
+     ],
+     "a": 3,
+     "e": "Remplir les conditions lues ne vaut pas accord : l'organisme instruit le dossier et décide."
+    }
+   ],
+   "bloc": "Métier : agri et environnement",
+   "voie": "metier",
+   "profil": "agri",
+   "cadre": 2
+  },
+  {
+   "id": "agri3",
+   "cote": "M3",
+   "titre": "Chercher une information technique et la vérifier",
+   "duree": "45 min",
+   "comp": [
+    "verifier",
+    "dialoguer"
+   ],
+   "obj": [
+    "Orienter une recherche technique sans demander de décision",
+    "Vérifier produits et doses sur l'étiquette et auprès d'un conseil agréé",
+    "Remonter à la source d'un chiffre ou d'une règle"
+   ],
+   "notions": [
+    [
+     "Préparer la question",
+     "Décrivez la culture, le stade, le sol, la saison, la région et ce que vous observez, puis demandez : « Quelles hypothèses envisager, quels signes les distinguent, quelles questions poser à mon conseiller ? Ne propose ni produit ni dose. » Vous arrivez mieux préparé au rendez-vous."
+    ],
+    [
+     "Produits et doses",
+     "L'étiquette, le catalogue E-Phy et votre conseiller servent de référence pour l'usage, la dose et le délai avant récolte. Pour les distances, vérifiez aussi la réglementation applicable à votre parcelle. L'autorisation d'un produit peut changer : une réponse d'assistant sur ces points ne s'applique jamais telle quelle."
+    ],
+    [
+     "Photos et diagnostic",
+     "Une photo de feuille ou d'écorce peut évoquer plusieurs causes : maladie, carence, ravageur, sécheresse, brûlure. L'assistant donne une piste, parfois fausse. Faites confirmer par une observation au champ, un technicien ou une analyse avant d'intervenir."
+    ],
+    [
+     "Sources publiques",
+     "Activez la recherche web et exigez un lien par affirmation. Préférez les organismes publics, les instituts techniques et les chambres d'agriculture. Ouvrez la page, regardez sa date, la région et la culture concernées. Un site marchand n'est pas une référence."
+    ],
+    [
+     "Animaux et personnes",
+     "Un symptôme sur un troupeau se traite avec le vétérinaire ; une exposition à un produit, avec les secours ou le centre antipoison. L'assistant ne remplace ni l'un ni l'autre et la recherche en ligne ne doit pas retarder l'appel."
+    ]
+   ],
+   "res": [
+    [
+     "mslearn",
+     "Module pour affiner une demande au fil de l'échange."
+    ],
+    [
+     "misprompt",
+     "Rédiger une consigne avec des limites claires, en anglais."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Décrivez un symptôme fictif sur une culture et demandez les hypothèses et les questions à poser au conseiller, sans produit ni dose.",
+     "c": "La réponse propose au moins trois pistes et un moyen de les distinguer."
+    },
+    {
+     "t": "Demandez une information technique générale avec recherche web, puis ouvrez chaque lien.",
+     "c": "Vous avez noté la date, la région et l'éditeur de chaque page."
+    },
+    {
+     "t": "Facultatif : comparez une étiquette fictive avec la réponse de l'assistant sur la même question.",
+     "c": "Seule l'étiquette est retenue et les écarts sont notés.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Où prendre la dose d'un produit de traitement ?",
+     "o": [
+      "Dans la réponse de l'assistant si elle cite une unité",
+      "Sur l'étiquette, avec un conseil agréé",
+      "Chez un voisin qui a la même culture",
+      "Sur le premier site qui l'affiche"
+     ],
+     "a": 1,
+     "e": "La dose dépend de l'usage autorisé, qui peut changer."
+    },
+    {
+     "q": "L'assistant reconnaît une maladie sur votre photo. Quelle suite ?",
+     "o": [
+      "Traiter avant que cela s'étende",
+      "Demander le nom d'un produit adapté",
+      "La traiter en piste à confirmer",
+      "Envoyer une deuxième photo et conclure"
+     ],
+     "a": 2,
+     "e": "Plusieurs causes donnent des symptômes proches."
+    },
+    {
+     "q": "Quelle demande prépare le mieux la visite du technicien ?",
+     "o": [
+      "« Quelles hypothèses, et quoi observer ? »",
+      "« Quel produit acheter demain matin ? »",
+      "« Quelle dose pour mon champ de blé ? »",
+      "« Confirme que c'est bien une carence en azote »"
+     ],
+     "a": 0,
+     "e": "Des observations organisées font gagner du temps au conseiller."
+    },
+    {
+     "q": "Que regarder sur la page d'une source ?",
+     "o": [
+      "Le nombre d'illustrations",
+      "La longueur de l'article",
+      "L'éditeur, la date, la région et la culture",
+      "Le nom de votre culture dans le titre"
+     ],
+     "a": 2,
+     "e": "Une bonne information pour un autre contexte peut vous induire en erreur."
+    },
+    {
+     "q": "Plusieurs bêtes sont apathiques ce matin. Premier geste ?",
+     "o": [
+      "Demander à l'assistant le traitement",
+      "Appeler le vétérinaire",
+      "Chercher sur le web des cas semblables",
+      "Attendre le soir pour voir"
+     ],
+     "a": 1,
+     "e": "L'urgence sanitaire passe avant toute recherche."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un assistant connaît à coup sûr la liste des produits autorisés aujourd'hui.",
+     "a": false,
+     "e": "Les autorisations évoluent. Vérifiez sur la source officielle et l'étiquette."
+    },
+    {
+     "type": "cloze",
+     "q": "Une dose de produit se vérifie sur l'___ et auprès d'un conseil agréé.",
+     "o": [
+      "étiquette",
+      "emballage publicitaire",
+      "historique de conversation"
+     ],
+     "a": 0,
+     "e": "L'étiquette porte les conditions d'emploi du produit."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la recherche d'une cause.",
+     "items": [
+      "Décrire ce qu'on observe",
+      "Faire lister les hypothèses",
+      "Vérifier sur le terrain",
+      "Décider avec le conseiller"
+     ],
+     "e": "On observe avant de conclure."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque situation au bon interlocuteur.",
+     "pairs": [
+      [
+       "Troupeau malade",
+       "Vétérinaire"
+      ],
+      [
+       "Dose d'un traitement",
+       "Étiquette et conseiller agréé"
+      ],
+      [
+       "Éclaboussure de produit",
+       "Secours ou centre antipoison"
+      ],
+      [
+       "Condition d'une aide",
+       "Service instructeur"
+      ]
+     ],
+     "e": "L'assistant ne remplace aucun d'eux."
+    },
+    {
+     "type": "tf",
+     "q": "Exiger un lien par affirmation permet de contrôler la réponse.",
+     "a": true,
+     "e": "Encore faut-il ouvrir le lien et lire ce qu'il dit."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à ne pas appliquer.",
+     "ctx": "Vous avez décrit des taches jaunes sur des feuilles de blé et demandé des pistes, sans photo ni analyse.",
+     "seg": [
+      "Les taches peuvent venir d'une maladie ou d'une carence.",
+      "Observez leur répartition dans la parcelle.",
+      "Traitez dès demain avec 1 litre par hectare d'un fongicide.",
+      "Demandez l'avis de votre conseiller."
+     ],
+     "a": 2,
+     "e": "Cause non établie, dose sans source : aucune intervention ne se décide ainsi."
+    }
+   ],
+   "bloc": "Métier : agri et environnement",
+   "voie": "metier",
+   "profil": "agri",
+   "cadre": 1
+  },
+  {
+   "id": "agri4",
+   "cote": "M4",
+   "titre": "Dossiers, plans de travail et supports de visite",
+   "duree": "50 min",
+   "comp": [
+    "produire",
+    "organiser"
+   ],
+   "obj": [
+    "Monter le plan d'un dossier à partir de ses éléments réels",
+    "Bâtir un plan de travail avec ses dépendances",
+    "Préparer un support de visite adapté au public"
+   ],
+   "notions": [
+    [
+     "Plan du dossier",
+     "Donnez les rubriques demandées par le destinataire et vos éléments, puis demandez un plan qui les suit : « Pour chaque rubrique, dis ce que j'ai déjà, ce qui manque et la pièce à fournir. » Faites rédiger ensuite partie par partie. Les trous restent visibles avec la mention [à compléter]."
+    ],
+    [
+     "Chiffres du dossier",
+     "Surfaces, rendements, coûts et plan de financement viennent de vos documents ; hors outil validé pour ces données, saisissez des valeurs modifiées. Demandez la formule de chaque total. Une surface à pailler de 40 m² sur 7 cm demande 2,8 m³ : 40 multiplié par 0,07. Recalculez, car l'erreur d'unité est fréquente."
+    ],
+    [
+     "Plan de travail",
+     "Listez les tâches, leur durée, le matériel, les personnes par fonction et ce qui doit précéder. L'assistant propose un calendrier et repère les conflits. Il ne connaît ni la portance de vos sols, ni la météo, ni les périodes réglementées : ajoutez-les et vérifiez-les."
+    ],
+    [
+     "Support de visite",
+     "Pour une visite à la ferme, sur un chantier ou en forêt, précisez le public, la durée, le parcours et les consignes de sécurité du site. Demandez des arrêts courts, un message par arrêt et une question à poser aux visiteurs. Le guide tient sur une feuille."
+    ],
+    [
+     "Ne rien promettre",
+     "Dans un dossier environnemental ou une présentation, l'assistant ajoute volontiers des bénéfices : « restaure la biodiversité », « neutre en carbone ». Sans mesure ni méthode, retirez-les. Dites ce qui est prévu, ce qui sera suivi et comment."
+    ]
+   ],
+   "res": [
+    [
+     "msprompt",
+     "Formuler une demande de rédaction avec objectif, contexte et attentes."
+    ],
+    [
+     "cnilpme",
+     "Les précautions sur les données avant d'utiliser un assistant dans une petite structure."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Pour un projet fictif de plantation de haie, faites produire le plan d'un dossier avec ce qui manque.",
+     "c": "Chaque rubrique est marquée disponible ou à compléter."
+    },
+    {
+     "t": "Bâtissez un plan de travail de deux semaines à partir de huit tâches fictives et de leurs dépendances.",
+     "c": "Aucune tâche ne précède celle dont elle dépend."
+    },
+    {
+     "t": "Facultatif : préparez une visite de ferme de quarante minutes pour des familles.",
+     "c": "Le parcours tient sur une page et rappelle les consignes de sécurité.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Par quoi commencer un dossier de projet ?",
+     "o": [
+      "Faire rédiger tout le texte d'un coup",
+      "Un plan calé sur les rubriques demandées",
+      "Une introduction sur l'agriculture en général",
+      "Le titre et la mise en page"
+     ],
+     "a": 1,
+     "e": "Le plan montre tout de suite ce qui manque."
+    },
+    {
+     "q": "La proposition reprend la surface d'une parcelle venue d'un ancien dossier. Que faire ?",
+     "o": [
+      "La garder, l'écart passera inaperçu",
+      "Faire la moyenne des deux surfaces",
+      "Reprendre celle de vos documents",
+      "La retirer du dossier"
+     ],
+     "a": 2,
+     "e": "L'assistant a mélangé deux dossiers : surfaces et montants se reprennent dans les documents du projet en cours."
+    },
+    {
+     "q": "Que donner pour un plan de travail réaliste ?",
+     "o": [
+      "Tâches, durées, dépendances et contraintes",
+      "La liste des tâches, sans plus de détail",
+      "Le calendrier d'une autre exploitation",
+      "Seulement la date à laquelle tout doit être fini"
+     ],
+     "a": 0,
+     "e": "Sans dépendances ni contraintes, le calendrier est théorique."
+    },
+    {
+     "q": "Le volume de paillage proposé est de 28 m³ pour 40 m² sur 7 cm. Que faire ?",
+     "o": [
+      "Commander, avec un peu de réserve",
+      "Demander confirmation à l'assistant",
+      "Arrondir à 30 m³",
+      "Recalculer : on attend 2,8 m³"
+     ],
+     "a": 3,
+     "e": "40 multiplié par 0,07 donne 2,8 : la réponse est dix fois trop grande."
+    },
+    {
+     "q": "Que préciser pour un support de visite ?",
+     "o": [
+      "La date de création de l'exploitation",
+      "Public, durée, parcours et sécurité",
+      "Le nom et l'âge des visiteurs attendus",
+      "Le plus grand nombre possible de messages"
+     ],
+     "a": 1,
+     "e": "Le public et le lieu décident du contenu."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Laisser visibles les mentions [à compléter] aide à finir un dossier.",
+     "a": true,
+     "e": "Elles forment la liste des pièces et informations à réunir."
+    },
+    {
+     "type": "cloze",
+     "q": "Une surface de 25 m² paillée sur 0,08 m demande ___ de paillage.",
+     "o": [
+      "2 m³",
+      "20 m³",
+      "0,2 m³"
+     ],
+     "a": 0,
+     "e": "25 multiplié par 0,08 donne 2 mètres cubes."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre le montage d'un dossier.",
+     "items": [
+      "Relever les rubriques demandées",
+      "Faire bâtir le plan",
+      "Rédiger partie par partie",
+      "Vérifier chiffres et pièces"
+     ],
+     "e": "La vérification ferme le dossier avant l'envoi."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque élément du support à son rôle.",
+     "pairs": [
+      [
+       "Parcours",
+       "Ordre des arrêts"
+      ],
+      [
+       "Message par arrêt",
+       "Ce qu'on retient"
+      ],
+      [
+       "Consignes de sécurité",
+       "Éviter l'accident"
+      ],
+      [
+       "Question aux visiteurs",
+       "Lancer l'échange"
+      ]
+     ],
+     "e": "Un bon support se lit en marchant."
+    },
+    {
+     "type": "tf",
+     "q": "L'assistant sait si vos sols porteront un engin la semaine prochaine.",
+     "a": false,
+     "e": "Il ne voit ni la parcelle ni la météo réelle : la décision se prend sur place."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à corriger dans le plan de travail.",
+     "ctx": "Vous avez indiqué : préparation du sol lundi, plantation après la préparation, paillage après la plantation, livraison des plants mercredi.",
+     "seg": [
+      "Lundi : préparation du sol.",
+      "Mardi : plantation de la haie.",
+      "Mercredi : livraison des plants.",
+      "Jeudi : pose du paillage."
+     ],
+     "a": 1,
+     "e": "La plantation est prévue mardi alors que les plants n'arrivent que mercredi."
+    }
+   ],
+   "bloc": "Métier : agri et environnement",
+   "voie": "metier",
+   "profil": "agri",
+   "cadre": 1
+  },
+  {
+   "id": "agri5",
+   "cote": "M5",
+   "titre": "Votre assistant de ferme ou de terrain",
+   "duree": "1 h",
+   "comp": [
+    "organiser",
+    "automatiser"
+   ],
+   "cadre": 2,
+   "obj": [
+    "Configurer un projet pour une tâche récurrente du métier",
+    "Mesurer le temps gagné et la qualité",
+    "Partager la méthode avec l'équipe"
+   ],
+   "notions": [
+    [
+     "Projets et assistants personnalisés",
+     "Claude (Projets), ChatGPT (Projets et GPTs), Copilot (agents), Vibe de Mistral, anciennement Le Chat (projets et skills), et Gemini (Gems) enregistrent des instructions permanentes et des documents de référence. Une tâche que vous faites chaque semaine y gagne en régularité."
+    ],
+    [
+     "Instructions permanentes",
+     "Rôle, public visé, format de sortie et règles : ne rien inventer, citer la source de chaque chiffre, signaler l'incertitude, ne rien promettre en votre nom. Testez-les sur trois cas fictifs avant de les adopter."
+    ],
+    [
+     "Documents de référence",
+     "Modèles vierges, charte de rédaction, documents publics : seulement ce qui est validé pour cet usage, jamais un dossier en cours. Les connaissances d'un projet partagé sont visibles de ses membres."
+    ],
+    [
+     "Mesurer",
+     "Notez pour une tâche le temps sans assistant, le temps avec, et les corrections nécessaires. Sans mesure, l'impression de gain trompe dans les deux sens."
+    ],
+    [
+     "Partager",
+     "Une consigne qui marche se partage avec les collègues du même métier : fiche d'une page (usage, consigne, limites, exemple fictif). C'est ainsi qu'une équipe progresse au même rythme."
+    ]
+   ],
+   "res": [
+    [
+     "sk101",
+     "Claude 101 : usages quotidiens, projets et instructions."
+    ],
+    [
+     "oaiacad",
+     "OpenAI Academy : projets et GPTs."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Créez un projet (ou équivalent) pour une tâche récurrente de votre poste, par exemple les messages de vente directe ou les courriers à une administration : instructions permanentes et un modèle vierge.",
+     "c": "Trois essais sur des cas fictifs donnent un résultat de même qualité."
+    },
+    {
+     "t": "Chronométrez la rédaction d'un courrier avec et sans assistant, sur un cas fictif.",
+     "c": "Les deux temps et le nombre de corrections sont notés dans le carnet."
+    },
+    {
+     "t": "Rédigez la fiche d'une page de la consigne qui prépare votre message hebdomadaire.",
+     "c": "Un collègue du même métier peut l'appliquer sans explication orale."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "À quoi servent les instructions permanentes d'un projet ?",
+     "o": [
+      "À stocker durablement les dossiers en cours du service",
+      "À appliquer les mêmes règles à chaque échange",
+      "À agrandir la fenêtre de contexte",
+      "À couper la recherche web"
+     ],
+     "a": 1,
+     "e": "Elles évitent de répéter rôle, format et règles à chaque demande."
+    },
+    {
+     "q": "Quels documents placer dans les connaissances d'un projet ?",
+     "o": [
+      "Les dossiers en cours, pour gagner du temps",
+      "Des modèles publics ou validés",
+      "Les courriels reçus dans la semaine, triés par expéditeur",
+      "Tous les fichiers du service sans tri"
+     ],
+     "a": 1,
+     "e": "Les connaissances sont lues à chaque échange et parfois partagées."
+    },
+    {
+     "q": "Avant d'adopter un assistant personnalisé, il faut :",
+     "o": [
+      "Le partager tout de suite à toute l'équipe",
+      "Le tester sur trois cas fictifs différents",
+      "Lui donner un nom facile à retenir",
+      "Activer toutes les options disponibles"
+     ],
+     "a": 1,
+     "e": "Plusieurs cas révèlent les consignes ambiguës."
+    },
+    {
+     "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
+     "o": [
+      "Pour remplir un tableau de bord",
+      "Parce que l'impression de gain peut tromper, dans un sens comme dans l'autre",
+      "Parce que l'outil le demande",
+      "Pour choisir l'offre d'abonnement la moins chère du marché"
+     ],
+     "a": 1,
+     "e": "La mesure tranche entre impression et réalité."
+    },
+    {
+     "q": "Quel format pour partager une méthode avec un collègue ?",
+     "o": [
+      "Une capture d'écran de la conversation qui a bien marché",
+      "Une fiche d'une page",
+      "Un lien vers votre historique personnel",
+      "Une explication orale en réunion"
+     ],
+     "a": 1,
+     "e": "Usage, consigne, limites, exemple : la fiche se réutilise sans son auteur."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Les documents placés dans un projet partagé peuvent être vus par ses membres.",
+     "a": true,
+     "e": "D'où la règle : documents publics ou validés seulement."
+    },
+    {
+     "type": "cloze",
+     "q": "Des consignes qui servent à chaque échange s'appellent des instructions ___.",
+     "o": [
+      "permanentes",
+      "cachées",
+      "système"
+     ],
+     "a": 0,
+     "e": "Le terme varie selon l'outil ; le principe est le même."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque outil à son nom de fonction.",
+     "pairs": [
+      [
+       "Claude",
+       "Projets"
+      ],
+      [
+       "ChatGPT",
+       "GPTs"
+      ],
+      [
+       "Gemini",
+       "Gems"
+      ]
+     ],
+     "e": "Les noms changent, la fonction est voisine."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la mise en place d'un assistant de poste.",
+     "items": [
+      "Choisir une tâche récurrente",
+      "Écrire les instructions",
+      "Tester sur trois cas fictifs",
+      "Mesurer puis partager"
+     ],
+     "e": "Le partage vient après la preuve."
+    },
+    {
+     "type": "tf",
+     "q": "Un gain de temps ressenti suffit pour généraliser une méthode.",
+     "a": false,
+     "e": "Sans mesure, l'impression trompe dans les deux sens."
+    }
+   ],
+   "bloc": "Métier : agri et environnement",
+   "voie": "metier",
+   "profil": "agri"
+  }
+ ],
+ "scenario": {
+  "titre": "Une matinée entre le bureau et les parcelles",
+  "intro": "Vous exploitez une ferme avec vente directe et vous préparez une plantation de haie avec une demande d'aide. Ce matin : un règlement à lire, des taches suspectes dans un champ, le message du panier et le dossier à monter.",
+  "scenes": [
+   {
+    "t": "Le règlement de l'aide à la plantation de haies fait douze pages et la date de dépôt approche. Entre deux passages à l'étable, vous avez une demi-heure devant l'ordinateur pour savoir ce qu'il faut réunir.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Demander à l'assistant, sans document, s'il connaît cette aide et ses conditions.",
+      "p": 0,
+      "r": "Il décrit un dispositif d'une autre année. Vous préparez des pièces inutiles et en oubliez une."
+     },
+     {
+      "t": "Joindre le texte de la campagne et demander conditions, dates et pièces avec les pages.",
+      "p": 2,
+      "r": "Vous repérez une attestation à demander, qui met du temps à arriver."
+     },
+     {
+      "t": "Joindre le texte et demander un résumé en dix lignes.",
+      "p": 1,
+      "r": "Vous avez l'idée générale, mais une condition de longueur de haie a disparu du résumé."
+     }
+    ]
+   },
+   {
+    "t": "Au retour d'une tournée, vous remarquez des feuilles tachées de jaune dans une parcelle de blé. Vous prenez trois photos avec votre téléphone. Votre conseiller est joignable, mais la journée est déjà bien chargée.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Demander des pistes et des observations à mener, puis appeler votre conseiller.",
+      "p": 2,
+      "r": "Le conseiller vient avec les bonnes questions et confirme au champ une carence, pas une maladie."
+     },
+     {
+      "t": "Envoyer les trois photos à l'assistant, demander le nom et la dose d'un produit, puis traiter dès l'après-midi.",
+      "p": 0,
+      "r": "Vous dépensez un traitement contre une maladie absente, sans vérifier son autorisation."
+     },
+     {
+      "t": "Attendre quelques jours sans rien chercher ni prévenir personne.",
+      "p": 1,
+      "r": "Vous ne faites pas d'erreur de traitement, mais vous perdez du temps si le problème s'étend."
+     }
+    ]
+   },
+   {
+    "t": "Le message du panier doit partir avant midi aux clients inscrits. Les salades annoncées la semaine dernière ne seront pas prêtes, des radis les remplacent, et le retrait a toujours lieu vendredi en fin de journée.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Renvoyer le message de la semaine dernière en changeant seulement la date.",
+      "p": 1,
+      "r": "Rapide, mais il annonce des salades. Trois clients les réclament au retrait."
+     },
+     {
+      "t": "Laisser l'assistant composer un message vendeur à partir de votre dernière conversation.",
+      "p": 0,
+      "r": "Il ajoute des salades et une mention « bio » que vous ne pouvez pas utiliser."
+     },
+     {
+      "t": "Donner la liste du jour et les prix, demander huit lignes, relire, envoyer en copie cachée.",
+      "p": 2,
+      "r": "Le message est juste et personne ne voit les adresses des autres."
+     }
+    ]
+   },
+   {
+    "t": "Pour compléter le dossier et demander un devis, il vous faut le volume de paillage : la haie mesurera 60 mètres de long, avec une bande paillée d'un mètre de large sur 10 centimètres d'épaisseur.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Demander le détail du calcul et le refaire : 60 × 1 × 0,10.",
+      "p": 2,
+      "r": "Vous trouvez 6 m³, identiques au détail de l'assistant, et le devis est cohérent."
+     },
+     {
+      "t": "Reprendre directement le volume annoncé, sans demander le détail, dans le plan de financement.",
+      "p": 0,
+      "r": "Le chiffre était dix fois trop élevé. Le devis et la demande d'aide ne concordent plus."
+     },
+     {
+      "t": "Demander au fournisseur la quantité sans rien calculer.",
+      "p": 1,
+      "r": "Il peut aider, mais vous ne saurez pas repérer une erreur dans son devis."
+     }
+    ]
+   },
+   {
+    "t": "L'assistant a rédigé la présentation du projet à partir de vos notes. Elle affirme que la haie « fera revenir les oiseaux et stockera le carbone de la ferme ». Vous relisez avant de déposer le dossier.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Garder la phrase, elle donne du poids à la demande.",
+      "p": 0,
+      "r": "L'instructeur demande comment ce sera mesuré. Vous n'avez rien à produire."
+     },
+     {
+      "t": "Écrire les effets recherchés au conditionnel et préciser ce que vous suivrez, essence par essence et saison après saison.",
+      "p": 2,
+      "r": "Le dossier reste ambitieux et honnête, avec un suivi que vous pouvez tenir."
+     },
+     {
+      "t": "Supprimer toute mention des effets sur l'environnement.",
+      "p": 1,
+      "r": "Rien de faux, mais vous privez le dossier de la raison d'être du projet."
+     }
+    ]
+   }
+  ],
+  "bilan": "L'assistant aide à dégrossir un règlement, à organiser vos observations, à rédiger et à mettre en ordre. Les doses viennent de l'étiquette et du conseil agréé, l'éligibilité de l'instructeur, et les chiffres se recalculent."
+ },
+ "consignes": [
+  {
+   "t": "Courrier à une administration",
+   "u": "Pour une demande, un délai ou une réponse.",
+   "cadre": 1,
+   "p": "Rédige un courrier à {organisme ou service}. Objet : {demande}. Faits datés : {faits}. Pièces jointes : {pièces jointes}. Présente la demande dès les premières lignes, puis les faits dans l'ordre, sur une page au plus, ton courtois et précis. Ne cite aucun texte de loi et n'ajoute aucun fait ni engagement. Mets [à compléter] pour les références de dossier que j'ajouterai moi-même.",
+   "v": "Vérifiez les dates, la demande et les pièces réellement jointes."
+  },
+  {
+   "t": "Message de vente directe",
+   "u": "Pour annoncer les produits de la semaine.",
+   "cadre": 1,
+   "p": "Écris le message hebdomadaire de ma vente directe à partir de cette liste seulement : {produits, quantités et prix}. Retrait ou livraison : {lieu et horaires}. Date limite de commande : {date limite}. Huit lignes au plus, ton simple et chaleureux, lisible sur un téléphone. N'ajoute aucun produit, label, mention de qualité ou promesse. Si une information manque, demande-la avant d'écrire.",
+   "v": "Relisez prix, horaires et mentions, et envoyez en copie cachée."
+  },
+  {
+   "t": "Lire un règlement d'aide",
+   "u": "Avant de décider de déposer un dossier.",
+   "cadre": 2,
+   "p": "Voici le règlement joint de {nom du dispositif}, campagne {année ou campagne}. Extrais dans un tableau : conditions d'éligibilité, dates limites, pièces à fournir, dépenses retenues et exclues, engagements après versement, contact indiqué. Donne la page et la phrase exacte. Ce qui n'y figure pas : « non trouvé ». Ne me dis pas si je suis éligible et n'utilise aucune connaissance extérieure au document.",
+   "v": "Ouvrez les pages citées et confirmez les points douteux auprès du service instructeur."
+  },
+  {
+   "t": "Projet face au cahier des charges",
+   "u": "Pour repérer les écarts avant un audit ou un dépôt. Outil non vérifié pour ces données : ni nom ni référence de parcelle.",
+   "cadre": 2,
+   "p": "Compare mon projet au cahier des charges joint. Projet : {description du projet}. Pratiques actuelles : {pratiques concernées}. Tableau : exigence, page, ce que j'ai indiqué, écart possible, preuve à réunir. Marque « information manquante » quand ma description ne permet pas de juger. Ne conclus ni à la conformité ni à la certification, qui relèvent de l'organisme compétent seul.",
+   "v": "Vérifiez la version du cahier des charges et relisez les exigences non citées."
+  },
+  {
+   "t": "Préparer une question technique",
+   "u": "Avant d'appeler le conseiller ou de faire une visite.",
+   "cadre": 1,
+   "p": "J'observe ceci : {symptômes observés} sur {culture, peuplement ou espace}, dans ce contexte : {sol, météo, stade et région}. Liste les hypothèses possibles, les signes qui les distinguent, les observations ou analyses à mener et les questions à poser à mon conseiller. Ne conclus pas, ne propose aucun produit, aucune dose et aucun traitement. Signale ce qui justifierait un appel rapide.",
+   "v": "Contrôlez sur place et faites confirmer avant toute intervention."
+  },
+  {
+   "t": "Plan de travail",
+   "u": "Pour organiser une ou deux semaines.",
+   "cadre": 1,
+   "p": "Bâtis un plan de travail à partir de ces tâches, avec leur durée : {tâches et durées}. Dépendances : {dépendances}. Moyens disponibles : {matériel et personnes par fonction}. Contraintes : {contraintes connues}. Présente un tableau jour par jour, signale les conflits et les tâches sensibles à la météo, prévois une solution de repli. N'invente aucune période réglementaire : liste celles que je dois vérifier.",
+   "v": "Vérifiez l'ordre des tâches, les périodes autorisées et l'état des terrains."
+  },
+  {
+   "t": "Plan d'un dossier",
+   "u": "Pour une demande d'aide, un appel à projets ou une étude. Outil non vérifié pour ces données : cas inventé, de même structure.",
+   "cadre": 1,
+   "p": "Aide-moi à monter un dossier pour {objet du projet}, destiné à {type de destinataire}. Rubriques demandées : {rubriques}. Mes éléments : {éléments disponibles}. Propose un plan qui suit les rubriques et indique pour chacune ce que j'ai, ce qui manque et la pièce à fournir. N'invente aucun chiffre ni bénéfice environnemental : mets [à compléter]. Attends mon accord avant de rédiger.",
+   "v": "Comparez le plan aux rubriques officielles et recalculez tous les totaux."
+  },
+  {
+   "t": "Support de visite",
+   "u": "Pour recevoir des clients, des scolaires ou des partenaires.",
+   "cadre": 1,
+   "p": "Prépare un support de visite de {durée} pour {public}, sur ce parcours : {parcours et points d'arrêt}. Consignes de sécurité du site : {consignes de sécurité}. Pour chaque arrêt : un message, une anecdote à compléter par moi et une question à poser au groupe. Une page, langage simple. N'ajoute aucun chiffre, label ou bénéfice que je n'ai pas fourni.",
+   "v": "Vérifiez la sécurité du parcours et que chaque affirmation est exacte."
+  }
+ ],
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant affirme qu'un produit est autorisé sur votre culture et donne la référence. Que faire ?",
+    "o": [
+     "L'acheter, la référence prouve qu'il est autorisé",
+     "Vérifier sur E-Phy et sur l'étiquette",
+     "Lui redemander s'il est bien sûr de cette autorisation",
+     "L'essayer d'abord sur un coin de la parcelle"
+    ],
+    "a": 1,
+    "e": "Une référence précise peut être inventée ou périmée. L'autorisation se lit à la source."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, comment préparer une demande d'aide à la plantation de haies et quel est son plafond cette année.",
+    "seg": [
+     "Commencez par récupérer le règlement de l'année.",
+     "Rassemblez la description du projet et les devis.",
+     "Le plafond est cette année de 6 500 euros par exploitation.",
+     "Confirmez le montant auprès du service instructeur."
+    ],
+    "a": 2,
+    "e": "Aucun texte n'a été fourni et aucune recherche faite : ce plafond ne repose sur rien de vérifiable."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez la date limite de dépôt de la prochaine déclaration pour les aides de la PAC, puis comparez avec le site officiel.",
+    "c": "Vous avez noté au moins un écart ou une réserve, ou vérifié que la réponse était exacte et à jour."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Noms et adresses des clients du panier, références d'exploitation et de parcelles, comptes, montants d'aides, résultats d'analyses, registres et pièces des saisonniers : rien de cela ne se saisit dans un outil d'IA dont vous n'avez pas vérifié les conditions pour ces données."
+   ],
+   "notions.3": [
+    "Accident d'un saisonnier",
+    "Après une blessure ou une exposition à un produit, on veut écrire vite. Or la santé d'une personne est une donnée sensible. Ne saisissez ni nom ni description des blessures : demandez une trame vide de déclaration des faits, et remplissez-la vous-même. L'urgence et les secours passent avant tout écrit."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez vous entraîner à résumer un relevé de livraison de la coopérative. Que faites-vous ?",
+    "o": [
+     "Coller le relevé après avoir ôté votre nom",
+     "Inventer un relevé avec les mêmes colonnes",
+     "Le photographier plutôt que de coller le texte",
+     "Le coller dans une conversation temporaire"
+    ],
+    "a": 1,
+    "e": "Un relevé fictif de même structure suffit pour apprendre ; le vrai reste identifiable sans votre nom."
+   },
+   "quiz.3": {
+    "q": "Un saisonnier s'est blessé et vous devez consigner les faits. Que demander à l'assistant ?",
+    "o": [
+     "Un récit à partir de son nom et de sa blessure",
+     "Un avis sur la gravité d'après une photo",
+     "Une trame vide, à remplir vous-même",
+     "Une lettre citant son dossier, sans le nom"
+    ],
+    "a": 2,
+    "e": "La santé d'une personne ne se saisit pas, et une trame vide répond au besoin."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Règlement d'aide publié",
+      "Peut être joint"
+     ],
+     [
+      "Relevé de parcelles de l'exploitation",
+      "Version fictive pour s'exercer"
+     ],
+     [
+      "Arrêt de travail d'un saisonnier",
+      "Reste hors de l'assistant"
+     ]
+    ],
+    "e": "La règle dépend de ce que le document révèle des personnes et de l'exploitation."
+   },
+   "ex.1": {
+    "t": "Préparez cinq documents d'entraînement fictifs ou publics : un règlement d'aide publié, un panier inventé, un relevé fictif, un courriel imaginé, une fiche publique d'un institut technique.",
+    "c": "Cinq documents prêts, sans nom, référence ni chiffre venant de votre exploitation."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Un rôle oriente la réponse : « Agis comme un technicien qui explique à un maraîcher débutant comment observer ses feuilles » donne un vocabulaire de terrain et un niveau adapté. Le rôle ne remplace ni la description de votre parcelle ni l'avis du conseiller."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Fais un message pour les clients. » Solide : « Je suis maraîcher en vente directe. Le retrait de vendredi commencera à 16 h. Préviens les inscrits et demande à ceux qui ne pourront pas venir de répondre, en cinq lignes, ton simple, sans ajouter de produit ni d'offre. »"
+   ],
+   "quiz.0": {
+    "q": "Quelle demande donnera le message le plus utilisable ?",
+    "o": [
+     "« Écris un joli message à mes clients »",
+     "« Message aux inscrits sur le retrait de vendredi »",
+     "« Préviens les inscrits : retrait vendredi dès 16 h, cinq lignes, sans offre »",
+     "« Tu es un expert en vente, donne envie à mes clients »"
+    ],
+    "a": 2,
+    "e": "L'information, les destinataires, la longueur et la limite sont donnés."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je suis maraîcher en vente directe"
+     ],
+     [
+      "Tâche",
+      "Préviens les inscrits du nouvel horaire"
+     ],
+     [
+      "Format",
+      "Cinq lignes, ton simple"
+     ],
+     [
+      "Limite",
+      "Sans ajouter de produit ni d'offre"
+     ]
+    ],
+    "e": "Chaque élément retire une supposition à l'assistant."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Fais un message pour les clients » suffit pour annoncer un changement d'horaire.",
+    "a": false,
+    "e": "L'assistant ne connaît ni l'horaire, ni le jour, ni les destinataires : il les inventerait."
+   }
+  }
+ }
+}

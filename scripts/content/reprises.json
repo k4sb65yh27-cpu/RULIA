@@ -1,0 +1,1719 @@
+{
+ "so1": {
+  "quiz.0": {
+   "q": "Comment un assistant produit-il sa réponse ?",
+   "o": [
+    "Il prédit, morceau par morceau, la suite la plus probable du texte",
+    "Il recopie la page web la plus fiable",
+    "Il interroge une base de faits validée",
+    "Il assemble des réponses écrites par des experts"
+   ],
+   "a": 0,
+   "e": "Le modèle génère un texte plausible ; il ne consulte pas de base de faits par défaut."
+  },
+  "quiz.1": {
+   "q": "La fenêtre de contexte désigne :",
+   "o": [
+    "La durée pendant laquelle vos conversations sont conservées",
+    "Le nombre de questions que vous pouvez poser en une journée",
+    "La quantité de texte prise en compte en une fois",
+    "La zone de l'écran dans laquelle vous écrivez vos messages"
+   ],
+   "a": 2,
+   "e": "Consignes, pièces jointes, historique et réponse doivent tenir dans cette fenêtre."
+  },
+  "quiz.3": {
+   "q": "Pourquoi l'assistant peut-il ignorer un texte officiel paru le mois dernier ?",
+   "o": [
+    "Il écarte par prudence les textes officiels trop récents",
+    "Il ne lit que les textes publiés en anglais ou en version consolidée",
+    "Il ignore les textes courts",
+    "Ses données s'arrêtent à une date de coupure"
+   ],
+   "a": 3,
+   "e": "Sans recherche web ni document fourni, il ne connaît que ses données d'entraînement."
+  },
+  "pv.juriste.quiz.3": {
+   "q": "Pourquoi l'assistant peut-il ignorer un décret paru le mois dernier ?",
+   "o": [
+    "Il écarte par prudence les textes réglementaires récents",
+    "Ses données s'arrêtent à une date de coupure",
+    "Il ne lit que les textes publiés en anglais ou en version consolidée",
+    "Il ignore les textes courts"
+   ],
+   "a": 1,
+   "e": "Sans recherche web ni document fourni, il ne connaît que ses données d'entraînement."
+  },
+  "quiz.4": {
+   "q": "Vous passez de ChatGPT à Claude. Qu'est-ce qui reste valable ?",
+   "o": [
+    "Les réflexes de consigne et de vérification",
+    "Les noms exacts des menus",
+    "La même taille maximale de fichier",
+    "Le même historique de conversations"
+   ],
+   "a": 0,
+   "e": "Les fonctions changent de nom ; la méthode reste la même."
+  },
+  "pv.brevet.quiz.2": {
+   "q": "L'assistant cite un brevet antérieur avec son numéro de publication. Que faire ?",
+   "o": [
+    "L'utiliser : un numéro précis prouve qu'il existe",
+    "Lui demander s'il est certain de sa référence",
+    "Le retrouver dans Espacenet et lire le document lui-même",
+    "Le garder pour une note interne seulement"
+   ],
+   "a": 2,
+   "e": "Seule la base officielle établit l'existence et le contenu d'un brevet."
+  },
+  "notions.0": [
+   "Prédiction",
+   "Vous demandez à l'assistant l'heure de fermeture de la déchetterie. Il répond « 18 h », sans hésiter. Sur place, elle est fermée depuis 17 h. Il n'a rien consulté : il a écrit ce qui semblait probable. Claude, ChatGPT, Copilot et Vibe (Mistral, anciennement Le Chat) reposent tous sur un grand modèle de langage (LLM), un programme qui a appris, à partir d'énormes quantités de textes, à prédire la suite la plus probable d'une phrase. Il ne vérifie pas dans une base de faits. Une réponse bien tournée peut donc être fausse."
+  ],
+  "notions.1": [
+   "Token et contexte",
+   "L'assistant lit et écrit par petits morceaux de texte, un mot court ou un bout de mot, que l'on appelle des tokens. Il ne peut en tenir compte que d'une certaine quantité à la fois : c'est la fenêtre de contexte. Imaginez un établi de taille fixe. Vos messages, les fichiers joints et ses propres réponses y prennent tous de la place. Quand l'établi déborde, ce que vous aviez posé en premier tombe : l'assistant oublie le début de l'échange, y compris vos consignes."
+  ]
+ },
+ "so2": {
+  "quiz.0": {
+   "q": "Vous voulez faire reformuler le compte rendu d'une réunion avec un partenaire. Quelle pratique est correcte ?",
+   "o": [
+    "Le coller après avoir retiré les noms",
+    "Le déposer sur un Drive personnel d'abord",
+    "Le coller en exigeant la confidentialité",
+    "Travailler sur une version fictive de même structure"
+   ],
+   "a": 3,
+   "e": "Un document fictif de même structure permet de s'entraîner sans exposer le dossier."
+  },
+  "pv.juriste.quiz.0": {
+   "q": "Vous voulez faire relire un NDA en cours de négociation. Quelle pratique est correcte ?",
+   "o": [
+    "Le coller après avoir retiré le nom",
+    "Travailler sur un NDA fictif de même structure",
+    "Le déposer d'abord sur un Drive personnel, puis le coller",
+    "Le coller en demandant à l'assistant de rester confidentiel"
+   ],
+   "a": 1,
+   "e": "Un document fictif de même structure permet de s'entraîner sans exposer le dossier."
+  },
+  "pv.cdt.quiz.0": {
+   "q": "Vous voulez faire structurer une déclaration d'invention reçue. Quelle pratique est correcte ?",
+   "o": [
+    "Travailler sur une déclaration fictive de même structure",
+    "La coller après avoir retiré les noms",
+    "La déposer sur un Drive personnel d'abord",
+    "La coller en exigeant la confidentialité"
+   ],
+   "a": 0,
+   "e": "Une déclaration fictive de même structure permet de s'entraîner sans exposer l'invention."
+  },
+  "quiz.1": {
+   "q": "Pourquoi retirer le nom de la contrepartie ne suffit-il pas ?",
+   "o": [
+    "L'assistant rétablit de lui-même les noms que vous avez retirés",
+    "L'outil refuse de traiter un texte dont les noms ont été retirés",
+    "Le contexte suffit souvent à reconnaître le dossier",
+    "La contrepartie doit d'abord donner son accord à ce retrait"
+   ],
+   "a": 2,
+   "e": "Montants, technologie, dates et structure identifient encore le dossier."
+  },
+  "quiz.2": {
+   "q": "Qui fixe les outils d'IA permis dans l'entreprise ?",
+   "o": [
+    "Chaque salarié, selon les besoins de son métier",
+    "L'éditeur de l'outil d'IA",
+    "Le partenaire concerné, dans l'accord de confidentialité",
+    "L'entreprise, dans ses règles internes"
+   ],
+   "a": 3,
+   "e": "Le cadre d'usage est une décision de l'entreprise, qui peut évoluer."
+  },
+  "quiz.3": {
+   "q": "Une invention n'est pas encore déposée. Peut-on la décrire à un assistant grand public ?",
+   "o": [
+    "Oui, si l'on demande à l'outil de garder le secret",
+    "Non, c'est une communication hors engagement de confidentialité",
+    "Oui, si la description reste courte",
+    "Oui, si le compte est personnel"
+   ],
+   "a": 1,
+   "e": "Hors engagement de confidentialité, la communication fait courir un risque sur la nouveauté."
+  },
+  "quiz.4": {
+   "q": "Selon l'article 4 de l'AI Act, l'entreprise qui utilise l'IA doit :",
+   "o": [
+    "Prendre des mesures pour favoriser la maîtrise de l'IA par son personnel",
+    "Interdire l'IA à tous les salariés qui n'en sont pas spécialistes",
+    "Déclarer à la CNIL chaque usage de l'IA dans l'entreprise",
+    "Faire passer à chaque salarié un examen national annuel"
+   ],
+   "a": 0,
+   "e": "Ces mesures (formation, sensibilisation) s'adaptent au rôle de chacun. L'article 4 du règlement (UE) 2024/1689 a été assoupli par l'omnibus entré en vigueur en juillet 2026."
+  },
+  "notions.4": [
+   "Former les équipes",
+   "Une entreprise qui utilise des systèmes d'IA doit prendre des mesures pour favoriser la maîtrise de l'IA par son personnel (article 4 de l'AI Act, règlement (UE) 2024/1689, assoupli par l'omnibus entré en vigueur en juillet 2026). La loi n'impose ni examen ni diplôme : une formation adaptée au poste et des règles d'usage claires vont dans ce sens."
+  ],
+  "notions.5.1": "Une nouvelle fonction apparaît dans votre assistant ? Avant de cliquer : agit-elle sans que je valide chaque étape ? lit-elle un compte ou un service (messagerie, fichiers, agenda) ? continue-t-elle quand je ferme la fenêtre ? Trois non : vous restez dans une conversation. Un seul oui : la fonction sort de la conversation ; demandez au service informatique (DSI ou RSSI) avant de l'utiliser. La fiche « Répond, lit, agit » du profil reprend ce réflexe.",
+  "notions.7.1": "Retenez le niveau le plus sensible et attendez d'avoir la réponse : votre responsable pour le contenu, le DPO pour les données personnelles, le service informatique (DSI ou RSSI) pour l'outil. S'abstenir n'est jamais une faute."
+ },
+ "so3": {
+  "pv.juriste.quiz.0": {
+   "q": "Laquelle de ces demandes est la plus exploitable ?",
+   "o": [
+    "« Analyse ce contrat en détail »",
+    "« Que penses-tu de ce contrat ? »",
+    "« Liste les clauses de durée, article et citation, en tableau »",
+    "« Tu es un expert du droit des contrats : fais au mieux »"
+   ],
+   "a": 2,
+   "e": "Tâche précise, matière identifiée, format défini."
+  },
+  "pv.cdt.quiz.0": {
+   "q": "Laquelle de ces demandes est la plus exploitable ?",
+   "o": [
+    "« Analyse cette publication en détail et dis-moi ce qu'il faut en retenir »",
+    "« Que penses-tu de cette publication ? »",
+    "« Tu es un expert reconnu du transfert de technologie : fais au mieux »",
+    "« Liste les applications citées, avec la page, en tableau »"
+   ],
+   "a": 3,
+   "e": "Tâche précise, matière identifiée, format défini."
+  },
+  "pv.brevet.quiz.0": {
+   "q": "Laquelle de ces demandes est la plus exploitable ?",
+   "o": [
+    "« Analyse ce brevet en détail, sans rien laisser de côté »",
+    "« Liste les revendications indépendantes, en tableau »",
+    "« Que penses-tu de ce brevet et de l'invention qu'il décrit ? »",
+    "« Tu es un ingénieur brevet chevronné : fais au mieux, sans rien oublier »"
+   ],
+   "a": 1,
+   "e": "Tâche précise, matière identifiée, format défini."
+  },
+  "quiz.1": {
+   "q": "Quel élément manque à : « Rédige un courriel de relance » ?",
+   "o": [
+    "Le destinataire et le contexte",
+    "Le verbe d'action qui dit quoi faire",
+    "La langue à employer",
+    "La formule de politesse de fin de courriel"
+   ],
+   "a": 0,
+   "e": "Sans destinataire ni contexte, l'assistant invente un cas générique."
+  },
+  "quiz.2": {
+   "q": "À quoi sert d'indiquer un rôle ?",
+   "o": [
+    "À agrandir la fenêtre de contexte",
+    "À supprimer les hallucinations",
+    "À orienter le vocabulaire et l'angle de la réponse",
+    "À réduire le coût de la demande"
+   ],
+   "a": 2,
+   "e": "Le rôle oriente la réponse ; il ne garantit pas l'exactitude."
+  },
+  "quiz.3": {
+   "q": "Pourquoi séparer le texte à traiter de la consigne ?",
+   "o": [
+    "Pour chiffrer le document avant son envoi",
+    "Parce que l'assistant ne lit pas le texte brut",
+    "Pour diviser par deux le coût de la demande",
+    "Pour que l'assistant les distingue"
+   ],
+   "a": 3,
+   "e": "La séparation évite de prendre une phrase du document pour une instruction."
+  },
+  "quiz.4": {
+   "q": "La « règle du collègue » consiste à :",
+   "o": [
+    "Faire valider chaque réponse par un collègue",
+    "Relire la demande comme un collègue qui ne connaît pas le dossier",
+    "Poser la question en réunion d'équipe",
+    "Copier la demande d'un collègue"
+   ],
+   "a": 1,
+   "e": "Si un collègue hésiterait, l'assistant hésitera aussi."
+  },
+  "notions.3": [
+   "Exemple",
+   "Faible : « Résume ce rapport. » Solide : « Je suis salarié d'une association de quartier. Résume le rapport d'activité fictif ci-dessous pour le conseil d'administration : faits marquants, chiffres clés, décisions à prendre, en huit lignes au plus, sans ajouter d'information. »"
+  ],
+  "drills.0": {
+   "type": "match",
+   "q": "Associez chaque élément de la demande à son exemple.",
+   "pairs": [
+    [
+     "Contexte",
+     "Je suis salarié d'une association de quartier"
+    ],
+    [
+     "Tâche",
+     "Résume le rapport d'activité"
+    ],
+    [
+     "Format",
+     "Huit lignes au plus"
+    ],
+    [
+     "Limite",
+     "Sans ajouter d'information"
+    ]
+   ],
+   "e": "Contexte, tâche, matière, format et limites font une demande solide."
+  },
+  "drills.1": {
+   "type": "tf",
+   "q": "« Résume ce rapport » suffit pour obtenir une synthèse adaptée au conseil d'administration de l'association.",
+   "a": false,
+   "e": "Il manque le destinataire, l'angle, la longueur et les limites."
+  }
+ },
+ "so4": {
+  "quiz.0": {
+   "q": "La réponse est trop longue et trop familière. Le meilleur réflexe :",
+   "o": [
+    "Dire « trois paragraphes, ton professionnel »",
+    "Recommencer la même demande depuis le tout début",
+    "Demander « fais mieux », puis attendre une version plus réussie",
+    "Changer d'assistant"
+   ],
+   "a": 0,
+   "e": "Une correction précise s'applique au brouillon existant."
+  },
+  "quiz.1": {
+   "q": "Pourquoi faire poser des questions à l'assistant avant une tâche complexe ?",
+   "o": [
+    "Pour gagner du temps de saisie",
+    "Pour tester ses connaissances",
+    "Pour qu'il révèle les informations qui lui manquent",
+    "Pour allonger sa réponse"
+   ],
+   "a": 2,
+   "e": "Il identifie les informations manquantes au lieu de les inventer."
+  },
+  "quiz.2": {
+   "q": "Quand ouvrir une nouvelle conversation ?",
+   "o": [
+    "À chaque nouvelle question posée",
+    "Jamais : l'historique aide toujours",
+    "Seulement en fin de journée",
+    "Quand le sujet change ou que l'échange s'enlise"
+   ],
+   "a": 3,
+   "e": "Un historique long ou erroné pèse sur les réponses suivantes."
+  },
+  "quiz.4": {
+   "q": "L'auto-relecture par l'assistant :",
+   "o": [
+    "Remplace la vôtre dès que le texte est court",
+    "Aide, sans remplacer votre relecture",
+    "Est inutile sur un texte de quelques lignes",
+    "Garantit que le texte ne contient plus d'erreur"
+   ],
+   "a": 1,
+   "e": "Elle améliore souvent le texte, mais la responsabilité reste la vôtre."
+  }
+ },
+ "so5": {
+  "quiz.0": {
+   "q": "Le document ne mentionne pas de date limite. Que doit prévoir la demande ?",
+   "o": [
+    "La valeur « non mentionné » si absent",
+    "Rien : l'assistant signalera de lui-même l'absence de date",
+    "De déduire la date à partir de celle de la publication",
+    "De retirer ce champ du tableau"
+   ],
+   "a": 0,
+   "e": "Sans cette consigne, l'assistant risque de combler le vide."
+  },
+  "pv.juriste.quiz.0": {
+   "q": "Le contrat ne mentionne pas le droit applicable. Que doit prévoir la demande ?",
+   "o": [
+    "Rien, l'assistant le verra",
+    "De le déduire de la nationalité des parties",
+    "La valeur « non mentionné » si la clause est absente",
+    "De retirer ce champ du tableau"
+   ],
+   "a": 2,
+   "e": "Sans cette consigne, l'assistant risque de combler le vide."
+  },
+  "quiz.1": {
+   "q": "Un PDF scanné est joint. Premier réflexe ?",
+   "o": [
+    "Demander directement la synthèse complète du document",
+    "Le convertir en image pour alléger le fichier",
+    "Le traduire en anglais avant toute question",
+    "Vérifier qu'un passage a bien été lu"
+   ],
+   "a": 3,
+   "e": "La reconnaissance du texte peut être défaillante."
+  },
+  "quiz.2": {
+   "q": "Un bon résumé commence par préciser :",
+   "o": [
+    "Le nombre de mots exact à respecter",
+    "Le lecteur et son besoin",
+    "La police de caractères souhaitée",
+    "Le nom de l'auteur"
+   ],
+   "a": 1,
+   "e": "Un résumé pour un décideur n'est pas celui d'un spécialiste."
+  },
+  "pv.juriste.quiz.2": {
+   "q": "Un bon résumé commence par préciser :",
+   "o": [
+    "Le lecteur et la décision qu'il doit prendre",
+    "Le nombre de mots exact à respecter",
+    "La police de caractères",
+    "Le nom de l'auteur"
+   ],
+   "a": 0,
+   "e": "Un résumé pour un décideur n'est pas celui d'un juriste."
+  },
+  "pv.juriste.quiz.3": {
+   "q": "Pour comparer deux versions d'un contrat, la sortie la plus utile est :",
+   "o": [
+    "Un avis général sur l'évolution entre les deux textes",
+    "Un résumé complet de la version finale, clause par clause",
+    "La liste des articles inchangés",
+    "Un tableau article par article avec citations"
+   ],
+   "a": 3,
+   "e": "Le tableau rend chaque différence vérifiable."
+  },
+  "quiz.4": {
+   "q": "Sur un document très long, comment fiabiliser la réponse ?",
+   "o": [
+    "Demander une réponse plus courte et plus synthétique",
+    "Exiger les passages cités à l'appui",
+    "Poser la même question plusieurs fois de suite",
+    "Joindre le document deux fois pour insister"
+   ],
+   "a": 1,
+   "e": "Les citations rendent la réponse contrôlable."
+  }
+ },
+ "so6": {
+  "quiz.0": {
+   "q": "Quelle consigne réduit le plus les réponses inventées sur un document ?",
+   "o": [
+    "« Si ce n'est pas dans le texte, dis-le »",
+    "« Sois exhaustif, précis et complet dans ta réponse »",
+    "« Réponds sans hésiter, même en cas de doute »",
+    "« Tu es le meilleur expert »"
+   ],
+   "a": 0,
+   "e": "Autoriser l'ignorance évite de combler les vides."
+  },
+  "quiz.1": {
+   "q": "L'assistant donne trois sources web. Que faire ?",
+   "o": [
+    "Les citer telles quelles",
+    "Garder la plus récente",
+    "Ouvrir chacune et vérifier ce qu'elle dit",
+    "Demander trois autres sources"
+   ],
+   "a": 2,
+   "e": "Une source citée peut ne pas soutenir l'affirmation."
+  },
+  "quiz.2": {
+   "q": "Où vérifier un chiffre de l'INSEE cité par l'assistant ?",
+   "o": [
+    "Dans la réponse d'un second assistant",
+    "Sur un blog récent qui le commente en détail",
+    "Dans la mémoire de l'assistant",
+    "Sur le site de l'INSEE, dans la publication d'origine"
+   ],
+   "a": 3,
+   "e": "La source officielle donne le chiffre exact et sa date."
+  },
+  "pv.juriste.quiz.2": {
+   "q": "Où vérifier un article du Code de la propriété intellectuelle ?",
+   "o": [
+    "Dans la réponse d'un second assistant",
+    "Sur Légifrance, version en vigueur",
+    "Sur un blog juridique récent qui le commente",
+    "Dans la mémoire de l'assistant, en insistant"
+   ],
+   "a": 1,
+   "e": "La source officielle donne la rédaction en vigueur."
+  },
+  "pv.brevet.quiz.2": {
+   "q": "Où vérifier le statut d'un brevet européen cité par l'assistant ?",
+   "o": [
+    "Dans le Registre européen des brevets",
+    "Dans la réponse d'un second assistant, pour comparer",
+    "Sur le site web du déposant, rubrique actualités",
+    "Dans la mémoire de l'assistant"
+   ],
+   "a": 0,
+   "e": "Le registre donne le statut officiel."
+  },
+  "quiz.4": {
+   "q": "Un courriel rédigé avec l'IA contient une erreur. Qui en répond ?",
+   "o": [
+    "L'éditeur de l'outil d'IA utilisé",
+    "Le service informatique de l'entreprise",
+    "La personne qui l'envoie",
+    "Personne, puisque le texte a été produit par l'IA"
+   ],
+   "a": 2,
+   "e": "Ce qui part sous votre nom vous engage."
+  },
+  "drills.5": {
+   "type": "spot",
+   "q": "Touchez l'affirmation qui ne tient pas.",
+   "ctx": "La page officielle que vous avez fournie dit : la bibliothèque municipale ferme le lundi et ouvre le samedi de 10 h à 17 h.",
+   "seg": [
+    "La bibliothèque est fermée le lundi.",
+    "Le samedi, elle ouvre à 10 h.",
+    "Elle ferme ce jour-là à 19 h.",
+    "La source est la page officielle que vous avez fournie."
+   ],
+   "a": 2,
+   "e": "La page indique 17 h. Une source citée ne garantit rien tant qu'on ne l'a pas relue."
+  }
+ },
+ "so7": {
+  "quiz.0": {
+   "q": "Comment obtenir un texte dans votre style ?",
+   "o": [
+    "Fournir un ou deux textes écrits par vous",
+    "Demander « écris comme un humain »",
+    "Utiliser une température élevée",
+    "Changer de langue"
+   ],
+   "a": 0,
+   "e": "Des exemples réels transmettent le ton mieux qu'une consigne abstraite."
+  },
+  "quiz.1": {
+   "q": "Lequel est un signe fréquent d'un texte généré ?",
+   "o": [
+    "Des phrases de longueur variable, courtes ou longues",
+    "Une idée par paragraphe",
+    "Des énumérations en trois par réflexe",
+    "Des chiffres précis, datés et accompagnés de leur source"
+   ],
+   "a": 2,
+   "e": "Le trio systématique est un tic d'écriture générée."
+  },
+  "quiz.3": {
+   "q": "Vous traduisez un cahier des charges technique. Que vérifier ?",
+   "o": [
+    "La longueur, qui doit être celle de l'original",
+    "Les termes techniques et faux amis",
+    "La ponctuation et les majuscules seulement",
+    "Le nombre de phrases dans chaque paragraphe"
+   ],
+   "a": 1,
+   "e": "Un faux ami peut changer le sens d'une exigence."
+  },
+  "pv.brevet.quiz.3": {
+   "q": "Vous traduisez une revendication. Que vérifier ?",
+   "o": [
+    "Chaque terme technique et les faux amis",
+    "La longueur face à l'original",
+    "La ponctuation seulement",
+    "Le nombre de phrases"
+   ],
+   "a": 0,
+   "e": "Un terme mal traduit peut changer la portée."
+  },
+  "quiz.4": {
+   "q": "Quel usage garde le mieux la maîtrise du fond ?",
+   "o": [
+    "Faire tout écrire, relire rapidement puis signer",
+    "Demander plusieurs textes et en fusionner deux",
+    "Écrire un premier jet puis faire clarifier",
+    "Copier un modèle trouvé en ligne"
+   ],
+   "a": 2,
+   "e": "Le fond reste le vôtre, l'assistant améliore la forme."
+  }
+ },
+ "so8": {
+  "quiz.0": {
+   "q": "Pourquoi demander le raisonnement avant la conclusion ?",
+   "o": [
+    "Pour économiser des mots",
+    "Pour que le texte soit plus long",
+    "L'ordre est indifférent",
+    "Pour que la conclusion s'appuie dessus"
+   ],
+   "a": 3,
+   "e": "Écrit avant, le raisonnement sert la réponse."
+  },
+  "quiz.1": {
+   "q": "Quel est le risque d'exemples trop semblables ?",
+   "o": [
+    "L'assistant refuse de répondre",
+    "L'assistant les imite trop",
+    "Le coût de la demande est doublé",
+    "L'assistant finit par les ignorer"
+   ],
+   "a": 1,
+   "e": "Variez les exemples et couvrez les cas limites."
+  },
+  "quiz.2": {
+   "q": "Une tâche demande d'extraire, comparer puis rédiger. Meilleure approche ?",
+   "o": [
+    "Découper en étapes contrôlées",
+    "Tout demander en une fois, avec une longue consigne",
+    "Demander une réponse courte",
+    "Changer d'assistant à chaque étape"
+   ],
+   "a": 0,
+   "e": "Chaque étape se vérifie avant la suivante."
+  },
+  "quiz.3": {
+   "q": "Pour choisir entre trois options, vous imposez :",
+   "o": [
+    "La conclusion attendue",
+    "La longueur de la réponse",
+    "Les critères et le poids de chacun",
+    "Le nom des options seulement"
+   ],
+   "a": 2,
+   "e": "La grille rend la recommandation discutable et vérifiable."
+  },
+  "quiz.4": {
+   "q": "Vous avez trois devis et une grille pondérée. L'assistant recommande le B. Que faites-vous ?",
+   "o": [
+    "Vous retenez le B : la grille a tranché",
+    "Vous relancez jusqu'à ce que l'assistant confirme le B",
+    "Vous laissez la grille et suivez votre première impression",
+    "Vous contrôlez les notes et vous décidez"
+   ],
+   "a": 3,
+   "e": "La grille éclaire le choix ; la décision reste la vôtre."
+  }
+ },
+ "so9": {
+  "quiz.2": {
+   "q": "La mémoire de l'assistant contient une information confidentielle. Que faire ?",
+   "o": [
+    "L'effacer et éviter de la saisir",
+    "La laisser, puisque la mémoire est privée",
+    "Changer de compte",
+    "Demander à l'assistant de l'oublier en conversation"
+   ],
+   "a": 0,
+   "e": "Effacez depuis les réglages et ne saisissez pas ce type d'information."
+  },
+  "quiz.3": {
+   "q": "La recherche approfondie rend un rapport sourcé. Ensuite ?",
+   "o": [
+    "Le transmettre tel quel au destinataire",
+    "Le traduire pour le rendre plus clair",
+    "Vérifier les sources clés",
+    "Le raccourcir de moitié avant de le lire"
+   ],
+   "a": 2,
+   "e": "Les sources se vérifient, quel que soit le mode."
+  },
+  "quiz.4": {
+   "q": "Pourquoi les noms de fonctions de ce chapitre sont-ils marqués comme évolutifs ?",
+   "o": [
+    "Ils sont secrets",
+    "Ils sont réservés aux comptes développeurs payants",
+    "Ils n'existent qu'en anglais dans les menus",
+    "Ils changent souvent selon les outils"
+   ],
+   "a": 3,
+   "e": "Les éditeurs renomment et modifient souvent leurs fonctions."
+  },
+  "notions.5.1": "Certains assistants acceptent des skills : un dossier d'instructions, parfois accompagné de scripts, qui apprend une méthode à l'assistant (par exemple les skills officiels d'Anthropic pour Word, Excel ou PowerPoint). À ce stade, les skills relèvent de l'utilisation sur projets personnels, et l'ajout d'un skill nécessite de demander l'aval du service informatique (DSI ou RSSI) ou du référent IA. La voie Expert y revient (E5).",
+  "notions.6.1": "Les assistants courants ajoutent des fonctions qui agissent à votre place, sans toujours employer le mot agent. Exemple : les dots de ChatGPT travaillent en arrière-plan sur leur propre ordinateur dans le cloud, suivent des tâches planifiées et lisent les applications connectées pour s'en souvenir. Les trois questions de S2 suffisent à les reconnaître. Sans accord du service informatique (DSI ou RSSI), elles ne se branchent sur aucun compte professionnel, et une tâche automatisée reste sous votre supervision.",
+  "ex.2.c": "Vous savez repérer les fonctions qui sortent de la conversation ; celles dont l'aide de l'éditeur ne permet pas de trancher sont notées pour le service informatique (DSI ou RSSI)."
+ },
+ "so10": {
+  "quiz.0": {
+   "q": "Qu'est-ce qu'un bon gabarit ?",
+   "o": [
+    "Une conversation réussie, archivée",
+    "Une demande avec variables, usage et limite",
+    "Une réponse copiée dans un document",
+    "Une liste de mots-clés"
+   ],
+   "a": 1,
+   "e": "Le gabarit se réutilise sur d'autres données."
+  },
+  "quiz.1": {
+   "q": "Pour quelle tâche l'IA aide-t-elle le moins ?",
+   "o": [
+    "La décision finale sur un dossier",
+    "Un premier jet de courriel de relance",
+    "La synthèse d'un compte rendu de réunion interne",
+    "La reformulation d'un paragraphe trop long"
+   ],
+   "a": 0,
+   "e": "La décision reste humaine."
+  }
+ },
+ "so12": {
+  "quiz.1": {
+   "q": "Quelle est la différence entre limite d'usage et limite de longueur ?",
+   "o": [
+    "Aucune : ce sont deux noms pour la même chose",
+    "La première concerne les fichiers, la seconde les images",
+    "La première vise les offres gratuites, la seconde les payantes",
+    "La première porte sur une période, la seconde sur une conversation"
+   ],
+   "a": 3,
+   "e": "La limite d'usage se renouvelle dans le temps ; la limite de longueur tient à la fenêtre de contexte."
+  },
+  "quiz.3": {
+   "q": "Vous interrogez chaque semaine le même guide public. Le plus économe :",
+   "o": [
+    "Le joindre à chaque nouvelle conversation",
+    "Le placer une fois dans un projet",
+    "Le recopier par morceaux dans plusieurs messages",
+    "Le résumer de mémoire au début de chaque échange"
+   ],
+   "a": 1,
+   "e": "Le contenu d'un projet réutilisé compte moins que le même fichier joint à chaque fois."
+  },
+  "quiz.4": {
+   "q": "Pour trier une liste de dix titres, que désactiver ?",
+   "o": [
+    "Rien : tous les outils sont gratuits",
+    "La réflexion approfondie et la recherche web",
+    "Le correcteur orthographique",
+    "L'historique des conversations"
+   ],
+   "a": 1,
+   "e": "Une tâche simple n'a besoin ni d'un long raisonnement ni d'une recherche."
+  }
+ },
+ "so13": {
+  "quiz.1": {
+   "q": "Laquelle de ces demandes limite le plus la complaisance ?",
+   "o": [
+    "« Donne les trois arguments les plus solides contre 30 jours »",
+    "« Ce délai de 30 jours est raisonnable, n'est-ce pas ? »",
+    "« Confirme que 30 jours est un délai raisonnable »",
+    "« Tu es d'accord que 30 jours suffisent, non ? »"
+   ],
+   "a": 0,
+   "e": "Demander les objections évite de souffler la réponse attendue."
+  },
+  "quiz.4": {
+   "q": "Chez Claude, que se passe-t-il quand vous cliquez sur le pouce levé ?",
+   "o": [
+    "Rien : le clic reste sur votre appareil",
+    "Seule la dernière réponse est transmise, puis effacée au bout d'un mois",
+    "Le modèle apprend aussitôt votre préférence et l'applique dans toutes vos conversations",
+    "La conversation entière est transmise et conservée jusqu'à cinq ans"
+   ],
+   "a": 3,
+   "e": "Anthropic stocke toute la conversation liée au retour et peut s'en servir pour l'entraînement."
+  }
+ },
+ "mpi": {
+  "quiz.4": {
+   "q": "Quelle tâche peut-on confier à l'assistant sur un brevet publié ?",
+   "o": [
+    "Décider si la revendication 1 est bien inventive",
+    "Lister les caractéristiques de la revendication 1, avec citation",
+    "Désigner les inventeurs à partir de la description",
+    "Fixer la date de priorité à retenir pour le dépôt"
+   ],
+   "a": 1,
+   "e": "L'assistant prépare et cite ; l'appréciation de l'inventivité reste au spécialiste."
+  },
+  "notions.3": [
+   "Fouille de textes et de données",
+   "La directive (UE) 2019/790 prévoit deux exceptions pour la fouille de textes et de données. Celle de l'article 3 est réservée aux organismes de recherche et aux institutions du patrimoine culturel, à des fins de recherche scientifique, sur des œuvres auxquelles ils ont accès licitement. Celle de l'article 4 couvre les autres usages, là aussi avec un accès licite, sauf réserve expresse des titulaires de droits. En France, l'article L. 122-5-3 du CPI les transpose. L'AI Act (art. 53) demande aux fournisseurs de modèles d'usage général une politique de respect du droit d'auteur et un résumé public des contenus d'entraînement."
+  ]
+ },
+ "s9b": {
+  "notions.5.1": "Anthropic publie des skills prêts à l'emploi, par exemple pour créer des documents Word, des classeurs Excel ou des présentations PowerPoint. Ils servent ici de modèles de structure : un nom, une description qui dit quand s'en servir, des instructions, parfois des scripts. À ce stade, les skills relèvent de l'utilisation sur projets personnels ; l'ajout d'un skill nécessite de demander l'aval du service informatique (DSI ou RSSI) ou du référent IA.",
+  "notions.8.1": "Un skill peut contenir des scripts et des instructions que l'assistant suit. Anthropic cite deux risques principaux : l'injection de prompt et la fuite de données. À ce stade, les skills relèvent de l'utilisation sur projets personnels ; l'ajout d'un skill nécessite de demander l'aval du service informatique (DSI ou RSSI) ou du référent IA."
+ },
+ "bonus": {
+  "notions.1.1": "À ce stade, les skills relèvent de l'utilisation sur projets personnels ; l'ajout d'un skill nécessite de demander l'aval du service informatique (DSI ou RSSI) ou du référent IA. Les skills publiés par des tiers ne servent pas d'exemple dans ce parcours.",
+  "quiz.1.o.1": "Demander l'aval du service informatique (DSI ou RSSI) ou du référent IA",
+  "quiz.1.e": "À ce stade, les skills relèvent de l'utilisation sur projets personnels ; l'ajout d'un skill nécessite de demander l'aval du service informatique (DSI ou RSSI) ou du référent IA."
+ },
+ "me1": {
+  "quiz.0": {
+   "q": "Que doit contenir votre demande pour un courriel de relance ?",
+   "o": [
+    "Destinataire, objectif, points à traiter et ton",
+    "Uniquement l'adresse du destinataire",
+    "Le dossier complet en pièce jointe",
+    "Une liste de formules de politesse"
+   ],
+   "a": 0,
+   "e": "Avec ces quatre éléments, le premier jet est presque toujours utilisable."
+  },
+  "quiz.1": {
+   "q": "L'assistant ajoute « nous vous répondrons sous 48 h ». Que faire ?",
+   "o": [
+    "Le laisser, c'est une formule de politesse usuelle",
+    "Le remplacer par une semaine",
+    "Le retirer sauf si ce délai est décidé",
+    "Demander à l'assistant de justifier ce délai"
+   ],
+   "a": 2,
+   "e": "Tout engagement envoyé sous votre nom doit avoir été décidé."
+  },
+  "quiz.3": {
+   "q": "Comment obtenir le ton d'un service sans le décrire longuement ?",
+   "o": [
+    "Demander un ton professionnel",
+    "Écrire la consigne en majuscules",
+    "Changer d'assistant",
+    "Fournir un ancien courriel fictif comme modèle"
+   ],
+   "a": 3,
+   "e": "Un exemple de ton vaut souvent mieux qu'une description."
+  },
+  "quiz.4": {
+   "q": "Avant d'envoyer la réponse rédigée, la vérification prioritaire est :",
+   "o": [
+    "Le nombre de paragraphes et leur équilibre",
+    "Dates, noms, montants et promesses",
+    "La présence d'une formule de politesse",
+    "La longueur des phrases et le vocabulaire"
+   ],
+   "a": 1,
+   "e": "Ce sont les éléments qui engagent et que l'assistant peut altérer."
+  },
+  "drills.5": {
+   "type": "spot",
+   "q": "Touchez la phrase à retirer avant l'envoi.",
+   "ctx": "Vos notes : relancer le partenaire sur le projet d'avenant envoyé le 4 mars ; retour souhaité avant le 22 mars ; un point téléphonique est possible.",
+   "seg": [
+    "Bonjour, nous vous avons transmis un projet d'avenant le 4 mars.",
+    "Nous souhaiterions recevoir vos remarques avant le 22 mars.",
+    "Sans réponse à cette date, votre accord sera réputé acquis.",
+    "Nous restons disponibles pour un point téléphonique."
+   ],
+   "a": 2,
+   "e": "Vos notes demandent un retour, sans attacher d'effet au silence. L'assistant a créé une conséquence juridique que personne n'a décidée."
+  }
+ },
+ "me2": {
+  "quiz.0": {
+   "q": "Dans une pré-revue, quel est le rôle de l'assistant ?",
+   "o": [
+    "Localiser et extraire les clauses",
+    "Donner la position finale à tenir en négociation",
+    "Valider la conformité du contrat à la loi",
+    "Signer à la place du juriste"
+   ],
+   "a": 0,
+   "e": "L'appréciation et la décision restent humaines."
+  },
+  "quiz.1": {
+   "q": "Pourquoi exiger la citation exacte des clauses ?",
+   "o": [
+    "Pour rendre le tableau plus long et plus complet",
+    "Parce que l'assistant ne sait pas résumer",
+    "Pour vérifier vite contre le texte",
+    "Pour respecter les droits d'auteur du rédacteur"
+   ],
+   "a": 2,
+   "e": "La citation permet le contrôle ligne par ligne."
+  },
+  "quiz.3": {
+   "q": "Quelle question fait apparaître ce que la lecture rapide manque ?",
+   "o": [
+    "Résume ce contrat en cinq lignes",
+    "Ce contrat est-il bien rédigé ?",
+    "Traduis ce contrat en anglais",
+    "Quelles clauses habituelles sont absentes ?"
+   ],
+   "a": 3,
+   "e": "Une absence ne se voit pas ; il faut la demander."
+  },
+  "quiz.4": {
+   "q": "Sur quel document s'entraîner à la pré-revue ?",
+   "o": [
+    "Le dernier NDA reçu d'un partenaire industriel",
+    "Un modèle public ou un contrat fictif",
+    "Un NDA réel dont le nom de la contrepartie est masqué",
+    "Un contrat signé il y a plus de cinq ans"
+   ],
+   "a": 1,
+   "e": "Un contrat de dossier, même ancien ou masqué, ne va pas dans un outil non validé."
+  },
+  "drills.5": {
+   "type": "spot",
+   "q": "Touchez la ligne fausse dans ce relevé de différences.",
+   "ctx": "Contrat fictif. Version 1, article 8 : « La confidentialité dure cinq ans après la fin du contrat. » Version 2, article 8 : « La confidentialité dure cinq ans à compter de la signature. » L'article 9 est identique dans les deux versions.",
+   "seg": [
+    "L'article 8 a été modifié.",
+    "La durée de cinq ans figure dans les deux versions.",
+    "Son point de départ passe de la fin du contrat à la signature.",
+    "La protection dure donc plus longtemps dans la version 2.",
+    "L'article 9 n'a pas changé."
+   ],
+   "a": 3,
+   "e": "C'est l'inverse : comptés depuis la signature, les cinq ans courent déjà pendant le contrat et la protection s'arrête plus tôt."
+  }
+ },
+ "me3": {
+  "quiz.0": {
+   "q": "L'assistant donne une date récente sans lien. Que supposer ?",
+   "o": [
+    "Qu'il a peut-être répondu de mémoire",
+    "Qu'il a consulté une source officielle fiable",
+    "Que la date est exacte, puisqu'elle est précise",
+    "Qu'il a lu le Journal officiel"
+   ],
+   "a": 0,
+   "e": "Sans source affichée, la réponse vient peut-être de ses données d'entraînement."
+  },
+  "quiz.2": {
+   "q": "Un lien cité existe bien. Est-ce suffisant ?",
+   "o": [
+    "Oui, le lien prouve l'affirmation",
+    "Oui, si le site est officiel",
+    "Non, la page doit dire ce qui est affirmé",
+    "Non, il faut au moins trois liens"
+   ],
+   "a": 2,
+   "e": "L'existence du lien ne prouve pas le contenu attribué."
+  },
+  "quiz.4": {
+   "q": "Que doit préciser une consigne de veille réutilisable ?",
+   "o": [
+    "Le nom de l'assistant utilisé",
+    "Le nombre de mots maximal pour chaque actualité",
+    "La liste complète des destinataires de la veille",
+    "Périmètre, sources, période et format"
+   ],
+   "a": 3,
+   "e": "Ces quatre paramètres rendent la veille comparable d'une semaine à l'autre."
+  },
+  "drills.5": {
+   "type": "spot",
+   "q": "Touchez l'affirmation contredite par la source.",
+   "ctx": "La page officielle que vous avez ouverte indique : décret publié le 12 mai, entrée en vigueur le 1er septembre, applicable aux contrats conclus à partir de cette date.",
+   "seg": [
+    "Le nouveau décret s'applique aussi aux contrats déjà signés.",
+    "Il a été publié le 12 mai.",
+    "Il entre en vigueur le 1er septembre.",
+    "Ces dates viennent de la page officielle que vous avez ouverte."
+   ],
+   "a": 0,
+   "e": "La page réserve le décret aux contrats conclus à partir du 1er septembre. Le champ d'application se relit autant que les dates."
+  }
+ },
+ "me4": {
+  "quiz.3": {
+   "q": "Peut-on transcrire une réunion confidentielle avec un outil grand public ?",
+   "o": [
+    "Oui, si le fichier est supprimé juste après la réunion",
+    "Non, sauf outil validé par l'entreprise",
+    "Oui, si personne n'est nommé",
+    "Oui, si la réunion dure moins d'une heure et demie"
+   ],
+   "a": 1,
+   "e": "Le contenu reste confidentiel quel que soit le format."
+  },
+  "quiz.4": {
+   "q": "L'assistant produit un schéma des flux de droits. Que vérifier ?",
+   "o": [
+    "Le sens de chaque flèche et le nom de chaque partie",
+    "Les couleurs et la légende",
+    "La police de caractères",
+    "La taille de l'image"
+   ],
+   "a": 0,
+   "e": "Une erreur sur un schéma est une erreur de fond."
+  },
+  "drills.5": {
+   "type": "spot",
+   "q": "Touchez la ligne du compte rendu qui trahit vos notes.",
+   "ctx": "Vos notes de réunion : la licence est retenue, sous réserve de l'accord du copropriétaire ; le service juridique rédige le projet pour le 15 ; la durée reste à discuter.",
+   "seg": [
+    "Compte rendu établi à partir de vos notes de réunion.",
+    "Décision : la licence est adoptée sans condition.",
+    "Action : le service juridique rédige le projet pour le 15.",
+    "Point ouvert : la durée de la licence."
+   ],
+   "a": 1,
+   "e": "La réserve sur l'accord du copropriétaire a disparu. Un résumé peut gommer une condition sans que la phrase paraisse fausse."
+  }
+ },
+ "me5": {
+  "quiz.1": {
+   "q": "Quels documents placer dans les connaissances d'un projet ?",
+   "o": [
+    "Les contrats en cours",
+    "Les courriels de la semaine",
+    "Documents publics ou validés pour cet usage",
+    "Tous les fichiers du service"
+   ],
+   "a": 2,
+   "e": "Les connaissances sont lues à chaque échange et parfois partagées."
+  },
+  "quiz.2": {
+   "q": "Avant d'adopter un assistant personnalisé, il faut :",
+   "o": [
+    "Le partager à tout le service pour avis",
+    "Lui donner un nom précis et une description",
+    "Activer toutes les options disponibles",
+    "Le tester sur trois cas fictifs"
+   ],
+   "a": 3,
+   "e": "Un test sur plusieurs cas révèle les consignes ambiguës."
+  },
+  "quiz.4": {
+   "q": "Quel format pour partager une méthode ?",
+   "o": [
+    "Une capture d'écran de la conversation qui a fonctionné",
+    "Une fiche : usage, consigne, limites, exemple",
+    "Un lien vers votre historique, ouvert à toute l'équipe",
+    "Un message oral en réunion"
+   ],
+   "a": 1,
+   "e": "La fiche se réutilise sans son auteur."
+  }
+ },
+ "mt1": {
+  "quiz.0": {
+   "q": "Que donner à l'assistant avant de demander un courriel de prospection ?",
+   "o": [
+    "Technologie en version publique, cible, attente et limites",
+    "Uniquement le nom de l'entreprise visée",
+    "La déclaration d'invention complète",
+    "Une liste de formules de politesse à utiliser"
+   ],
+   "a": 0,
+   "e": "Avec ces éléments, le premier jet est presque toujours utilisable."
+  },
+  "quiz.1": {
+   "q": "Comment obtenir une version par cible sans tout réécrire ?",
+   "o": [
+    "Recommencer une nouvelle conversation, de zéro, pour chaque cible",
+    "Demander dix variantes au hasard, puis en garder une par entreprise",
+    "Donner une base commune et des faits propres à chaque cible",
+    "Changer d'assistant pour chaque entreprise"
+   ],
+   "a": 2,
+   "e": "Le fond reste commun ; l'accroche s'appuie sur des faits de la cible."
+  },
+  "quiz.4": {
+   "q": "Comment régler le ton le plus sûrement ?",
+   "o": [
+    "Écrire la consigne en majuscules",
+    "Demander un ton « professionnel »",
+    "Laisser l'assistant choisir seul",
+    "Fournir un ancien courriel fictif comme modèle"
+   ],
+   "a": 3,
+   "e": "Un exemple guide mieux qu'un adjectif."
+  },
+  "drills.5": {
+   "type": "spot",
+   "q": "Touchez la phrase que vos éléments ne permettent pas d'écrire.",
+   "ctx": "Vos éléments publics : un revêtement antigivre mis au point par un laboratoire, testé sur des plaques d'aluminium. Cible : un fabricant d'éoliennes. Objectif : obtenir un échange de trente minutes.",
+   "seg": [
+    "Nous vous écrivons en tant que fabricant d'éoliennes.",
+    "Un laboratoire a mis au point un revêtement antigivre.",
+    "Il a été testé sur des plaques d'aluminium.",
+    "Son efficacité est déjà démontrée sur des pales en service.",
+    "Seriez-vous disponible pour un échange de trente minutes ?"
+   ],
+   "a": 3,
+   "e": "Les essais portent sur des plaques, pas sur des pales. L'industriel posera la question dès le premier rendez-vous."
+  }
+ },
+ "mt2": {
+  "quiz.0": {
+   "q": "Par quoi commencer une proposition commerciale avec l'assistant ?",
+   "o": [
+    "Demander directement le texte complet",
+    "Faire produire un plan court, puis le corriger",
+    "Lui demander de fixer les prix",
+    "Lui donner le dossier du partenaire"
+   ],
+   "a": 1,
+   "e": "Un plan se corrige en une minute ; un texte construit sur un mauvais plan, en une heure."
+  },
+  "drills.5": {
+   "type": "spot",
+   "q": "Touchez le chiffre qui ne correspond pas au business plan.",
+   "ctx": "Business plan fictif : trois licences la première année, à 20 000 € chacune ; redevance de 4 % sur les ventes ; aucune exclusivité.",
+   "seg": [
+    "Les licences rapporteraient 80 000 € la première année.",
+    "Ce montant repose sur trois licences à 20 000 € chacune.",
+    "Une redevance de 4 % sur les ventes s'y ajoute.",
+    "Aucune exclusivité n'est prévue."
+   ],
+   "a": 0,
+   "e": "Trois licences à 20 000 € font 60 000 €. Les données de départ sont bien recopiées, le total est faux : il se recalcule dans le tableur."
+  }
+ },
+ "mt3": {
+  "quiz.0": {
+   "q": "Pourquoi activer la recherche web pour une liste d'entreprises ?",
+   "o": [
+    "Sans elle, l'assistant répond de mémoire",
+    "Pour obtenir une réponse plus longue et plus détaillée",
+    "Parce que l'outil refuse sinon de répondre",
+    "Pour masquer les sociétés disparues"
+   ],
+   "a": 0,
+   "e": "Sa mémoire s'arrête à une date de coupure."
+  },
+  "quiz.2": {
+   "q": "La liste d'entreprises produite par l'assistant est :",
+   "o": [
+    "Une liste de cibles validées, prêtes à contacter",
+    "Une liste complète du secteur visé",
+    "Un point de départ à vérifier",
+    "Une source que l'on peut citer en comité"
+   ],
+   "a": 2,
+   "e": "Chaque ligne se vérifie avant usage."
+  },
+  "quiz.3": {
+   "q": "Comment resserrer une liste trop large ?",
+   "o": [
+    "Recommencer la même demande",
+    "Demander une liste plus longue",
+    "Changer d'assistant",
+    "Relancer avec un critère précis à chaque fois"
+   ],
+   "a": 3,
+   "e": "Une relance ciblée vaut mieux qu'une nouvelle demande vague."
+  },
+  "drills.5": {
+   "type": "spot",
+   "q": "Touchez la phrase qui déforme l'étude.",
+   "ctx": "L'étude que vous avez ouverte, publiée en 2019, estime le marché européen de ces capteurs à 300 millions d'euros. Vous n'avez pas d'autre source.",
+   "seg": [
+    "L'étude disponible date de 2019.",
+    "Elle chiffre le marché à 300 millions d'euros.",
+    "Ce montant couvre le marché mondial.",
+    "Aucune autre source ne le confirme à ce stade."
+   ],
+   "a": 2,
+   "e": "L'étude parle du marché européen. Un bon chiffre rattaché au mauvais périmètre fausse toute la présentation."
+  }
+ },
+ "mt4": {
+  "quiz.0": {
+   "q": "Vous passez en comité et voulez une trame. Quelles informations mettre dans la demande ?",
+   "o": [
+    "Le titre de la présentation seulement",
+    "Le public, la décision attendue, la durée et les chiffres validés",
+    "Tout le dossier du projet, pour que l'assistant choisisse quoi retenir",
+    "Une présentation d'un concurrent, à imiter"
+   ],
+   "a": 1,
+   "e": "Le public et la décision attendue structurent tout le reste."
+  },
+  "quiz.1": {
+   "q": "Quel titre de diapositive est le plus utile ?",
+   "o": [
+    "Le marché visé croît de façon régulière",
+    "Marché",
+    "Chiffres clés du marché visé",
+    "Annexe 2"
+   ],
+   "a": 0,
+   "e": "Un titre affirmatif porte le message."
+  },
+  "quiz.2": {
+   "q": "L'assistant propose un chiffre de marché pour illustrer une diapositive. Que faire ?",
+   "o": [
+    "Le garder s'il paraît plausible, en précisant qu'il est approximatif",
+    "L'arrondir pour qu'il paraisse moins précis et plus prudent",
+    "Le remplacer par un chiffre sourcé que vous avez vérifié",
+    "Le déplacer dans une annexe"
+   ],
+   "a": 2,
+   "e": "Un chiffre sans source est une invention."
+  },
+  "quiz.4": {
+   "q": "La trame est corrigée. Où monter les diapositives que verra l'industriel ?",
+   "o": [
+    "Dans la conversation, diapositive après diapositive",
+    "Dans un logiciel de dessin",
+    "Dans le courriel envoyé au comité",
+    "Dans l'outil de présentation de votre structure"
+   ],
+   "a": 3,
+   "e": "L'assistant prépare le fond et la trame."
+  },
+  "drills.5": {
+   "type": "spot",
+   "q": "Touchez le titre de diapositive à corriger avant le comité.",
+   "ctx": "Décision attendue : financer un prototype. Faits validés : preuve de concept obtenue ; un industriel a demandé une démonstration ; aucun contrat signé.",
+   "seg": [
+    "La preuve de concept est obtenue.",
+    "Un industriel s'est engagé à acheter la technologie.",
+    "Aucun contrat n'est signé à ce jour.",
+    "Le comité est invité à financer un prototype."
+   ],
+   "a": 1,
+   "e": "Une demande de démonstration marque un intérêt, sans engagement d'achat. Un titre affirmatif doit d'abord être vrai."
+  }
+ },
+ "mt5": {
+  "quiz.1": {
+   "q": "Quels documents placer dans les connaissances d'un projet ?",
+   "o": [
+    "Les dossiers en cours, pour gagner du temps",
+    "Des modèles publics ou des documents validés pour cet usage",
+    "Les courriels reçus dans la semaine",
+    "Tous les fichiers du service sans tri"
+   ],
+   "a": 1,
+   "e": "Les connaissances sont lues à chaque échange et parfois partagées."
+  },
+  "quiz.2": {
+   "q": "Avant d'adopter un assistant personnalisé, il faut :",
+   "o": [
+    "Le tester sur trois cas fictifs",
+    "Le partager tout de suite à toute l'équipe",
+    "Lui donner un nom facile à retenir par tous",
+    "Activer toutes les options disponibles"
+   ],
+   "a": 0,
+   "e": "Plusieurs cas révèlent les consignes ambiguës."
+  },
+  "quiz.3": {
+   "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
+   "o": [
+    "Pour remplir le tableau de bord demandé par la direction",
+    "Parce que l'outil le demande",
+    "Parce que l'impression de gain peut tromper",
+    "Pour choisir l'offre d'abonnement la moins chère du marché"
+   ],
+   "a": 2,
+   "e": "La mesure tranche entre impression et réalité."
+  },
+  "quiz.4": {
+   "q": "Quel format pour partager une méthode avec un collègue ?",
+   "o": [
+    "Une capture d'écran de la conversation qui a bien marché",
+    "Un lien vers votre historique personnel",
+    "Une explication orale en réunion, avec démonstration",
+    "Une fiche : usage, consigne, limites, exemple"
+   ],
+   "a": 3,
+   "e": "La fiche se réutilise sans son auteur."
+  }
+ },
+ "mb1": {
+  "quiz.0": {
+   "q": "Sur quel document s'exercer à résumer avec l'assistant ?",
+   "o": [
+    "Un document publié, copié depuis une base officielle",
+    "Un projet de demande avant dépôt",
+    "La description d'un inventeur, sans son nom",
+    "Un rapport interne non publié"
+   ],
+   "a": 0,
+   "e": "Un document publié est public."
+  },
+  "quiz.1": {
+   "q": "Qu'est-ce qui change le plus un résumé produit par l'assistant ?",
+   "o": [
+    "La police du document source et sa mise en page",
+    "La longueur et la langue du document source",
+    "Le lecteur indiqué dans la consigne",
+    "L'heure de la demande"
+   ],
+   "a": 2,
+   "e": "Le lecteur décide de ce qui est retenu."
+  },
+  "quiz.3": {
+   "q": "Pourquoi demander la citation de chaque phrase reformulée ?",
+   "o": [
+    "Pour allonger le texte et montrer le travail accompli",
+    "Pour respecter la mise en page du document d'origine",
+    "Pour traduire plus vite",
+    "Pour vérifier que le sens n'a pas changé"
+   ],
+   "a": 3,
+   "e": "La citation rend la vérification rapide."
+  },
+  "quiz.4": {
+   "q": "Avant d'envoyer un résumé à la direction, la vérification prioritaire porte sur :",
+   "o": [
+    "La présence d'une formule de politesse",
+    "La fidélité au document et l'absence d'avis ajouté",
+    "La longueur des phrases",
+    "Le nombre de paragraphes"
+   ],
+   "a": 1,
+   "e": "C'est là que l'assistant peut dériver."
+  },
+  "drills.5": {
+   "type": "spot",
+   "q": "Touchez la reformulation qui change le sens.",
+   "ctx": "Revendication 1 d'un brevet fictif : « Filtre comprenant une membrane poreuse et un cadre, la membrane étant fixée au cadre de manière amovible. »",
+   "seg": [
+    "Le filtre comprend une membrane et un cadre.",
+    "La membrane est poreuse.",
+    "Elle est fixée au cadre de façon définitive.",
+    "Cette reformulation porte sur la revendication 1."
+   ],
+   "a": 2,
+   "e": "« Amovible » veut dire que la membrane se retire. Un seul adjectif inversé change ce que couvre la revendication."
+  }
+ },
+ "mb2": {
+  "quiz.0": {
+   "q": "Pourquoi exiger la citation exacte dans un tableau d'extraction ?",
+   "o": [
+    "Pour vérifier chaque ligne sur le texte",
+    "Pour rendre le tableau plus long et plus complet",
+    "Parce que l'assistant ne sait pas bien résumer",
+    "Pour respecter la mise en page du document"
+   ],
+   "a": 0,
+   "e": "La citation rend le contrôle rapide."
+  },
+  "quiz.1": {
+   "q": "Le document ne contient pas un des champs demandés. Que prévoir dans la consigne ?",
+   "o": [
+    "Rien : l'assistant signalera l'absence de lui-même",
+    "De le déduire du reste du texte, sans le signaler",
+    "La valeur « non mentionné » si absent",
+    "De supprimer ce champ pour tous les documents"
+   ],
+   "a": 2,
+   "e": "Sinon l'assistant risque de deviner."
+  },
+  "quiz.3": {
+   "q": "Comment contrôler un tableau de vingt lignes produit par l'assistant ?",
+   "o": [
+    "Lui demander s'il est sûr de chaque ligne",
+    "Le relire sans ouvrir le document",
+    "Le faire refaire par un second assistant",
+    "Vérifier au moins trois lignes au hasard sur le texte"
+   ],
+   "a": 3,
+   "e": "Le sondage révèle les erreurs systématiques."
+  },
+  "quiz.4": {
+   "q": "Qui tire les conclusions d'une comparaison ?",
+   "o": [
+    "L'assistant, qui a lu les deux documents en entier",
+    "Vous, à partir du tableau vérifié",
+    "Un second assistant, chargé de juger le premier",
+    "Le destinataire du tableau"
+   ],
+   "a": 1,
+   "e": "L'assistant aligne ; vous concluez."
+  },
+  "drills.5": {
+   "type": "spot",
+   "q": "Touchez la ligne du tableau à corriger.",
+   "ctx": "Document A : température de 60 à 80 °C, aucune durée indiquée. Document B : température de 70 °C, durée de deux heures.",
+   "seg": [
+    "Durée, document A : deux heures.",
+    "Durée, document B : deux heures.",
+    "Température, document A : de 60 à 80 °C.",
+    "Température, document B : 70 °C."
+   ],
+   "a": 0,
+   "e": "Le document A n'indique aucune durée : la case devait porter « non mentionné ». L'assistant l'a remplie avec la valeur du document voisin."
+  }
+ },
+ "mb3": {
+  "quiz.1": {
+   "q": "Où l'assistant est-il le plus utile dans une recherche ?",
+   "o": [
+    "Pour préparer mots-clés, synonymes et traductions",
+    "Pour conclure sur ce qui existe déjà",
+    "Pour remplacer la base de données",
+    "Pour décider de la suite à donner"
+   ],
+   "a": 0,
+   "e": "La recherche elle-même se fait dans la base."
+  },
+  "quiz.3": {
+   "q": "Sur quoi s'exercer à préparer une recherche ?",
+   "o": [
+    "L'invention qu'un laboratoire vient de déclarer",
+    "Un projet de demande à déposer",
+    "Un objet banal ou un document déjà publié",
+    "Une description obtenue en réunion avec l'inventeur"
+   ],
+   "a": 2,
+   "e": "Une invention non déposée reste hors de l'outil."
+  },
+  "quiz.4": {
+   "q": "Un numéro donné par l'assistant est introuvable dans la base. C'est :",
+   "o": [
+    "Une erreur passagère de la base de données",
+    "Un document confidentiel, retiré de la base",
+    "Une erreur de traduction dans le titre d'origine",
+    "Probablement une référence inventée"
+   ],
+   "a": 3,
+   "e": "Un numéro introuvable est à traiter comme une hallucination."
+  },
+  "drills.5": {
+   "type": "spot",
+   "q": "Touchez l'affirmation sans fondement.",
+   "ctx": "Vous avez demandé des mots-clés sur un bouchon de bouteille refermable. Personne n'a encore interrogé de base de brevets, ni vous ni l'assistant.",
+   "seg": [
+    "Mots-clés à essayer : bouchon, capsule, obturateur.",
+    "En anglais : cap, closure, stopper.",
+    "Ajoutez « refermable » ou « resealable » pour resserrer.",
+    "Aucun brevet antérieur ne décrit ce type de bouchon.",
+    "La recherche dans la base reste à faire."
+   ],
+   "a": 3,
+   "e": "Sans recherche dans la base, rien ne permet de conclure à l'absence de document antérieur. L'assistant prépare la recherche, il n'en donne pas le résultat."
+  }
+ },
+ "mb4": {
+  "quiz.0": {
+   "q": "Que donner à l'assistant avant de demander une trame ?",
+   "o": [
+    "Le titre de la présentation seulement",
+    "Public, message à retenir, durée et informations validées",
+    "Le dossier technique complet, sans tri",
+    "Une présentation d'un autre service"
+   ],
+   "a": 1,
+   "e": "Le public et le message structurent tout le reste."
+  },
+  "quiz.1": {
+   "q": "L'assistant propose une analogie parlante. Que vérifier ?",
+   "o": [
+    "Qu'elle ne dit rien de faux",
+    "Qu'elle est courte et facile à retenir",
+    "Qu'elle fait sourire le public",
+    "Qu'elle est originale et inattendue"
+   ],
+   "a": 0,
+   "e": "Une image inexacte se retient mieux que la réalité."
+  },
+  "quiz.3": {
+   "q": "Pourquoi faire jouer le contradicteur à l'assistant ?",
+   "o": [
+    "Pour allonger la présentation et occuper la séance",
+    "Pour remplacer la relecture par un collègue",
+    "Pour préparer les réponses aux questions",
+    "Pour choisir les couleurs"
+   ],
+   "a": 2,
+   "e": "Les objections se préparent à l'avance."
+  },
+  "drills.5": {
+   "type": "spot",
+   "q": "Touchez la phrase qui simplifie trop.",
+   "ctx": "Note technique publiée : lors d'essais sur une ligne pilote, le procédé a réduit la consommation d'énergie de 12 %. Aucun essai industriel n'a eu lieu.",
+   "seg": [
+    "Le procédé a été essayé sur une ligne pilote.",
+    "En usine, il fera économiser 12 % d'énergie.",
+    "Le chiffre de 12 % a été mesuré pendant ces essais.",
+    "Aucun essai industriel n'a eu lieu à ce jour."
+   ],
+   "a": 1,
+   "e": "Le résultat vaut pour la ligne pilote. Le présenter comme acquis en usine transforme une mesure en promesse."
+  }
+ },
+ "mb5": {
+  "quiz.0": {
+   "q": "À quoi servent les instructions permanentes d'un projet ?",
+   "o": [
+    "À stocker les dossiers en cours",
+    "À agrandir la fenêtre de contexte",
+    "À couper la recherche web",
+    "À appliquer les mêmes règles à chaque nouvel échange"
+   ],
+   "a": 3,
+   "e": "Elles évitent de répéter rôle, format et règles à chaque demande."
+  },
+  "quiz.2": {
+   "q": "Avant d'adopter un assistant personnalisé, il faut :",
+   "o": [
+    "Le partager tout de suite à toute l'équipe",
+    "Le tester sur trois cas fictifs",
+    "Lui donner un nom facile à retenir par tous",
+    "Activer toutes les options disponibles"
+   ],
+   "a": 1,
+   "e": "Plusieurs cas révèlent les consignes ambiguës."
+  },
+  "quiz.3": {
+   "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
+   "o": [
+    "Parce que l'impression de gain peut tromper",
+    "Pour remplir le tableau de bord demandé par la direction",
+    "Parce que l'outil le demande avant chaque renouvellement",
+    "Pour choisir l'offre d'abonnement la moins chère du marché"
+   ],
+   "a": 0,
+   "e": "La mesure tranche entre impression et réalité."
+  },
+  "quiz.4": {
+   "q": "Quel format pour partager une méthode avec un collègue ?",
+   "o": [
+    "Une capture d'écran de la conversation qui a bien marché",
+    "Un lien vers votre historique personnel",
+    "Une fiche : usage, consigne, limites, exemple",
+    "Une explication orale en réunion, avec démonstration"
+   ],
+   "a": 2,
+   "e": "La fiche se réutilise sans son auteur."
+  }
+ },
+ "ms1": {
+  "quiz.0": {
+   "q": "Que doit contenir la demande pour un compte rendu ?",
+   "o": [
+    "L'enregistrement audio de la réunion",
+    "La liste des présents uniquement",
+    "Une formule de politesse",
+    "Les notes brutes et la structure attendue"
+   ],
+   "a": 3,
+   "e": "Notes et structure suffisent ; l'enregistrement d'une réunion confidentielle reste hors de l'outil."
+  },
+  "quiz.3": {
+   "q": "Comment obtenir le ton de la maison sans le décrire longuement ?",
+   "o": [
+    "Demander un ton « professionnel et adapté au destinataire »",
+    "Fournir un ancien courrier fictif comme modèle",
+    "Écrire la consigne en majuscules, avec plusieurs adjectifs",
+    "Changer d'assistant"
+   ],
+   "a": 1,
+   "e": "Un exemple guide mieux qu'un adjectif."
+  },
+  "quiz.4": {
+   "q": "Avant l'envoi, la vérification prioritaire porte sur :",
+   "o": [
+    "Dates, noms, montants, engagements",
+    "Le nombre de paragraphes et leur équilibre",
+    "La présence d'une formule de politesse",
+    "La longueur des phrases et la ponctuation"
+   ],
+   "a": 0,
+   "e": "Ce sont les éléments qui engagent."
+  },
+  "drills.5": {
+   "type": "spot",
+   "q": "Touchez la phrase à corriger avant l'envoi.",
+   "ctx": "Vos notes : la réunion du comité passe du mardi 10 au jeudi 12 juin, à 14 h, même salle. Les documents seront envoyés la veille de la réunion.",
+   "seg": [
+    "La réunion du comité prévue le mardi 10 juin est reportée.",
+    "Elle aura lieu le jeudi 12 juin à 14 h.",
+    "La salle ne change pas.",
+    "Les documents vous seront envoyés le mardi 10 juin."
+   ],
+   "a": 3,
+   "e": "La veille du jeudi 12 est le mercredi 11. Quand une date change, celles qui en dépendent se recalculent aussi."
+  }
+ },
+ "ms2": {
+  "quiz.0": {
+   "q": "Comment fiabiliser une formule proposée par l'assistant ?",
+   "o": [
+    "La copier dans tout le classeur",
+    "Lui demander si elle est juste",
+    "La tester sur des lignes au résultat connu",
+    "Choisir la plus longue"
+   ],
+   "a": 2,
+   "e": "Un test sur des cas connus révèle l'erreur."
+  },
+  "quiz.1": {
+   "q": "L'assistant annonce une hausse de 12 % calculée de tête. Que faire ?",
+   "o": [
+    "La reprendre, l'ordre de grandeur suffit",
+    "L'arrondir à 10 % par prudence",
+    "Demander une seconde estimation",
+    "Recalculer dans le tableur"
+   ],
+   "a": 3,
+   "e": "Un calcul de tête peut être faux."
+  },
+  "quiz.2": {
+   "q": "Quelles données utiliser pour s'exercer ?",
+   "o": [
+    "La paie du mois dernier",
+    "Un tableau fictif ou des données publiques",
+    "Le budget nominatif d'un projet",
+    "Les relevés bancaires, sans les noms"
+   ],
+   "a": 1,
+   "e": "Les données personnelles et financières internes restent hors de l'outil."
+  },
+  "quiz.3": {
+   "q": "Un bon commentaire de tableau donne :",
+   "o": [
+    "Le fait principal, l'écart notable, la question à poser",
+    "Tous les chiffres du tableau, repris dans l'ordre des colonnes",
+    "Une conclusion générale, sans aucun chiffre pour ne pas alourdir",
+    "Une prévision pour l'année suivante"
+   ],
+   "a": 0,
+   "e": "Trois phrases, chacune vérifiable."
+  },
+  "quiz.4": {
+   "q": "L'assistant signale une anomalie en ligne 7. Que faire ?",
+   "o": [
+    "La corriger directement, sans regarder le tableau",
+    "Supprimer la ligne pour ne pas fausser le total",
+    "Vérifier la ligne 7 dans le tableau",
+    "Ignorer le signalement si le total est juste"
+   ],
+   "a": 2,
+   "e": "L'assistant peut mal lire une colonne."
+  },
+  "drills.5": {
+   "type": "spot",
+   "q": "Touchez le constat à recalculer.",
+   "ctx": "Tableau fictif des dépenses de fournitures : janvier 400 €, février 500 €, mars 450 €.",
+   "seg": [
+    "De janvier à février, les dépenses augmentent de 20 %.",
+    "Février est le mois le plus élevé, avec 500 €.",
+    "Mars redescend à 450 €.",
+    "Le trimestre totalise 1 350 €."
+   ],
+   "a": 0,
+   "e": "Passer de 400 € à 500 €, c'est 100 € de plus sur 400 €, soit 25 %. L'assistant a divisé par le montant d'arrivée."
+  }
+ },
+ "ms3": {
+  "quiz.0": {
+   "q": "Que fournir pour faire structurer une procédure ?",
+   "o": [
+    "Le titre seul",
+    "L'organigramme complet de l'entreprise",
+    "La procédure d'une autre entreprise, à recopier",
+    "Étapes, acteurs et documents utilisés"
+   ],
+   "a": 3,
+   "e": "L'assistant structure ce que vous lui donnez."
+  },
+  "quiz.2": {
+   "q": "Quelle question fait apparaître les manques d'un document ?",
+   "o": [
+    "Résume ce document",
+    "Quelles questions poserait un relecteur exigeant ?",
+    "Ce document est-il prêt à être diffusé ?",
+    "Traduis ce document"
+   ],
+   "a": 1,
+   "e": "Les questions sans réponse révèlent les manques."
+  },
+  "drills.5": {
+   "type": "spot",
+   "q": "Touchez l'étape qui ne suit pas vos notes.",
+   "ctx": "Vos notes : l'assistanat saisit la commande ; le responsable la valide ; elle part ensuite chez le fournisseur ; la facture est contrôlée à réception.",
+   "seg": [
+    "Objet : traiter une commande, de la saisie au contrôle de la facture.",
+    "Étape 1 : l'assistanat saisit la commande.",
+    "Étape 2 : la commande part chez le fournisseur, puis le responsable la valide.",
+    "Étape 3 : la facture est contrôlée à réception."
+   ],
+   "a": 2,
+   "e": "La validation vient avant l'envoi. Une procédure bien présentée peut inverser deux étapes : ceux qui la pratiquent la relisent."
+  }
+ },
+ "ms4": {
+  "quiz.0": {
+   "q": "Vous préparez le support du conseil d'administration. Que préciser pour obtenir une trame utile ?",
+   "o": [
+    "Le public, la décision à prendre, la durée et les chiffres validés",
+    "Le titre de la séance seulement",
+    "Tous les comptes de l'entreprise, pour que l'assistant fasse le tri lui-même",
+    "Le support de l'an dernier en entier"
+   ],
+   "a": 0,
+   "e": "Le public et la décision attendue structurent tout le reste."
+  },
+  "quiz.1": {
+   "q": "D'où viennent les chiffres d'un support de conseil d'administration ?",
+   "o": [
+    "De l'assistant, qui les estime",
+    "D'un article de presse sur le secteur",
+    "De vos tableaux validés",
+    "De la mémoire de l'assistant"
+   ],
+   "a": 2,
+   "e": "Un chiffre proposé par l'assistant sans base est une invention."
+  },
+  "quiz.2": {
+   "q": "Quel titre de diapositive est le plus utile ?",
+   "o": [
+    "Budget",
+    "Chiffres de l'année",
+    "Annexe 3",
+    "Le budget de l'année est tenu"
+   ],
+   "a": 3,
+   "e": "Un titre affirmatif porte le message."
+  },
+  "quiz.4": {
+   "q": "Le contenu du support est relu. Où régler son apparence avant de l'envoyer aux administrateurs ?",
+   "o": [
+    "Dans l'assistant lui-même",
+    "Dans le modèle de présentation de l'entreprise",
+    "Dans un logiciel de dessin",
+    "Dans le courriel de convocation"
+   ],
+   "a": 1,
+   "e": "L'assistant prépare le fond et la trame."
+  },
+  "drills.5": {
+   "type": "spot",
+   "q": "Touchez la ligne qui contredit vos chiffres.",
+   "ctx": "Tableau fictif pour le conseil : budget prévu 200 000 €, dépensé 190 000 €. Le conseil doit voter le budget de l'an prochain.",
+   "seg": [
+    "Titre : le budget de l'année est tenu.",
+    "Les dépenses dépassent la prévision de 10 000 €.",
+    "Prévu : 200 000 €. Dépensé : 190 000 €.",
+    "Décision attendue : le vote du budget de l'an prochain."
+   ],
+   "a": 1,
+   "e": "L'écart est bien de 10 000 €, mais dans l'autre sens : il reste de l'argent. Le signe d'un écart se vérifie comme le montant."
+  }
+ },
+ "ms5": {
+  "quiz.1": {
+   "q": "Quels documents placer dans les connaissances d'un projet ?",
+   "o": [
+    "Des modèles publics ou validés pour cet usage",
+    "Les dossiers en cours, pour gagner du temps à chaque demande",
+    "Les courriels reçus dans la semaine, triés par expéditeur",
+    "Tous les fichiers du service sans tri"
+   ],
+   "a": 0,
+   "e": "Les connaissances sont lues à chaque échange et parfois partagées."
+  },
+  "quiz.2": {
+   "q": "Avant d'adopter un assistant personnalisé, il faut :",
+   "o": [
+    "Le partager tout de suite à toute l'équipe",
+    "Lui donner un nom facile à retenir par tous",
+    "Le tester sur trois cas fictifs",
+    "Activer toutes les options disponibles"
+   ],
+   "a": 2,
+   "e": "Plusieurs cas révèlent les consignes ambiguës."
+  },
+  "quiz.4": {
+   "q": "Quel format pour partager une méthode avec un collègue ?",
+   "o": [
+    "Une capture d'écran",
+    "Un lien vers votre historique personnel",
+    "Une explication orale en réunion",
+    "Une fiche : usage, consigne, limites, exemple"
+   ],
+   "a": 3,
+   "e": "La fiche se réutilise sans son auteur."
+  }
+ }
+}

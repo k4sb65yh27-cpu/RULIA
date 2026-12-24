@@ -1,0 +1,100 @@
+{
+ "shas": {
+  "n": "Haute Autorité de santé et CNIL, « IA en contexte de soins : accompagner le bon usage »",
+  "u": "https://www.has-sante.fr/upload/docs/application/pdf/2026-11/dir2/ia_contexte_soins_has_cnil_guide.pdf",
+  "d": "Repères pour l'usage de l'IA en contexte de soins : responsabilité du professionnel, formation, habilitation des systèmes à haut risque, RGPD, analyse d'impact, gouvernance et charte d'établissement.",
+  "m": [
+   "sante"
+  ]
+ },
+ "scnb": {
+  "n": "Conseil national des barreaux, « Le CNB accompagne toujours plus la profession dans l'utilisation de l'IA générative »",
+  "u": "https://www.cnb.avocat.fr/fr/actualites/le-cnb-accompagne-toujours-plus-la-profession-dans-lutilisation-de-lia-generative",
+  "d": "Présentation des guides du CNB sur l'usage responsable de l'IA générative par les avocats et d'une grille de choix des outils selon la souveraineté, la sécurité des données, les fonctionnalités et le coût.",
+  "m": [
+   "juridique"
+  ]
+ },
+ "scese": {
+  "n": "Conseil économique, social et environnemental, « Analyse de controverses : intelligence artificielle, travail et emploi »",
+  "u": "https://www.lecese.fr/sites/default/files/pdf/Avis/2025/2025_01_IA_travail_emploi.pdf",
+  "d": "Arguments pour et contre sur l'IA, le travail et l'emploi, avec des points de vigilance sur le dialogue social, la formation, la santé au travail, la protection des données et l'accès des TPE et PME.",
+  "m": [
+   "rh"
+  ]
+ },
+ "sedu": {
+  "n": "Ministère de l'Éducation nationale, « Publication du cadre d'usage de l'intelligence artificielle en éducation »",
+  "u": "https://www.education.gouv.fr/publication-du-cadre-d-usage-de-l-intelligence-artificielle-en-education-462936",
+  "d": "Cadre d'usage de l'IA en éducation : principes communs aux personnels (plus-value pédagogique, protection des données, transparence, esprit critique) et règles d'usage pour les élèves, avec la fraude définie pour les devoirs.",
+  "m": [
+   "enseignement"
+  ]
+ },
+ "sdgafp": {
+  "n": "Direction générale de l'administration et de la fonction publique, « Intégration et utilisation de l'IA en GRH publique » (fiche opérationnelle 1)",
+  "u": "https://www.fonction-publique.gouv.fr/files/files/La%20DGAFP/IA/Fiche-operationnelle-1_Integration-et-utilisation-de-lIA_A.pdf",
+  "d": "Fiche de la DGAFP sur l'intégration de l'IA en gestion des ressources humaines publiques : association des agents, équipe dédiée, cartographie des risques, charte d'utilisation, formation et expérimentation par fonctions socles.",
+  "m": [
+   "public",
+   "rh"
+  ]
+ },
+ "samf": {
+  "n": "Autorité des marchés financiers, « L'usage de l'IA par les acteurs des marchés financiers en France »",
+  "u": "https://www.amf-france.org/sites/institutionnel/files/private/2026-02/202602-rapport-amf-ia-et-acteurs-des-marches-financiers-fr.pdf",
+  "d": "Enquête de février 2026 sur l'adoption de l'IA par les acteurs financiers : taux d'usage, risques de gouvernance et de données, politiques internes, supervision humaine et usages en conformité et lutte contre le blanchiment.",
+  "m": [
+   "finance"
+  ]
+ },
+ "soec": {
+  "n": "Ordre des experts-comptables d'Île-de-France, « L'IA et la data dans les cabinets d'expertise comptable »",
+  "u": "https://www.oec-paris.fr/wp-content/uploads/2025/09/livre-blanc_IA-et-data.pdf",
+  "d": "Livre blanc sur l'IA générative dans les cabinets comptables : vérification systématique des réponses, protection des données clients, outils conformes au RGPD, formation des équipes et charte d'utilisation.",
+  "m": [
+   "finance"
+  ]
+ },
+ "scommerce": {
+  "n": "Direction générale des Entreprises, « Fiches pratiques à destination des commerçants » (Adoption de l'IA)",
+  "u": "https://www.entreprises.gouv.fr/files/files/Publications/2026/guides/202603-guide-adoption-ia-commercants.pdf",
+  "d": "Huit fiches pratiques pour les commerçants (support client, création de contenus, recommandations, stocks, tarification, avis clients, essayage virtuel, fiches produits) avec étapes, obligations et conseils sur la qualité des données et la validation humaine.",
+  "m": [
+   "commerce"
+  ]
+ },
+ "sartisan": {
+  "n": "Direction générale des Entreprises, « Adoption de l'IA : fiches pratiques à destination des artisans »",
+  "u": "https://www.entreprises.gouv.fr/la-dge/publications/adoption-de-lia-fiches-pratiques-destination-des-artisans",
+  "d": "Huit fiches pratiques pour les artisans et le BTP (devis et factures, relances clients, tri des courriels, contenus, analyse de données de chantier, planification, stocks, support client) avec étapes et bonnes pratiques.",
+  "m": [
+   "btp"
+  ]
+ },
+ "scspla": {
+  "n": "Conseil supérieur de la propriété littéraire et artistique, « Rémunération des contenus culturels utilisés par les systèmes d'intelligence artificielle »",
+  "u": "https://www.culture.gouv.fr/Media/medias-creation-rapide/cspla_contributions_mission_remuneration_contenus_culturels_ia_juin_2025.pdf",
+  "d": "Contributions à la mission du CSPLA sur la rémunération des créateurs dont les œuvres servent à entraîner l'IA : gestion contractuelle ou collective, présomption d'utilisation, transparence, et effet sur l'emploi artistique.",
+  "m": [
+   "creation"
+  ]
+ },
+ "sosez": {
+  "n": "Direction générale des Entreprises, « Le plan national Osez l'IA »",
+  "u": "https://www.entreprises.gouv.fr/osez-lia",
+  "d": "Présentation du plan national Osez l'IA (ambassadeurs IA dans les territoires, catalogue de fournisseurs pour PME et ETI, Diagnostics Data IA, Accélérateurs IA, guides sectoriels) et de son objectif d'adoption à 2030.",
+  "m": [
+   "independant"
+  ]
+ },
+ "sanr": {
+  "n": "Agence nationale de la recherche, « Pour un usage responsable de l'IA » (Charte ANR)",
+  "u": "https://anr.fr/fileadmin/documents/2026/ANR-Charte-IA-deposants-evaluateurs-10062026.pdf",
+  "d": "Charte de l'ANR pour les déposants et évaluateurs d'appels à projets : responsabilité du contenu, déclaration des usages de l'IA, confidentialité des propositions, évaluation personnelle sans délégation à une IA, droit d'auteur.",
+  "m": [
+   "recherche",
+   "partenariats"
+  ]
+ }
+}

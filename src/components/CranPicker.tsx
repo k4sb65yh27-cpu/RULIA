@@ -32,7 +32,7 @@ export function CranPicker({ value, onChange, regles = true }: { value: number; 
             </li>
           ))}
         </ul>
-        {inclus.length > 0 && <p className="mt-2 text-sm text-muted-foreground">Inclut aussi : {inclus.join(", ")}.</p>}
+        {inclus.length > 0 && <p className="mt-2 text-sm text-muted-foreground">Inclut aussi : {inclus.join(", ")}.</p>}
       </div>
 
       <label htmlFor={id} className="sr-only">

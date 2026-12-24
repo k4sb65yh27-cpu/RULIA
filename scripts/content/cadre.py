@@ -76,7 +76,7 @@ def apply(steps, defis, gloss, news, cadres, repere, voies=None):
   ids = {s['id'] for s in steps}
   assert set(STEP_CRAN) <= ids, set(STEP_CRAN) - ids
   for s in steps:
-    s['cadre'] = STEP_CRAN.get(s['id'], 1)
+    s['cadre'] = STEP_CRAN.get(s['id'], s.pop('cran', 1))
     titres = [n[0] for n in s['notions']]
     nc = {t: c for (sid, t), c in NOTION_CRAN.items() if sid == s['id']}
     assert set(nc) <= set(titres), (s['id'], set(nc) - set(titres))

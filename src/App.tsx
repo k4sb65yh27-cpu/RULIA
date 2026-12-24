@@ -1,6 +1,6 @@
-import { useEffect, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { AnimatePresence, motion } from "motion/react"
-import { BookA, Dumbbell, Flame, Map as MapIcon, Medal, Star, UserRound } from "lucide-react"
+import { Dumbbell, Flame, LibraryBig, Map as MapIcon, Medal, Search, Star, UserRound } from "lucide-react"
 import { Toaster } from "@/components/ui/sonner"
 import { toast } from "sonner"
 import { PathView, type Go } from "@/components/PathView"
@@ -8,22 +8,32 @@ import { Session, exitGuard, type Mode } from "@/components/Session"
 import { Onboarding } from "@/components/Onboarding"
 import { Mascot } from "@/components/Mascot"
 import { NotionsReader, StepGuide } from "@/components/StepGuide"
-import { BoardView, GlossView, ProfileView, ReviewView } from "@/components/Views"
+import { BoardView, ProfileView, RessourcesView, ReviewView } from "@/components/Views"
+import { Atelier, type OngletAtelier } from "@/components/Atelier"
+import { Attestation } from "@/components/Attestation"
+import { Placement } from "@/components/Placement"
+import { Recherche, type Cible } from "@/components/Recherche"
+import { Situation } from "@/components/Situation"
 import { useSync } from "@/lib/sync"
-import { VIS, type Step } from "@/lib/content"
+import { BYID, VIS, type Step } from "@/lib/content"
 import { NAME_NODE, currentNode, dailyIds, dailyXp, dueIds, examIds, lessonIds, streakNow, today, useStore, validated } from "@/lib/store"
 
 type Tab = "path" | "review" | "gloss" | "board" | "profile"
 type Overlay =
   | { t: "session"; mode: Mode; stepId?: string; ids: string[]; label: string; key: number }
-  | { t: "guide"; step: Step; tab?: string }
+  | { t: "guide"; step: Step; tab?: string; notion?: string }
   | { t: "notions"; step: Step }
+  | { t: "situation"; id: string }
+  | { t: "atelier"; onglet: OngletAtelier }
+  | { t: "test" }
+  | { t: "attestation" }
+  | { t: "recherche" }
   | null
 
 const TABS: { id: Tab; label: string; Icon: typeof MapIcon }[] = [
   { id: "path", label: "Parcours", Icon: MapIcon },
-  { id: "review", label: "Réviser", Icon: Dumbbell },
-  { id: "gloss", label: "Glossaire", Icon: BookA },
+  { id: "review", label: "S'exercer", Icon: Dumbbell },
+  { id: "gloss", label: "Ressources", Icon: LibraryBig },
   /* Onglet présent seulement si le serveur de la structure a activé le classement (config.php). */
   { id: "board", label: "Classement", Icon: Medal },
   { id: "profile", label: "Profil", Icon: UserRound },
@@ -42,16 +52,22 @@ function useMedia(q: string) {
 }
 
 function useTheme() {
+  const { theme, texte } = useStore().state.settings
+  useEffect(() => {
+    document.documentElement.style.fontSize = ["", "112.5%", "125%"][texte]
+  }, [texte])
   useEffect(() => {
     const mq = window.matchMedia("(prefers-color-scheme: dark)")
     const apply = () => {
-      document.documentElement.classList.toggle("dark", mq.matches)
-      document.querySelector('meta[name="theme-color"]')?.setAttribute("content", mq.matches ? "#141a1f" : "#ffffff")
+      const sombre = theme === "auto" ? mq.matches : theme === "sombre"
+      document.documentElement.classList.toggle("dark", sombre)
+      document.documentElement.style.colorScheme = sombre ? "dark" : "light"
+      document.querySelector('meta[name="theme-color"]')?.setAttribute("content", sombre ? "#141a1f" : "#ffffff")
     }
     apply()
     mq.addEventListener("change", apply)
     return () => mq.removeEventListener("change", apply)
-  }, [])
+  }, [theme])
 }
 
 export default function App() {
@@ -59,13 +75,21 @@ export default function App() {
   const [tab, setTab] = useState<Tab>("path")
   const [ov, setOv] = useState<Overlay>(null)
   const root = useStore()
+  const accueil = !root.state.settings.profil || !root.state.settings.echelle
   const desk = useMedia("(min-width: 1024px)")
+
+  /* Page rechargée avec un écran ouvert : l'entrée d'historique restante ne doit pas absorber un appui sur retour. */
+  useEffect(() => {
+    if (history.state?.ov) history.replaceState(null, "")
+  }, [])
 
   /* Le bouton retour d'Android ferme l'écran ouvert au lieu de quitter l'application. */
   useEffect(() => {
     if (!ov) return
-    history.pushState({ ov: true }, "")
+    /* D'un écran posé à l'autre (recherche puis étape), une seule entrée d'historique. */
+    if (!history.state?.ov) history.pushState({ ov: true }, "")
     const on = () => {
+      ferme.current = false
       /* Séance commencée : le retour du téléphone demande confirmation au lieu de fermer. */
       if (exitGuard.ask?.()) {
         history.pushState({ ov: true }, "")
@@ -76,10 +100,28 @@ export default function App() {
     window.addEventListener("popstate", on)
     return () => window.removeEventListener("popstate", on)
   }, [ov?.t])
+  /* Un double appui sur « Revenir » ne doit pas reculer deux fois et quitter l'application. */
+  const ferme = useRef(false)
   const close = () => {
-    if (history.state?.ov) history.back()
-    else setOv(null)
+    if (ferme.current) return
+    if (!history.state?.ov) return setOv(null)
+    ferme.current = true
+    history.back()
   }
+  /* Le focus revient à l'élément qui a ouvert le premier écran, même après un passage par la recherche. */
+  const origine = useRef<HTMLElement | null>(null)
+  useEffect(() => {
+    if (ov) return
+    const t = setTimeout(() => origine.current?.isConnected && document.activeElement === document.body && origine.current.focus({ preventScroll: true }), 40)
+    const on = (e: FocusEvent) => {
+      origine.current = e.target as HTMLElement
+    }
+    document.addEventListener("focusin", on)
+    return () => {
+      clearTimeout(t)
+      document.removeEventListener("focusin", on)
+    }
+  }, [!ov])
 
   const start = (mode: Mode, ids: string[], label: string, stepId?: string) => {
     if (!ids.length) return
@@ -95,7 +137,27 @@ export default function App() {
     if (kind === "ex") return setOv({ t: "guide", step, tab: "exercices" })
   }
 
-  const pickTab = (t: Tab) => {
+  /* Recherche : Ctrl ou Cmd + K, ou la barre oblique hors d'un champ. */
+  useEffect(() => {
+    const on = (e: KeyboardEvent) => {
+      const champ = (e.target as HTMLElement).closest?.("input, textarea, select")
+      if (ov || accueil || document.querySelector('[role="dialog"]') || (!((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") && !(e.key === "/" && !champ))) return
+      e.preventDefault()
+      setOv({ t: "recherche" })
+    }
+    window.addEventListener("keydown", on)
+    return () => window.removeEventListener("keydown", on)
+  })
+  const [cible, setCible] = useState<{ vue: "consignes" | "glossaire"; q: string; key: number }>({ vue: "consignes", q: "", key: 0 })
+  const trouver = (c: Cible) => {
+    if (c.t === "etape") return setOv({ t: "guide", step: c.step, notion: c.notion })
+    setCible({ vue: c.t === "gloss" ? "glossaire" : "consignes", q: c.q, key: Date.now() })
+    pickTab("gloss", true)
+    close()
+  }
+
+  const pickTab = (t: Tab, garde = false) => {
+    if (!garde && cible.q) setCible({ vue: "consignes", q: "", key: 0 })
     setTab(t)
     window.scrollTo(0, 0)
   }
@@ -107,10 +169,11 @@ export default function App() {
    * 1280 px et plus : colonne d'accompagnement à droite (objectif, étape en cours, progression).
    */
   return (
-    <div className="min-h-dvh lg:grid lg:grid-cols-[232px_minmax(0,1fr)] xl:grid-cols-[232px_minmax(0,1fr)_336px]">
-      <SideNav tab={tab} setTab={pickTab} />
+    <>
+    <div inert={!!ov || accueil} className="app-shell min-h-dvh lg:grid lg:grid-cols-[232px_minmax(0,1fr)] xl:grid-cols-[232px_minmax(0,1fr)_336px]">
+      <SideNav tab={tab} setTab={pickTab} onSearch={() => setOv({ t: "recherche" })} />
       <div className="flex min-h-dvh min-w-0 flex-col">
-        <TopBar onTab={setTab} />
+        <TopBar onTab={setTab} onSearch={() => setOv({ t: "recherche" })} />
         <main id="main" className="flex-1 pb-24 lg:pb-12">
           <AnimatePresence mode="wait" initial={false}>
             <motion.div
@@ -120,11 +183,11 @@ export default function App() {
               exit={{ opacity: 0 }}
               transition={{ duration: 0.18 }}
             >
-              {tab === "path" && <PathView onGo={go} />}
-              {tab === "review" && <ReviewView onStart={(ids, label) => start("review", ids, label)} />}
-              {tab === "gloss" && <GlossView onOpen={(step) => setOv({ t: "guide", step })} />}
+              {tab === "path" && <PathView onGo={go} onSituation={(id) => setOv({ t: "situation", id })} onTest={() => setOv({ t: "test" })} />}
+              {tab === "review" && <ReviewView onStart={(ids, label) => start("review", ids, label)} onSituation={(id) => setOv({ t: "situation", id })} onAtelier={(onglet) => setOv({ t: "atelier", onglet })} />}
+              {tab === "gloss" && <RessourcesView key={cible.key} vue={cible.vue} q={cible.q} onOpen={(step) => setOv({ t: "guide", step })} onAtelier={() => setOv({ t: "atelier", onglet: "missions" })} />}
               {tab === "board" && <BoardView />}
-              {tab === "profile" && <ProfileView />}
+              {tab === "profile" && <ProfileView onAttestation={() => setOv({ t: "attestation" })} onTest={() => setOv({ t: "test" })} />}
             </motion.div>
           </AnimatePresence>
         </main>
@@ -138,13 +201,19 @@ export default function App() {
         onTab={pickTab}
       />
       <BottomNav tab={tab} setTab={pickTab} />
-
-      {ov?.t === "guide" && <StepGuide key={ov.step.id} step={ov.step} tab={ov.tab} onBack={close} />}
-      {ov?.t === "notions" && <NotionsReader step={ov.step} onClose={close} />}
-      {ov?.t === "session" && <Session key={ov.key} mode={ov.mode} stepId={ov.stepId} ids={ov.ids} label={ov.label} onClose={close} />}
-      {(!root.state.settings.profil || !root.state.settings.echelle) && <Onboarding />}
-      <Toaster position="bottom-center" offset={desk ? 24 : 96} mobileOffset={{ bottom: 96 }} duration={2200} toastOptions={{ className: "!rounded-2xl !border-2 !font-extrabold" }} />
     </div>
+
+      {ov?.t === "guide" && <StepGuide key={ov.step.id} step={ov.step} tab={ov.tab} notion={ov.notion} onBack={close} />}
+      {ov?.t === "notions" && <NotionsReader step={ov.step} onClose={close} />}
+      {ov?.t === "session" && <Session key={ov.key} mode={ov.mode} stepId={ov.stepId} ids={ov.ids} label={ov.label} onClose={close} onErreurs={(ids) => start("review", ids, "Mes erreurs")} onRelancer={() => go({ kind: ov.mode === "exam" ? "exam" : "lecon", step: BYID[ov.stepId!] })} onExercices={() => setOv({ t: "guide", step: BYID[ov.stepId!], tab: "exercices" })} />}
+      {ov?.t === "situation" && <Situation id={ov.id} onClose={close} />}
+      {ov?.t === "atelier" && <Atelier onglet={ov.onglet} onClose={close} />}
+      {ov?.t === "test" && <Placement onClose={close} />}
+      {ov?.t === "attestation" && <Attestation onClose={close} />}
+      {ov?.t === "recherche" && <Recherche onPick={trouver} onClose={close} />}
+      {accueil && <Onboarding onTest={() => setOv({ t: "test" })} />}
+      <Toaster position="bottom-center" offset={desk ? 24 : 96} mobileOffset={{ bottom: 96 }} duration={2200} toastOptions={{ className: "!rounded-2xl !border-2 !font-extrabold" }} />
+    </>
   )
 }
 
@@ -177,7 +246,7 @@ function GoalRing({ size = 36, stroke = 5 }: { size?: number; stroke?: number })
   )
 }
 
-function TopBar({ onTab }: { onTab: (t: Tab) => void }) {
+function TopBar({ onTab, onSearch }: { onTab: (t: Tab) => void; onSearch: () => void }) {
   const root = useStore()
   const s = root.state
   const streak = streakNow()
@@ -192,7 +261,7 @@ function TopBar({ onTab }: { onTab: (t: Tab) => void }) {
           type="button"
           onClick={() => onTab("profile")}
           className="flex min-h-11 items-center gap-1.5 text-lg font-black"
-          aria-label={`Série : ${streak} jour${streak > 1 ? "s" : ""}${activeToday ? ", prolongée aujourd'hui" : ""}`}
+          aria-label={`Série : ${streak} jour${streak > 1 ? "s" : ""}${activeToday ? ", prolongée aujourd'hui" : ""}`}
           style={{ color: activeToday ? "var(--sun)" : "var(--muted-foreground)" }}
         >
           <Flame className="size-6" fill={activeToday ? "currentColor" : "none"} strokeWidth={2.2} />
@@ -202,11 +271,14 @@ function TopBar({ onTab }: { onTab: (t: Tab) => void }) {
           <Star className="size-6" fill="currentColor" strokeWidth={0} />
           {s.xp}
         </button>
-        <button type="button" onClick={() => onTab("review")} className="relative flex min-h-11 items-center gap-1.5 text-lg font-black" aria-label={`Objectif du jour : ${dx} sur ${goal} XP${due ? `, ${due} questions à revoir` : ""}`}>
+        <button type="button" onClick={() => onTab("review")} className="relative flex min-h-11 items-center gap-1.5 text-lg font-black" aria-label={`Objectif du jour : ${dx} sur ${goal} XP${due ? `, ${due} questions à revoir` : ""}`}>
           <GoalRing />
           <span className="text-sm tabular-nums">
             {dx}/{goal}
           </span>
+        </button>
+        <button type="button" onClick={onSearch} aria-label="Rechercher" className="-mr-2 grid size-11 place-items-center rounded-full text-muted-foreground hover:bg-secondary">
+          <Search className="size-6" strokeWidth={2.4} />
         </button>
       </div>
     </header>
@@ -214,8 +286,8 @@ function TopBar({ onTab }: { onTab: (t: Tab) => void }) {
 }
 
 /* Navigation latérale, à partir de 1024 px. Mêmes onglets que la barre du bas, qui disparaît alors. */
-function SideNav({ tab, setTab }: { tab: Tab; setTab: (t: Tab) => void }) {
-  useStore()
+function SideNav({ tab, setTab, onSearch }: { tab: Tab; setTab: (t: Tab) => void; onSearch: () => void }) {
+  const taille = useStore().state.settings.texte
   const sync = useSync()
   const tabs = TABS.filter((x) => x.id !== "board" || sync.board)
   const due = dueIds().length
@@ -241,7 +313,7 @@ function SideNav({ tab, setTab }: { tab: Tab; setTab: (t: Tab) => void }) {
                   <Icon className="size-6 shrink-0" strokeWidth={on ? 2.6 : 2.2} />
                   <span className="flex-1">{label}</span>
                   {id === "review" && due > 0 && (
-                    <span className="grid min-w-6 place-items-center rounded-full bg-ko px-1.5 text-xs font-black text-white" aria-label={`${due} à revoir`}>
+                    <span className="grid min-w-6 place-items-center rounded-full bg-ko px-1.5 text-xs font-black text-on-ko" aria-label={`${due} à revoir`}>
                       {due > 99 ? "99+" : due}
                     </span>
                   )}
@@ -251,6 +323,9 @@ function SideNav({ tab, setTab }: { tab: Tab; setTab: (t: Tab) => void }) {
           })}
         </ul>
       </nav>
+      <button type="button" onClick={onSearch} className="mt-4 flex min-h-12 items-center gap-3 rounded-xl px-3.5 text-left font-extrabold text-muted-foreground hover:bg-secondary">
+        <Search className="size-6 shrink-0" strokeWidth={2.2} /> <span className="flex-1">Rechercher</span> {taille < 2 && <span className="kbd shrink-0 px-1.5 whitespace-nowrap">Ctrl K</span>}
+      </button>
     </aside>
   )
 }
@@ -277,9 +352,11 @@ function RightRail({ onGo, onReview, onTab }: { onGo: Go; onReview: () => void; 
             <span className="text-sm text-muted-foreground">{dx >= s.daily.goal ? "Objectif du jour atteint." : "Objectif du jour"}</span>
           </p>
         </div>
-        <button type="button" className="btn3d mt-4 w-full" onClick={onReview}>
-          {due ? `Réviser (${due})` : "Entraînement du jour"}
-        </button>
+        {(due > 0 || done > 0) && (
+          <button type="button" className={due ? "btn3d mt-4 w-full" : "tile mt-4 justify-center"} onClick={onReview}>
+            {due ? `Réviser (${due})` : "Entraînement libre"}
+          </button>
+        )}
       </section>
 
       {cur && (
@@ -287,7 +364,7 @@ function RightRail({ onGo, onReview, onTab }: { onGo: Go; onReview: () => void; 
           <h2 className="font-black">Étape en cours</h2>
           <p className="mt-1 text-sm font-bold text-muted-foreground">Étape {cur.step.cote}</p>
           <p className="font-extrabold">{cur.step.titre}</p>
-          <button type="button" className="tile mt-3 justify-center" onClick={() => onGo({ kind: cur.kind, step: cur.step })}>
+          <button type="button" className={due ? "tile mt-3 justify-center" : "btn3d mt-3 w-full"} onClick={() => onGo({ kind: cur.kind, step: cur.step })}>
             {NAME_NODE[cur.kind]}
           </button>
         </section>
@@ -342,7 +419,7 @@ function BottomNav({ tab, setTab }: { tab: Tab; setTab: (t: Tab) => void }) {
                 >
                   <Icon className="size-5" strokeWidth={on ? 2.6 : 2.2} />
                   {id === "review" && due > 0 && (
-                    <span className="absolute -top-1.5 -right-1.5 grid min-w-5 place-items-center rounded-full bg-ko px-1 text-xs font-black text-white" aria-label={`${due} à revoir`}>
+                    <span className="absolute -top-1.5 -right-1.5 grid min-w-5 place-items-center rounded-full bg-ko px-1 text-xs font-black text-on-ko" aria-label={`${due} à revoir`}>
                       {due > 9 ? "9+" : due}
                     </span>
                   )}

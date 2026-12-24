@@ -2,8 +2,9 @@
 // Usage : npx vite preview, puis node scripts/check-lesson.cjs <dossier_captures> http://localhost:4173/ src/data/content.json [profil]
 // Leçon réussie sans faute : vérifie le parcours heureux (confettis, série, fin de leçon).
 const { chromium } = require('playwright');
+const choisirMetier = require('../tests/metier.cjs');
 const fs = require('fs');
-const out = process.argv[2], url = process.argv[3], content = JSON.parse(fs.readFileSync(process.argv[4], 'utf8'));
+const out = process.argv[2], url = process.argv[3], content = require('../tests/contenu.cjs');
 const items = [];
 for (const s of content.STEPS) {
   s.quiz.forEach(q => items.push({ ...q, type: 'mcq' })); s.drills.forEach(d => items.push(d));
@@ -13,18 +14,18 @@ for (const s of content.STEPS) {
   }
 }
 
+items.unshift(...content.variantes(process.argv[5] || 'support'));
 // Premier lancement : choix du métier, de l'assistant puis du cran (profil en dernier argument, « support » par défaut).
 async function onboarding(p, profil) {
-  const noms = { juriste: 'Juriste', cdt: 'Chargé de transfert', brevet: 'Ingénieur brevet', support: 'Fonctions support et direction' };
   if (!(await p.getByRole('radiogroup', { name: 'Votre métier' }).count())) return;
-  await p.getByRole('radio', { name: new RegExp(noms[profil]) }).click();
+  await choisirMetier(p, profil);
   await p.getByRole('button', { name: 'Continuer', exact: true }).click();
   await p.waitForTimeout(400);
   await p.getByRole('radio', { name: 'Claude', exact: true }).click();
   // Troisième écran : cran du cadre professionnel (« Je ne sais pas » règle le cran 1).
   await p.getByRole('button', { name: 'Continuer', exact: true }).click();
   await p.waitForTimeout(400);
-  await p.getByRole('button', { name: 'Je ne sais pas', exact: true }).click();
+  await p.getByRole('radio', { name: /Je ne sais pas/ }).click();
   await p.getByRole('button', { name: /^(Commencer|Reprendre le parcours)$/ }).click();
   await p.waitForTimeout(500);
 }
@@ -49,6 +50,7 @@ const find = (q) => items.find(i => i.q === q);
     if (it.type === 'tf') await btn(it.a ? 'Vrai' : 'Faux').click();
     else if (it.type === 'mcq' || it.type === 'cloze') await btn(it.o[it.a]).click();
     else if (it.type === 'order') { for (const t of it.items) { await p.locator('[aria-label="Éléments à placer"] button', { hasText: t }).first().click(); await p.waitForTimeout(120); } }
+    else if (it.type === 'spot') await btn(it.seg[it.a]).click();
     else if (it.type === 'match') { for (const [l, r] of it.pairs) { await btn(l).click(); await btn(r).click(); } }
     if (k === 3) await p.screenshot({ path: `${out}/win_q.png` });
     await p.getByRole('button', { name: 'Vérifier', exact: true }).click();

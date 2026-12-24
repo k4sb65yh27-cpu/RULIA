@@ -1,5 +1,26 @@
 # Journal des mises à jour du contenu
 
+## Tous métiers (23 décembre 2026)
+
+### Ajouts
+
+- 22 métiers (scripts/content/metiers/*.json), cinq étapes chacun, en plus des quatre métiers existants : 26 métiers en six familles. Sources officielles par secteur dans `_sources.json` quand il en existe une ; aucune source propre au secteur pour direction, communication, vente, ingénierie, maturation et incubation.
+- Une mise en situation de cinq décisions et huit consignes à compléter par métier, une mise en situation commune.
+- Exercices « repérer le passage fautif » dans le Socle.
+- Espaces insécables posées par build.py sur les textes affichés.
+- Premières étapes du Socle (S1 à S3) adaptées à chaque métier : clé `socle` des fichiers de métier. `reprises.json` porte les reprises des quatre métiers d'origine.
+
+### Changements
+
+- « Fonctions support et direction » devient « Assistanat et fonctions support » (identifiant et progression conservés) ; la direction a son propre métier.
+- Leçon et examen n'ont plus de question commune au premier passage. À partir du deuxième, l'examen reprend les questions ratées et tire le reste dans toute l'étape ; l'attestation indique le nombre de passages.
+- Une étape est validée par l'examen ; les exercices pratiques restent proposés sans bloquer la suite.
+- Actualité : seule la dernière semaine arrive en révision sans avoir été commencée.
+
+### Limites
+
+- Contenu rédigé avec un assistant d'IA et contrôlé par des tests et une relecture automatique, sans relecture par un praticien de chaque métier.
+
 ## 2026-S52 (20 décembre 2026)
 
 ### Veille
@@ -40,6 +61,15 @@
 ### Ajouts
 
 - NEWS 2026-S51 : trois items de source officielle (courriels des dots, Claude Duet hors Europe, connecteur Microsoft 365 de Claude en écriture) et quatre exercices.
+
+## 9 décembre 2026 : version grand public, phase 1
+
+Périmètre retenu : socle commun, familles de métiers, pack valorisation. Cette phase prépare la structure ; les nouvelles familles (ressources humaines, direction, assistanat) suivront.
+
+- Sources rééquilibrées entre éditeurs : 22 sources ajoutées (OpenAI, Mistral AI, Microsoft, Google, CNIL, ANSSI). Chaque étape du Socle qui renvoie à un éditeur donne l'équivalent chez les autres ; Anthropic représente un tiers des sources citées (23 sur 69).
+- Nouvelle étape M6 « IA et propriété intellectuelle », commune aux profils du pack valorisation (juriste PI, chargé de transfert, ingénieur brevet) : brevetabilité selon les Directives de l'OEB (G-II 3.3.1), inventeur personne physique (J 8/20, DABUS), droit d'auteur sur les productions assistées (Infopaq), fouille de textes et de données (directive 2019/790, CPI L. 122-5-3), AI Act art. 53. Cinq questions, cinq exercices courts, trois exercices pratiques.
+- Écran d'ouverture et choix du métier rangés par famille : « Valorisation de la recherche » puis « Tous métiers ». Le profil juriste devient « Juriste PI et contrats ».
+- Technique : scripts/content/pack.py, appliqué par build.py avant l'échelle du cadre ; champ « profils » pour une étape commune à plusieurs profils ; FAMILLES dans content.json. extra.py non modifié.
 
 ## 7 décembre 2026 : nom RULIA et échelle du cadre professionnel
 

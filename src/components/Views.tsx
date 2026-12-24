@@ -1,28 +1,34 @@
 import { hang } from "@/lib/utils"
 import { Fragment, useEffect, useRef, useState } from "react"
-import { Check, Copy, Download, Dumbbell, ExternalLink, Flame, Newspaper, RotateCcw, Upload } from "lucide-react"
+import { BellRing, Check, ChevronRight, Copy, Download, Dumbbell, ExternalLink, Flame, MessagesSquare, Newspaper, PenLine, RotateCcw, ShieldCheck, Upload } from "lucide-react"
 import { toast } from "sonner"
 import { Switch } from "@/components/ui/switch"
-import { BYID, COMPS, DEFIS, GLOSS, GLOSS_THEMES, ITEMS, LEVELS, NEWS, PROFIL, PROFILS, REPERE, STEPS, VIS, profilOf, type Step } from "@/lib/content"
+import { COMPS, DEFAUT, DEFIS, GLOSS, GLOSS_THEMES, ITEMS, LEVELS, NEWS, PROFIL, PROFILS, REPERE, STEPS, VIS, coteOf, profilOf, scenarioOf, type Step } from "@/lib/content"
 import { OUTILS, ProfilPicker } from "@/components/Onboarding"
 import { copyText } from "@/lib/tutor"
 import { fetchBoard, login, logout, setOptin, syncNow, useSync, type Board } from "@/lib/sync"
 import { CadreNote } from "@/components/CadreNote"
 import { CranPicker } from "@/components/CranPicker"
+import { Consignes } from "@/components/Consignes"
+import type { OngletAtelier } from "@/components/Atelier"
 import {
   GOALS,
   INTERVALS,
   RANKS,
   XP,
   addDays,
+  badges,
   compLevel,
   dailyIds,
   defiDuJour,
   doneDefi,
   dailyXp,
   dueIds,
+  erreurIds,
   exportJson,
+  fait,
   importJson,
+  nbDefis,
   rankIndex,
   resetAll,
   setFree,
@@ -56,7 +62,7 @@ function Panel({ children, className = "" }: { children: React.ReactNode; classN
 }
 
 /* ---------- Réviser ---------- */
-export function ReviewView({ onStart }: { onStart: (ids: string[], label: string) => void }) {
+export function ReviewView({ onStart, onSituation, onAtelier }: { onStart: (ids: string[], label: string) => void; onSituation: (id: string) => void; onAtelier: (o: OngletAtelier) => void }) {
   const root = useStore()
   const due = dueIds()
   const seen = Object.keys(root.state.srs).filter((k) => ITEMS[k])
@@ -64,13 +70,14 @@ export function ReviewView({ onStart }: { onStart: (ids: string[], label: string
   seen.forEach((k) => boxes[root.state.srs[k].box - 1]++)
   const mx = Math.max(1, ...boxes)
   const d = dailyIds()
+  const err = erreurIds()
   return (
     <div className={PAGE}>
-      <H1 sub="Chaque question revient après 1, 2, 4, 8 puis 16 jours. Une erreur la renvoie au début.">Réviser</H1>
+      <H1 sub="Chaque question revient après 1, 2, 4, 8 puis 16 jours. Une erreur la renvoie au début.">S'exercer</H1>
       <div className={COLS}>
       <Panel className="bg-teal-soft/50">
         <div className="flex items-center gap-4">
-          <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-teal text-white" style={{ borderBottom: "4px solid var(--teal-deep)" }}>
+          <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-teal text-on-teal" style={{ borderBottom: "4px solid var(--teal-deep)" }}>
             <Dumbbell className="size-7" />
           </span>
           <div>
@@ -81,6 +88,23 @@ export function ReviewView({ onStart }: { onStart: (ids: string[], label: string
         <button type="button" className="btn3d mt-4 w-full" onClick={() => onStart(d.ids, d.label)}>
           {d.label}
         </button>
+        {err.length > 0 && (
+          <button type="button" className="mt-2 min-h-11 w-full font-extrabold text-teal" onClick={() => onStart(err, "Mes erreurs")}>
+            Reprendre mes erreurs ({err.length})
+          </button>
+        )}
+      </Panel>
+
+      <Panel className="mt-4">
+        <h2 className="mb-3 font-black">Mises en pratique</h2>
+        <div className="grid gap-2.5">
+          {["socle", PROFIL || DEFAUT].map((id) => {
+            const sc = scenarioOf(id)
+            return sc && <Activite key={id} Icon={MessagesSquare} sur={`Mise en situation · ${id === "socle" ? "tous métiers" : "votre métier"}`} titre={sc.titre} ok={!!fait(`sim:${id}`)} onClick={() => onSituation(id)} />
+          })}
+          <Activite Icon={PenLine} sur="Atelier · huit missions de votre métier" titre="Écrire une consigne et la faire contrôler" onClick={() => onAtelier("missions")} />
+          <Activite Icon={ShieldCheck} sur="Avant de coller un texte" titre="Repérer et masquer les données identifiantes" onClick={() => onAtelier("nettoyer")} />
+        </div>
       </Panel>
 
       <DefiPanel />
@@ -111,6 +135,19 @@ export function ReviewView({ onStart }: { onStart: (ids: string[], label: string
 }
 
 
+function Activite({ Icon, sur, titre, ok, onClick }: { Icon: typeof Check; sur: string; titre: string; ok?: boolean; onClick: () => void }) {
+  return (
+    <button type="button" className="tile" data-state={ok ? "good" : undefined} onClick={onClick}>
+      <Icon className="size-6 shrink-0 text-teal" aria-hidden="true" />
+      <span className="flex-1">
+        <span className="block text-sm font-bold opacity-75">{sur}{ok ? " · terminée" : ""}</span>
+        <span className="block font-black">{titre}</span>
+      </span>
+      <ChevronRight className="size-5 shrink-0" aria-hidden="true" />
+    </button>
+  )
+}
+
 function DefiCard({ id }: { id: string }) {
   const root = useStore()
   const df = DEFIS.find((x) => x.id === id)!
@@ -123,9 +160,9 @@ function DefiCard({ id }: { id: string }) {
       </p>
       <h3 className="mt-0.5 text-lg font-black">{df.titre}</h3>
       <p className={`mt-2 rounded-xl bg-secondary p-3 font-serif text-[0.95rem] leading-relaxed ${hang(df.consigne) ?? ""}`}>{df.consigne}</p>
-      <p className="mt-2 text-sm"><span className="font-extrabold">Réussi si :</span> {df.critere}</p>
+      <p className="mt-2 text-sm"><span className="font-extrabold">Réussi si :</span> {df.critere}</p>
       <div className="mt-3 grid grid-cols-2 gap-2">
-        <button type="button" className="tile justify-center" onClick={() => { sfx.tap(); copyText(df.consigne, "Consigne copiée : collez-la dans votre assistant.") }}>
+        <button type="button" className="tile justify-center" onClick={() => { sfx.tap(); copyText(df.consigne, "Consigne copiée : collez-la dans votre assistant.") }}>
           <Copy className="size-5" /> Copier
         </button>
         <button
@@ -148,9 +185,9 @@ function DefiCard({ id }: { id: string }) {
 }
 
 function DefiPanel() {
-  const root = useStore()
+  useStore()
   const today_ = defiDuJour()
-  const n = Object.keys(root.state.defis).length
+  const n = nbDefis()
   return (
     <Panel className="mt-4">
       <div className="mb-3 flex items-baseline justify-between gap-3">
@@ -233,22 +270,39 @@ function NewsPanel({ onStart }: { onStart: (ids: string[], label: string) => voi
   )
 }
 
+/* ---------- Ressources : consignes et glossaire ---------- */
+export function RessourcesView({ vue, q, onOpen, onAtelier }: { vue: "consignes" | "glossaire"; q: string; onOpen: (s: Step) => void; onAtelier: () => void }) {
+  const [v, setV] = useState(vue)
+  return (
+    <div className={PAGE}>
+      <H1 sub={v === "consignes" ? "Des consignes prêtes à compléter puis à coller dans votre assistant." : `${GLOSS.length} termes. Touchez un terme pour lire sa définition et un exemple.`}>Ressources</H1>
+      <div className="mb-5 grid grid-cols-2 gap-2 lg:max-w-md" role="group" aria-label="Rubrique">
+        {(["consignes", "glossaire"] as const).map((k) => (
+          <button key={k} type="button" aria-pressed={v === k} onClick={() => { sfx.tap(); setV(k) }} className={`min-h-12 rounded-xl border-2 border-b-4 font-extrabold first-letter:uppercase ${v === k ? "border-u2 bg-[var(--u2-s)]" : "border-line bg-card"}`} style={v === k ? { borderColor: "var(--u2)" } : undefined}>
+            {k === "consignes" ? "Consignes" : "Glossaire"}
+          </button>
+        ))}
+      </div>
+      {v === "consignes" ? <Consignes recherche={vue === "consignes" ? q : ""} onAtelier={onAtelier} /> : <GlossView q0={vue === "glossaire" ? q : ""} onOpen={onOpen} />}
+    </div>
+  )
+}
+
 /* ---------- Glossaire ---------- */
 /** Étape à ouvrir depuis le glossaire : celle du profil si l'étape citée appartient à une autre voie Métier. */
 function glossStep(id: string): Step | undefined {
   if (!id) return undefined
-  return VIS.find((s) => s.id === id) || VIS.find((s) => s.cote === BYID[id]?.cote)
+  return VIS.find((s) => s.id === id) || VIS.find((s) => s.cote === coteOf(id))
 }
-export function GlossView({ onOpen }: { onOpen?: (s: Step) => void }) {
-  const [q, setQ] = useState("")
+function GlossView({ q0, onOpen }: { q0: string; onOpen?: (s: Step) => void }) {
+  const [q, setQ] = useState(q0)
   const [th, setTh] = useState("")
-  const [open, setOpen] = useState<Record<string, boolean>>({})
+  const [open, setOpen] = useState<Record<string, boolean>>(q0 ? { [q0]: true } : {})
   const norm = (x: string) => x.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
   const nq = norm(q.trim())
   const list = GLOSS.filter((g) => (!th || g.th === th) && (!nq || norm(`${g.t} ${g.d}`).includes(nq)))
   return (
-    <div className={PAGE}>
-      <H1 sub={`${GLOSS.length} termes. Touchez un terme pour lire sa définition et un exemple.`}>Glossaire</H1>
+    <div>
       <label className="grid gap-1 text-sm font-extrabold">
         Rechercher
         <input
@@ -270,7 +324,7 @@ export function GlossView({ onOpen }: { onOpen?: (s: Step) => void }) {
                 sfx.tap()
                 setTh(x)
               }}
-              className={`min-h-11 rounded-xl border-2 border-b-4 px-3 text-sm font-extrabold whitespace-nowrap ${th === x ? "border-teal bg-teal text-white" : "border-line bg-card"}`}
+              className={`min-h-11 rounded-xl border-2 border-b-4 px-3 text-sm font-extrabold whitespace-nowrap ${th === x ? "border-teal bg-teal text-on-teal" : "border-line bg-card"}`}
             >
               {x || "Tous"}
             </button>
@@ -305,7 +359,7 @@ export function GlossView({ onOpen }: { onOpen?: (s: Step) => void }) {
                 <div className="border-t-2 border-line px-4 pt-3 pb-4">
                   <p className="leading-relaxed">{g.d}</p>
                   <p className="mt-2 text-sm leading-relaxed">
-                    <span className="font-extrabold">Exemple : </span>
+                    <span className="font-extrabold">Exemple : </span>
                     {g.ex}
                   </p>
                   {st && onOpen && (
@@ -319,7 +373,7 @@ export function GlossView({ onOpen }: { onOpen?: (s: Step) => void }) {
           )
         })}
       </ul>
-      {!list.length && <p className="mt-4 text-muted-foreground">Aucun terme ne correspond. Essayez un autre mot ou le filtre « Tous ».</p>}
+      {!list.length && <p className="mt-4 text-muted-foreground">Aucun terme ne correspond. Essayez un autre mot ou le filtre « Tous ».</p>}
     </div>
   )
 }
@@ -365,7 +419,7 @@ export function BoardView() {
       <Panel className="mb-4">
         <h2 className="font-black">Ma participation</h2>
         <p className="mt-1 text-sm text-muted-foreground">
-          Participation volontaire, sous le nom de votre choix. Vous pouvez vous retirer à tout moment : vos données de classement sont alors effacées.
+          Participation volontaire, sous le nom de votre choix. Vous pouvez vous retirer à tout moment : vos données de classement sont alors effacées.
         </p>
         <label className="mt-3 grid gap-1 text-sm font-extrabold">
           Nom affiché (prénom ou pseudonyme)
@@ -398,7 +452,7 @@ export function BoardView() {
               sfx.tap()
               setP(x.id)
             }}
-            className={`min-h-11 rounded-xl border-2 border-b-4 px-2 text-sm font-extrabold ${p === x.id ? "border-teal bg-teal text-white" : "border-line bg-card"}`}
+            className={`min-h-11 rounded-xl border-2 border-b-4 px-2 text-sm font-extrabold ${p === x.id ? "border-teal bg-teal text-on-teal" : "border-line bg-card"}`}
           >
             {x.label}
           </button>
@@ -410,7 +464,7 @@ export function BoardView() {
         <>
           {data?.stale && (
             <p className="mb-3 text-sm font-bold text-muted-foreground">
-              Hors connexion : classement du {new Date(b.at * 1000).toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" })}.
+              Hors connexion : classement du {new Date(b.at * 1000).toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" })}.
             </p>
           )}
           <Panel className="mb-4">
@@ -465,7 +519,7 @@ export function BoardView() {
             )}
             {b.moi && !b.top.some((x) => x.display === sy.display) && (
               <p className="mt-3 border-t-2 border-line pt-3 text-sm">
-                Votre position : <span className="font-black">{b.moi.rang}</span>, avec {b.moi.xp} XP.
+                Votre position : <span className="font-black">{b.moi.rang}</span>, avec {b.moi.xp} XP.
               </p>
             )}
           </Panel>
@@ -477,13 +531,14 @@ export function BoardView() {
 }
 
 /* ---------- Profil ---------- */
-export function ProfileView() {
+export function ProfileView({ onAttestation, onTest }: { onAttestation: () => void; onTest: () => void }) {
   const root = useStore()
   const s = root.state
   const r = rankIndex()
   const next = RANKS[r + 1]
   const fileRef = useRef<HTMLInputElement>(null)
   const [confirmReset, setConfirmReset] = useState(false)
+  const [chg, setChg] = useState(false)
 
   /* Réponses par jour sur 14 jours */
   const t = today()
@@ -518,7 +573,7 @@ export function ProfileView() {
 
   return (
     <div className={PAGE}>
-      <H1 sub={next ? `${next[0] - s.xp} XP avant « ${next[1]} »` : "Grade le plus élevé atteint."}>{RANKS[r][1]}</H1>
+      <H1 sub={next ? `${next[0] - s.xp} XP avant « ${next[1]} »` : "Grade le plus élevé atteint."}>{RANKS[r][1]}</H1>
 
       <div className={COLS}>
       <AccountPanel />
@@ -539,6 +594,10 @@ export function ProfileView() {
             <span className="font-black">{streakNow()} j</span>
           </li>
           <li className="flex items-center justify-between">
+            <span className="font-extrabold">Jours de protection</span>
+            <span className="font-black">{s.streak.gels} / 2</span>
+          </li>
+          <li className="flex items-center justify-between">
             <span className="font-extrabold">Étapes validées</span>
             <span className="font-black">
               {validatedN} / {VIS.length}
@@ -551,11 +610,16 @@ export function ProfileView() {
             </span>
           </li>
         </ul>
+        <p className="mt-2 text-sm text-muted-foreground">Un jour de protection couvre une absence sans casser la série. Vous en gagnez un tous les sept jours.</p>
+        <button type="button" className="btn3d mt-4 w-full" onClick={onAttestation}>Mon attestation</button>
+        <button type="button" className="mt-2 min-h-11 w-full font-extrabold text-teal" onClick={onTest}>Passer le test de positionnement</button>
       </Panel>
+
+      <BadgesPanel />
 
       <Panel className="mt-4">
         <h2 className="font-black">Compétences</h2>
-        <p className="text-sm text-muted-foreground">Niveaux : {LEVELS.slice(1).join(", ")}.</p>
+        <p className="text-sm text-muted-foreground">Niveaux : {LEVELS.slice(1).join(", ")}.</p>
         <ul className="mt-3 grid gap-3">
           {COMPS.filter((c) => compLevel(c.id) > 0).map((c) => {
             const lv = compLevel(c.id)
@@ -565,7 +629,7 @@ export function ProfileView() {
                   <span className="font-extrabold">{c.nom}</span>
                   <span className={`text-sm font-black ${lv ? "" : "text-muted-foreground"}`}>{LEVELS[lv]}</span>
                 </div>
-                <div className="mt-1 grid grid-cols-4 gap-1" role="img" aria-label={`${c.nom} : niveau ${lv} sur 4`}>
+                <div className="mt-1 grid grid-cols-4 gap-1" role="img" aria-label={`${c.nom} : niveau ${lv} sur 4`}>
                   {[1, 2, 3, 4].map((k) => (
                     <span key={k} className="h-2.5 rounded-full" style={{ background: k <= lv ? (lv === 4 ? "var(--sun)" : "var(--teal)") : "var(--line-deep)" }} />
                   ))}
@@ -577,7 +641,7 @@ export function ProfileView() {
         </ul>
         {COMPS.some((c) => !compLevel(c.id)) && (
           <p className="mt-3 text-sm text-muted-foreground">
-            Pas encore abordées : {COMPS.filter((c) => !compLevel(c.id)).map((c) => c.nom).join(", ")}.
+            Pas encore abordées : {COMPS.filter((c) => !compLevel(c.id)).map((c) => c.nom).join(", ")}.
           </p>
         )}
       </Panel>
@@ -587,13 +651,13 @@ export function ProfileView() {
         <p className="text-sm text-muted-foreground">14 derniers jours</p>
         {days.filter((x) => x.n).length < 3 ? (
           <p className="mt-3 rounded-xl bg-secondary p-3 text-sm">
-            Le graphique apparaît après trois jours de pratique. {days.filter((x) => x.n).length ? "Bon début : revenez demain." : "Commencez par une leçon de l'étape S1."}
+            Le graphique apparaît après trois jours de pratique. {days.filter((x) => x.n).length ? "Bon début : revenez demain." : "Commencez par une leçon de l'étape S1."}
           </p>
         ) : (
         <>
         <div className="mt-3 flex h-28 items-end gap-1.5" role="img" aria-label={`Réponses par jour, maximum ${Math.max(...days.map((x) => x.n))}`}>
           {days.map((x) => (
-            <div key={x.d} className="flex h-full flex-1 flex-col justify-end" title={`${x.d.slice(8)}/${x.d.slice(5, 7)} : ${x.n}`}>
+            <div key={x.d} className="flex h-full flex-1 flex-col justify-end" title={`${x.d.slice(8)}/${x.d.slice(5, 7)} : ${x.n}`}>
               <div className="rounded-t-md" style={{ height: `${x.n ? Math.max(6, pct(x.n, mx)) : 3}%`, background: x.n ? (x.d === t ? "var(--sun)" : "var(--teal)") : "var(--line)" }} />
             </div>
           ))}
@@ -631,7 +695,7 @@ export function ProfileView() {
               {miss.map((k) => (
                 <li key={k} className="flex justify-between gap-3">
                   <span>
-                    <span className="font-black text-muted-foreground">{BYID[ITEMS[k].step]?.cote ?? "C"}</span> {ITEMS[k].q}
+                    <span className="font-black text-muted-foreground">{coteOf(ITEMS[k].step) || "Actu"}</span> {ITEMS[k].q}
                   </span>
                   <span className="shrink-0 font-black text-ko">{s.srs[k].ko}×</span>
                 </li>
@@ -644,20 +708,28 @@ export function ProfileView() {
       <Panel className="mt-4">
         <h2 className="mb-1 font-black">Votre métier</h2>
         <p className="mb-3 text-sm text-muted-foreground">Il choisit la voie Métier et les exemples des exercices. Les étapes déjà validées restent acquises.</p>
+        {!chg ? (
+          <button type="button" className="tile" onClick={() => setChg(true)}>
+            <span className="min-w-0 flex-1 font-black">{profilOf(PROFIL)?.nom ?? "Non précisé"}</span>
+            <span className="font-extrabold text-teal">Changer</span>
+          </button>
+        ) : (
         <ProfilPicker
           value={PROFIL}
           onPick={(id) => {
             if (id === PROFIL) return
             setProfil(id)
-            toast(`Voie Métier : ${profilOf(id)?.court}.`)
+            setChg(false)
+            toast(`Voie Métier : ${profilOf(id)?.court}.`)
           }}
         />
+        )}
       </Panel>
 
       <Panel className="mt-4">
         <h2 className="mb-3 font-black">Réglages</h2>
         <p className="mb-2 text-sm font-extrabold">Objectif quotidien</p>
-        <div className="grid grid-cols-4 gap-2" role="radiogroup" aria-label="Objectif quotidien en XP">
+        <div className="grid grid-cols-[repeat(auto-fit,minmax(5rem,1fr))] gap-2" role="radiogroup" aria-label="Objectif quotidien en XP">
           {GOALS.map((g) => (
             <button
               key={g}
@@ -678,10 +750,14 @@ export function ProfileView() {
         <div className="mt-4 grid gap-1">
           <Toggle label="Sons" hint="Bonne réponse, erreur, fin de leçon" on={s.settings.sound} set={(v) => setSetting("sound", v)} />
           <Toggle label="Vibrations" hint="Android uniquement" on={s.settings.haptics} set={(v) => setSetting("haptics", v)} />
+          <Toggle label="Série du lundi au vendredi" hint="Les week-ends ne cassent pas la série" on={s.settings.ouvres} set={(v) => setSetting("ouvres", v)} />
           <Toggle label="Mode libre" hint="Ouvre toutes les étapes sans validation" on={s.free} set={setFree} />
         </div>
+        <Choix titre="Apparence" valeur={s.settings.theme} options={[["auto", "Auto"], ["clair", "Clair"], ["sombre", "Sombre"]]} onChange={(v) => setSetting("theme", v)} />
+        <Choix titre="Taille du texte" valeur={s.settings.texte} options={[[0, "Normale"], [1, "Grande"], [2, "Très grande"]]} onChange={(v) => setSetting("texte", v)} />
+        <Rappel ouvres={s.settings.ouvres} />
         <p className="mt-5 mb-1 text-sm font-extrabold">Cadre professionnel</p>
-        <p className="mb-2 text-sm text-muted-foreground">Ce que votre structure autorise, selon sa charte IA. Au-delà, étapes, notions et défis sont signalés « hors cadre professionnel ».</p>
+        <p className="mb-2 text-sm text-muted-foreground">Ce que votre structure autorise, selon sa charte IA. Au-delà, étapes, notions et défis sont signalés « hors cadre professionnel ».</p>
         <CranPicker value={s.settings.cadre} onChange={setCran} />
         <RepereFiche cadre={s.settings.cadre} />
         <label htmlFor="outil" className="mt-5 mb-2 block text-sm font-extrabold">Assistant utilisé au quotidien</label>
@@ -701,7 +777,7 @@ export function ProfileView() {
       <Panel className="mt-4">
         <h2 className="font-black">Sauvegarde</h2>
         <p className="mt-1 text-sm text-muted-foreground">
-          Sans compte, la progression reste dans ce navigateur. Exportez-la pour changer d'appareil ; le fichier de la version claude.ai est accepté.
+          Sans compte, la progression reste dans ce navigateur. Exportez-la pour changer d'appareil ; le fichier de la version claude.ai est accepté.
         </p>
         <div className="mt-3 grid grid-cols-2 gap-2">
           <button type="button" onClick={download} className="tile justify-center">
@@ -740,7 +816,7 @@ export function ProfileView() {
 
       </div>
       <p className="mt-6 text-center text-xs text-muted-foreground">
-        Exercices sur documents fictifs ou publics uniquement. Contenu mis à jour chaque semaine ; vos acquis sont conservés.{" "}
+        Exercices sur documents fictifs ou publics uniquement. Contenu mis à jour chaque semaine ; vos acquis sont conservés.{" "}
         <a href={`${import.meta.env.BASE_URL}confidentialite.html`} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
           Confidentialité et mentions légales
         </a>
@@ -753,11 +829,104 @@ export function ProfileView() {
   )
 }
 
+function Choix<T extends string | number>({ titre, valeur, options, onChange }: { titre: string; valeur: T; options: [T, string][]; onChange: (v: T) => void }) {
+  return (
+    <>
+      <p className="mt-5 mb-2 text-sm font-extrabold">{titre}</p>
+      <div className="grid grid-cols-[repeat(auto-fit,minmax(5.5rem,1fr))] gap-2" role="radiogroup" aria-label={titre}>
+        {options.map(([v, l]) => (
+          <button key={v} type="button" role="radio" aria-checked={valeur === v} data-state={valeur === v ? "sel" : undefined} className="tile justify-center px-1 text-center" onClick={() => { sfx.tap(); onChange(v) }}>
+            {l}
+          </button>
+        ))}
+      </div>
+    </>
+  )
+}
+
+/** Rappel par l'agenda de l'appareil : fonctionne sans compte ni serveur de notifications. */
+function Rappel({ ouvres }: { ouvres: boolean }) {
+  const [h, setH] = useState("12:30")
+  const creer = () => {
+    /* En mode ouvré, la première occurrence tombe un jour ouvré : elle doit respecter BYDAY. */
+    let j = today()
+    while (ouvres && [0, 6].includes(new Date(j + "T12:00").getDay())) j = addDays(j, 1)
+    const d = j.replaceAll("-", "")
+    const [a, b] = h.split(":").map(Number)
+    const p = (n: number) => String(n).padStart(2, "0")
+    const url = location.href.split(/[?#]/)[0]
+    const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//RULIA//Rappel//FR", "BEGIN:VEVENT", `UID:rulia-rappel-${Date.now()}@rulia`, `DTSTAMP:${new Date().toISOString().replace(/[-:]|\.\d+/g, "")}`, `DTSTART:${d}T${p(a)}${p(b)}00`, "DURATION:PT10M", `RRULE:FREQ=${ouvres ? "WEEKLY;BYDAY=MO,TU,WE,TH,FR" : "DAILY"};COUNT=${ouvres ? 65 : 90}`, "SUMMARY:RULIA\\, dix minutes d'entraînement", `URL:${url}`, "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:RULIA", "TRIGGER:PT0M", "END:VALARM", "END:VEVENT", "END:VCALENDAR", ""].join("\r\n")
+    const l = document.createElement("a")
+    l.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }))
+    l.download = "rulia-rappel.ics"
+    l.click()
+    setTimeout(() => URL.revokeObjectURL(l.href), 2000)
+    toast("Ouvrez le fichier pour l'ajouter à votre agenda.")
+  }
+  return (
+    <>
+      <label htmlFor="rappel" className="mt-5 mb-1 block text-sm font-extrabold">Rappel dans votre agenda</label>
+      <p className="mb-2 text-sm text-muted-foreground">{ouvres ? "Du lundi au vendredi" : "Chaque jour"} pendant trois mois, à supprimer dans l'agenda quand vous voulez.</p>
+      <div className="flex flex-wrap gap-2">
+        <input id="rappel" type="time" value={h} onChange={(e) => e.target.value && setH(e.target.value)} className="min-h-12 rounded-xl border-2 border-line bg-card px-3 text-base font-extrabold" />
+        <button type="button" className="tile !w-auto min-w-0 flex-1 basis-40 justify-center" onClick={creer}><BellRing className="size-5" /> Créer le rappel</button>
+      </div>
+    </>
+  )
+}
+
+function BadgesPanel() {
+  const l = badges()
+  const eus = l.filter((b) => b.n >= b.sur)
+  /* Les plus proches d'être obtenus d'abord. */
+  const reste = l.filter((b) => b.n < b.sur).sort((a, b) => b.n / b.sur - a.n / a.sur)
+  return (
+    <Panel className="mt-4">
+      <div className="flex items-baseline justify-between gap-3">
+        <h2 className="font-black">Badges</h2>
+        <span className="text-sm font-bold text-muted-foreground">{eus.length} sur {l.length}</span>
+      </div>
+      {eus.length > 0 && (
+        <ul className="mt-3 flex flex-wrap gap-2">
+          {eus.map((b) => (
+            <li key={b.id} title={b.desc} className="flex items-center gap-1.5 rounded-xl bg-sun-soft px-3 py-2 text-sm font-extrabold">
+              <Check className="size-4 text-sun-text" strokeWidth={3.5} aria-hidden="true" /> {b.nom}
+            </li>
+          ))}
+        </ul>
+      )}
+      <ul className="mt-3 grid gap-3">
+        {reste.slice(0, 3).map((b) => <Badge key={b.id} b={b} />)}
+      </ul>
+      {reste.length > 3 && (
+        <details className="mt-1">
+          <summary className="flex min-h-11 cursor-pointer items-center font-extrabold text-teal">Les autres badges ({reste.length - 3})</summary>
+          <ul className="mt-1 grid gap-3">{reste.slice(3).map((b) => <Badge key={b.id} b={b} />)}</ul>
+        </details>
+      )}
+    </Panel>
+  )
+}
+function Badge({ b }: { b: ReturnType<typeof badges>[number] }) {
+  return (
+    <li>
+      <div className="flex items-baseline justify-between gap-3">
+        <span className="font-extrabold">{b.nom}</span>
+        <span className="text-sm font-black tabular-nums text-muted-foreground">{b.n} / {b.sur}</span>
+      </div>
+      <p className="text-sm text-muted-foreground">{b.desc}</p>
+      <div className="mt-1 h-2.5 overflow-hidden rounded-full bg-line" aria-hidden="true">
+        <div className="h-full rounded-full bg-teal" style={{ width: `${pct(b.n, b.sur)}%` }} />
+      </div>
+    </li>
+  )
+}
+
 /** Fiche réflexe « Répond, lit, agit » : repérer une fonction qui sort de la conversation, selon le cadre choisi. */
 function RepereFiche({ cadre }: { cadre: number }) {
   return (
     <details className="mt-3 rounded-xl border-2 border-line p-3">
-      <summary className="flex min-h-11 cursor-pointer items-center font-extrabold text-teal">Fiche réflexe : {REPERE.titre}</summary>
+      <summary className="flex min-h-11 cursor-pointer items-center font-extrabold text-teal">Fiche réflexe : {REPERE.titre}</summary>
       <p className="mt-1 text-sm">{REPERE.intro}</p>
       <ol className="mt-1 list-decimal pl-5 text-sm">
         {REPERE.questions.map((q) => (
@@ -805,7 +974,7 @@ function AccountPanel() {
       {sy.email ? (
         <>
           <p className="mt-1 text-sm">
-            Connecté : <span className="font-extrabold">{sy.email}</span>. La progression suit le compte sur le PC et le téléphone.
+            Connecté : <span className="font-extrabold">{sy.email}</span>. La progression suit le compte sur le PC et le téléphone.
           </p>
           <p className="mt-1 text-sm text-muted-foreground" aria-live="polite">
             {sy.busy ? "Synchronisation…" : sy.error || (time ? `Synchronisé à ${time}.` : "")}
@@ -850,7 +1019,7 @@ function AccountPanel() {
             {create ? "Créer mon compte" : "Se connecter"}
           </button>
           <button type="button" className="min-h-11 text-sm font-extrabold text-teal" onClick={() => setCreate(!create)}>
-            {create ? "J'ai déjà un compte" : "Première fois : créer un compte"}
+            {create ? "J'ai déjà un compte" : "Première fois : créer un compte"}
           </button>
         </form>
       )}

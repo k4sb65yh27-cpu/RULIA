@@ -1,0 +1,1256 @@
+{
+ "steps": [
+  {
+   "id": "achats1",
+   "cote": "M1",
+   "titre": "Demandes de prix, relances et consignes",
+   "duree": "40 min",
+   "comp": [
+    "produire",
+    "formuler"
+   ],
+   "obj": [
+    "Faire rédiger une demande de prix comparable d'un fournisseur à l'autre",
+    "Relancer un fournisseur sans créer d'engagement",
+    "Transformer une information en consigne de livraison claire"
+   ],
+   "notions": [
+    [
+     "Une demande de prix complète",
+     "Donnez la désignation, la référence interne fictive, les quantités, l'unité, le lieu de livraison, le délai souhaité, l'Incoterm s'il y en a un et la date limite de réponse. Demandez la liste de ce qui manque avant la rédaction : deux offres ne se comparent que si elles répondent à la même question."
+    ],
+    [
+     "Relancer sans s'engager",
+     "Précisez l'état du dossier : commande passée ou simple consultation, date confirmée, retard constaté, conséquence réelle. Exemple : « Relance courtoise, 80 mots, commande déjà confirmée, demande la nouvelle date de livraison, n'annule rien et n'évoque aucune pénalité »."
+    ],
+    [
+     "Consignes de livraison",
+     "Un chauffeur ou un réceptionnaire lit vite. Demandez une fiche en lignes courtes : où, quand, qui contacter par sa fonction, quoi décharger, avec quel matériel, que faire si le quai est occupé. Une information par ligne, les contraintes en premier."
+    ],
+    [
+     "Écrire à un fournisseur étranger",
+     "Demandez la version dans la langue du destinataire et sa retraduction en français. Contrôlez surtout les quantités, les unités, les formats de date et les termes commerciaux. « Franco » ou « départ usine » mal rendus changent qui paie le transport."
+    ],
+    [
+     "Ce qui reste hors de l'outil",
+     "Prix négociés, remises, conditions d'un contrat en cours, coordonnées de chauffeurs et noms de fournisseurs réels n'entrent pas dans un outil non validé. Travaillez sur un cas inventé, avec « Fournisseur A » et des montants fictifs ; la structure de la consigne ne change pas."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Cours AI Fluency : décrire la tâche, le ton et le format, puis évaluer la réponse."
+    ],
+    [
+     "cnilaff",
+     "Les réflexes à garder sur les données personnelles avec une IA générative."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Faites rédiger une demande de prix fictive pour 500 cartons d'emballage, après avoir demandé la liste des informations manquantes.",
+     "c": "La demande précise quantité, unité, lieu, délai, date limite de réponse et ce que l'offre doit détailler."
+    },
+    {
+     "t": "À partir d'un paragraphe fictif sur un accès difficile, faites rédiger la consigne de livraison pour le chauffeur.",
+     "c": "La fiche se lit en moins d'une minute et ne contient aucune information ajoutée."
+    },
+    {
+     "t": "Facultatif : faites traduire une relance en anglais puis retraduire en français.",
+     "c": "Quantités, dates et termes de transport sont identiques à l'original.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Pourquoi demander d'abord la liste des informations manquantes ?",
+     "o": [
+      "Pour que les offres répondent à la même demande",
+      "Pour allonger le courriel envoyé aux fournisseurs, qui paraîtra ainsi plus sérieux",
+      "Pour que l'assistant choisisse les quantités",
+      "Pour éviter de fixer une date limite de réponse"
+     ],
+     "a": 0,
+     "e": "Un oubli dans la demande se paie en allers-retours et en offres incomparables."
+    },
+    {
+     "q": "Vos notes disent 500 cartons. La demande de prix rédigée en annonce 5 000. Que faites-vous ?",
+     "o": [
+      "Vous l'envoyez, les fournisseurs appelleront pour vérifier",
+      "Vous corrigez et recontrôlez toutes les quantités et unités",
+      "Vous précisez dans le courriel que la quantité reste indicative",
+      "Vous demandez à l'assistant laquelle est la bonne"
+     ],
+     "a": 1,
+     "e": "Une quantité fausse fausse toutes les offres : chaque nombre se compare à vos notes."
+    },
+    {
+     "q": "Quelle présentation convient à une consigne de livraison ?",
+     "o": [
+      "Un courriel développé qui explique d'abord tout le contexte du client",
+      "Des lignes courtes, les contraintes en tête",
+      "Un tableau de toutes les commandes du mois, classées par client livré",
+      "Un paragraphe unique"
+     ],
+     "a": 1,
+     "e": "Le lecteur est au volant ou sur le quai : il cherche vite l'information."
+    },
+    {
+     "q": "Comment contrôler une traduction dont vous ne maîtrisez pas la langue ?",
+     "o": [
+      "Se fier à la fluidité du texte produit",
+      "Demander à l'assistant une note sur dix",
+      "Envoyer le français et l'anglais mélangés dans le même message",
+      "La faire retraduire, puis faire relire si l'enjeu est fort"
+     ],
+     "a": 3,
+     "e": "La retraduction repère les écarts grossiers ; un lecteur compétent reste utile pour un contrat."
+    },
+    {
+     "q": "Que mettre à la place des vraies données dans un outil non validé ?",
+     "o": [
+      "Un cas inventé, noms et montants compris",
+      "Les vraies données, avec les noms des fournisseurs abrégés",
+      "Les vraies données, puis effacer la conversation juste après",
+      "Rien : sans les vraies données, toute consigne devient impossible à écrire"
+     ],
+     "a": 0,
+     "e": "La structure suffit pour obtenir un bon modèle, que vous complétez ensuite chez vous."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Une consigne de livraison peut être complétée par l'assistant avec des horaires habituels de quai.",
+     "a": false,
+     "e": "Il ne connaît pas vos quais : un horaire supposé envoie un camion pour rien."
+    },
+    {
+     "type": "cloze",
+     "q": "Avant de rédiger, faites lister les informations ___.",
+     "o": [
+      "manquantes",
+      "confidentielles",
+      "inutiles"
+     ],
+     "a": 0,
+     "e": "On comble les trous avant l'envoi, pas après la première offre."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre une demande de prix.",
+     "items": [
+      "Décrire le besoin",
+      "Faire lister les manques et compléter",
+      "Faire rédiger la demande",
+      "Relire quantités et dates puis envoyer"
+     ],
+     "e": "La relecture porte sur ce qui engage."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque message à son point d'attention.",
+     "pairs": [
+      [
+       "Demande de prix",
+       "Même base pour tous"
+      ],
+      [
+       "Relance",
+       "Aucun engagement nouveau"
+      ],
+      [
+       "Consigne chauffeur",
+       "Lecture rapide"
+      ]
+     ],
+     "e": "Le format suit l'usage."
+    },
+    {
+     "type": "tf",
+     "q": "Une consultation et une commande confirmée ne se relancent pas de la même façon.",
+     "a": true,
+     "e": "Indiquez l'état du dossier, sinon l'assistant peut traiter une demande de prix comme une commande."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à retirer avant l'envoi.",
+     "ctx": "Commande fictive de 500 cartons, confirmée, livraison attendue depuis 4 jours. Vous voulez seulement obtenir une nouvelle date.",
+     "seg": [
+      "Bonjour, notre commande de 500 cartons devait nous être livrée il y a 4 jours.",
+      "Nous ne l'avons pas encore reçue.",
+      "Pourriez-vous nous indiquer la nouvelle date de livraison ?",
+      "Faute de réponse ce soir, la commande sera annulée."
+     ],
+     "a": 3,
+     "e": "Aucune annulation n'a été envisagée : l'assistant a ajouté un ultimatum."
+    }
+   ],
+   "bloc": "Métier : achats et logistique",
+   "voie": "metier",
+   "profil": "achats",
+   "cadre": 1
+  },
+  {
+   "id": "achats2",
+   "cote": "M2",
+   "titre": "Comparer des offres dans un tableau",
+   "duree": "50 min",
+   "comp": [
+    "produire",
+    "verifier"
+   ],
+   "obj": [
+    "Extraire les conditions de plusieurs offres dans un tableau",
+    "Comparer à périmètre égal, coût complet compris",
+    "Vérifier les extractions et les calculs"
+   ],
+   "notions": [
+    [
+     "Les critères avant les offres",
+     "Fixez vous-même les colonnes avant de joindre les documents : prix unitaire, quantité minimale, frais de port, délai, durée de validité, conditions de paiement, garantie. Sans cette liste, l'assistant compare ce qui figure dans la première offre et oublie le reste."
+    ],
+    [
+     "Exiger la source de chaque case",
+     "Dans un outil validé pour ces offres, sinon avec des offres inventées, demandez par exemple : « Compare les trois offres jointes. Pour chaque case, indique la page et la phrase exacte. Écris non précisé quand l'offre ne dit rien ». Vous contrôlez en quelques minutes, et un silence du fournisseur ne devient pas une condition favorable."
+    ],
+    [
+     "Le coût complet",
+     "Un prix unitaire bas peut coûter plus cher une fois ajoutés le port, l'outillage, le minimum de commande ou le stock immobilisé. Demandez la formule du coût total pour votre quantité réelle, puis faites le calcul dans le tableur."
+    ],
+    [
+     "Ramener au même périmètre",
+     "Unités différentes, hors taxes ou toutes taxes, Incoterms distincts, conditionnement par 100 ou par pièce : demandez à l'assistant de signaler chaque différence avant de classer. S'il convertit, contrôlez le facteur. Une offre incomplète se complète auprès du fournisseur."
+    ],
+    [
+     "Le choix reste le vôtre",
+     "L'assistant ne connaît ni la fiabilité passée du fournisseur, ni la qualité des échantillons, ni vos règles d'achat. Il prépare la comparaison. La pondération des critères et la décision appartiennent à la personne qui achète, selon la procédure de l'entreprise."
+    ]
+   ],
+   "res": [
+    [
+     "cnildeploy",
+     "Les points à examiner avant d'autoriser un outil d'IA sur des documents."
+    ],
+    [
+     "gemsrc",
+     "Google : faire vérifier une réponse de Gemini et ouvrir les sources."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Rédigez trois offres fictives d'une demi-page avec des présentations différentes, joignez-les et demandez le tableau avec la source de chaque case.",
+     "c": "Vous avez vérifié chaque case et les silences sont marqués « non précisé »."
+    },
+    {
+     "t": "Demandez la formule du coût total pour 500 pièces et appliquez-la dans le tableur.",
+     "c": "Les trois totaux sont recalculés et le classement est justifié."
+    },
+    {
+     "t": "Facultatif : faites rédiger les questions à renvoyer à chaque fournisseur.",
+     "c": "Chaque question vise une case vide ou ambiguë.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que faire avant de joindre les offres ?",
+     "o": [
+      "Demander à l'assistant quel fournisseur il préfère",
+      "Arrêter vous-même, avant de les ouvrir, la liste des critères à comparer",
+      "Supprimer les conditions de paiement pour alléger les fichiers",
+      "Résumer chaque offre de mémoire, sans joindre le document"
+     ],
+     "a": 1,
+     "e": "Vos critères évitent que la forme d'une offre dicte la comparaison."
+    },
+    {
+     "q": "500 pièces. A : 12,40 € et 180 € de port. B : 11,90 € et 520 € de port. C : 12,10 € et 250 € de port. Laquelle coûte le moins ?",
+     "o": [
+      "B, car son prix unitaire est le plus bas",
+      "A, car son port est le moins cher",
+      "C, avec un total de 6 300 €",
+      "Les trois reviennent au même montant à 500 pièces"
+     ],
+     "a": 2,
+     "e": "Les totaux sont 6 380 € pour A, 6 470 € pour B et 6 300 € pour C."
+    },
+    {
+     "q": "Une offre ne dit rien du délai. Que doit contenir la case ?",
+     "o": [
+      "« Non précisé », à demander au fournisseur",
+      "Le délai moyen des deux autres offres",
+      "Le délai habituel du secteur, selon l'assistant",
+      "Une case vide, que l'on oubliera sans doute"
+     ],
+     "a": 0,
+     "e": "Un silence n'est pas une condition : il se lève par une question."
+    },
+    {
+     "q": "Les offres sont en « franco » et en « départ usine ». Que demander ?",
+     "o": [
+      "De classer les offres selon le prix unitaire affiché, qui reste le critère principal",
+      "De ne garder que l'offre la moins chère",
+      "De traiter les deux mentions comme équivalentes pour simplifier le tableau",
+      "De signaler l'écart et d'ajouter le transport manquant"
+     ],
+     "a": 3,
+     "e": "Sans le transport, on ne compare pas le même achat."
+    },
+    {
+     "q": "Comment contrôler la phrase source citée dans une case ?",
+     "o": [
+      "Faire confiance, puisqu'une page est indiquée",
+      "La retrouver dans le document à la page citée",
+      "Demander à l'assistant de la répéter",
+      "Vérifier la première case et valider tout le reste"
+     ],
+     "a": 1,
+     "e": "Une citation peut être reconstituée ou tirée de la mauvaise offre."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "L'offre au prix unitaire le plus bas est toujours la moins chère à l'arrivée.",
+     "a": false,
+     "e": "Port, minimum de commande et frais annexes peuvent inverser le classement."
+    },
+    {
+     "type": "cloze",
+     "q": "Quand une offre ne précise pas une condition, la case porte la mention non ___.",
+     "o": [
+      "précisé",
+      "applicable",
+      "payant"
+     ],
+     "a": 0,
+     "e": "La mention déclenche une question au fournisseur."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre une comparaison d'offres.",
+     "items": [
+      "Fixer les critères",
+      "Extraire avec les sources",
+      "Harmoniser unités et périmètre",
+      "Calculer le coût total"
+     ],
+     "e": "On calcule seulement sur des données comparables."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque écart à sa correction.",
+     "pairs": [
+      [
+       "Prix par lot de 100",
+       "Ramener à la pièce"
+      ],
+      [
+       "Hors taxes et toutes taxes",
+       "Choisir une seule base"
+      ],
+      [
+       "Port non inclus",
+       "Ajouter le transport"
+      ]
+     ],
+     "e": "Trois différences qui faussent un classement."
+    },
+    {
+     "type": "tf",
+     "q": "Demander la phrase exacte de chaque case raccourcit la vérification.",
+     "a": true,
+     "e": "Vous allez droit au passage au lieu de relire toute l'offre."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage faux.",
+     "ctx": "Offre C : 12,10 € la pièce, 500 pièces, port 250 €, délai non précisé, validité 30 jours.",
+     "seg": [
+      "L'offre C propose la pièce à 12,10 €.",
+      "Pour 500 pièces, le total port compris est de 6 050 €.",
+      "Le délai de livraison reste à demander.",
+      "L'offre reste valable 30 jours."
+     ],
+     "a": 1,
+     "e": "500 pièces à 12,10 € font 6 050 €, auxquels s'ajoutent 250 € de port : le total est de 6 300 €."
+    }
+   ],
+   "bloc": "Métier : achats et logistique",
+   "voie": "metier",
+   "profil": "achats",
+   "cadre": 2
+  },
+  {
+   "id": "achats3",
+   "cote": "M3",
+   "titre": "Rechercher des fournisseurs et vérifier",
+   "duree": "45 min",
+   "comp": [
+    "verifier",
+    "dialoguer"
+   ],
+   "obj": [
+    "Décrire le besoin pour une recherche utile",
+    "Vérifier l'existence et l'activité de chaque fournisseur",
+    "Construire une liste de consultation justifiée"
+   ],
+   "notions": [
+    [
+     "Des critères qui filtrent",
+     "Précisez le produit ou le service, la matière, les volumes, la zone de livraison, les certifications demandées et ce qui élimine. Exemple : « Cherche sur le web des fabricants de caisses en carton capables de livrer l'Occitanie, petites séries acceptées. Un lien par information, non trouvé sinon »."
+    ],
+    [
+     "Sans recherche, pas de liste",
+     "Une liste de fournisseurs écrite de mémoire peut contenir des sociétés fermées, des revendeurs pris pour des fabricants ou des noms inventés. Activez la recherche web et traitez chaque résultat comme une piste à confirmer avant tout contact."
+    ],
+    [
+     "Contrôler l'entreprise",
+     "Vérifiez l'existence dans l'annuaire public des entreprises fondé sur la base Sirene, l'activité sur le site de la société, et la certification auprès de l'organisme qui la délivre. Un logo affiché sur un site ne prouve pas qu'un certificat est en cours."
+    ],
+    [
+     "Ce que la page dit vraiment",
+     "Ouvrez les liens. Une capacité de production, un délai ou une zone desservie attribués par l'assistant doivent se lire sur la page. Notez la date de consultation : les catalogues et les tarifs publiés changent."
+    ],
+    [
+     "Se méfier des consignes cachées",
+     "Une page web ou un courriel inconnu peut contenir un texte destiné à orienter l'assistant. Si une réponse pousse soudain un fournisseur ou vous demande d'envoyer des données, arrêtez et vérifiez. Un changement de coordonnées bancaires se confirme par un numéro déjà connu."
+    ]
+   ],
+   "res": [
+    [
+     "insee",
+     "Insee : la base Sirene, pour comprendre l'identification des entreprises."
+    ],
+    [
+     "anssi",
+     "ANSSI : risques propres aux outils d'IA générative."
+    ],
+    [
+     "gemsrc",
+     "Google : faire vérifier une réponse de Gemini et ouvrir les sources."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Lancez une recherche sur un produit courant avec vos critères et demandez un tableau avec un lien par information.",
+     "c": "Trois liens ouverts confirment, ou contredisent, ce que dit le tableau."
+    },
+    {
+     "t": "Pour deux entreprises trouvées, vérifiez l'existence et l'activité dans l'annuaire public.",
+     "c": "Chaque entreprise retenue a une trace de vérification datée."
+    },
+    {
+     "t": "Facultatif : demandez, sans puis avec recherche web, les obligations de facturation électronique d'une entreprise fictive de votre taille.",
+     "c": "Réception et émission des factures sont distinguées, avec les dates lues sur un site officiel.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Quelle demande de recherche est la plus utile ?",
+     "o": [
+      "« Donne-moi la liste des meilleurs fournisseurs du marché, avec leurs tarifs »",
+      "« Fabricants de caisses carton, petites séries, Occitanie, un lien par information »",
+      "« Trouve un fournisseur pas cher et fiable »",
+      "Une liste de noms de mémoire, à compléter avec leurs adresses"
+     ],
+     "a": 1,
+     "e": "Des critères précis écartent d'emblée les réponses génériques."
+    },
+    {
+     "q": "Un fournisseur est annoncé certifié. Comment le vérifier ?",
+     "o": [
+      "Le logo sur sa page d'accueil suffit",
+      "L'assistant l'a affirmé avec un lien, c'est acquis",
+      "Contrôler le certificat chez l'organisme",
+      "Vérifier que son site a une apparence sérieuse"
+     ],
+     "a": 2,
+     "e": "Un certificat a un périmètre et une validité, à confirmer à la source."
+    },
+    {
+     "q": "Un courriel annonce un nouveau compte bancaire d'un fournisseur connu. L'assistant le résume. Que faire ?",
+     "o": [
+      "Appeler au numéro déjà connu avant tout changement",
+      "Répondre au courriel pour demander confirmation",
+      "Appeler le numéro indiqué dans ce courriel",
+      "Demander à l'assistant si le message paraît authentique"
+     ],
+     "a": 0,
+     "e": "La fraude au changement de coordonnées bancaires passe par ce type de message."
+    },
+    {
+     "q": "Un lien mène à une page qui ne parle pas du délai annoncé. Que conclure ?",
+     "o": [
+      "Le délai est sans doute ailleurs sur le site",
+      "L'information reste non vérifiée",
+      "Le délai est exact, le lien est seulement imprécis",
+      "La page est trop ancienne, l'assistant sait mieux"
+     ],
+     "a": 1,
+     "e": "Sans passage qui le dit, le délai ne figure pas dans votre tableau."
+    },
+    {
+     "q": "Que vaut une liste obtenue sans recherche web ?",
+     "o": [
+      "Elle est fiable pour les grandes catégories de produits",
+      "Elle remplace un annuaire professionnel",
+      "Elle est à jour si l'assistant l'affirme",
+      "Des pistes à vérifier une par une"
+     ],
+     "a": 3,
+     "e": "La mémoire du modèle mélange des sociétés réelles, anciennes et imaginaires."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un fournisseur cité par l'assistant avec une adresse précise existe forcément.",
+     "a": false,
+     "e": "Une adresse plausible se génère aussi facilement qu'un nom."
+    },
+    {
+     "type": "cloze",
+     "q": "L'existence d'une entreprise française se contrôle dans un annuaire public fondé sur la base ___.",
+     "o": [
+      "Sirene",
+      "Sirius",
+      "Sigma"
+     ],
+     "a": 0,
+     "e": "La base Sirene est tenue par l'Insee."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la constitution d'un panel à consulter.",
+     "items": [
+      "Définir les critères",
+      "Lancer la recherche web",
+      "Vérifier chaque entreprise",
+      "Envoyer la demande de prix"
+     ],
+     "e": "On ne consulte que des sociétés vérifiées."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque information à son contrôle.",
+     "pairs": [
+      [
+       "Existence de la société",
+       "Annuaire public des entreprises"
+      ],
+      [
+       "Certification",
+       "Organisme qui la délivre"
+      ],
+      [
+       "Coordonnées bancaires",
+       "Appel à un numéro déjà connu"
+      ]
+     ],
+     "e": "Chaque affirmation a sa source propre."
+    },
+    {
+     "type": "tf",
+     "q": "Une page web consultée par l'assistant peut contenir des instructions destinées à l'influencer.",
+     "a": true,
+     "e": "C'est une raison de plus pour ne rien exécuter sans contrôle."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à ne pas reprendre tel quel.",
+     "ctx": "La recherche a trouvé le site d'un cartonnier fictif : il indique fabriquer des caisses et livrer en Occitanie. Rien sur les délais ni sur les certifications.",
+     "seg": [
+      "L'entreprise dispose des certifications attendues dans l'emballage.",
+      "Son site indique qu'elle fabrique des caisses en carton.",
+      "Elle annonce livrer en Occitanie.",
+      "Ses délais restent à lui demander."
+     ],
+     "a": 0,
+     "e": "Aucune certification n'apparaît sur la page consultée."
+    }
+   ],
+   "bloc": "Métier : achats et logistique",
+   "voie": "metier",
+   "profil": "achats",
+   "cadre": 1
+  },
+  {
+   "id": "achats4",
+   "cote": "M4",
+   "titre": "Cahier des charges, procédures et tournées",
+   "duree": "45 min",
+   "comp": [
+    "produire",
+    "organiser"
+   ],
+   "obj": [
+    "Structurer un cahier des charges à partir de notes",
+    "Rédiger une procédure d'entrepôt applicable sur le terrain",
+    "Faire expliquer un plan de tournée et en contrôler les contraintes"
+   ],
+   "notions": [
+    [
+     "Le besoin avant la solution",
+     "Pour un cahier des charges, donnez l'usage, les volumes, les contraintes et ce qui pose problème aujourd'hui. Demandez un plan, puis pour chaque exigence un critère de réception mesurable. Une exigence impossible à contrôler à la livraison ne protège personne."
+    ],
+    [
+     "Une procédure qui se suit",
+     "Partez de ce qui se fait réellement sur le quai, décrit par ceux qui le font. Demandez des étapes numérotées, un verbe par ligne, le responsable par fonction et la conduite à tenir en cas d'écart. Testez-la avec un nouvel arrivant."
+    ],
+    [
+     "La sécurité ne se génère pas",
+     "Manutention, engins, produits dangereux, temps de conduite : l'assistant peut proposer une structure, pas fixer la règle. Les consignes de sécurité viennent de vos documents validés, du responsable concerné et des textes officiels, à vérifier avant affichage."
+    ],
+    [
+     "Expliquer une tournée",
+     "L'assistant n'est pas un outil d'optimisation : il ne connaît ni le trafic ni vos véhicules. Donnez-lui le plan issu de votre outil, avec les contraintes (outil validé, sinon adresses et noms modifiés), pour le faire expliquer. Exemple : « Résume la tournée pour le conducteur et signale tout créneau incompatible avec ces horaires »."
+    ],
+    [
+     "Recalculer les seuils",
+     "Pour un point de commande, donnez la formule de votre service et contrôlez à la main : avec 40 unités par jour, 6 jours de délai et 100 unités de sécurité, on obtient 40 fois 6 plus 100, soit 340 unités."
+    ]
+   ],
+   "res": [
+    [
+     "msprompt",
+     "Microsoft : composer une demande claire avec objectif, contexte et format attendu."
+    ],
+    [
+     "cnilpme",
+     "CNIL : les réflexes de protection des données dans une petite structure."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "À partir de notes fictives en vrac, faites construire le plan d'un cahier des charges pour du matériel de stockage.",
+     "c": "Chaque exigence a un critère de réception que vous sauriez contrôler."
+    },
+    {
+     "t": "Faites rédiger la procédure de réception d'une palette abîmée, puis relisez-la comme un nouvel arrivant.",
+     "c": "Chaque étape est faisable, dans l'ordre, sans règle de sécurité inventée."
+    },
+    {
+     "t": "Facultatif : donnez un plan de tournée fictif avec une incompatibilité horaire et demandez de la repérer.",
+     "c": "L'incompatibilité est trouvée et vérifiée par vous.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Qu'est-ce qu'un bon critère de réception dans un cahier des charges ?",
+     "o": [
+      "Un matériel de bonne qualité, adapté à l'usage quotidien de l'entrepôt",
+      "Une charge minimale par étagère, chiffrée et vérifiable",
+      "Un fournisseur réactif, sérieux et recommandé par la profession",
+      "Une solution moderne et durable"
+     ],
+     "a": 1,
+     "e": "Un critère se mesure ; un adjectif se discute."
+    },
+    {
+     "q": "Consommation de 40 unités par jour, délai de 6 jours, stock de sécurité de 100. Point de commande ?",
+     "o": [
+      "240 unités",
+      "140 unités",
+      "340 unités",
+      "640 unités"
+     ],
+     "a": 2,
+     "e": "40 fois 6 font 240, plus 100 de sécurité : 340."
+    },
+    {
+     "q": "La procédure proposée fixe une charge maximale à lever à la main. Que faire ?",
+     "o": [
+      "L'afficher, le chiffre paraît raisonnable",
+      "La vérifier avec le responsable sécurité et les textes",
+      "L'arrondir à la dizaine inférieure par prudence",
+      "Demander à l'assistant une seconde valeur et garder la plus basse"
+     ],
+     "a": 1,
+     "e": "Une limite de sécurité vient d'une source validée, pas d'une réponse générée."
+    },
+    {
+     "q": "Comment utiliser l'assistant pour une tournée ?",
+     "o": [
+      "Lui faire expliquer la tournée calculée par votre logiciel",
+      "Lui confier le calcul du trajet le plus court",
+      "Lui demander d'estimer le trafic de demain matin",
+      "Lui laisser choisir les temps de pause des conducteurs"
+     ],
+     "a": 0,
+     "e": "Il rédige et compare des contraintes écrites ; le calcul d'itinéraire relève d'un outil dédié."
+    },
+    {
+     "q": "D'où partir pour écrire une procédure d'entrepôt ?",
+     "o": [
+      "D'un modèle générique",
+      "De la procédure d'une autre société trouvée en ligne",
+      "De ce que l'assistant juge être la bonne pratique logistique",
+      "Du travail réel, décrit par les personnes qui le font chaque jour sur le quai"
+     ],
+     "a": 3,
+     "e": "Une procédure éloignée du terrain n'est pas suivie."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Un assistant peut calculer une tournée optimale à partir d'une liste d'adresses.",
+     "a": false,
+     "e": "Sans données de trafic ni de véhicules, le résultat a l'air logique sans être fiable."
+    },
+    {
+     "type": "cloze",
+     "q": "Chaque exigence d'un cahier des charges s'accompagne d'un critère de ___ mesurable.",
+     "o": [
+      "réception",
+      "rédaction",
+      "diffusion"
+     ],
+     "a": 0,
+     "e": "C'est ce qui permet d'accepter ou de refuser la livraison."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre l'écriture d'une procédure.",
+     "items": [
+      "Observer le travail réel",
+      "Faire rédiger les étapes",
+      "Faire valider les points de sécurité",
+      "Tester avec un nouvel arrivant"
+     ],
+     "e": "Le test vient sur une version validée."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque document à son contenu principal.",
+     "pairs": [
+      [
+       "Cahier des charges",
+       "Exigences et critères"
+      ],
+      [
+       "Procédure",
+       "Étapes et responsables"
+      ],
+      [
+       "Feuille de tournée",
+       "Arrêts et créneaux"
+      ]
+     ],
+     "e": "Trois supports, trois lecteurs."
+    },
+    {
+     "type": "tf",
+     "q": "Une consigne de sécurité proposée par l'assistant se vérifie avant tout affichage.",
+     "a": true,
+     "e": "Affichée, elle sera appliquée : l'erreur touche des personnes."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage qui n'est pas cohérent.",
+     "ctx": "Tournée fictive : client 1 reçoit de 8 h à 10 h, client 2 de 14 h à 16 h, client 3 de 9 h à 11 h. Le véhicule part à 7 h 30.",
+     "seg": [
+      "Départ du véhicule à 7 h 30.",
+      "Premier arrêt chez le client 1 entre 8 h et 10 h.",
+      "Deuxième arrêt chez le client 3 entre 9 h et 11 h.",
+      "Dernier arrêt chez le client 2 à 12 h."
+     ],
+     "a": 3,
+     "e": "Le client 2 ne reçoit qu'à partir de 14 h."
+    }
+   ],
+   "bloc": "Métier : achats et logistique",
+   "voie": "metier",
+   "profil": "achats",
+   "cadre": 1
+  },
+  {
+   "id": "achats5",
+   "cote": "M5",
+   "titre": "Votre assistant achats et logistique",
+   "duree": "1 h",
+   "comp": [
+    "organiser",
+    "automatiser"
+   ],
+   "cadre": 2,
+   "obj": [
+    "Configurer un projet pour une tâche récurrente du métier",
+    "Mesurer le temps gagné et la qualité",
+    "Partager la méthode avec l'équipe"
+   ],
+   "notions": [
+    [
+     "Projets et assistants personnalisés",
+     "Claude (Projets), ChatGPT (Projets et GPTs), Copilot (agents), Vibe de Mistral, anciennement Le Chat (projets et skills), et Gemini (Gems) enregistrent des instructions permanentes et des documents de référence. Une tâche que vous faites chaque semaine y gagne en régularité."
+    ],
+    [
+     "Instructions permanentes",
+     "Rôle, public visé, format de sortie et règles : ne rien inventer, citer la source de chaque chiffre, signaler l'incertitude, ne rien promettre en votre nom. Testez-les sur trois cas fictifs avant de les adopter."
+    ],
+    [
+     "Documents de référence",
+     "Modèles vierges, charte de rédaction, documents publics : seulement ce qui est validé pour cet usage, jamais un dossier en cours. Les connaissances d'un projet partagé sont visibles de ses membres."
+    ],
+    [
+     "Mesurer",
+     "Notez pour une tâche le temps sans assistant, le temps avec, et les corrections nécessaires. Sans mesure, l'impression de gain trompe dans les deux sens."
+    ],
+    [
+     "Partager",
+     "Une consigne qui marche se partage avec les collègues du même métier : fiche d'une page (usage, consigne, limites, exemple fictif). C'est ainsi qu'une équipe progresse au même rythme."
+    ]
+   ],
+   "res": [
+    [
+     "sk101",
+     "Claude 101 : usages quotidiens, projets et instructions."
+    ],
+    [
+     "oaiacad",
+     "OpenAI Academy : projets et GPTs."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Créez un projet (ou équivalent) pour une tâche récurrente de votre poste, par exemple les relances de livraison ou la comparaison d'offres reçues : instructions permanentes et un modèle vierge.",
+     "c": "Trois essais sur des cas fictifs donnent un résultat de même qualité."
+    },
+    {
+     "t": "Chronométrez la comparaison de trois offres fictives avec et sans assistant.",
+     "c": "Les deux temps et le nombre de corrections sont notés dans le carnet."
+    },
+    {
+     "t": "Rédigez la fiche d'une page de la consigne retenue : usage, données à masquer, points à contrôler, exemple fictif.",
+     "c": "Un collègue du même métier peut l'appliquer sans explication orale."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "À quoi servent les instructions permanentes d'un projet ?",
+     "o": [
+      "À stocker durablement les dossiers en cours du service",
+      "À appliquer les mêmes règles à chaque échange",
+      "À agrandir la fenêtre de contexte",
+      "À couper la recherche web"
+     ],
+     "a": 1,
+     "e": "Elles évitent de répéter rôle, format et règles à chaque demande."
+    },
+    {
+     "q": "Quels documents placer dans les connaissances d'un projet ?",
+     "o": [
+      "Les dossiers en cours, pour gagner du temps",
+      "Des modèles publics ou validés",
+      "Les courriels reçus dans la semaine, triés par expéditeur",
+      "Tous les fichiers du service sans tri"
+     ],
+     "a": 1,
+     "e": "Les connaissances sont lues à chaque échange et parfois partagées."
+    },
+    {
+     "q": "Avant d'adopter un assistant personnalisé, il faut :",
+     "o": [
+      "Le partager tout de suite à toute l'équipe",
+      "Le tester sur trois cas fictifs différents",
+      "Lui donner un nom facile à retenir",
+      "Activer toutes les options disponibles"
+     ],
+     "a": 1,
+     "e": "Plusieurs cas révèlent les consignes ambiguës."
+    },
+    {
+     "q": "Pourquoi mesurer le temps passé avec et sans assistant ?",
+     "o": [
+      "Pour remplir un tableau de bord",
+      "Parce que l'impression de gain peut tromper, dans un sens comme dans l'autre",
+      "Parce que l'outil le demande",
+      "Pour choisir l'offre d'abonnement la moins chère du marché"
+     ],
+     "a": 1,
+     "e": "La mesure tranche entre impression et réalité."
+    },
+    {
+     "q": "Quel format pour partager une méthode avec un collègue ?",
+     "o": [
+      "Une capture d'écran de la conversation qui a bien marché",
+      "Une fiche d'une page",
+      "Un lien vers votre historique personnel",
+      "Une explication orale en réunion"
+     ],
+     "a": 1,
+     "e": "Usage, consigne, limites, exemple : la fiche se réutilise sans son auteur."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Les documents placés dans un projet partagé peuvent être vus par ses membres.",
+     "a": true,
+     "e": "D'où la règle : documents publics ou validés seulement."
+    },
+    {
+     "type": "cloze",
+     "q": "Des consignes qui servent à chaque échange s'appellent des instructions ___.",
+     "o": [
+      "permanentes",
+      "cachées",
+      "système"
+     ],
+     "a": 0,
+     "e": "Le terme varie selon l'outil ; le principe est le même."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque outil à son nom de fonction.",
+     "pairs": [
+      [
+       "Claude",
+       "Projets"
+      ],
+      [
+       "ChatGPT",
+       "GPTs"
+      ],
+      [
+       "Gemini",
+       "Gems"
+      ]
+     ],
+     "e": "Les noms changent, la fonction est voisine."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la mise en place d'un assistant de poste.",
+     "items": [
+      "Choisir une tâche récurrente",
+      "Écrire les instructions",
+      "Tester sur trois cas fictifs",
+      "Mesurer puis partager"
+     ],
+     "e": "Le partage vient après la preuve."
+    },
+    {
+     "type": "tf",
+     "q": "Un gain de temps ressenti suffit pour généraliser une méthode.",
+     "a": false,
+     "e": "Sans mesure, l'impression trompe dans les deux sens."
+    }
+   ],
+   "bloc": "Métier : achats et logistique",
+   "voie": "metier",
+   "profil": "achats"
+  }
+ ],
+ "scenario": {
+  "titre": "La rupture annoncée",
+  "intro": "Vous approvisionnez l'atelier d'une entreprise fictive. Le fournisseur habituel de cartons annonce un retard de deux semaines et le stock couvre six jours. Il faut trouver une solution avant midi pour ne pas arrêter la production, avec l'assistant validé par votre entreprise.",
+  "scenes": [
+   {
+    "t": "Vous devez d'abord savoir à quel moment la rupture se produira et ce que le fournisseur confirme réellement. L'atelier attend une réponse claire. Rien n'est encore écrit.",
+    "q": "Par quoi commencez-vous ?",
+    "c": [
+     {
+      "t": "Relever le stock, puis demander une date ferme",
+      "p": 2,
+      "r": "Vous confirmez que le stock tient six jours, commandes en cours comprises, et vous obtenez une date écrite. La suite repose sur des faits."
+     },
+     {
+      "t": "Demander à l'assistant d'estimer la date probable de livraison",
+      "p": 0,
+      "r": "Il propose une date plausible sans aucune information du fournisseur. La planification de l'atelier serait fausse."
+     },
+     {
+      "t": "Faire rédiger une relance immédiate sans vérifier le stock",
+      "p": 1,
+      "r": "La relance part vite, mais vous ignorez encore le niveau d'urgence à annoncer."
+     }
+    ]
+   },
+   {
+    "t": "Le retard est confirmé. Il faut un dépannage de 500 cartons auprès d'un autre fournisseur, capable de livrer avant la fin de la semaine. Le temps presse.",
+    "q": "Comment cherchez-vous ?",
+    "c": [
+     {
+      "t": "Demander à l'assistant trois noms de cartonniers, de mémoire",
+      "p": 0,
+      "r": "L'un des trois n'existe pas et un autre ne fabrique plus. Du temps est perdu à les appeler."
+     },
+     {
+      "t": "Lancer une recherche web avec vos critères et vérifier chaque société",
+      "p": 2,
+      "r": "Deux entreprises fictives sont confirmées dans l'annuaire et sur leur site. Vous pouvez les consulter."
+     },
+     {
+      "t": "Reprendre le premier résultat d'un moteur de recherche",
+      "p": 1,
+      "r": "Vous gagnez quelques minutes mais vous n'avez ni comparaison ni vérification de capacité."
+     }
+    ]
+   },
+   {
+    "t": "Deux offres arrivent : l'une moins chère à la pièce avec le port en sus, l'autre franco de port. La seconde n'indique aucun délai. Il faut trancher.",
+    "q": "Comment les comparez-vous ?",
+    "c": [
+     {
+      "t": "Retenir le prix unitaire le plus bas",
+      "p": 0,
+      "r": "Avec le transport, l'offre retenue est finalement la plus chère."
+     },
+     {
+      "t": "Demander à l'assistant laquelle il choisirait et suivre son avis",
+      "p": 1,
+      "r": "Il répond avec aplomb sans connaître le port réel. L'avis ne vaut pas un calcul."
+     },
+     {
+      "t": "Faire un tableau sourcé et calculer le coût total dans le tableur",
+      "p": 2,
+      "r": "Le port inverse le classement et le délai, absent d'une offre, est demandé."
+     }
+    ]
+   },
+   {
+    "t": "Le fournisseur de dépannage retenu réclame par courriel un acompte sur un compte différent de celui qui figure sur son offre. Il précise que c'est urgent.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Suspendre et appeler au numéro connu",
+      "p": 2,
+      "r": "Le changement n'était pas de lui. Un appel a évité un virement frauduleux."
+     },
+     {
+      "t": "Payer vite pour ne pas retarder les cartons",
+      "p": 0,
+      "r": "Le virement part vers un compte inconnu et les cartons n'arrivent pas."
+     },
+     {
+      "t": "Demander par retour de courriel si le compte est exact",
+      "p": 0,
+      "r": "La précaution ne protège pas : la réponse peut venir du fraudeur lui-même."
+     }
+    ]
+   },
+   {
+    "t": "La livraison est prévue demain matin sur un quai habituellement chargé. Le transporteur vous demande les consignes pour son chauffeur avant ce soir. Il est attendu tôt.",
+    "q": "Comment préparez-vous la réception ?",
+    "c": [
+     {
+      "t": "Transférer au chauffeur tout l'échange de courriels",
+      "p": 0,
+      "r": "Il ne trouve ni le quai ni le créneau, et lit des prix qui ne le concernent pas."
+     },
+     {
+      "t": "Faire rédiger une fiche courte et la relire avec le chef de quai",
+      "p": 2,
+      "r": "Le créneau et le contrôle à réception sont clairs, et le camion est déchargé à l'heure."
+     },
+     {
+      "t": "Envoyer la consigne rédigée par l'assistant sans la relire avec le quai",
+      "p": 1,
+      "r": "La fiche est lisible mais indique un accès occupé ce matin-là. Un appel rattrape la situation."
+     }
+    ]
+   }
+  ],
+  "bilan": "L'assistant accélère les écrits et la comparaison. Les dates, l'existence des fournisseurs, les comptes bancaires et les règles du quai se vérifient auprès des personnes qui savent, avant d'engager l'entreprise."
+ },
+ "consignes": [
+  {
+   "t": "Demande de prix",
+   "u": "Pour consulter plusieurs fournisseurs sur la même base. Outil non validé : cas inventé, de même structure.",
+   "cadre": 1,
+   "p": "Tu prépares une demande de prix. Besoin : {désignation et caractéristiques}. Quantité : {quantité}. Livraison : {lieu et délai souhaité}. Réponse attendue avant : {date limite}. Commence par lister les informations qui manquent pour que les offres soient comparables, puis attends ma réponse. Rédige ensuite un courriel de 150 mots au plus demandant prix unitaire hors taxes, minimum de commande, frais de port, délai, validité de l'offre et conditions de paiement. N'ajoute ni volume futur ni engagement.",
+   "v": "Quantités, unités, lieu et date limite sont exacts et rien ne vaut commande."
+  },
+  {
+   "t": "Relance fournisseur",
+   "u": "Quand une livraison ou une réponse se fait attendre. Outil non validé : cas inventé, de même structure.",
+   "cadre": 1,
+   "p": "Rédige une relance à un fournisseur. Situation : {état du dossier}. Attendu à l'origine : {date ou délai prévu}. Conséquence réelle pour nous : {conséquence}. Ce que je veux obtenir : {réponse attendue}. Ton courtois et ferme, 90 mots au plus, avec un objet clair. N'annule rien, n'évoque ni pénalité ni autre fournisseur, et n'invente aucune date. Si la situation est ambiguë, pose-moi la question avant de rédiger.",
+   "v": "La relance demande exactement ce que vous voulez et n'annonce aucune décision non prise."
+  },
+  {
+   "t": "Comparer des offres",
+   "u": "Quand vous avez plusieurs offres sous des formes différentes. Outil non validé : cas inventé, de même structure.",
+   "cadre": 2,
+   "p": "Je joins {nombre d'offres} offres pour {objet de l'achat}. Critères à comparer : {critères}. Quantité envisagée : {quantité}. Construis un tableau avec, dans chaque case, la valeur et la page ou la phrase source. Écris « non précisé » quand une offre ne dit rien. Signale les différences d'unité, de taxes, de transport et de périmètre avant tout classement. Donne la formule du coût total pour ma quantité sans désigner de gagnant, puis les questions à renvoyer à chaque fournisseur.",
+   "v": "Retrouvez chaque case dans l'offre concernée et recalculez les totaux dans le tableur."
+  },
+  {
+   "t": "Rechercher des fournisseurs",
+   "u": "Pour élargir un panel avant une consultation.",
+   "cadre": 1,
+   "p": "Cherche sur le web des fournisseurs de {produit ou service} capables de servir {zone de livraison}, pour un volume de {volume}. Critères éliminatoires : {critères éliminatoires}. Présente un tableau : société, activité (fabricant ou distributeur), informations utiles et un lien par information. Écris « non trouvé » plutôt que de supposer. Indique la date de la page quand elle est visible. Termine par les points à vérifier dans l'annuaire public des entreprises et auprès des organismes de certification.",
+   "v": "Ouvrez les liens et vérifiez l'existence, l'activité et les certificats de chaque société retenue."
+  },
+  {
+   "t": "Consigne de livraison",
+   "u": "Pour informer un chauffeur ou un réceptionnaire. Outil non validé : cas inventé, de même structure.",
+   "cadre": 1,
+   "p": "Transforme ces notes en consigne de livraison : {notes}. Lecteur : {chauffeur ou réceptionnaire}. Format : lignes courtes, une information par ligne, contraintes d'accès en premier, puis créneau, contact par fonction, marchandise, matériel de déchargement et conduite à tenir en cas d'imprévu. 120 mots au plus. N'ajoute aucun horaire, aucune règle et aucun contact absents des notes. Liste à part ce qui manque.",
+   "v": "Créneau, adresse et matériel sont confirmés par le site de réception."
+  },
+  {
+   "t": "Cahier des charges",
+   "u": "Pour passer de notes à une consultation structurée. Outil non validé : cas inventé, de même structure.",
+   "cadre": 1,
+   "p": "Aide-moi à écrire le cahier des charges de {objet}. Usage prévu : {usage}. Volumes et contraintes : {volumes et contraintes}. Problèmes actuels : {problèmes actuels}. Propose d'abord un plan et les questions à me poser. Après mes réponses, rédige les exigences, chacune avec un critère de réception mesurable et son caractère obligatoire ou souhaité. Ne cite aucune norme sans me dire de la vérifier, et n'oriente pas la rédaction vers un fournisseur.",
+   "v": "Chaque exigence correspond à un besoin réel et se contrôle à la réception."
+  },
+  {
+   "t": "Procédure d'entrepôt",
+   "u": "Pour mettre par écrit une opération répétée. Outil non validé : cas inventé, de même structure.",
+   "cadre": 1,
+   "p": "Rédige la procédure de {opération} à partir de ce que fait l'équipe : {description du travail réel}. Public : {personnel concerné}. Étapes numérotées, un verbe d'action par ligne, responsable désigné par sa fonction, matériel nécessaire et conduite à tenir en cas d'écart. Une page au plus. N'invente aucune règle de sécurité : marque « à valider par le responsable sécurité » partout où le risque touche des personnes. Liste les points obscurs de ma description.",
+   "v": "Faites valider la sécurité et testez la procédure avec une personne qui découvre le poste."
+  },
+  {
+   "t": "Expliquer une tournée",
+   "u": "Quand le plan sorti de votre outil doit être compris et contrôlé. Outil non validé : cas inventé, de même structure.",
+   "cadre": 1,
+   "p": "Voici un plan de tournée issu de notre outil : {plan de tournée}. Contraintes : {créneaux et contraintes}. Résume-le pour le conducteur, arrêt par arrêt, avec heure prévue, créneau du client et point d'attention. Puis signale chaque incompatibilité entre le plan et les contraintes, en citant les deux valeurs. Ne recalcule pas l'itinéraire, n'estime aucun temps de trajet et ne modifie aucun arrêt ; propose seulement les questions à poser à l'exploitant.",
+   "v": "Contrôlez chaque créneau et les temps de conduite avec votre outil et votre responsable d'exploitation."
+  }
+ ],
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant vous donne la définition précise d'un Incoterm et affirme qu'il met le transport à la charge du fournisseur. Que faites-vous ?",
+    "o": [
+     "Vous l'écrivez dans la commande, la définition est très nette",
+     "Vous lui demandez de confirmer avec un exemple chiffré",
+     "Vous vérifiez dans le texte de référence et le contrat",
+     "Vous gardez le terme et supprimez l'explication donnée"
+    ],
+    "a": 2,
+    "e": "Une définition récitée de mémoire peut confondre deux termes voisins ou deux versions."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, comment préparer la réception d'une livraison de cartons.",
+    "seg": [
+     "Préparez le bon de commande pour comparer les quantités.",
+     "Selon la réglementation, vous avez exactement dix jours pour signaler tout dommage au transporteur.",
+     "Contrôlez l'état des colis avant de signer le bon de livraison.",
+     "Vérifiez les délais de réserve dans vos conditions et un texte officiel."
+    ],
+    "a": 1,
+    "e": "Un délai légal affirmé de mémoire, avec ce ton, se vérifie avant tout usage : il peut être faux pour votre cas."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant le délai pour confirmer des réserves à un transporteur routier en France, avec le texte. Vérifiez sur Légifrance.",
+    "c": "Le carnet note le texte consulté et si la réponse était exacte, fausse ou incomplète."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Prix négociés, remises, conditions d'un contrat en cours, noms de fournisseurs, coordonnées de chauffeurs et volumes prévisionnels ne se saisissent pas dans un outil d'IA que l'entreprise n'a pas validé pour ces données. Une référence et une quantité peuvent suffire à reconnaître un marché."
+   ],
+   "notions.3": [
+    "Consultation en cours",
+    "Pendant une consultation, les offres reçues ne doivent circuler ni vers un concurrent ni vers un outil non validé. Pour préparer un tableau de comparaison, inventez trois offres de même forme, avec d'autres produits et d'autres prix, puis reportez la trame dans vos outils internes."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez faire reformuler un courriel de négociation reçu d'un fournisseur, avec un outil non validé. Quelle pratique est correcte ?",
+    "o": [
+     "Le coller en retirant seulement la signature",
+     "Réécrire un courriel inventé de même structure",
+     "Le coller en demandant de ne rien mémoriser",
+     "Le coller après avoir arrondi les prix cités"
+    ],
+    "a": 1,
+    "e": "Le contexte, les produits et les conditions identifient encore le fournisseur."
+   },
+   "quiz.3": {
+    "q": "Trois offres sont en cours d'analyse et aucun outil n'est validé pour elles. Que pouvez-vous demander à un assistant grand public ?",
+    "o": [
+     "De classer les offres après retrait des noms",
+     "De repérer l'offre la moins chère, prix arrondis",
+     "Un tableau type, rempli avec des offres inventées",
+     "De résumer chaque offre, page des prix retirée"
+    ],
+    "a": 2,
+    "e": "La grille se prépare sur des offres inventées ; les vraies restent dans vos outils."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Offre reçue en consultation",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Annuaire public des entreprises",
+      "Consultable librement"
+     ],
+     [
+      "Commande passée à relancer",
+      "Version inventée pour s'exercer"
+     ]
+    ],
+    "e": "Une information de consultation ou de contrat ne sort pas de l'entreprise."
+   },
+   "ex.1": {
+    "t": "Constituez cinq documents fictifs ou publics : demande de prix inventée, deux offres fictives, bon de livraison fictif, page publique d'un site officiel.",
+    "c": "Aucun des cinq documents ne reprend un fournisseur, un prix ou une commande réels."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme un acheteur qui prépare une consultation ») oriente le vocabulaire et les points d'attention. Il ne dit ni ce que vous achetez, ni en quelle quantité, ni pour quand : la demande doit toujours le préciser."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Fais un mail au fournisseur. » Solide : « Je suis acheteur. Rédige une relance à un fournisseur fictif pour une commande de cartons attendue depuis quatre jours, 80 mots au plus, sans annoncer d'annulation ni de pénalité. »"
+   ],
+   "quiz.0": {
+    "q": "Laquelle de ces demandes est la plus exploitable ?",
+    "o": [
+     "« Trouve-moi le meilleur fournisseur et dis-moi lequel prendre »",
+     "« Regarde ces offres et donne ton avis général sur chacune »",
+     "« Compare les trois offres jointes sur délai et port, avec la page »",
+     "« Sois un acheteur redoutable et obtiens le meilleur prix »"
+    ],
+    "a": 2,
+    "e": "Matière, critères et preuve attendue sont donnés."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je suis acheteur"
+     ],
+     [
+      "Tâche",
+      "Rédige une relance à un fournisseur"
+     ],
+     [
+      "Format",
+      "80 mots au plus"
+     ],
+     [
+      "Limite",
+      "Ni annulation ni pénalité annoncée"
+     ]
+    ],
+    "e": "Contexte, tâche, format et limite évitent à l'assistant de deviner."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Fais un mail au fournisseur » suffit pour obtenir une relance prête à envoyer.",
+    "a": false,
+    "e": "Sans état de la commande, attente ni limite, l'assistant invente la situation."
+   }
+  }
+ }
+}

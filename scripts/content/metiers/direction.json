@@ -1,0 +1,1089 @@
+{
+ "id": "direction",
+ "nom": "Direction et management",
+ "court": "Direction",
+ "famille": "entreprise",
+ "desc": "L'IA pour écrire une décision, lire les chiffres, arbitrer et conduire un changement.",
+ "voie": "Utiliser l'IA dans la direction et le management : notes de décision, tableaux de bord, préparation des arbitrages, supports de comité, assistant de poste.",
+ "mots": [
+  "dirigeant",
+  "dirigeante",
+  "directeur",
+  "directrice",
+  "directeur général",
+  "directrice générale",
+  "directeur de site",
+  "directrice de site",
+  "gérant",
+  "gérante",
+  "chef de service",
+  "cheffe de service",
+  "manager",
+  "manager de proximité",
+  "chef d'équipe",
+  "cheffe d'équipe",
+  "responsable d'équipe",
+  "responsable de site",
+  "chef d'agence",
+  "cheffe d'agence",
+  "directeur adjoint",
+  "directrice adjointe",
+  "encadrement",
+  "comité de direction"
+ ],
+ "etapes": [
+  {
+   "titre": "Rédiger une décision et l'annoncer à l'équipe",
+   "duree": "40 min",
+   "cadre": 1,
+   "obj": [
+    "Faire mettre en forme une décision déjà prise sans la déformer",
+    "Adapter un même message à plusieurs publics",
+    "Repérer les promesses et les motifs que personne n'a arrêtés"
+   ],
+   "notions": [
+    [
+     "Décider d'abord, rédiger ensuite",
+     "Écrivez vous-même, en quelques lignes, ce qui est décidé, pourquoi, à partir de quand, pour qui et ce qui reste ouvert. L'assistant met en forme. S'il doit deviner l'un de ces points, il le remplit avec du plausible, et l'équipe le prendra pour votre position."
+    ],
+    [
+     "La trame d'une note de décision",
+     "Demandez une structure stable : la décision en première phrase, les motifs, les effets pour chacun, la date d'effet, l'interlocuteur. Par exemple : « À partir de mes cinq points ci-dessous, rédige une note d'une page, décision en tête, sans rien ajouter ; liste à part ce qui manque. » Outil non validé : points inventés."
+    ],
+    [
+     "Un message par public",
+     "La même décision ne se dit pas de la même façon à l'équipe concernée, aux autres services et à votre hiérarchie. Donnez le public et ce qu'il a besoin de savoir, puis demandez des variantes. Comparez-les : les faits et les dates doivent être identiques d'une version à l'autre."
+    ],
+    [
+     "Les engagements inventés",
+     "Pour adoucir une annonce, l'assistant ajoute volontiers « aucun poste n'est concerné », « vous serez associés » ou « nous ferons un point chaque mois ». Demandez la liste de toutes les phrases qui engagent l'entreprise ou vous-même, et gardez uniquement celles que vous pouvez tenir."
+    ],
+    [
+     "Les personnes restent hors de l'outil",
+     "Une difficulté avec un collaborateur, une évaluation, un motif d'absence ou une sanction envisagée ne vont pas dans un assistant non validé, même sans le nom : le contexte suffit souvent à reconnaître la personne. Travaillez sur la structure du message avec un cas inventé."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Décrire la tâche, le public et le format, puis juger la réponse."
+    ],
+    [
+     "msprompt",
+     "Les éléments d'une bonne demande à Copilot (en anglais)."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Écrivez cinq points fictifs sur un changement d'horaires d'un accueil (décision, motif, date, personnes concernées, point encore ouvert) et faites rédiger la note d'une page.",
+     "c": "La note commence par la décision et ne contient aucun fait absent de vos cinq points."
+    },
+    {
+     "t": "Demandez deux variantes de cette note : une pour l'équipe concernée, une pour votre direction.",
+     "c": "Les dates et les faits sont identiques ; vous savez citer deux différences de contenu."
+    },
+    {
+     "t": "Facultatif : faites lister par l'assistant toutes les phrases de la note qui engagent l'entreprise.",
+     "c": "Chaque phrase est classée : confirmée, à confirmer ou supprimée.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Vous devez annoncer une nouvelle organisation des permanences. Que donnez-vous à l'assistant ?",
+     "o": [
+      "Le sujet et la demande d'un message motivant, pour qu'il propose les points",
+      "Les points arrêtés : décision, motif, date, personnes, questions ouvertes",
+      "Tous les courriels échangés avec l'équipe sur les permanences depuis le début de l'année",
+      "Une note d'une autre entreprise à recopier, qui fixe déjà le ton et la structure voulus"
+     ],
+     "a": 1,
+     "e": "Ce que vous ne fournissez pas, il l'invente de façon crédible."
+    },
+    {
+     "q": "Vos points disaient « à partir du 3 mars, si les travaux sont terminés ». La note annonce « à partir du 3 mars ».",
+     "o": [
+      "Vous la gardez, une date ferme évite les questions",
+      "Vous rétablissez la condition à côté de la date",
+      "Vous ajoutez la condition tout en bas de la note, avec les contacts",
+      "Vous demandez à l'assistant si les travaux seront finis"
+     ],
+     "a": 1,
+     "e": "Une réserve effacée transforme une date possible en date promise."
+    },
+    {
+     "q": "Quelle consigne évite le mieux une note floue ?",
+     "o": [
+      "« La décision en première phrase, une page au plus, et signale ce qui manque »",
+      "« Rédige une belle note professionnelle, claire, très bien structurée et convaincante »",
+      "« Fais court »",
+      "« Explique d'abord longuement tout le contexte et l'historique, pour préparer les esprits »"
+     ],
+     "a": 0,
+     "e": "Une consigne de structure se vérifie ; un adjectif non."
+    },
+    {
+     "q": "Vous voulez de l'aide pour recadrer un collaborateur sur des retards répétés.",
+     "o": [
+      "Vous collez son relevé de pointage après avoir retiré le nom",
+      "Vous décrivez sa situation familiale pour que le ton soit juste",
+      "Vous demandez à l'assistant quelle sanction appliquer dans son cas",
+      "Vous travaillez la trame d'entretien sur un cas inventé"
+     ],
+     "a": 3,
+     "e": "La méthode se travaille sur un cas fictif ; la personne et la sanction restent hors de l'outil."
+    },
+    {
+     "q": "Après avoir obtenu trois variantes par public, que contrôlez-vous en premier ?",
+     "o": [
+      "La formule d'ouverture",
+      "Que faits, dates et engagements concordent d'une version à l'autre",
+      "Que les trois aient la même longueur",
+      "Que le ton plaise à l'assistant qui les relit"
+     ],
+     "a": 1,
+     "e": "Les équipes se montrent leurs messages : un écart de date ou de promesse se voit vite."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Retirer le nom suffit à anonymiser la description d'une difficulté avec un collaborateur.",
+     "a": false,
+     "e": "Le poste, l'équipe et les faits permettent souvent de reconnaître la personne."
+    },
+    {
+     "type": "cloze",
+     "q": "Avant de demander la rédaction, la décision doit être ___ par vous.",
+     "o": [
+      "prise",
+      "devinée",
+      "contournée"
+     ],
+     "a": 0,
+     "e": "L'assistant met en forme une décision ; il ne la prend pas."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'une annonce.",
+     "items": [
+      "Arrêter les points de la décision",
+      "Faire rédiger la note",
+      "Faire lister les engagements et les vérifier",
+      "Diffuser au public concerné"
+     ],
+     "e": "Le contrôle des engagements vient avant la diffusion."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque public à ce qu'il attend d'abord.",
+     "pairs": [
+      [
+       "Équipe concernée",
+       "Ce qui change pour chacun"
+      ],
+      [
+       "Direction",
+       "Motif, risques et suivi"
+      ],
+      [
+       "Services voisins",
+       "Interfaces et interlocuteur"
+      ]
+     ],
+     "e": "Même décision, priorités de lecture différentes."
+    },
+    {
+     "type": "tf",
+     "q": "Demander les points manquants à part aide à ne pas envoyer une note incomplète.",
+     "a": true,
+     "e": "Les trous deviennent visibles au lieu d'être comblés en silence."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à vérifier avant l'envoi.",
+     "ctx": "Vous avez donné : la salle de réunion du 2e étage devient un bureau partagé à partir du 3 mars ; les réservations passent sur la salle du rez-de-chaussée ; les questions vont au responsable de service ; le matériel de visioconférence n'est pas décidé.",
+     "seg": [
+      "À partir du 3 mars, la salle de réunion du 2e étage devient un bureau partagé.",
+      "Les réservations se font désormais sur la salle du rez-de-chaussée.",
+      "Celle-ci sera équipée d'un nouveau matériel de visioconférence dès son ouverture.",
+      "Pour toute question, adressez-vous à votre responsable de service."
+     ],
+     "a": 2,
+     "e": "Le matériel n'était pas décidé : l'assistant en a fait une promesse."
+    }
+   ]
+  },
+  {
+   "titre": "Lire un tableau de bord et un rapport",
+   "duree": "45 min",
+   "cadre": 2,
+   "obj": [
+    "Faire ressortir les écarts d'un tableau avec leur base de calcul",
+    "Distinguer un constat d'une explication supposée",
+    "Vérifier une synthèse de rapport par les passages d'origine"
+   ],
+   "notions": [
+    [
+     "Décrire le tableau avant de l'analyser",
+     "Joignez un fichier fictif ou validé pour cet usage et dites ce que mesurent les colonnes, l'unité, la période et l'objectif. Sans cela, l'assistant peut prendre un cumul pour un mois ou traiter une hausse du délai comme une bonne nouvelle."
+    ],
+    [
+     "Constat, puis hypothèse",
+     "Demandez deux listes séparées : ce que les chiffres montrent, et les explications possibles avec la donnée qui permettrait de les trancher. Une baisse de production en août peut venir des congés, d'une panne ou d'un changement de saisie. Le tableau seul ne le dit pas."
+    ],
+    [
+     "Exiger la base de chaque écart",
+     "Une consigne utile : « Pour chaque écart signalé, donne la ligne, la colonne, les deux valeurs comparées et la formule. » Vous refaites le calcul dans le tableur. Un pourcentage sans sa base trompe : une forte hausse peut porter sur trois cas."
+    ],
+    [
+     "Ce que la moyenne cache",
+     "Demandez le détail par site, par équipe ou par semaine avant de conclure. Une moyenne stable peut recouvrir un secteur qui décroche et un autre qui progresse. Demandez aussi les cases vides et les valeurs inhabituelles : une saisie manquante fausse un total sans se voir."
+    ],
+    [
+     "Résumer un rapport avec ses passages",
+     "Pour un rapport long, public ou traité dans un outil validé pour lui, demandez les décisions attendues, les chiffres clés et les réserves de l'auteur, chacun avec sa page et la phrase d'origine. Les réserves disparaissent souvent d'un résumé : ce sont pourtant elles qui changent la décision."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Évaluer une réponse avant de s'en servir."
+    ],
+    [
+     "mslearn",
+     "Affiner une demande au fil de l'échange (en anglais)."
+    ],
+    [
+     "cnilpme",
+     "Les précautions avant de joindre un document à un outil d'IA."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Construisez un tableau fictif de six mois et trois sites (volume, délai, réclamations), joignez-le et demandez les trois écarts principaux avec leur formule.",
+     "c": "Les trois calculs ont été refaits dans le tableur."
+    },
+    {
+     "t": "Demandez, pour l'un des écarts, les explications possibles et la donnée qui permettrait de choisir.",
+     "c": "Aucune explication n'est présentée comme établie sans donnée."
+    },
+    {
+     "t": "Facultatif : faites résumer un rapport public d'au moins dix pages, avec la page de chaque affirmation.",
+     "c": "Cinq renvois ont été ouverts et les réserves de l'auteur figurent dans le résumé.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que précisez-vous en joignant un tableau de bord fictif ?",
+     "o": [
+      "Unités, période, sens de chaque indicateur et objectif",
+      "Rien de plus : les en-têtes de colonnes disent déjà tout à l'assistant",
+      "La conclusion que vous souhaitez obtenir, pour qu'il cherche les bons chiffres",
+      "Le nom des responsables de chaque ligne"
+     ],
+     "a": 0,
+     "e": "Un délai qui monte et un chiffre d'affaires qui monte n'ont pas le même sens."
+    },
+    {
+     "q": "L'assistant écrit : « La hausse des réclamations vient du nouveau prestataire. » Le tableau ne contient que des volumes.",
+     "o": [
+      "C'est probable, vous reprenez la phrase telle quelle dans la note",
+      "Vous la traitez en hypothèse et cherchez la donnée qui la confirme",
+      "Vous demandez une phrase plus affirmative",
+      "Vous supprimez l'indicateur"
+     ],
+     "a": 1,
+     "e": "Un tableau de volumes montre un écart, pas sa cause."
+    },
+    {
+     "q": "On vous annonce « les incidents ont augmenté de 50 % ». Que demandez-vous ?",
+     "o": [
+      "Un graphique en couleurs",
+      "Une formulation moins alarmante",
+      "Les valeurs de départ et d'arrivée",
+      "La moyenne de tous les indicateurs"
+     ],
+     "a": 2,
+     "e": "De 2 à 3 incidents, la hausse est de 50 % et ne dit presque rien."
+    },
+    {
+     "q": "La moyenne de satisfaction des quatre agences est stable. Que faites-vous avant de conclure ?",
+     "o": [
+      "Vous annoncez la stabilité",
+      "Vous demandez la même moyenne avec une décimale de plus",
+      "Vous demandez à l'assistant si tout va bien",
+      "Vous regardez le détail agence par agence"
+     ],
+     "a": 3,
+     "e": "Une baisse dans une agence peut être compensée par une hausse ailleurs."
+    },
+    {
+     "q": "Comment vérifier rapidement la synthèse d'un rapport de quarante pages ?",
+     "o": [
+      "Demander à l'assistant de noter sa propre fidélité au rapport sur une échelle de dix",
+      "Comparer la longueur du résumé à celle du rapport d'origine, chapitre par chapitre",
+      "Ouvrir les pages citées, chiffres et réserves d'abord",
+      "Relire deux fois le résumé à tête reposée pour repérer les phrases bancales"
+     ],
+     "a": 2,
+     "e": "Les renvois de page rendent le contrôle possible en quelques minutes."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Une synthèse bien écrite contient forcément les réserves de l'auteur.",
+     "a": false,
+     "e": "Les conditions et les limites sautent souvent : demandez-les à part."
+    },
+    {
+     "type": "cloze",
+     "q": "Un pourcentage se lit toujours avec sa ___ de calcul.",
+     "o": [
+      "base",
+      "couleur",
+      "police"
+     ],
+     "a": 0,
+     "e": "Sans les valeurs d'origine, l'ampleur réelle reste inconnue."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la lecture assistée d'un tableau.",
+     "items": [
+      "Décrire les colonnes et l'objectif",
+      "Demander les écarts avec leurs formules",
+      "Recalculer dans le tableur",
+      "Formuler des hypothèses à vérifier"
+     ],
+     "e": "On explique un écart après l'avoir confirmé."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque demande au piège qu'elle évite.",
+     "pairs": [
+      [
+       "Détail par site",
+       "Moyenne trompeuse"
+      ],
+      [
+       "Valeurs de départ",
+       "Pourcentage gonflé"
+      ],
+      [
+       "Cases vides",
+       "Total faussé"
+      ],
+      [
+       "Passage cité",
+       "Affirmation attribuée à tort"
+      ]
+     ],
+     "e": "Chaque piège a sa parade."
+    },
+    {
+     "type": "tf",
+     "q": "Demander des hypothèses séparées des constats limite les conclusions hâtives.",
+     "a": true,
+     "e": "Ce qui n'est pas établi reste visible comme tel."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez la conclusion qui n'est pas fondée.",
+     "ctx": "Tableau fictif : délai moyen de traitement, janvier 8 jours, février 8 jours, mars 12 jours. Objectif : 10 jours au plus. Aucune autre donnée.",
+     "seg": [
+      "Le délai moyen est resté à 8 jours en janvier et en février.",
+      "Il est passé à 12 jours en mars, au-dessus de l'objectif de 10 jours.",
+      "Cette dégradation s'explique par l'absence de deux agents.",
+      "Un point avec le service permettrait d'en chercher la cause."
+     ],
+     "a": 2,
+     "e": "Rien dans le tableau ne parle d'absences : la cause est inventée."
+    }
+   ]
+  },
+  {
+   "titre": "Préparer une décision avant de trancher",
+   "duree": "50 min",
+   "cadre": 1,
+   "obj": [
+    "Faire comparer plusieurs options sur des critères que vous fixez",
+    "Mettre son propre projet à l'épreuve des objections",
+    "Vérifier les faits dont dépend la décision"
+   ],
+   "notions": [
+    [
+     "Les critères sont les vôtres",
+     "Donnez la question à trancher, les contraintes fermes (budget, calendrier, effectif) et les critères avec leur importance. Sinon l'assistant choisit des critères passe-partout et les pondère à sa façon, ce qui revient à décider pour vous sans le dire."
+    ],
+    [
+     "Plusieurs options, dont ne rien faire",
+     "Demandez au moins trois options, avec le statu quo parmi elles, puis pour chacune les effets, les coûts à vérifier, les risques et ce qu'il faudrait savoir pour juger. Exigez la mention « inconnu » quand l'information manque, sans note de remplacement."
+    ],
+    [
+     "Le contradicteur",
+     "Une consigne prête à copier : « Tu contestes mon projet. Donne les trois objections les plus solides, les conditions dans lesquelles il échoue et les personnes qui y perdent. Ne me rassure pas. » Sans cette demande, l'assistant a tendance à suivre votre préférence."
+    ],
+    [
+     "Ne pas souffler la réponse",
+     "Si vous écrivez « je pense regrouper les deux équipes, qu'en dis-tu ? », la réponse penchera souvent de votre côté. Présentez les options sans indiquer votre préférence, ou refaites l'essai dans une nouvelle conversation en défendant l'option inverse, puis comparez."
+    ],
+    [
+     "Vérifier ce qui fait basculer",
+     "Repérez les deux ou trois affirmations dont dépend le choix : un coût, un délai, une obligation d'informer ou de consulter les représentants du personnel. Vérifiez-les auprès des services compétents ou dans le texte officiel. Le reste peut rester approximatif, pas celles-là."
+    ]
+   ],
+   "res": [
+    [
+     "skfluency",
+     "Discerner ce qui est solide dans une réponse."
+    ],
+    [
+     "oaiprompt",
+     "Demander une analyse structurée (en anglais)."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Sur un cas fictif (deux accueils à regrouper ou à maintenir), faites comparer trois options sur vos propres critères.",
+     "c": "Les critères et leur poids viennent de vous, et les inconnues sont marquées."
+    },
+    {
+     "t": "Faites jouer le contradicteur contre l'option que vous préférez.",
+     "c": "Au moins une objection vous conduit à modifier le projet ou à chercher une donnée."
+    },
+    {
+     "t": "Facultatif : refaites l'analyse dans une nouvelle conversation sans indiquer de préférence.",
+     "c": "Les écarts entre les deux réponses sont notés.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Vous hésitez entre internaliser ou sous-traiter la maintenance. Quelle demande est la plus utile ?",
+     "o": [
+      "« Que dois-je faire ? »",
+      "« Compare trois options sur mes critères, avec les inconnues »",
+      "« Confirme que sous-traiter est le bon choix pour une structure comme la nôtre »",
+      "« Explique-moi en détail toutes les tendances du marché de la maintenance »"
+     ],
+     "a": 1,
+     "e": "La comparaison sur vos critères éclaire ; le choix vous revient."
+    },
+    {
+     "q": "Pourquoi inclure le statu quo parmi les options ?",
+     "o": [
+      "Pour étoffer le dossier et montrer au comité que le travail a été fait à fond",
+      "Parce que l'assistant ne sait comparer que des listes d'au moins trois choix",
+      "Pour voir ce que coûte et évite l'absence de changement",
+      "Pour que l'option que vous préférez paraisse, par contraste, nettement plus ambitieuse"
+     ],
+     "a": 2,
+     "e": "Sans point de comparaison, un changement paraît toujours justifié."
+    },
+    {
+     "q": "L'assistant attribue une note de 8 sur 10 à une option dont vous n'avez pas donné le coût.",
+     "o": [
+      "Vous demandez de retirer la note et d'indiquer « inconnu »",
+      "Vous gardez la note, elle aide à trancher",
+      "Vous demandez une note sur 100, plus précise, avec un paragraphe de justification",
+      "Vous lui demandez d'inventer un coût moyen"
+     ],
+     "a": 0,
+     "e": "Une note sans donnée donne une fausse assurance."
+    },
+    {
+     "q": "Comment éviter que l'assistant abonde dans votre sens ?",
+     "o": [
+      "Écrire votre préférence en tête de la demande, puis réclamer une analyse objective",
+      "Lui demander d'être honnête",
+      "Reposer la même question, reformulée, jusqu'à obtenir une réponse qui vous paraît solide",
+      "Présenter les options sans préférence et demander les objections"
+     ],
+     "a": 3,
+     "e": "La formulation oriente la réponse plus qu'on ne le croit."
+    },
+    {
+     "q": "Quel point vérifiez-vous en priorité avant d'arrêter une réorganisation ?",
+     "o": [
+      "L'orthographe du tableau comparatif",
+      "Le nombre de pages de l'analyse",
+      "Les obligations d'information ou de consultation, auprès des RH ou du juriste",
+      "La présentation homogène des trois options, avec le même nombre d'arguments pour chacune"
+     ],
+     "a": 2,
+     "e": "Une consultation oubliée peut bloquer ou fragiliser toute la décision."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "Si l'assistant approuve votre projet, cela constitue un avis indépendant.",
+     "a": false,
+     "e": "Il suit facilement l'orientation de la question ; demandez les objections."
+    },
+    {
+     "type": "cloze",
+     "q": "Quand une information manque, l'option doit porter la mention ___.",
+     "o": [
+      "inconnu",
+      "favorable",
+      "probable"
+     ],
+     "a": 0,
+     "e": "Mieux vaut un blanc visible qu'une estimation cachée."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'une décision.",
+     "items": [
+      "Formuler la question et les critères",
+      "Comparer les options",
+      "Chercher les objections",
+      "Vérifier les faits décisifs puis trancher"
+     ],
+     "e": "La vérification précède le choix."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque demande à ce qu'elle apporte.",
+     "pairs": [
+      [
+       "Statu quo",
+       "Un point de comparaison"
+      ],
+      [
+       "Contradicteur",
+       "Les faiblesses du projet"
+      ],
+      [
+       "Mention « inconnu »",
+       "Les données à aller chercher"
+      ]
+     ],
+     "e": "Trois demandes simples, trois angles morts en moins."
+    },
+    {
+     "type": "tf",
+     "q": "Fixer soi-même le poids des critères garde la décision entre vos mains.",
+     "a": true,
+     "e": "Sinon l'assistant arbitre à votre place par ses pondérations."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez l'affirmation à ne pas reprendre.",
+     "ctx": "Vous avez donné : option A, garder deux accueils, un par quartier ; option B, un seul accueil. Budget du déménagement non chiffré. Critère principal : délai de réponse au public.",
+     "seg": [
+      "L'option B réduira de moitié le délai de réponse au public.",
+      "Elle réunit les agents sur un seul accueil.",
+      "Son coût de déménagement reste à chiffrer.",
+      "L'option A conserve un accueil dans chacun des deux quartiers."
+     ],
+     "a": 0,
+     "e": "Aucune donnée ne permet d'annoncer un délai divisé par deux."
+    }
+   ]
+  },
+  {
+   "titre": "Supports de comité et conduite du changement",
+   "duree": "50 min",
+   "cadre": 1,
+   "obj": [
+    "Construire un support de comité qui demande une décision claire",
+    "Anticiper les questions des équipes et des instances",
+    "Préparer un plan de communication avec des messages concordants"
+   ],
+   "notions": [
+    [
+     "Partir de la décision attendue",
+     "Dites à l'assistant ce que le comité doit faire à la fin : arbitrer entre deux options, valider un budget, prendre acte. Le support s'organise autour de ce point. Sans lui, vous obtenez un exposé complet à la fin duquel personne ne sait quoi voter."
+    ],
+    [
+     "Une diapositive, un message",
+     "Demandez un plan diapositive par diapositive : un titre en forme de phrase, trois idées au plus, le visuel proposé, les notes orales. Exemple : « Prépare six diapositives pour un comité de vingt minutes, la décision demandée dès la première, chiffres repris uniquement de mon texte. »"
+    ],
+    [
+     "La foire aux questions",
+     "Faites jouer les publics : un agent concerné, un élu du personnel, un chef de service voisin. Demandez leurs questions les plus difficiles. Répondez vous-même sur le fond ; l'assistant peut raccourcir la formulation. Une question sans réponse se note « à préciser », avec une échéance."
+    ],
+    [
+     "Un plan de communication cohérent",
+     "Demandez un tableau : qui est informé, dans quel ordre, par quel canal, par qui et avec quel message. Vérifiez que les personnes concernées n'apprennent pas la nouvelle par un autre service et que les étapes d'information des instances sont respectées."
+    ],
+    [
+     "Ce qu'on ne confie pas à l'assistant",
+     "Un projet de réorganisation non annoncé, des noms de postes supprimés ou des orientations stratégiques confidentielles n'entrent pas dans un outil non validé par l'entreprise. Préparez la trame sur un cas neutre, puis complétez dans les outils internes."
+    ]
+   ],
+   "res": [
+    [
+     "gemprompt",
+     "Exemples de demandes pour préparer des présentations (en anglais)."
+    ],
+    [
+     "msprompt",
+     "Formuler une demande de support dans Copilot (en anglais)."
+    ],
+    [
+     "cnildeploy",
+     "Points à vérifier avant d'ouvrir un outil d'IA à des équipes."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "Faites préparer le plan de six diapositives d'un comité fictif qui doit choisir entre deux logiciels de planification.",
+     "c": "La décision demandée figure sur la première diapositive et chaque titre est une phrase."
+    },
+    {
+     "t": "Faites jouer trois publics et rédigez vous-même les réponses à leurs cinq questions les plus difficiles.",
+     "c": "Chaque réponse est soit établie, soit marquée « à préciser » avec une échéance."
+    },
+    {
+     "t": "Facultatif : demandez le tableau de communication avec l'ordre d'information.",
+     "c": "Personne de concerné n'est informé après des personnes non concernées.",
+     "opt": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Que donnez-vous en premier à l'assistant pour un support de comité ?",
+     "o": [
+      "La décision attendue du comité et la durée disponible",
+      "La charte graphique",
+      "Tous les documents du projet depuis son lancement, pour qu'il ne manque rien au contexte",
+      "Le nombre de diapositives de la dernière réunion"
+     ],
+     "a": 0,
+     "e": "La décision attendue commande le plan."
+    },
+    {
+     "q": "Parmi ces titres de diapositive, lequel demandez-vous ?",
+     "o": [
+      "« Situation »",
+      "« Les délais dépassent l'objectif sur deux sites »",
+      "« Quelques éléments de contexte sur l'activité et les sites, à date »",
+      "« Point d'étape sur les délais, les sites et les équipes concernées »"
+     ],
+     "a": 1,
+     "e": "Un titre affirmatif porte le message et se vérifie."
+    },
+    {
+     "q": "Un élu du personnel fictif demande : « Des postes sont-ils menacés ? » La réponse n'est pas arrêtée.",
+     "o": [
+      "Vous laissez l'assistant écrire que non",
+      "Vous supprimez la question",
+      "Vous indiquez que ce point n'est pas tranché et quand il le sera",
+      "Vous répondez que la direction reste très attentive à l'emploi et à la qualité de vie de chacun"
+     ],
+     "a": 2,
+     "e": "Une réponse rassurante démentie ensuite détruit la confiance."
+    },
+    {
+     "q": "Quel contrôle faites-vous sur le plan de communication ?",
+     "o": [
+      "Le nombre de canaux utilisés pour chaque public",
+      "La longueur de chaque message, pour qu'aucun ne dépasse l'autre",
+      "La variété des formules d'accroche, pour que chaque public se sente traité à part",
+      "L'ordre d'information des personnes et des instances"
+     ],
+     "a": 3,
+     "e": "Une annonce dans le mauvais ordre crée un problème que le texte ne rattrape pas."
+    },
+    {
+     "q": "La réorganisation n'est pas encore annoncée. Comment vous faites-vous aider avec un outil grand public ?",
+     "o": [
+      "En collant l'organigramme sans les noms, avec les intitulés de poste",
+      "En précisant en tête de demande que tout est strictement confidentiel",
+      "En travaillant la trame sur un cas neutre",
+      "En supprimant la conversation après usage, puis en vidant l'historique"
+     ],
+     "a": 2,
+     "e": "Ni la mention « confidentiel » ni la suppression ne garantissent le secret."
+    }
+   ],
+   "drills": [
+    {
+     "type": "tf",
+     "q": "L'assistant peut répondre à la place de la direction aux questions des équipes sur l'emploi.",
+     "a": false,
+     "e": "Il reformule une réponse décidée ; il ne la crée pas."
+    },
+    {
+     "type": "cloze",
+     "q": "Sur un support de comité, chaque titre de diapositive doit porter un ___.",
+     "o": [
+      "message",
+      "numéro",
+      "logo"
+     ],
+     "a": 0,
+     "e": "Le titre dit ce qu'il faut retenir."
+    },
+    {
+     "type": "order",
+     "q": "Remettez dans l'ordre la préparation d'un comité.",
+     "items": [
+      "Fixer la décision attendue",
+      "Valider le plan des diapositives",
+      "Rédiger les diapositives",
+      "Répéter avec les questions difficiles"
+     ],
+     "e": "On répète sur un support construit."
+    },
+    {
+     "type": "match",
+     "q": "Associez chaque document à son usage.",
+     "pairs": [
+      [
+       "Support de comité",
+       "Faire arbitrer"
+      ],
+      [
+       "Foire aux questions",
+       "Préparer les réponses"
+      ],
+      [
+       "Plan de communication",
+       "Ordonner les annonces"
+      ]
+     ],
+     "e": "Trois documents, trois fonctions."
+    },
+    {
+     "type": "tf",
+     "q": "Une question encore sans réponse peut figurer dans la foire aux questions avec une échéance.",
+     "a": true,
+     "e": "Dire ce qui n'est pas tranché vaut mieux que l'éluder."
+    },
+    {
+     "type": "spot",
+     "q": "Touchez le passage à corriger avant l'envoi.",
+     "ctx": "Vous avez donné : nouveau logiciel de planification à l'essai sur un site pilote pendant trois mois ; généralisation non décidée ; formation d'une demi-journée pour les utilisateurs du pilote.",
+     "seg": [
+      "Un nouveau logiciel de planification sera essayé pendant trois mois sur un site pilote.",
+      "Les utilisateurs du pilote suivront une formation de deux jours.",
+      "La généralisation aux autres sites n'est pas décidée.",
+      "Pour l'instant, l'essai ne concerne que ce site."
+     ],
+     "a": 1,
+     "e": "La formation prévue dure une demi-journée : la durée a été changée en route."
+    }
+   ]
+  }
+ ],
+ "m5": {
+  "titre": "Votre assistant de pilotage et de management",
+  "taches": "les comptes rendus de réunion d'équipe ou les notes de décision",
+  "ex1": "Chronométrez la rédaction d'une note de décision avec et sans assistant, sur un cas fictif.",
+  "ex2": "Rédigez la fiche d'une page de votre assistant : usage, consigne, ce qui n'y entre jamais, exemple fictif."
+ },
+ "scenario": {
+  "titre": "La réorganisation de l'accueil à présenter vendredi",
+  "intro": "Vous dirigez un site de services. La direction générale attend vendredi votre proposition sur les horaires d'accueil, qui débordent d'un côté et restent vides de l'autre. Vous avez une demi-journée, des chiffres de fréquentation et l'assistant fourni par l'entreprise pour les documents internes non nominatifs.",
+  "scenes": [
+   {
+    "t": "Votre adjoint vous transmet un classeur : fréquentation par heure, mais aussi un onglet avec les absences et les motifs de chaque agent. Vous voulez faire analyser les pics d'affluence.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Joindre le classeur entier, l'outil est fourni par l'entreprise",
+      "p": 0,
+      "r": "Un outil validé n'autorise pas tout : les motifs d'absence peuvent révéler la santé des agents. On ne transmet que ce que la tâche exige."
+     },
+     {
+      "t": "Retirer les noms de l'onglet absences et joindre le tout",
+      "p": 1,
+      "r": "Mieux, mais l'onglet reste inutile à la question et les agents restent reconnaissables dans une petite équipe."
+     },
+     {
+      "t": "Joindre seulement la fréquentation, avec unités et période",
+      "p": 2,
+      "r": "La question porte sur l'affluence : ces données suffisent, et leur description évite les contresens."
+     }
+    ]
+   },
+   {
+    "t": "L'assistant annonce : « Le pic du lundi matin est dû au marché hebdomadaire. » Or le fichier transmis ne contient que des heures et des passages : aucun marché, aucune information sur le quartier. La phrase est pourtant tentante pour votre présentation.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Demander les constats chiffrés à part des hypothèses, puis vérifier",
+      "p": 2,
+      "r": "Le pic est établi, sa cause non. Un échange avec les agents d'accueil la confirmera ou l'écartera."
+     },
+     {
+      "t": "Reprendre l'explication, elle paraît logique",
+      "p": 0,
+      "r": "Une cause inventée et présentée à la direction peut orienter toute la solution."
+     },
+     {
+      "t": "Supprimer la phrase et ne parler que du pic",
+      "p": 1,
+      "r": "Vous évitez l'erreur, mais la recherche de la cause reste à faire."
+     }
+    ]
+   },
+   {
+    "t": "Vous penchez pour fermer le mercredi après-midi, qui paraît peu fréquenté. Avant de le proposer à la direction générale, vous voulez mettre cette idée à l'épreuve avec l'assistant.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Demander : « Confirme que fermer le mercredi après-midi est pertinent »",
+      "p": 0,
+      "r": "La question contient sa réponse. Vous obtiendrez des arguments favorables et une fausse confiance."
+     },
+     {
+      "t": "Faire comparer trois options, dont le statu quo, avec objections",
+      "p": 2,
+      "r": "Votre préférence est mise en concurrence et ses faiblesses apparaissent avant le comité."
+     },
+     {
+      "t": "Demander la liste des avantages et des inconvénients",
+      "p": 1,
+      "r": "Utile mais limité : sans autres options ni critères, on ne sait pas si c'est la meilleure."
+     }
+    ]
+   },
+   {
+    "t": "La note pour les agents est rédigée. Elle contient : « Aucun horaire individuel ne sera modifié sans votre accord. » Vous ne l'avez jamais écrit.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Laisser la phrase pour faciliter l'acceptation",
+      "p": 0,
+      "r": "Vous annonceriez un droit de refus que personne n'a décidé."
+     },
+     {
+      "t": "Écrire à la place « en principe, les horaires ne changeront pas »",
+      "p": 1,
+      "r": "La nuance reste une promesse que les agents retiendront. Mieux vaut dire ce qui est tranché."
+     },
+     {
+      "t": "La retirer, vérifier la règle avec les RH et dire ce qui reste ouvert",
+      "p": 2,
+      "r": "L'équipe sait à quoi s'en tenir et vous ne prenez aucun engagement intenable."
+     }
+    ]
+   },
+   {
+    "t": "Vendredi approche. La direction générale vous demande quand l'équipe sera informée. Rien n'est encore arbitré, et vous ne savez pas si un changement d'horaires impose de consulter les représentants du personnel.",
+    "q": "Que faites-vous ?",
+    "c": [
+     {
+      "t": "Envoyer la note à tous dès ce soir pour prendre de l'avance",
+      "p": 0,
+      "r": "La proposition n'est pas arbitrée et les consultations nécessaires ne sont pas vérifiées."
+     },
+     {
+      "t": "Présenter le calendrier : arbitrage, instances à consulter, puis annonce",
+      "p": 2,
+      "r": "L'ordre des informations fait partie de la décision ; les RH confirment les consultations requises."
+     },
+     {
+      "t": "Répondre que l'équipe sera informée après la décision",
+      "p": 1,
+      "r": "Exact mais incomplet : la direction attend les étapes et les points à vérifier."
+     }
+    ]
+   }
+  ],
+  "bilan": "Donnez à l'assistant le strict nécessaire, séparez les chiffres des explications, mettez votre préférence à l'épreuve et traquez les promesses qu'il ajoute. L'arbitrage, l'annonce et le calendrier restent les vôtres."
+ },
+ "consignes": [
+  {
+   "t": "Note de décision",
+   "u": "Quand une décision est prise et doit être écrite proprement. Outil non validé : contenu fictif ou valeurs modifiées.",
+   "cadre": 1,
+   "p": "Je suis {fonction} et je dois annoncer une décision à {public}. Voici les points arrêtés : {points de la décision}. Rédige une note d'une page au plus : la décision en première phrase, les motifs, les effets concrets pour les destinataires, la date d'effet et l'interlocuteur pour les questions. Ton direct et respectueux, sans formules de communication. N'ajoute aucun fait, aucun motif et aucun engagement. Après la note, liste ce qui manque pour qu'elle soit complète.",
+   "v": "Comparez chaque phrase à vos points : rien ne doit avoir été ajouté."
+  },
+  {
+   "t": "Même message, plusieurs publics",
+   "u": "Quand plusieurs groupes doivent recevoir la même nouvelle. Outil non validé : contenu fictif ou valeurs modifiées.",
+   "cadre": 1,
+   "p": "Voici une note validée : {texte de la note}. Rédige trois messages courts à partir d'elle, pour {premier public}, {deuxième public} et {troisième public}. Pour chacun, mets en tête ce qui le concerne directement. Les faits, les dates et les engagements doivent rester identiques d'une version à l'autre. N'ajoute rien qui ne figure pas dans la note. Termine par un tableau qui montre ce que chaque version dit et ne dit pas.",
+   "v": "Contrôlez la concordance des dates et des engagements entre les trois versions."
+  },
+  {
+   "t": "Lecture d'un tableau de bord",
+   "u": "Avant une réunion de pilotage, sur un fichier validé ou fictif.",
+   "cadre": 2,
+   "p": "Je joins un tableau de bord. Les colonnes mesurent {indicateurs suivis}, sur la période {période}, avec pour objectif {objectif}. Signale les cinq écarts les plus marquants. Pour chacun, donne la ligne, la colonne, les deux valeurs comparées et la formule. Liste ensuite les cases vides et les valeurs inhabituelles. Sépare nettement les constats des explications possibles, et indique pour chaque explication la donnée qui permettrait de la vérifier. Ne déduis aucune cause des seuls chiffres.",
+   "v": "Refaites les calculs dans le tableur avant de citer un écart."
+  },
+  {
+   "t": "Synthèse de rapport",
+   "u": "Pour un long rapport à lire avant de décider. Outil non validé : rapport public seulement.",
+   "cadre": 2,
+   "p": "Résume le rapport joint pour {fonction du lecteur}, qui doit {décision à prendre}. Donne en une page : ce que le rapport recommande, les chiffres qui comptent pour cette décision, les réserves et les limites signalées par l'auteur, les questions laissées sans réponse. Indique pour chaque point la page et la phrase d'origine. Si le rapport ne permet pas de conclure sur un point, écris-le. N'apporte aucune information extérieure au document.",
+   "v": "Ouvrez les pages citées pour les chiffres et les réserves."
+  },
+  {
+   "t": "Comparaison d'options",
+   "u": "Quand un choix engage des moyens ou une équipe. Outil non validé : contenu fictif ou valeurs modifiées.",
+   "cadre": 1,
+   "p": "Je dois trancher la question suivante : {question}. Contraintes fermes : {contraintes}. Critères, par ordre d'importance : {critères}. Propose trois options, dont le maintien de la situation actuelle. Présente un tableau : effets, coûts à vérifier, risques, délai de mise en œuvre et informations manquantes. Écris « inconnu » quand tu n'as pas la donnée, sans estimer à ma place. Ne recommande pas d'option ; indique ce qu'il faudrait savoir pour départager.",
+   "v": "Vérifiez les coûts, les délais et les obligations auprès des services compétents."
+  },
+  {
+   "t": "Contradicteur",
+   "u": "Avant de défendre un projet devant sa hiérarchie ou son équipe. Outil non validé : contenu fictif ou valeurs modifiées.",
+   "cadre": 1,
+   "p": "Voici mon projet : {description du projet}. Il sera examiné par {public}. Joue un contradicteur exigeant et de bonne foi. Donne les cinq objections les plus solides, les conditions dans lesquelles le projet échoue, les personnes qui y perdent quelque chose et les hypothèses que je n'ai pas démontrées. Ne commence pas par des compliments et ne propose pas encore de solutions. Pour chaque objection, indique quelle donnée ou quelle modification permettrait d'y répondre.",
+   "v": "Retenez les objections fondées sur votre contexte réel et écartez les génériques."
+  },
+  {
+   "t": "Plan d'un support de comité",
+   "u": "Pour préparer une présentation qui doit aboutir à une décision. Outil non validé : contenu fictif ou valeurs modifiées.",
+   "cadre": 1,
+   "p": "Prépare le plan d'une présentation de {durée} devant {comité}. À la fin, le comité doit {décision attendue}. Matière disponible : {éléments}. Propose au plus une diapositive par tranche de trois minutes, la décision demandée dès la première. Pour chacune : un titre en forme de phrase, trois idées au plus, le visuel suggéré, les notes orales. N'utilise que les chiffres fournis et marque « à compléter » là où il en manque.",
+   "v": "Vérifiez que chaque titre est vrai au regard de vos éléments."
+  },
+  {
+   "t": "Foire aux questions d'un changement",
+   "u": "Avant d'annoncer une nouvelle organisation ou un nouvel outil. Outil non validé : contenu fictif ou valeurs modifiées.",
+   "cadre": 1,
+   "p": "Un changement va être annoncé : {description du changement}. Publics concernés : {publics}. Liste pour chacun les questions les plus probables, y compris les plus gênantes. Classe-les en trois groupes : réponse fournie dans ma description, réponse à décider, réponse à vérifier auprès d'un service. Ne rédige de réponse que pour le premier groupe, en deux phrases au plus. N'ajoute aucune garantie sur l'emploi, les horaires, la rémunération ou le calendrier.",
+   "v": "Faites valider les réponses qui touchent à l'emploi ou aux conditions de travail."
+  }
+ ],
+ "socle": {
+  "so1": {
+   "quiz.2": {
+    "q": "L'assistant affirme qu'un article précis du Code du travail impose de consulter le comité social et économique avant votre changement d'horaires. Que faites-vous ?",
+    "o": [
+     "Vous reprenez la référence, son numéro montre qu'elle est sûre",
+     "Vous lui demandez de confirmer qu'il ne s'est pas trompé",
+     "Vous ouvrez l'article sur Légifrance et faites confirmer par les RH",
+     "Vous citez la règle sans le numéro, ce qui limite le risque"
+    ],
+    "a": 2,
+    "e": "Un numéro d'article peut être inventé ou viser un autre sujet : seule la lecture du texte et l'avis compétent tranchent."
+   },
+   "drills.5": {
+    "type": "spot",
+    "q": "Touchez le passage à vérifier avant de vous en servir.",
+    "ctx": "Vous avez demandé, sans recherche web ni document, comment préparer un changement d'horaires d'un accueil.",
+    "seg": [
+     "La loi impose dans tous les cas un délai de prévenance d'exactement sept jours.",
+     "Recensez d'abord les personnes et les plages horaires concernées.",
+     "Recueillez les contraintes de l'équipe avant d'arrêter la décision.",
+     "Vérifiez les obligations qui s'appliquent auprès des ressources humaines."
+    ],
+    "a": 0,
+    "e": "Une règle affirmée de mémoire, sans source et pour tous les cas, se vérifie dans le texte officiel, l'accord collectif et auprès des RH."
+   },
+   "ex.0": {
+    "t": "Sans recherche web, demandez à votre assistant ce qu'il faut consulter ou informer avant de réorganiser un service, avec les textes. Vérifiez chaque référence sur Légifrance ou Service-Public.",
+    "c": "Le carnet note pour chaque référence : exacte, fausse ou introuvable."
+   }
+  },
+  "so2": {
+   "notions.0": [
+    "Ce qui ne sort pas",
+    "Évaluations, difficultés avec un collaborateur, rémunérations, motifs d'absence, projet de réorganisation non annoncé, orientations stratégiques et budget détaillé ne se saisissent pas dans un outil d'IA que l'entreprise n'a pas validé pour ces données. Un poste ou une équipe suffit souvent à désigner quelqu'un, même sans nom."
+   ],
+   "notions.3": [
+    "Réorganisation non annoncée",
+    "Tant qu'une réorganisation n'est pas annoncée, sa description peut révéler qui est concerné et circuler avant l'information des équipes et des instances. Travaillez la trame sur un service imaginaire, avec d'autres effectifs et d'autres métiers, puis complétez dans vos outils internes."
+   ],
+   "quiz.0": {
+    "q": "Vous voulez faire reformuler le compte rendu d'un comité de direction avec un outil non validé. Quelle pratique est correcte ?",
+    "o": [
+     "Le coller après avoir retiré tous les noms",
+     "Travailler sur un compte rendu inventé de même structure",
+     "Le coller en précisant que tout reste confidentiel",
+     "Le coller puis supprimer la conversation aussitôt"
+    ],
+    "a": 1,
+    "e": "Les sujets et les arbitrages restent reconnaissables sans les noms ; un document inventé n'expose rien."
+   },
+   "quiz.3": {
+    "q": "Un projet de réorganisation n'est pas annoncé. Que pouvez-vous demander à un assistant grand public ?",
+    "o": [
+     "D'améliorer le projet, organigramme joint sans les noms",
+     "De chiffrer les postes concernés à partir des intitulés",
+     "De rédiger l'annonce, à condition de garder le secret",
+     "La trame d'une annonce pour un service imaginaire"
+    ],
+    "a": 3,
+    "e": "La méthode s'apprend sur un cas inventé ; le projet réel reste dans les outils validés."
+   },
+   "drills.2": {
+    "type": "match",
+    "q": "Associez chaque situation à la bonne règle.",
+    "pairs": [
+     [
+      "Évaluation d'un collaborateur",
+      "Jamais dans un outil non validé"
+     ],
+     [
+      "Texte officiel publié",
+      "Utilisable librement"
+     ],
+     [
+      "Note de comité en cours",
+      "Version inventée pour s'exercer"
+     ]
+    ],
+    "e": "La nature de l'information décide de ce qui peut être saisi."
+   },
+   "ex.1": {
+    "t": "Constituez cinq documents fictifs ou publics pour vous entraîner : note de décision inventée, compte rendu de comité fictif, tableau de bord fictif, rapport public, page d'un site officiel.",
+    "c": "Aucun des cinq documents ne vient d'un dossier réel de votre service."
+   }
+  },
+  "so3": {
+   "notions.2": [
+    "Rôle",
+    "Indiquer un rôle (« Agis comme l'assistant d'un directeur de service qui prépare un comité ») oriente le vocabulaire, l'angle et le niveau d'exigence. Il ne dit ni quelle décision est attendue ni quelles contraintes pèsent : cela reste à écrire."
+   ],
+   "notions.3": [
+    "Exemple",
+    "Faible : « Fais une note sur les horaires. » Solide : « Je dirige un service d'accueil. À partir des points fictifs ci-dessous, rédige pour l'équipe une note d'une page, décision en tête, sans ajouter de motif ni d'engagement. »"
+   ],
+   "quiz.0": {
+    "q": "Laquelle de ces demandes est la plus exploitable avant un comité ?",
+    "o": [
+     "« Prépare-moi quelque chose de solide pour le comité »",
+     "« Analyse tout ce projet et donne ton avis détaillé »",
+     "« Six diapositives, décision à voter en tête, chiffres de mon texte seulement »",
+     "« Tu es un grand consultant : fais au mieux pour convaincre »"
+    ],
+    "a": 2,
+    "e": "Le format, la décision attendue et la limite sur les chiffres se vérifient."
+   },
+   "drills.0": {
+    "type": "match",
+    "q": "Associez chaque élément de la demande à son exemple.",
+    "pairs": [
+     [
+      "Contexte",
+      "Je dirige un service d'accueil"
+     ],
+     [
+      "Tâche",
+      "Rédige une note à partir des points"
+     ],
+     [
+      "Format",
+      "Une page, décision en tête"
+     ],
+     [
+      "Limite",
+      "Aucun motif ni engagement ajouté"
+     ]
+    ],
+    "e": "Contexte, tâche, format et limite évitent à l'assistant de deviner."
+   },
+   "drills.1": {
+    "type": "tf",
+    "q": "« Fais une note sur les horaires » suffit pour obtenir une note prête à envoyer à l'équipe.",
+    "a": false,
+    "e": "L'assistant ignore la décision, le motif, la date et le public : il les inventerait."
+   }
+  }
+ }
+}

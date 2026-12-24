@@ -32,6 +32,9 @@
   --color-foreground: var(--foreground);
   --color-background: var(--background);
   --color-teal: var(--teal);
+  --color-on-teal: var(--on-teal);
+  --color-on-ko: var(--on-ko);
+  --color-sun-text: var(--sun-text);
   --color-teal-deep: var(--teal-deep);
   --color-teal-soft: var(--teal-soft);
   --color-sun: var(--sun);
@@ -57,23 +60,31 @@
   --card-foreground: #2b3138;
   --popover: #ffffff;
   --popover-foreground: #2b3138;
-  --primary: #0f8f7e;
+  --primary: #0b7a6b;
   --primary-foreground: #ffffff;
   --secondary: #f3f5f7;
   --secondary-foreground: #2b3138;
   --muted: #f3f5f7;
-  --muted-foreground: #6b747e;
+  --muted-foreground: #5d6670;
   --accent: #e9f6f3;
   --accent-foreground: #0a6c5f;
   --destructive: #b8381e;
   --border: #e3e6ea;
   --input: #e3e6ea;
-  --ring: #0f8f7e;
+  --ring: #0b7a6b;
   --radius: 0.875rem;
 
-  --teal: #0f8f7e;
-  --teal-deep: #0a6c5f;
+  --teal: #0b7a6b;
+  --teal-deep: #075a4f;
   --teal-soft: #ddf4ee;
+  /* Texte posé sur un aplat : contraste AA dans les deux thèmes. */
+  --on-teal: #ffffff;
+  --on-ko: #ffffff;
+  --on-unite: #ffffff;
+  --pastille: 55%;
+  --on-sun: #3a2600;
+  --sun-text: #855600;
+  --choix: #22527f;
   --sun: #f2a516;
   --sun-deep: #c98200;
   --sun-soft: #fff4da;
@@ -84,10 +95,10 @@
   --line-deep: #c7ccd2;
 
   /* Couleurs des blocs du parcours */
-  --u1: #0f8f7e; --u1-d: #0a6c5f; --u1-s: #ddf4ee;
+  --u1: #0b7a6b; --u1-d: #075a4f; --u1-s: #ddf4ee;
   --u2: #2f6fb0; --u2-d: #22527f; --u2-s: #e0ecf8;
-  --u3: #c2612b; --u3-d: #93461c; --u3-s: #fbe8dc;
-  --u4: #5f7f2a; --u4-d: #46601d; --u4-s: #e9f1da;
+  --u3: #a9511f; --u3-d: #7d3a14; --u3-s: #fbe8dc;
+  --u4: #527022; --u4-d: #3b5217; --u4-s: #e9f1da;
 }
 
 .dark {
@@ -113,6 +124,13 @@
   --teal: #23a491;
   --teal-deep: #157567;
   --teal-soft: #15302b;
+  --on-teal: #06201b;
+  --on-ko: #240a04;
+  --on-unite: #0b1418;
+  --pastille: 0%;
+  --on-sun: #3a2600;
+  --sun-text: #f5b942;
+  --choix: #9cc8f5;
   --sun: #f2a516;
   --sun-deep: #b57700;
   --sun-soft: #3a2d12;
@@ -151,7 +169,7 @@
 @utility btn3d {
   --c: var(--teal);
   --cd: var(--teal-deep);
-  --fg: #fff;
+  --fg: var(--on-teal);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -274,7 +292,7 @@
 
 /* Raccourcis clavier inutiles sur écran tactile. */
 @media (hover: none) {
-  .kbd {
+  .kbd:not(.kbd-fixe) {
     display: none;
   }
 }
@@ -312,9 +330,10 @@
   }
 }
 
-/* Libellés de bouton sur une seule ligne, 320 px compris. */
+/* Libellés de bouton : passent à la ligne quand le texte est agrandi, sans déborder. */
 .btn3d {
-  white-space: nowrap;
+  white-space: normal;
+  text-wrap: balance;
   min-width: 0;
 }
 @media (max-width: 359px) {
@@ -333,5 +352,37 @@
   .hang {
     text-indent: 0;
     hanging-punctuation: first;
+  }
+}
+
+/* Impression de l'attestation : la page seule, en noir sur blanc quel que soit le thème. */
+@media print {
+  html,
+  body {
+    background: #fff !important;
+  }
+  .app-shell,
+  [data-sonner-toaster] {
+    display: none !important;
+  }
+  [role="dialog"] {
+    position: static !important;
+    overflow: visible !important;
+    background: #fff !important;
+  }
+  .attestation {
+    border: 0 !important;
+    padding: 0 !important;
+    color: #1c2226 !important;
+    background: #fff;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .attestation tr {
+    break-inside: avoid;
+  }
+  @page {
+    size: A4;
+    margin: 18mm;
   }
 }
