@@ -1,5 +1,30 @@
 # Journal des mises à jour du contenu
 
+## 2026-S53 (27 décembre 2026)
+
+### Veille
+
+- ChatGPT : un dot peut écouter une réunion, la transcrire et rédiger des notes (22 décembre 2026, application Mac, Business et Enterprise, déploiement mondial). Il n'avertit pas les autres participants ; la transcription intégrale est conservée sans limite de durée, sauf réglage de l'administrateur (https://openai.com/products/release-notes/ ; https://help.openai.com/en/articles/20001530-getting-started-with-your-dot).
+- Claude : Opus 5.6 et Sonnet 5.6 disponibles le 21 décembre 2026 ; Enterprise désactivé par défaut, accès mis à jour le 5 janvier 2027 (https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6).
+- Gemini : Gemini Helium déployé à partir du 18 décembre 2026, par sélection automatique pour les comptes gratuits (https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/).
+- Claude : messages entre projets, bêta du 22 décembre 2026 (https://claude.com/changelog/projects-can-message-each-other ; https://code.claude.com/docs/en/claude-projects).
+- AI Act : texte consolidé de l'article 4 lu dans la version du 27 juillet 2026 (https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:02024R1689-20260727). Le point laissé ouvert depuis S51 est clos.
+- Non retenu pour le contenu : voix Live 1.2 et application Apple Watch de ChatGPT (17 et 18 décembre) ; doublement temporaire des limites de Claude jusqu'au 3 janvier 2027 ; Claude 3D Builds (bêta) ; Mistral 5 Nano et Flash (17 décembre, aperçu public) ; Microsoft 365 Copilot : aucune note après le 15 décembre ; CNIL : aucune publication sur l'IA relevée après le 8 décembre.
+
+### Corrections et retraits
+
+- reprises.json (S2, « Former les équipes » et question sur l'article 4) : « assoupli par l'omnibus » devient le contenu exact du texte, soit des mesures adaptées, sans niveau à garantir pour chaque personne.
+- build.py (source AI Act) : le lien vers le texte d'origine de 2024 devient le lien vers la version consolidée du 27 juillet 2026.
+- revisions.py (E5, choix du modèle : notion, une question, deux exercices) : « Sonnet 5.5 » et « Opus 5.5 » laissent place aux gammes Haiku, Sonnet, Opus et Fable ; les numéros de version ne figurent plus que dans la notion, avec leur date. Source ajoutée : page d'Anthropic sur le choix du modèle.
+- socle_plus.py (S13, texte collé) : « pour ses modèles récents » devient « dans son guide pour Claude Opus 5.5 », car le guide d'Opus 5.6 ne reprend pas ce conseil.
+- Sources : aucune page disparue. GitHub, Légifrance, Espacenet et education.gouv.fr répondent 403, le rapport de l'AMF 503, depuis l'environnement de contrôle ; non retirés.
+
+### Ajouts
+
+- S2 : notion « Faire écouter une réunion » et un exercice.
+- S9 (Espaces de projet) : un projet ne cloisonne pas toujours ses documents.
+- NEWS 2026-S53 : quatre items de source officielle et cinq exercices.
+
 ## Tous métiers (23 décembre 2026)
 
 ### Ajouts
