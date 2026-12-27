@@ -22,7 +22,7 @@ SRC = old['SRC']
 SRC.update({
  "elements": {"n": "Elements of AI (en français)", "u": "https://www.elementsofai.fr/"},
  "cnil": {"n": "CNIL, intelligence artificielle", "u": "https://www.cnil.fr/fr/intelligence-artificielle"},
- "aiact": {"n": "AI Act, règlement (UE) 2024/1689 sur EUR-Lex", "u": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"},
+ "aiact": {"n": "AI Act, règlement (UE) 2024/1689, version consolidée du 27 juillet 2026 sur EUR-Lex", "u": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:02024R1689-20260727"},
  "promptdoc": {"n": "Anthropic, guide de rédaction des consignes", "u": "https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview"},
  "oaiacad": {"n": "OpenAI Academy", "u": "https://academy.openai.com/"},
  "judilibre": {"n": "Judilibre, Cour de cassation", "u": "https://www.courdecassation.fr/acces-rapide-judilibre"},

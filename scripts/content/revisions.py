@@ -10,6 +10,7 @@ SRC_PLUS = {
  "usagebp": {"n": "Anthropic, Usage limit best practices", "u": "https://support.claude.com/en/articles/9797557-usage-limit-best-practices"},
  "limits": {"n": "Anthropic, How usage and length limits work", "u": "https://support.claude.com/en/articles/11647753-how-usage-and-length-limits-work"},
  "skillsuse": {"n": "Anthropic, Use skills in Claude", "u": "https://support.claude.com/en/articles/12512180-use-skills"},
+ "choixmodele": {"n": "Anthropic, Choosing the right model", "u": "https://platform.claude.com/docs/en/about-claude/models/choosing-a-model"},
  "oaiskills": {"n": "OpenAI, Skills in ChatGPT", "u": "https://help.openai.com/articles/20001066-skills-in-chatgpt"},
 }
 
@@ -27,6 +28,12 @@ REV = [
  # K3 et K4 : s9b, exemples officiels et projet personnel
  ("s9b", "notions.5", ["Exemple : les skills officiels d'Anthropic", "Anthropic publie des skills prêts à l'emploi, par exemple pour créer des documents Word, des classeurs Excel ou des présentations PowerPoint. Ils servent ici de modèles de structure : un nom, une description qui dit quand s'en servir, des instructions, parfois des scripts. " + REGLE_SKILLS], {}),
  ("s9b", "ex.0", {"t": "Sur un projet personnel, rédiger un SKILL.md pour une tâche fictive répétitive (par exemple la fiche de synthèse d'un document public), sans l'installer sur un compte professionnel.", "c": "Le fichier contient un nom, une description qui dit quand le déclencher, des étapes, un format de sortie et une règle de citation. Un test sur un document fictif est consigné dans le carnet."}, {}),
+ # Veille 2026-S53 : gammes de modèles sans numéro de version dans les exercices (Opus 5.6 et Sonnet 5.6, 21/12/2026)
+ ("s9b", "notions.2", ["Choix du modèle", "Un éditeur propose plusieurs gammes de modèles. Chez Anthropic, la documentation oriente vers Haiku pour le volume simple (classification, routage, extraction) et les sous-agents ; Sonnet pour le travail courant bien cadré ; Opus comme point de départ du travail complexe, avec un effort medium ; Fable pour les projets les plus difficiles et les longues exécutions sans surveillance. En décembre 2026, les versions sont Haiku 5.5, Sonnet 5.6, Opus 5.6 et Fable 5.2 : vérifiez le numéro dans la documentation avant de choisir."], {}),
+ ("s9b", "quiz.3", mcq("Dans la famille Claude, quelle gamme convient à la classification et à l'extraction en volume ?", ["Haiku, pour le volume simple", "Fable, pour les projets les plus difficiles", "Opus, point de départ du travail complexe", "Aucune : ces tâches demandent toujours le modèle principal"], 0, "Haiku est indiqué pour le volume simple : classification, routage, extraction."), {}),
+ ("s9b", "drills.3", match("Associez chaque gamme de Claude à l'usage conseillé.", [["Haiku", "Volume simple et sous-agents annexes"], ["Sonnet", "Travail courant bien cadré"], ["Opus", "Point de départ du travail complexe"], ["Fable", "Projets les plus difficiles"]], "Répartition donnée par la documentation d'Anthropic."), {}),
+ ("s9b", "drills.4", cloze("Cas pratique : dans une chaîne de traitement de documents, l'extraction des noms et des dates convient à ___.", ["Haiku", "Fable", "aucun modèle"], 0, "L'extraction est une tâche simple en volume dont l'erreur se repère facilement."),
+  {"juriste": cloze("Cas pratique : dans une chaîne de pré-revue de NDA, l'extraction des parties et des dates convient à ___.", ["Haiku", "Fable", "aucun modèle"], 0, "L'extraction est une tâche simple en volume dont l'erreur se repère facilement.")}),
  # K5 : bonus, skills officiels et règle d'usage
  ("bonus", "notions.0", ["Skills officiels", "Anthropic fournit des skills pour créer des documents Word, des classeurs Excel et des présentations PowerPoint. Au poste, les exercices de cet atelier se font avec la création de documents intégrée à l'assistant ; les skills officiels s'essaient sur un projet personnel."], {}),
  ("bonus", "notions.1", ["Règle d'usage", REGLE_SKILLS + " Les skills publiés par des tiers ne servent pas d'exemple dans ce parcours."], {}),
@@ -35,7 +42,7 @@ REV = [
  ("bonus", "drills.2", match("Associez chaque skill officiel à ce qu'il produit.", [["Skill Word", "Document de traitement de texte"], ["Skill Excel", "Classeur avec formules"], ["Skill PowerPoint", "Présentation"]], "Ces trois skills sont fournis par Anthropic."), {}),
  ("bonus", "quiz.3", mcq("Quel dépôt réunit les skills officiels d'Anthropic ?", ["anthropics/courses, dépôt de cours archivé", "anthropics/skills", "Un dépôt personnel repéré sur un forum", "microsoft/autogen, dépôt d'un framework"], 1, "anthropics/skills est le dépôt officiel."), {}),
  ("bonus", "res", [["anthskills", "Dépôt officiel anthropics/skills : lire la structure d'un skill de document."], ["skillsuse", "Anthropic : activer et utiliser des skills (en anglais)."]], {}),
- ("s9b", "res", [["skskills", "« Introduction to Agent Skills » : construire, configurer et partager des skills dans Claude Code."], ["sksub", "« Introduction to subagents » (4 leçons)."], ["skcode", "« Claude Code in Action »."], ["anthskills", "Parcourir le dépôt officiel et lire deux skills."], ["skillsuse", "Anthropic : activer, déclencher et partager des skills (en anglais)."], ["modelblog", "Lire l'article en entier."]], {}),
+ ("s9b", "res", [["skskills", "« Introduction to Agent Skills » : construire, configurer et partager des skills dans Claude Code."], ["sksub", "« Introduction to subagents » (4 leçons)."], ["skcode", "« Claude Code in Action »."], ["anthskills", "Parcourir le dépôt officiel et lire deux skills."], ["skillsuse", "Anthropic : activer, déclencher et partager des skills (en anglais)."], ["modelblog", "Lire l'article en entier (écrit en novembre 2026, avant les versions 5.6)."], ["choixmodele", "Anthropic : choisir un modèle, tableau à jour des versions (en anglais)."]], {}),
 ]
 
 # K2 : notions ajoutées en fin de liste (aucun chemin existant ne bouge)

@@ -151,14 +151,24 @@
     "Faire passer à chaque salarié un examen national annuel"
    ],
    "a": 0,
-   "e": "Ces mesures (formation, sensibilisation) s'adaptent au rôle de chacun. L'article 4 du règlement (UE) 2024/1689 a été assoupli par l'omnibus entré en vigueur en juillet 2026."
+   "e": "Ces mesures (formation, sensibilisation) s'adaptent au rôle de chacun. Depuis juillet 2026, l'article 4 précise qu'aucun niveau individuel n'est à garantir."
   },
   "notions.4": [
    "Former les équipes",
-   "Une entreprise qui utilise des systèmes d'IA doit prendre des mesures pour favoriser la maîtrise de l'IA par son personnel (article 4 de l'AI Act, règlement (UE) 2024/1689, assoupli par l'omnibus entré en vigueur en juillet 2026). La loi n'impose ni examen ni diplôme : une formation adaptée au poste et des règles d'usage claires vont dans ce sens."
+   "Une entreprise qui utilise des systèmes d'IA prend des mesures pour favoriser la maîtrise de l'IA par son personnel, selon l'expérience de chacun et le contexte d'usage (article 4 de l'AI Act, règlement (UE) 2024/1689). La version en vigueur depuis le 27 juillet 2026 précise que l'entreprise n'a pas à garantir un niveau déterminé pour chaque personne. Le texte n'impose ni examen ni diplôme : une formation adaptée au poste et des règles d'usage claires vont dans ce sens."
   ],
   "notions.5.1": "Une nouvelle fonction apparaît dans votre assistant ? Avant de cliquer : agit-elle sans que je valide chaque étape ? lit-elle un compte ou un service (messagerie, fichiers, agenda) ? continue-t-elle quand je ferme la fenêtre ? Trois non : vous restez dans une conversation. Un seul oui : la fonction sort de la conversation ; demandez au service informatique (DSI ou RSSI) avant de l'utiliser. La fiche « Répond, lit, agit » du profil reprend ce réflexe.",
-  "notions.7.1": "Retenez le niveau le plus sensible et attendez d'avoir la réponse : votre responsable pour le contenu, le DPO pour les données personnelles, le service informatique (DSI ou RSSI) pour l'outil. S'abstenir n'est jamais une faute."
+  "notions.7.1": "Retenez le niveau le plus sensible et attendez d'avoir la réponse : votre responsable pour le contenu, le DPO pour les données personnelles, le service informatique (DSI ou RSSI) pour l'outil. S'abstenir n'est jamais une faute.",
+  "notions.8": [
+   "Faire écouter une réunion",
+   "Certains assistants écoutent une réunion, la transcrivent et en tirent un compte rendu. Trois vérifications avant de lancer l'écoute : l'outil est autorisé pour ce contenu, chaque participant est prévenu et d'accord, vous savez où va la transcription et combien de temps elle reste. L'outil ne prévient pas toujours les autres à votre place."
+  ],
+  "drills.8": {
+   "type": "tf",
+   "q": "Si un assistant transcrit la réunion, on peut compter sur lui pour prévenir les autres participants.",
+   "a": false,
+   "e": "Certains n'affichent le rappel qu'à la personne qui lance l'écoute. C'est à elle de prévenir et de demander l'accord."
+  }
  },
  "so3": {
   "pv.juriste.quiz.0": {
